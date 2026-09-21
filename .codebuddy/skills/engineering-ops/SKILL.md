@@ -38,3 +38,13 @@ description: 工程操作防坑铁律（Git / 命令行 / 工具调用）。本 
     `winget install --id <id> --scope user --accept-source-agreements --accept-package-agreements --disable-interactivity`
     ⚠ 装完 PATH 不会自动进当前会话，需新开 shell，或当前会话执行：
     `$env:Path = [Environment]::GetEnvironmentVariable("Path","Machine") + ";" + [Environment]::GetEnvironmentVariable("Path","User")`
+
+## 敏感信息扫描（提交 / 外发前）
+
+14. **用 `git grep --cached` 扫暂存区，不要只靠 `search_content`**：
+    `search_content`（底层 ripgrep）**默认跳过隐藏目录**（`.codebuddy/`、`.obsidian/` 等）→ 只扫可见目录会漏检（实测：第一次扫敏感值漏掉了 `.codebuddy/memory/` 里的一处手机号）。
+    - 正确命令：`git grep --cached -I -n -E "pattern"`（`-I` 跳二进制，`--cached` **必须放在 pattern 之前**，否则报 `option '--cached' must come before non-option arguments`）
+    - 常用模式：身份证 `[0-9]{17}[0-9Xx]`｜中国手机号 `1[3-9][0-9]{9}`｜银行卡 `[0-9]{4} [0-9]{4} [0-9]{4} [0-9]{4}`｜密钥 `(api[_-]?key|password|secret|bearer|token)[ ]*[:=]`
+15. **Git 历史无法靠"后续删除"补救**：敏感值一旦进入任何一次提交，push 后永久留在历史里。发现得早（尚未 push）→ **重建仓库**是最省事的解法（把旧 `.git` 重命名为 `.git_old_YYYYMMDD` 并加进 .gitignore，再 `git init -b main` 重新提交，全程可逆、成本几秒）。
+16. **脱敏要连隐藏目录一起查**：备份原件到 `_私密_勿入库/`（已 gitignore）后再改，保证可逆；改完用 `git grep --cached` 复扫确认零残留。
+17. **`git add -A` 前必看体积**：本项目实测同一批待提交里同时躺着 `Acciowork installation/`（919MB）与 `03_distilled.zip`（759MB），盲提交必炸。规则：暂存区出现 >10MB 文件先停下问人。

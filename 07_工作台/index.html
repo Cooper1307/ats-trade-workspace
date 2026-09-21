@@ -221,7 +221,7 @@ footer.foot{padding:18px;text-align:center;color:var(--tx2);font-size:12px}
   </div>
   <div class="row nb" style="margin-left:auto">
     <button class="btn sm" id="btnNotify" title="开启浏览器到期提醒"><i class="fa-regular fa-bell"></i><span class="hd-txt"> 提醒</span></button>
-    <button class="btn sm" id="btnExport" title="导出全部数据为 JSON 备份"><i class="fa-solid fa-download"></i><span class="hd-txt"> 导出备份</span></button>
+    <button class="btn sm" id="btnExport" title="导出备份（默认写入工作区 07_工作台/backup 目录）"><i class="fa-solid fa-download"></i><span class="hd-txt"> 导出备份</span></button>
     <button class="btn sm" id="btnImport" title="从 JSON 备份恢复"><i class="fa-solid fa-upload"></i><span class="hd-txt"> 导入</span></button>
     <button class="btn sm icon" id="btnSettings" title="设置 / 我的落款 / 数据管理"><i class="fa-solid fa-gear"></i></button>
     <button class="btn sm icon" id="btnTheme" title="浅色 / 暗黑切换"><i class="fa-solid fa-moon"></i></button>
@@ -587,7 +587,7 @@ function defaultState(){
   const t=todayStr();
   return {
     ver:1,
-    settings:{theme:'light',base:'CNY',manual:{},notify:false,
+    settings:{theme:'light',base:'CNY',manual:{},notify:false,backupDir:'',
       my:{name:'Cooper',company:'ATS INTERNATIONAL TRADING',email:'',phone:'',myTz:''}},
     cities:SEED.cities.map(c=>Object.assign({},c)),
     templates:SEED.templates.map(x=>Object.assign({},x)),
@@ -671,11 +671,84 @@ function applyTheme(){
   document.documentElement.classList.toggle('dark',S.settings.theme==='dark');
   const i=$('#btnTheme i');if(i)i.className=S.settings.theme==='dark'?'fa-solid fa-sun':'fa-solid fa-moon';
 }
-function exportBackup(){
-  const d=new Date();
-  const name='ATS工作台备份_'+todayStr().replace(/-/g,'')+'_'+pad(d.getHours())+pad(d.getMinutes())+'.json';
-  download(name,JSON.stringify(S,null,2),'application/json');
-  toast('备份已导出，请保存到 D 盘等固定位置','ok');
+/* ---- 备份目录：授权一次后，「导出备份」直接写入工作区 07_工作台/backup/ ----
+ * 原理：File System Access API（showDirectoryPicker）+ IndexedDB 持久化目录句柄
+ * 降级：浏览器不支持或权限被拒 → 退回普通下载 */
+const IDB_NAME='ats_wb_fs', IDB_ST='handles';
+function idbOpen(){
+  return new Promise(function(res,rej){
+    const r=indexedDB.open(IDB_NAME,1);
+    r.onupgradeneeded=function(){try{r.result.createObjectStore(IDB_ST)}catch(e){}};
+    r.onsuccess=function(){res(r.result)};
+    r.onerror=function(){rej(r.error)};
+  });
+}
+function idbSet(k,v){return idbOpen().then(function(db){return new Promise(function(res,rej){const tx=db.transaction(IDB_ST,'readwrite');tx.objectStore(IDB_ST).put(v,k);tx.oncomplete=function(){res(1)};tx.onerror=function(){rej(tx.error)}})})}
+function idbGet(k){return idbOpen().then(function(db){return new Promise(function(res,rej){const tx=db.transaction(IDB_ST,'readonly');const rq=tx.objectStore(IDB_ST).get(k);rq.onsuccess=function(){res(rq.result)};rq.onerror=function(){rej(rq.error)}})})}
+function idbDel(k){return idbOpen().then(function(db){return new Promise(function(res,rej){const tx=db.transaction(IDB_ST,'readwrite');tx.objectStore(IDB_ST).delete(k);tx.oncomplete=function(){res(1)};tx.onerror=function(){rej(tx.error)}})})}
+function fsSupported(){return !!window.showDirectoryPicker}
+function backupName(){const d=new Date();return 'ATS工作台备份_'+todayStr().replace(/-/g,'')+'_'+pad(d.getHours())+pad(d.getMinutes())+'.json'}
+async function getBackupDirHandle(){try{return await idbGet('backupDir')}catch(e){return null}}
+async function ensurePerm(h){
+  try{
+    let p=await h.queryPermission({mode:'readwrite'});
+    if(p==='granted')return true;
+    p=await h.requestPermission({mode:'readwrite'});
+    return p==='granted';
+  }catch(e){return false}
+}
+async function writeBackup(h){
+  const name=backupName();
+  const fh=await h.getFileHandle(name,{create:true});
+  const w=await fh.createWritable();
+  await w.write(JSON.stringify(S,null,2));
+  await w.close();
+  return name;
+}
+async function pickBackupDir(){
+  if(!fsSupported()){toast('当前浏览器不支持直接写入文件夹（需 Edge / Chrome）。可先用「仅下载」，再把文件移动到 07_工作台/backup/','warn');return false}
+  try{
+    const h=await window.showDirectoryPicker({id:'ats_backup',mode:'readwrite',startIn:'documents'});
+    await idbSet('backupDir',h);
+    S.settings.backupDir=h.name;saveState();
+    let fn='';
+    try{fn=await writeBackup(h)}catch(e){}
+    toast('备份目录已设为「'+esc(h.name)+'」'+(fn?'，并已写入一份 <b>'+esc(fn)+'</b>':'')+'。之后点「导出备份」会自动写入这里','ok');
+    return true;
+  }catch(e){
+    if(e&&e.name==='AbortError')return false;
+    toast('选择目录失败：'+esc((e&&e.message)||e),'bad');return false;
+  }
+}
+async function exportBackup(){
+  const name=backupName(), text=JSON.stringify(S,null,2);
+  const h=await getBackupDirHandle();
+  if(h&&await ensurePerm(h)){
+    try{
+      const fn=await writeBackup(h);
+      toast('已存入工作区备份目录：<b>'+esc(fn)+'</b>（'+esc(h.name)+'）','ok');
+      return;
+    }catch(e){toast('写入目录失败，改用下载方式','warn')}
+  }
+  if(h){
+    download(name,text,'application/json');
+    toast('未获得目录写入权限，已改为下载到浏览器下载夹','warn');
+    return;
+  }
+  openModal({title:'导出备份到哪里？',size:'sm',
+    body:'<div class="col"><div class="sm">推荐直接写入工作区的 <b>07_工作台/backup/</b> 目录 —— 授权一次后，以后每次导出都自动写入，并随 Git 备份到云端。</div>'
+      +(fsSupported()?'':'<div class="warnbox">当前浏览器不支持「直接写入文件夹」，请用「仅下载」后再把文件移动到 07_工作台/backup/。</div>')
+      +'</div>',
+    foot:'<button class="btn" data-mclose>取消</button><button class="btn" id="__dl">仅下载</button>'
+      +(fsSupported()?'<button class="btn primary" id="__pick">选择工作区备份目录</button>':''),
+    onOpen:function(root){
+      const b=root.querySelector('#__pick');
+      if(b)b.onclick=function(){root.remove();pickBackupDir()};
+      root.querySelector('#__dl').onclick=function(){
+        root.remove();download(backupName(),text,'application/json');
+        toast('已下载，请手动移动到 07_工作台/backup/','ok');
+      };
+    }});
 }
 function importBackup(file){
   const r=new FileReader();
@@ -2024,6 +2097,12 @@ function openSettings(){
       +'</div>'
       +'<div class="sec-tt">提醒</div>'
       +'<label class="row nb"><input type="checkbox" id="stNotify" '+(S.settings.notify?'checked':'')+'> <span class="sm">开启浏览器桌面通知（页面需保持打开）</span></label>'
+      +'<div class="sec-tt">工作台数据备份目录</div>'
+      +'<div class="row"><span class="sm">当前：<b>'+esc(S.settings.backupDir||'未设置')+'</b></span>'
+      +'<button class="btn sm" id="stPickDir">选择 / 更改目录</button>'
+      +'<button class="btn sm" id="stWrite">立即备份一份</button>'
+      +'<button class="btn sm danger" id="stClearDir">清除</button></div>'
+      +'<div class="xs muted mt8">建议选 <code>D:\\...\\07_工作台\\backup</code>（工作台目录里的 backup 文件夹）。授权一次后，顶栏「导出备份」会直接写入该文件夹，并随 Git 自动上云。换浏览器或清理浏览器数据后需重新授权一次。</div>'
       +'<div class="sec-tt">数据管理</div>'
       +'<div class="row"><button class="btn" id="stExport">导出备份 JSON</button>'
       +'<button class="btn" id="stImport">从备份导入</button>'
@@ -2041,6 +2120,12 @@ function openSettings(){
         saveState();applyTheme();renderClock();renderFx();root.remove();toast('设置已保存','ok');
       };
       root.querySelector('#stExport').onclick=exportBackup;
+      const pd=root.querySelector('#stPickDir');
+      if(pd)pd.onclick=function(){root.remove();pickBackupDir()};
+      const sw=root.querySelector('#stWrite');
+      if(sw)sw.onclick=function(){root.remove();exportBackup()};
+      const cd=root.querySelector('#stClearDir');
+      if(cd)cd.onclick=function(){idbDel('backupDir');S.settings.backupDir='';saveState();toast('已清除备份目录设置','ok')};
       root.querySelector('#stImport').onclick=()=>$('#fileImport').click();
       root.querySelector('#stClear').onclick=()=>confirmBox(
         '将清空全部本地数据（客户 / 询盘 / 待办 / 模板修改 / 市场补充），恢复为内置默认。<br><b>此操作不可撤销</b>，建议先导出备份。确认清空？',
