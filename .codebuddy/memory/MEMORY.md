@@ -1,0 +1,47 @@
+# 长期记忆：07_外贸业务
+
+> 2026-09-21 二次精简（防注入截断）；逐日细节见 `.codebuddy/memory/YYYY-MM-DD.md`。
+
+## 用户画像与协作要求
+- 外贸小白 + 机械新手。主体：武汉艾特斯进出口贸易有限公司（ATS INTERNATIONAL TRADING），电动叉车整机 + 900+ SKU 配件出海，市场欧洲/中东/北非。主平台：**阿里国际站**（亚马逊/AliExpress 仅规范参考）。
+- 协作铁律：①术语附一句人话定义，机械/流程先讲是什么、为什么重要；②复杂判断=结论+依据+下一步；③回复说人话少格式，写文件可结构化（humanize 只约束对外英文）；④填写值必溯源（`文件:行号` 或 图内位置），口头指示先逐字照录存档再引用；⑤时间只取系统时间（`Get-Date`），禁止 AI 推断；⑥一次性/存档文件名带 YYYYMMDD；⑦外贸=零度忠实，结论一律 `[建议]`，终裁权在用户。
+
+## 目录与数据流
+- 目录：00_Inbox(唯一入口) / 01_原始素材(只读) / 02_转写稿 / 03_distilled(唯一真源，编号01~21) / 04_审核记录(命名 `[类型]_[对象]_[YYYYMMDD]_审核.md`) / 05_归档 / .codebuddy
+- 03_distilled：README=索引；`data/ats_master.json`=机器可读主数据；新素材→更新编号文件+JSON。18=定向征品发品实盘；19=AI Studio 上传硬门槛；20=破零开单作战方案（三武器 RFQ/访客营销/数字人直播截流）；21=供应链与货代SOP（来源为幕布网页存档，数量断言 `[待核]`）。
+- `prompts/P3_AIStudio_总控SOP`=SI v4 快照，升级只追加不删 v4。02号§六=在谈线索（Murat/Jocelyn/Wasuphon/Stefano/ToroToro/Hussein/FellSaeed/Janez/Eugenio/David/直播Max）。
+- AI Studio 上传硬门槛：图片仅 PNG/JPEG/WEBP/HEIC/HEIF（AVIF 不行，淘宝素材常伪装扩展名须魔数归一）；≤10MB/文件；音频先切片 mono 24kHz 64kbps；文本直接粘贴；历史导出 JSON 永不回传。
+- 网页存档转文本：`pandoc -t plain --wrap=none`（别用 `-t gfm`）。
+- 工程元数据：`.codebuddy/todo.md`+`implementation.md`；活文件变更追加 `CHANGELOG.md`。
+- **工作台（09-21 建）**：`07_工作台/index.html`＝单文件外贸工作台（顶部常驻时钟 24 城 + 汇率五源降级；页签＝客户与询盘 / 开发信模板 / 市场情报 / 工具箱 / 今日待办），双击即用，数据存浏览器 localStorage（KEY `ats_wb_v1`），右上角一键导出/导入 JSON 备份＝唯一防灾手段。种子来源标注在文件内（模板依商务英文标准；热卖品类引 `06_Prompt`；客户引 `02_客户档案 §六`）。前端冒烟测试法：Edge `--headless=new --dump-dom` 导出 + node 正则断言关键字。
+- **云备份体系（09-21 起）**：GitHub **私有**仓库 `{{GITHUB_REPO_URL}}`（待用户建仓后回填）+ skill `repo-sync`（提交前三查：体积/敏感/意外文件；禁 force push）+ 三个 automation（周五 17:00 工作台导出提醒 / 工作日 21:00 云端同步巡检 / 周日 10:00 本地磁盘备份提醒）。Git 只管文本：`Acciowork installation/`（919MB）、`*.zip`（759MB）、`.tmp_imgedit/`、`.obsidian/` 已忽略；工作台备份放 `07_工作台/backup/` 随仓库上云。
+- 转写→蒸馏分工：AI Studio 只转写（P1 prompt），蒸馏/入库/JSON 归 CodeBuddy（P2）；蒸馏只留事实，冲突并列「⚠ 冲突」，错误前提入「🔧 纠偏」，敏感标「🔒」。
+
+## 工程约定
+- rules：`project_rules.md`（保真红线/F1-F4 忠实分级/商务英文/审校11条/质量门禁/反幻觉三查）、`trade-doc_rules.md`（R1-R15）；agent：trade-reviewer。框架版未确认内容用 `{{占位符}}` 禁代填；投喂外部平台前剔除 LOCAL 层。
+- skills：engineering-ops / humanize / prompt-sharpener / web-verify；`.codebuddy/CODEBUDDY.md`=自动加载入口。待建：trade-drafter、trade-term-keeper、biz-english-sop、corpus-builder、glossary.md。
+
+## 工具链与环境坑（Windows/PowerShell）
+- 工具选型铁律：优先通用 CLI，不写一次性脚本；非管理员装工具 `winget --scope user`；工具可装 C:，数据必须落 D:。
+- 已装：ffmpeg 7.1.1+ffprobe、PyMuPDF/pypdf、Pillow 11+（原生 AVIF）。未装：ImageMagick/pngquant/exiftool/tesseract。假阳性：`convert`=磁盘工具、`gm`=Get-Member。
+- tools/ 自研：`img_1x1.ps1`（阿里主图1:1批转；单文件作 `-In` 触发参数歧义→先复制到临时目录按目录处理）、`img_norm.ps1`（图片归一）、`aistudio_extract.py`（导出去噪；`Branch of`=链式快照最深前缀=活会话，createTime+8h=北京时间）、`ai_upload_prep.py`（上传体检，`--go` 出 `_upload/`+MANIFEST）、`disk_scan.py`/`rm_tree.py`/`ditto_orphan_clean.py`（默认干跑 `--go` 才删）、`clash_api.py`（Clash 诊断）、`media_rename.py`/`contact_sheet.py`（批量改名/编号联络表，均支持 `--filter notprefix:ats-`）、`video_firstframe.py`、`dup_scan.py`（MD5 查重）。
+- PS 坑：命令通道吞 `$` → 复杂逻辑写 Python；`Get-ChildItem` 通配符仅最后一段生效；`python -c` 内联中文不可靠（写临时 .py 跑完删）；pip 不在 PATH（`python -m pip`）；删除勿 `shutil.rmtree`（用 os.remove+os.rmdir，大批量用 `cmd /c rmdir /s /q`，批准超时≠拒绝）；重写 .ps1 必须重存 UTF-8 BOM（`[IO.File]::WriteAllText`）；双引号内 `$x:` 被当作用域限定符须反引号转义。
+- ffmpeg 7.x：单图输出必须 `-frames:v 1 -update 1`；RGBA 压白底 `color=white[bg];[bg][0:v]overlay,format=rgb24`。看图三件套：24×24 灰度字符矩阵 / geq 白像素占比（白底主图 60–80%）/ 四角 crop+signalstats 查贴边。保真增强：AI 生图必改内容；preserve exactly 一律算法增强（hqdn3d+lanczos+unsharp 仅亮度）。
+
+## 网络（Clash Verge Rev）
+- 混合端口 **7897**；控制只走命名管道 `\\.\pipe\verge-mihomo`（用 `tools/clash_api.py`）；服务商魔法喵（mofmiao.com）；上网=手机热点 SAMSUNG Galaxy S24+。
+- 09-18 现状：订阅 09-18 新导入（300GiB），旧 token 已废；`aistudio`/`gemini`/`generativelanguage` 三域名全部 38 节点 TLS 握手即断（SNI 触发，机场/Google 对 HK AS138997 机房 IP 的 AI 域名限制）→ 需换解锁 Google AI 的线路并向客服确认；节点列表顶部「剩余流量/到期/发布页」是假信息节点；Verge 设系统代理 true 但注册表 ProxyEnable=0（浏览器自走 7897，非主因）。
+
+## 业务知识点
+- 上架素材命名（09-19 确立）：`ats-<slug>-<描述>-<两位序号>.<原扩展名>`，全小写 ASCII+连字符。slug 表：pallet-shuttle-racking / heavy-duty-pallet-rack / heavy-duty-agv / cdd10r / cdd15n / cdd15rn-electric-stacker / bdd-electric-stacker / mobile-electric-hoist / hydraulic-scissor-stacker / 2ton-stationary-scissor-lift-table / 500kg-tilting-slab-table-cart / mecanum-wheel / forklift-drive-shaft / self-loading-truck / fork-hook-attachment(=SKU ATS-FFH1000 双叉套吊钩) / rubber-wheel。09-21 复核图片清晰化目录 466 文件 100% 规范（对照表在 `01_原始素材/产品发布素材/改名对照表_图片清晰化_20260919/`）。
+- 产品归属纠偏（09-19 MD5）：universial propeller=**叉车传动轴**；麦克纳姆轮夹 Weixin 513–529=传动轴重复图；CDD10R/260918-180051=AGV 场景图；氢燃料夹=绿色 telehandler 展会图。全目录重复 65 组 137 文件约 112MB（未删）。
+- 定价边界：14 号方法论系 AI 推算仅粗估不得定稿；顺序=先工厂实价再套系数公式；大件运杂费实付 ¥200–400；上架前必做竞品前 10 比价。BDD 口径：汇率 6.7、系数 1.2–1.3（按量递减）、单配置单链接×16 条。CBD15C 价格冲突未决（等厂家实价）。
+- 阿里硬门槛：主图 1:1（>640×640、≤1000×1000、≤5M、jpg/png）比例不合规即出局；详情图宽 ≥1200 只收 jpg/png。商品分组=自定义货架（三级、一级≤20、总数≤200）。卖点新规（09-16）：`Title: Content` 格式、大写开头、建议正好 5 条、≤2000 字符；**禁 `Φ` `%` `&` `/` `"` `•` 及手写序号**（`%`→Percent、`&`→and、`/`→to/or）；5 维度=核心亮点/重要功能/材质规格尺寸/场景体验/配件支持。多证书：最大风险「品证不符」，绑 1 张激活质量分；ISO9001 属体系证书发品处无法勾。定招「支持英国」由运费模板覆盖国家决定，全球统一美金价一律不勾。参数表对外遵 VDI 2198（`Φ` 可用），**阿里后台字段禁 `Φ`**。
+- 主题 18291824=叉车双叉套吊钩 Forklift Fork Hook Attachment：$65/$55、MOQ≤1、交期≤8 天、到货保障英国、包装 50×25×25cm/14kg、HS 84312000、SKU `ATS-FFH1000`。
+- CE/贴牌（09-17 联网核查，`04_审核记录/联网核查记录_20260917.md`）：贴牌方在欧盟=法律制造商，须自行合格评定、签 DoC、贴 CE、对整机负责，技术文件与 DoC 留 ≥10 年；机械指令 2006/42/EC 附录 I §1.7.3 铭牌法定最低 6 项，**禁对 CE 标 pre/post-date**；2006/42/EC 至 2027-01-20 由 Regulation (EU) 2023/1230 取代。严禁自行加贴 CE 或改原铭牌/年份；后台型号必须与实物铭牌一致（型号字段疑非必填 `[待核]`，无法保证兑付前宁可不填）。属公司合规架构，上升 Max 决策。
+- 对外身份口径（待 Max 确认）：不自称「采购负责人」；建议「ATS 跨境电商部 Cooper，负责欧洲市场供应链选品与产品参数对接」；不承诺公司不认的价格/账期、不虚构资质、不签无权签的文件。
+- 对外 WhatsApp `wa.me/8615927204010`=Max 手机（`ats_master.json` 谭舒俊）；设个人业务号前先确认公司规定。
+- 产品档案（09-21 建，同日二次复核改判）：`01_原始素材/产品发布素材/2026年9月21日市场热卖/产品档案_基准图GroundTruth_20260921.md`＝Roll Container with Liner（主称谓唯一值；洗涤场景叫 Laundry/Linen Roll Trolley；拣货车剔除）基准图特征档案 + 6 条红线 + 5 维排查。改判：图内"前高后低/上宽下窄"＝**拍摄透视畸变**（keystone+近大远小，高机位俯拍），实物标准直角长方体 `[厂家正侧图/图纸待确认]`；颜色属性唯一值 Beige（RAL 色号待厂家）；尺寸图必须画直角长方体；网传 850×735×1700mm 系欧洲标准规格参考值，不得当本品尺寸填写。盲区（长方体确认/布套固定方式/后轮/材质/尺寸承重/型号铭牌）未核实禁写。同日存档同目录《平台反馈_防尘围帘架商品纠错_20260921.md》（对竞品误标"防尘围帘/隔断"的平台纠错反馈，正文 274 字复核 ✔，备注含内部 [建议] 不随文提交）。
+
+## 数据落盘（硬性要求）
+- 全部数据尽量落 D 盘：OneDrive Personal=`D:\MyData\OneDrive`；工作区=`D:\MyData\projects\...`；OneDrive Business1=`D:\MyData\OneDriveBusiness1`；坚果云登录时同步目录指 D 盘。

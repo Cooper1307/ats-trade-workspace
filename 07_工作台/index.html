@@ -1,0 +1,2102 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ATS 外贸工作台 · 一站式个人业务台</title>
+<script src="https://cdn.tailwindcss.com"></script>
+<script>tailwind.config={darkMode:'class'}</script>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+<style>
+/* ================= ATS 外贸工作台 自绘设计系统（离线兜底） ================= */
+:root{
+  --bg:#eef2f7; --panel:#ffffff; --panel2:#f8fafc; --bd:#e2e8f0; --bd2:#cbd5e1;
+  --tx:#0f172a; --tx2:#64748b; --brand:#2563eb; --brand-d:#1d4ed8; --brand-bg:#eff6ff;
+  --ok:#16a34a; --warn:#d97706; --bad:#dc2626; --chip:#f1f5f9;
+  --shadow:0 1px 2px rgba(15,23,42,.05),0 2px 6px rgba(15,23,42,.06);
+}
+html.dark{
+  --bg:#0b1220; --panel:#121b2e; --panel2:#0e1626; --bd:#26324d; --bd2:#33415f;
+  --tx:#e5eaf3; --tx2:#8fa3bf; --brand:#3b82f6; --brand-d:#2563eb; --brand-bg:#12233f;
+  --chip:#1a2439;
+  --shadow:0 1px 2px rgba(0,0,0,.35);
+}
+*{box-sizing:border-box}
+html,body{margin:0;padding:0}
+body{
+  font-family:system-ui,-apple-system,"Segoe UI",Roboto,"PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;
+  background:var(--bg); color:var(--tx); font-size:14px; line-height:1.55;
+  -webkit-font-smoothing:antialiased;
+}
+.hidden{display:none!important}
+.muted{color:var(--tx2)}
+.xs{font-size:12px}
+.sm{font-size:13px}
+.num{font-variant-numeric:tabular-nums;font-feature-settings:"tnum"}
+.rt{text-align:right}
+.grow{flex:1 1 auto;min-width:0}
+.row{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+.row.nb{flex-wrap:nowrap}
+.row.top{align-items:flex-start}
+.col{display:flex;flex-direction:column;gap:8px}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+.grid4{display:grid;grid-template-columns:repeat(4,1fr);gap:10px}
+.mt4{margin-top:4px}.mt8{margin-top:8px}.mt12{margin-top:12px}.mt16{margin-top:16px}
+.mb8{margin-bottom:8px}.mb12{margin-bottom:12px}
+.scrollx{overflow-x:auto}
+::-webkit-scrollbar{height:8px;width:8px}
+::-webkit-scrollbar-thumb{background:var(--bd2);border-radius:8px}
+::-webkit-scrollbar-track{background:transparent}
+
+/* ---- 顶栏 ---- */
+.topbar{position:sticky;top:0;z-index:40;background:var(--panel);border-bottom:1px solid var(--bd);
+  padding:10px 18px;display:flex;gap:12px;align-items:center;box-shadow:var(--shadow)}
+.brand{display:flex;align-items:center;gap:10px;font-weight:700;font-size:16px}
+.brand .logo{width:34px;height:34px;border-radius:10px;background:linear-gradient(135deg,#2563eb,#0ea5e9);
+  display:flex;align-items:center;justify-content:center;font-size:18px;color:#fff}
+
+/* ---- 卡片 ---- */
+.card{background:var(--panel);border:1px solid var(--bd);border-radius:14px;box-shadow:var(--shadow)}
+.card-hd{display:flex;align-items:center;gap:10px;padding:12px 16px;border-bottom:1px solid var(--bd);flex-wrap:wrap}
+.card-tt{font-weight:700;font-size:14px;display:flex;align-items:center;gap:8px}
+.card-tools{margin-left:auto;display:flex;gap:6px;align-items:center;flex-wrap:wrap}
+.card-bd{padding:14px 16px}
+.sec-tt{font-weight:700;font-size:13px;color:var(--tx2);letter-spacing:.5px;margin:18px 0 8px;display:flex;align-items:center;gap:8px}
+.sec-tt:first-child{margin-top:0}
+
+/* ---- 按钮 ---- */
+.btn{display:inline-flex;align-items:center;gap:6px;padding:7px 14px;border-radius:9px;border:1px solid var(--bd2);
+  background:var(--panel);color:var(--tx);font-size:13px;cursor:pointer;white-space:nowrap;transition:.15s;line-height:1.3}
+.btn:hover{border-color:var(--brand);color:var(--brand)}
+.btn.primary{background:var(--brand);border-color:var(--brand);color:#fff}
+.btn.primary:hover{background:var(--brand-d);color:#fff}
+.btn.ghost{border-color:transparent;background:transparent;color:var(--tx2)}
+.btn.ghost:hover{background:var(--chip);color:var(--tx)}
+.btn.danger{color:var(--bad)}
+.btn.danger:hover{border-color:var(--bad)}
+.btn.sm{padding:4px 10px;font-size:12px;border-radius:7px}
+.btn.icon{padding:7px 9px}
+.btn:disabled{opacity:.5;cursor:not-allowed}
+
+/* ---- 表单 ---- */
+.input,.select,.textarea{width:100%;padding:7px 10px;border:1px solid var(--bd2);border-radius:9px;
+  background:var(--panel2);color:var(--tx);font-size:13px;font-family:inherit;outline:none;transition:.15s}
+.input:focus,.select:focus,.textarea:focus{border-color:var(--brand);box-shadow:0 0 0 3px rgba(37,99,235,.12)}
+.textarea{resize:vertical;min-height:70px;line-height:1.6}
+.select{appearance:auto}
+.fld{display:flex;flex-direction:column;gap:4px;min-width:0}
+.fld>.lb{font-size:12px;color:var(--tx2);font-weight:600}
+.ipt-sm{width:110px}
+.ipt-xs{width:84px}
+
+/* ---- 徽章 / 状态 ---- */
+.b{display:inline-flex;align-items:center;gap:4px;padding:2px 9px;border-radius:999px;font-size:11.5px;
+  font-weight:600;line-height:1.5;white-space:nowrap}
+.b-green{background:rgba(22,163,74,.12);color:#16a34a}
+.b-red{background:rgba(220,38,38,.12);color:#dc2626}
+.b-amber{background:rgba(217,119,6,.14);color:#d97706}
+.b-blue{background:rgba(37,99,235,.12);color:#2563eb}
+.b-violet{background:rgba(124,58,237,.12);color:#7c3aed}
+.b-orange{background:rgba(234,88,12,.13);color:#ea580c}
+.b-teal{background:rgba(13,148,136,.13);color:#0d9488}
+.b-gray{background:var(--chip);color:var(--tx2)}
+html.dark .b-green{color:#4ade80}html.dark .b-red{color:#f87171}html.dark .b-amber{color:#fbbf24}
+html.dark .b-blue{color:#60a5fa}html.dark .b-violet{color:#c4b5fd}html.dark .b-orange{color:#fb923c}
+html.dark .b-teal{color:#2dd4bf}
+.dot{width:8px;height:8px;border-radius:50%;display:inline-block}
+.kpi{background:var(--panel2);border:1px solid var(--bd);border-radius:11px;padding:10px 14px;min-width:96px}
+.kpi .v{font-size:19px;font-weight:800;line-height:1.2}
+.kpi .l{font-size:11.5px;color:var(--tx2)}
+
+/* ---- 时钟卡 ---- */
+.ccard{min-width:158px;background:var(--panel);border:1px solid var(--bd);border-radius:12px;padding:10px 12px;
+  box-shadow:var(--shadow);flex:0 0 auto;position:relative}
+.ccard.open{border-color:rgba(22,163,74,.55)}
+.ccard.closed{opacity:.82}
+.ccard .cc-hd{display:flex;align-items:center;gap:6px;font-weight:700;font-size:13px}
+.ccard .cc-time{font-size:21px;font-weight:800;letter-spacing:.5px;margin-top:2px}
+.ccard .cc-sub{font-size:11.5px;color:var(--tx2)}
+.ccard .cc-badge{margin-top:6px}
+.ccard .cc-star{position:absolute;top:8px;right:9px;color:#f59e0b;font-size:11px}
+.ccard .cc-x{position:absolute;top:6px;right:8px;display:none;color:var(--tx2);cursor:pointer;font-size:12px}
+.ccard.editing .cc-x{display:block}
+.ccard.editing .cc-star{display:none}
+
+/* ---- 汇率卡 ---- */
+.fcard{background:var(--panel);border:1px solid var(--bd);border-radius:12px;padding:9px 12px;box-shadow:var(--shadow);cursor:pointer}
+.fcard:hover{border-color:var(--brand)}
+.fcard .f-code{font-weight:800;font-size:13px;display:flex;align-items:center;gap:6px}
+.fcard .f-val{font-size:16px;font-weight:800;margin-top:2px}
+.fcard .f-sub{font-size:11px;color:var(--tx2)}
+.f-delta.up{color:#16a34a}.f-delta.down{color:#dc2626}
+
+/* ---- Tabs ---- */
+.tabs{display:flex;gap:4px;padding:0 18px;background:var(--panel);border-bottom:1px solid var(--bd);
+  position:sticky;top:55px;z-index:30;overflow-x:auto}
+.tabbtn{display:inline-flex;align-items:center;gap:7px;padding:11px 16px;border:none;background:transparent;
+  color:var(--tx2);font-size:14px;font-weight:600;cursor:pointer;border-bottom:2.5px solid transparent;white-space:nowrap}
+.tabbtn:hover{color:var(--tx)}
+.tabbtn.active{color:var(--brand);border-bottom-color:var(--brand)}
+.tabbtn .tbadge{background:var(--bad);color:#fff;border-radius:999px;font-size:10.5px;padding:1px 7px;font-weight:700}
+
+/* ---- 表格 ---- */
+.tbl{width:100%;border-collapse:collapse;font-size:13px}
+.tbl th{text-align:left;padding:8px 10px;color:var(--tx2);font-size:12px;font-weight:700;border-bottom:1px solid var(--bd);
+  white-space:nowrap;background:var(--panel2)}
+.tbl td{padding:8px 10px;border-bottom:1px solid var(--bd);vertical-align:middle}
+.tbl tbody tr:hover{background:var(--panel2)}
+.tbl .act{white-space:nowrap}
+
+/* ---- chips 筛选 ---- */
+.chips{display:flex;gap:6px;flex-wrap:wrap}
+.chip{padding:4px 12px;border-radius:999px;border:1px solid var(--bd2);background:var(--panel);color:var(--tx2);
+  font-size:12px;cursor:pointer;font-weight:600}
+.chip.on{background:var(--brand);border-color:var(--brand);color:#fff}
+
+/* ---- 时间线 ---- */
+.tl{position:relative;padding-left:20px}
+.tl:before{content:"";position:absolute;left:6px;top:4px;bottom:4px;width:2px;background:var(--bd)}
+.tl-item{position:relative;padding:0 0 14px}
+.tl-item:before{content:"";position:absolute;left:-18px;top:5px;width:10px;height:10px;border-radius:50%;
+  background:var(--brand);border:2px solid var(--panel)}
+.tl-hd{display:flex;gap:8px;align-items:center;flex-wrap:wrap;font-size:12.5px}
+.tl-txt{font-size:13px;margin-top:3px;white-space:pre-wrap;word-break:break-word}
+
+/* ---- 模态 ---- */
+.mask{position:fixed;inset:0;background:rgba(2,8,23,.55);z-index:100;display:flex;align-items:flex-start;
+  justify-content:center;padding:5vh 16px;overflow-y:auto;backdrop-filter:blur(2px)}
+.modal{background:var(--panel);border:1px solid var(--bd);border-radius:16px;box-shadow:0 20px 50px rgba(0,0,0,.3);
+  width:100%;max-width:640px;animation:pop .16s ease}
+.modal.lg{max-width:880px}
+.modal.sm{max-width:420px}
+@keyframes pop{from{transform:translateY(10px) scale(.98);opacity:0}to{transform:none;opacity:1}}
+.m-hd{display:flex;align-items:center;gap:10px;padding:14px 18px;border-bottom:1px solid var(--bd);font-weight:700;font-size:15px}
+.m-x{margin-left:auto;cursor:pointer;color:var(--tx2);font-size:16px;padding:4px;line-height:1}
+.m-x:hover{color:var(--bad)}
+.m-bd{padding:16px 18px;max-height:66vh;overflow-y:auto}
+.m-ft{padding:12px 18px;border-top:1px solid var(--bd);display:flex;justify-content:flex-end;gap:8px}
+
+/* ---- Toast ---- */
+#toastRoot{position:fixed;right:18px;bottom:18px;z-index:200;display:flex;flex-direction:column;gap:8px;max-width:360px}
+.toast{background:var(--panel);border:1px solid var(--bd);border-left:4px solid var(--brand);border-radius:11px;
+  box-shadow:0 8px 24px rgba(0,0,0,.18);padding:11px 14px;font-size:13px;animation:pop .18s ease;word-break:break-word}
+.toast.t-ok{border-left-color:var(--ok)}
+.toast.t-bad{border-left-color:var(--bad)}
+.toast.t-warn{border-left-color:var(--warn)}
+
+/* ---- 其他 ---- */
+.empty{padding:34px 10px;text-align:center;color:var(--tx2);font-size:13px}
+.hr{border:none;border-top:1px solid var(--bd);margin:14px 0}
+.linkcard{display:flex;align-items:center;gap:9px;padding:9px 12px;border:1px solid var(--bd);border-radius:10px;
+  background:var(--panel2);font-size:13px;text-decoration:none;color:var(--tx);transition:.15s}
+.linkcard:hover{border-color:var(--brand);color:var(--brand)}
+.linkcard .ic{width:26px;height:26px;border-radius:7px;background:var(--brand-bg);color:var(--brand);
+  display:flex;align-items:center;justify-content:center;font-size:12px;flex:0 0 auto}
+.pane{padding:16px 18px 60px}
+.fcard-mini{background:var(--panel2);border:1px dashed var(--bd2);border-radius:10px;padding:8px 10px;font-size:12.5px}
+.warnbox{background:rgba(217,119,6,.1);border:1px solid rgba(217,119,6,.4);color:var(--warn);
+  border-radius:10px;padding:9px 12px;font-size:12.5px}
+.infobox{background:var(--brand-bg);border:1px solid rgba(37,99,235,.3);color:var(--brand);
+  border-radius:10px;padding:9px 12px;font-size:12.5px}
+.src{font-size:11px;color:var(--tx2);background:var(--chip);border-radius:6px;padding:1px 6px}
+pre.msg{white-space:pre-wrap;word-break:break-word;background:var(--panel2);border:1px solid var(--bd);
+  border-radius:10px;padding:12px 14px;font-family:inherit;font-size:13px;line-height:1.65;margin:0}
+.rtl{direction:rtl;text-align:right;font-family:"Segoe UI",Tahoma,sans-serif}
+footer.foot{padding:18px;text-align:center;color:var(--tx2);font-size:12px}
+@media (max-width:900px){.grid2,.grid3,.grid4{grid-template-columns:1fr 1fr}}
+@media (max-width:620px){.grid2,.grid3,.grid4{grid-template-columns:1fr}.tabs{top:100px}}
+</style>
+</head>
+<body>
+
+<!-- ================= 顶栏 ================= -->
+<header class="topbar">
+  <div class="brand">
+    <div class="logo">🚢</div>
+    <div>
+      <div>ATS 外贸工作台</div>
+      <div class="xs muted" style="font-weight:400">武汉艾特斯进出口 · 个人业务台</div>
+    </div>
+  </div>
+  <div class="row nb" style="margin-left:auto">
+    <button class="btn sm" id="btnNotify" title="开启浏览器到期提醒"><i class="fa-regular fa-bell"></i><span class="hd-txt"> 提醒</span></button>
+    <button class="btn sm" id="btnExport" title="导出全部数据为 JSON 备份"><i class="fa-solid fa-download"></i><span class="hd-txt"> 导出备份</span></button>
+    <button class="btn sm" id="btnImport" title="从 JSON 备份恢复"><i class="fa-solid fa-upload"></i><span class="hd-txt"> 导入</span></button>
+    <button class="btn sm icon" id="btnSettings" title="设置 / 我的落款 / 数据管理"><i class="fa-solid fa-gear"></i></button>
+    <button class="btn sm icon" id="btnTheme" title="浅色 / 暗黑切换"><i class="fa-solid fa-moon"></i></button>
+  </div>
+</header>
+
+<!-- ================= 全球商贸时钟 ================= -->
+<section style="padding:14px 18px 0">
+  <div class="card">
+    <div class="card-hd" style="border-bottom:none;padding-bottom:6px">
+      <div class="card-tt">🌍 全球商贸时钟 <span class="xs muted" style="font-weight:400">自动刷新 · 绿色=对方工作时间，可优先联系</span></div>
+      <div class="card-tools">
+        <span class="xs muted" id="clockMyTz"></span>
+        <button class="btn sm ghost" id="btnCityAdd"><i class="fa-solid fa-plus"></i> 城市</button>
+        <button class="btn sm ghost" id="btnStripClock"><i class="fa-solid fa-chevron-up"></i></button>
+      </div>
+    </div>
+    <div class="card-bd" style="padding-top:4px">
+      <div class="row nb scrollx" id="clockGrid" style="padding-bottom:6px"></div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= 今日汇率 ================= -->
+<section style="padding:12px 18px 0">
+  <div class="card">
+    <div class="card-hd" style="border-bottom:none;padding-bottom:6px">
+      <div class="card-tt">💱 今日汇率 <span class="xs muted" style="font-weight:400" id="fxUpdated"></span></div>
+      <div class="card-tools">
+        <span class="xs muted">本位币</span>
+        <select id="fxBase" class="select ipt-xs" style="width:auto"></select>
+        <button class="btn sm ghost" id="btnFxCalc"><i class="fa-solid fa-right-left"></i> 换算器</button>
+        <button class="btn sm ghost" id="btnFxManual"><i class="fa-solid fa-pen"></i> 手动微调</button>
+        <button class="btn sm ghost" id="btnFxRefresh"><i class="fa-solid fa-rotate"></i> 刷新</button>
+        <button class="btn sm ghost" id="btnStripFx"><i class="fa-solid fa-chevron-up"></i></button>
+      </div>
+    </div>
+    <div class="card-bd" style="padding-top:4px">
+      <div class="grid4 scrollx" id="fxGrid" style="grid-template-columns:repeat(auto-fill,minmax(150px,1fr))"></div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= 核心业务 Tabs ================= -->
+<nav class="tabs" id="tabs" style="margin-top:12px">
+  <button class="tabbtn active" data-tab="crm"><i class="fa-solid fa-users"></i> 客户与询盘</button>
+  <button class="tabbtn" data-tab="tpl"><i class="fa-solid fa-envelope-open-text"></i> 开发信模板</button>
+  <button class="tabbtn" data-tab="market"><i class="fa-solid fa-earth-americas"></i> 市场情报</button>
+  <button class="tabbtn" data-tab="tools"><i class="fa-solid fa-toolbox"></i> 工具箱</button>
+  <button class="tabbtn" data-tab="todo"><i class="fa-solid fa-circle-check"></i> 今日待办 <span class="tbadge hidden" id="badgeTodo"></span></button>
+</nav>
+
+<main>
+  <section class="pane" id="tab-crm"></section>
+  <section class="pane hidden" id="tab-tpl"></section>
+  <section class="pane hidden" id="tab-market"></section>
+  <section class="pane hidden" id="tab-tools"></section>
+  <section class="pane hidden" id="tab-todo"></section>
+</main>
+
+<footer class="foot">
+  ATS 外贸工作台 v1.0 · 数据仅保存在本机浏览器（localStorage）· 请定期点右上角「导出备份」防止数据丢失<br>
+  汇率/时间等参考信息以官方为准；对外报价、承诺与单证请遵守公司授权范围。
+</footer>
+
+<input type="file" id="fileImport" accept=".json,application/json" class="hidden">
+<datalist id="tzlist"></datalist>
+<div id="modalRoot"></div>
+<div id="toastRoot"></div>
+
+<script>
+'use strict';
+/* ============================================================
+ * SEED 种子数据（内置默认值，首次运行复制进 localStorage，可自由修改）
+ * 来源标注：
+ *  - 开发信模板：按 rules/project_rules.md 商务英文标准（单句≤25词、去AI腔、DD Mon YYYY）
+ *  - 市场情报热卖品类：06_Prompt/供不应求产品筛选_区域热卖流量_20260915.md、爆单品类推荐_20260915.md
+ *  - 客户线索：03_distilled/02_客户档案.md §六（细节标[待核]，联系方式留空由用户补充）
+ *  - 集装箱内尺寸：行业通用参考值，以船司/货代实测为准
+ * ============================================================ */
+const SEED = {
+/* 全球商贸时钟城市（wd: 0=周日；默认周一至五 09:00-18:00，可编辑） */
+cities:[
+ {id:'c01',name:'米兰',flag:'🇮🇹',tz:'Europe/Rome',ws:'09:00',we:'18:00',wd:[1,2,3,4,5],star:1},
+ {id:'c02',name:'布鲁塞尔',flag:'🇧🇪',tz:'Europe/Brussels',ws:'09:00',we:'18:00',wd:[1,2,3,4,5],star:1},
+ {id:'c03',name:'阿尔及尔',flag:'🇩🇿',tz:'Africa/Algiers',ws:'09:00',we:'17:00',wd:[0,1,2,3,4],star:1},
+ {id:'c04',name:'迪拜',flag:'🇦🇪',tz:'Asia/Dubai',ws:'09:00',we:'18:00',wd:[1,2,3,4,5],star:1},
+ {id:'c05',name:'利雅得',flag:'🇸🇦',tz:'Asia/Riyadh',ws:'09:00',we:'18:00',wd:[0,1,2,3,4],star:1},
+ {id:'c06',name:'伊斯坦布尔',flag:'🇹🇷',tz:'Europe/Istanbul',ws:'09:00',we:'18:00',wd:[1,2,3,4,5],star:1},
+ {id:'c07',name:'伦敦',flag:'🇬🇧',tz:'Europe/London',ws:'09:00',we:'18:00',wd:[1,2,3,4,5]},
+ {id:'c08',name:'纽约',flag:'🇺🇸',tz:'America/New_York',ws:'09:00',we:'18:00',wd:[1,2,3,4,5]},
+ {id:'c09',name:'洛杉矶',flag:'🇺🇸',tz:'America/Los_Angeles',ws:'09:00',we:'18:00',wd:[1,2,3,4,5]},
+ {id:'c10',name:'圣保罗',flag:'🇧🇷',tz:'America/Sao_Paulo',ws:'09:00',we:'18:00',wd:[1,2,3,4,5]},
+ {id:'c11',name:'墨西哥城',flag:'🇲🇽',tz:'America/Mexico_City',ws:'09:00',we:'18:00',wd:[1,2,3,4,5]},
+ {id:'c12',name:'华沙',flag:'🇵🇱',tz:'Europe/Warsaw',ws:'09:00',we:'17:00',wd:[1,2,3,4,5]},
+ {id:'c13',name:'马德里',flag:'🇪🇸',tz:'Europe/Madrid',ws:'09:00',we:'18:00',wd:[1,2,3,4,5]},
+ {id:'c14',name:'阿姆斯特丹',flag:'🇳🇱',tz:'Europe/Amsterdam',ws:'09:00',we:'18:00',wd:[1,2,3,4,5]},
+ {id:'c15',name:'开罗',flag:'🇪🇬',tz:'Africa/Cairo',ws:'09:00',we:'17:00',wd:[0,1,2,3,4]},
+ {id:'c16',name:'拉各斯',flag:'🇳🇬',tz:'Africa/Lagos',ws:'09:00',we:'17:00',wd:[1,2,3,4,5]},
+ {id:'c17',name:'约翰内斯堡',flag:'🇿🇦',tz:'Africa/Johannesburg',ws:'09:00',we:'17:00',wd:[1,2,3,4,5]},
+ {id:'c18',name:'孟买',flag:'🇮🇳',tz:'Asia/Kolkata',ws:'10:00',we:'19:00',wd:[1,2,3,4,5]},
+ {id:'c19',name:'曼谷',flag:'🇹🇭',tz:'Asia/Bangkok',ws:'09:00',we:'18:00',wd:[1,2,3,4,5]},
+ {id:'c20',name:'新加坡',flag:'🇸🇬',tz:'Asia/Singapore',ws:'09:00',we:'18:00',wd:[1,2,3,4,5]},
+ {id:'c21',name:'吉隆坡',flag:'🇲🇾',tz:'Asia/Kuala_Lumpur',ws:'09:00',we:'18:00',wd:[1,2,3,4,5]},
+ {id:'c22',name:'雅加达',flag:'🇮🇩',tz:'Asia/Jakarta',ws:'09:00',we:'17:00',wd:[1,2,3,4,5]},
+ {id:'c23',name:'悉尼',flag:'🇦🇺',tz:'Australia/Sydney',ws:'09:00',we:'17:30',wd:[1,2,3,4,5]},
+ {id:'c24',name:'莫斯科',flag:'🇷🇺',tz:'Europe/Moscow',ws:'09:00',we:'18:00',wd:[1,2,3,4,5]}
+],
+/* 汇率 */
+fxShow:['USD','EUR','GBP','JPY','AED','SAR','TRY','EGP','DZD','AUD','CAD','CHF','SGD','MYR'],
+fxAll:['USD','EUR','GBP','JPY','AED','SAR','TRY','EGP','DZD','AUD','CAD','CHF','SGD','MYR','INR','THB','VND','PHP','IDR','KRW','RUB','BRL','MXN','PLN','SEK','NZD','ZAR','NGN'],
+fxName:{USD:'美元',EUR:'欧元',GBP:'英镑',JPY:'日元',AED:'迪拉姆',SAR:'里亚尔',TRY:'里拉',EGP:'埃镑',DZD:'第纳尔',AUD:'澳元',CAD:'加元',CHF:'瑞郎',SGD:'新元',MYR:'马币',INR:'卢比',THB:'泰铢',VND:'越南盾',PHP:'比索',IDR:'印尼盾',KRW:'韩元',RUB:'卢布',BRL:'雷亚尔',MXN:'墨西哥比索',PLN:'兹罗提',SEK:'瑞典克朗',NZD:'新西兰元',ZAR:'兰特',NGN:'奈拉'},
+/* 离线参考值：1 外币 ≈ X 人民币（仅当所有接口失败时使用，界面会显著标注"离线参考"） */
+fxFallback:{USD:7.12,EUR:7.85,GBP:9.15,JPY:0.0475,AED:1.938,SAR:1.898,TRY:0.208,EGP:0.146,DZD:0.0531,AUD:4.72,CAD:5.22,CHF:8.05,SGD:5.38,MYR:1.62,THB:0.212,KRW:0.00525,VND:0.00028,PHP:0.127,IDR:0.00045,INR:0.0854,RUB:0.0782,BRL:1.32,MXN:0.393,PLN:1.84,SEK:0.675,NZD:4.28,ZAR:0.392,NGN:0.00465},
+/* 集装箱参考内尺寸（cm）与常用限重（kg）[参考值，以船司/货代实测为准] */
+containers:[
+ {id:'20GP',name:'20GP 小柜',L:589.8,W:235.2,H:239.3,vol:33.2,maxLoad:28000,note:'实际配载常用 21~25 吨'},
+ {id:'40GP',name:'40GP 平柜',L:1203.2,W:235.2,H:239.3,vol:67.7,maxLoad:26500,note:'实际配载常用 22~26 吨'},
+ {id:'40HQ',name:'40HQ 高柜',L:1203.2,W:235.2,H:269.8,vol:76.3,maxLoad:26500,note:'大件设备/轻抛货常用'},
+ {id:'45HQ',name:'45HQ 超高柜',L:1355.6,W:235.2,H:269.8,vol:86.0,maxLoad:26000,note:'欧美内陆点常见'}
+],
+/* 开发信 / 话术模板（占位符 {X} 会在"变量填充"中替换） */
+tplCats:['首次破冰','RFQ 回复','报价后追踪','展会后跟进','激活老客户','订单与物流','节日问候','售后与复购'],
+templates:[
+{id:'t01',cat:'首次破冰',name:'首次开发信 · 仓储搬运设备',subject:'Warehouse equipment supply for {Country} -- electric stackers and spare parts',
+body:`Dear {CustomerName},
+
+This is {MyName} from {MyCompany} in China. We supply warehouse and light construction equipment to overseas distributors.
+
+Our main lines: electric stackers, pallet trucks, scissor lift tables, racking and 900+ forklift spare part SKUs.
+
+Which models sell well in {Country}? Send me your target specs and I will quote FOB prices within 24 hours.
+
+Best regards,
+{MyName}
+{MyCompany}
+{MyEmail} | {MyPhone}`},
+{id:'t02',cat:'首次破冰',name:'RFQ 首次回复并报价',subject:'Re: RFQ {Product} -- offer from {MyCompany}',
+body:`Dear {CustomerName},
+
+Thank you for your RFQ on {Product}. Please see our offer:
+- Model: {Product}
+- Quantity: {Qty}
+- Unit price: {Price} FOB Shanghai
+- Valid until: {ValidUntil}
+
+Lead time is 25 days after deposit. If your specs differ, send the details and I will adjust the offer today.
+
+Best regards,
+{MyName} | {MyCompany}`},
+{id:'t03',cat:'报价后追踪',name:'报价后 3 天跟进',subject:'Follow-up: our offer for {Product}',
+body:`Dear {CustomerName},
+
+I am following up on our offer for {Product} sent on {Date}.
+
+Do you need any clarification on specs, price or lead time? If the price is above your target, tell me your target and I will check with the factory.
+
+Looking forward to your feedback.
+
+Best regards,
+{MyName}`},
+{id:'t04',cat:'报价后追踪',name:'报价有效期最后提醒',subject:'Price valid until {ValidUntil} -- {Product}',
+body:`Dear {CustomerName},
+
+A quick reminder: our quotation for {Product} is valid until {ValidUntil}.
+
+Material costs may change after that date. If you plan to order, please confirm this week so I can lock the current price for you.
+
+Best regards,
+{MyName}`},
+{id:'t05',cat:'展会后跟进',name:'展会认识后跟进',subject:'Great meeting you at {Event} -- {Product}',
+body:`Dear {CustomerName},
+
+Thank you for visiting our booth at {Event}. It was a pleasure to discuss {Product} with you.
+
+As promised, the catalogue and price list are attached. Tell me the models you prefer and I will prepare a formal quotation with FOB and CIF prices.
+
+Best regards,
+{MyName}`},
+{id:'t06',cat:'激活老客户',name:'长期未回复激活（不纠缠）',subject:'Any update on {Product}?',
+body:`Dear {CustomerName},
+
+I wrote to you earlier about {Product} but have not heard back.
+
+If the project is on hold, just let me know and I will keep the file open. If your priorities changed, I am still glad to help when the timing is right.
+
+May I ask about your current plan?
+
+Best regards,
+{MyName}`},
+{id:'t07',cat:'订单与物流',name:'交期与发货通知',subject:'Shipment update -- PI {PINo}',
+body:`Dear {CustomerName},
+
+Goods under PI {PINo} are ready. ETD is {Date1} and ETA at {Port} is around {Date2}.
+
+I will send the packing list, loading photos and B/L copy right after loading. Please arrange the balance payment so we can release the documents on time.
+
+Best regards,
+{MyName}`},
+{id:'t08',cat:'订单与物流',name:'礼貌催付尾款',subject:'Payment reminder -- PI {PINo}',
+body:`Dear {CustomerName},
+
+A kind reminder that the balance of PI {PINo} ({Price}) is due, and we have not received it yet.
+
+Documents will be released right after payment arrives. If the payment is already arranged, please share the bank slip and ignore this message.
+
+Best regards,
+{MyName}`},
+{id:'t09',cat:'节日问候',name:'圣诞与新年祝福',subject:'Season greetings from {MyCompany}',
+body:`Dear {CustomerName},
+
+Thank you for your trust and support this year. Wish you a merry Christmas and a prosperous new year.
+
+Our office will be closed from {Date1} to {Date2}. For urgent matters, reach me by email or WhatsApp anytime.
+
+Best regards,
+{MyName}`},
+{id:'t10',cat:'节日问候',name:'开斋节祝福 Eid Mubarak',subject:'Eid Mubarak from {MyCompany}',
+body:`Dear {CustomerName},
+
+Eid Mubarak to you and your family. Thank you for your trust and support over the past months.
+
+May this festive season bring health, happiness and good business to you.
+
+Best regards,
+{MyName}`},
+{id:'t11',cat:'售后与复购',name:'发货后回访与复购引导',subject:'How is the {Product} working?',
+body:`Dear {CustomerName},
+
+The {Product} shipped on {Date1} -- how is it running so far? Feedback on quality or packing is always welcome.
+
+If you need spare parts, we keep 900+ SKUs in stock for fast dispatch. Tell me your next purchase plan and I will prepare prices in advance.
+
+Best regards,
+{MyName}`}
+],
+/* 多语言商务短语速查（离线可用；阿语为常用简写，正式对外请再核） */
+phraseCats:['问候与介绍','产品与报价','价格与交期','付款与物流','礼貌与祝福'],
+phrases:[
+{cat:'问候与介绍',zh:'你好，很高兴认识你',en:'Hello, nice to meet you.',it:'Salve, piacere di conoscerla.',fr:'Bonjour, enchanté de vous rencontrer.',ar:'مرحبا، سعيد بلقائك',es:'Hola, mucho gusto.',de:'Hallo, freut mich, Sie kennenzulernen.',ru:'Здравствуйте, приятно познакомиться.'},
+{cat:'问候与介绍',zh:'我是 ATS 公司的 Cooper',en:'I am Cooper from ATS International Trading.',it:'Sono Cooper, della ATS International Trading.',fr:'Je suis Cooper, de ATS International Trading.',ar:'أنا كوبر من شركة ATS للتجارة الدولية',es:'Soy Cooper, de ATS International Trading.',de:'Ich bin Cooper von ATS International Trading.',ru:'Меня зовут Купер, компания ATS International Trading.'},
+{cat:'问候与介绍',zh:'我们专业供应仓储搬运设备与叉车配件',en:'We supply warehouse handling equipment and forklift spare parts.',it:'Forniamo attrezzature per magazzino e ricambi per carrelli elevatori.',fr:'Nous fournissons des équipements de manutention et des pièces de chariots élévateurs.',ar:'نحن نورد معدات مناولة المستودعات وقطع غيار الرافعات الشوكية',es:'Suministramos equipos de manejo de almacén y repuestos para montacargas.',de:'Wir liefern Lagertechnik und Gabelstapler-Ersatzteile.',ru:'Мы поставляем складское оборудование и запчасти для погрузчиков.'},
+{cat:'问候与介绍',zh:'请问您对哪种产品感兴趣？',en:'Which product are you interested in?',it:'Quale prodotto la interessa?',fr:'Quel produit vous intéresse ?',ar:'أي منتج يهمك؟',es:'¿Qué producto le interesa?',de:'Für welches Produkt interessieren Sie sich?',ru:'Какой продукт вас интересует?'},
+{cat:'问候与介绍',zh:'请随时联系我',en:'Feel free to contact me anytime.',it:'Non esiti a contattarmi in qualsiasi momento.',fr:"N'hésitez pas à me contacter à tout moment.",ar:'لا تتردد في التواصل معي في أي وقت',es:'No dude en contactarme en cualquier momento.',de:'Kontaktieren Sie mich jederzeit gern.',ru:'Обращайтесь ко мне в любое время.'},
+{cat:'产品与报价',zh:'这是我们的报价：FOB 上海',en:'Here is our offer: FOB Shanghai.',it:'Ecco la nostra offerta: FOB Shanghai.',fr:'Voici notre offre : FOB Shanghai.',ar:'هذا هو عرضنا: FOB شنغهاي',es:'Esta es nuestra oferta: FOB Shanghái.',de:'Hier ist unser Angebot: FOB Shanghai.',ru:'Вот наше предложение: FOB Шанхай.'},
+{cat:'产品与报价',zh:'最小起订量是 1 台',en:'The minimum order quantity is 1 unit.',it:"La quantità minima d'ordine è 1 unità.",fr:"La quantité minimum de commande est d'une unité.",ar:'الحد الأدنى للطلب هو وحدة واحدة',es:'La cantidad mínima de pedido es 1 unidad.',de:'Die Mindestbestellmenge ist 1 Stück.',ru:'Минимальный заказ — 1 единица.'},
+{cat:'产品与报价',zh:'报价单和产品册见附件',en:'Please find the quotation and catalogue attached.',it:'In allegato trovate il preventivo e il catalogo.',fr:'Veuillez trouver ci-joint le devis et le catalogue.',ar:'تجدون في المرفقات عرض السعر والكتالوج',es:'Adjunto encontrará la cotización y el catálogo.',de:'Im Anhang finden Sie Angebot und Katalog.',ru:'Во вложении — коммерческое предложение и каталог.'},
+{cat:'价格与交期',zh:'交期：收到定金后 25 天',en:'Lead time is 25 days after receiving the deposit.',it:"Consegna in 25 giorni dal ricevimento dell'acconto.",fr:"Délai de livraison : 25 jours après réception de l'acompte.",ar:'مدة التسليم 25 يوماً بعد استلام العربون',es:'El plazo de entrega es de 25 días tras recibir el anticipo.',de:'Lieferzeit: 25 Tage nach Eingang der Anzahlung.',ru:'Срок поставки — 25 дней после получения предоплаты.'},
+{cat:'价格与交期',zh:'请确认是否接受这个价格',en:'Please confirm whether you accept this price.',it:'La prego di confermare se accetta questo prezzo.',fr:'Veuillez confirmer si vous acceptez ce prix.',ar:'يرجى تأكيد ما إذا كنت تقبل هذا السعر',es:'Por favor, confirme si acepta este precio.',de:'Bitte bestätigen Sie, ob Sie diesen Preis akzeptieren.',ru:'Пожалуйста, подтвердите, принимаете ли вы эту цену.'},
+{cat:'价格与交期',zh:'如果量大，我们可以给 2% 折扣',en:'For larger orders we can give a 2 percent discount.',it:'Per ordini più grandi possiamo dare uno sconto del 2 percento.',fr:'Pour de plus grandes commandes, nous pouvons accorder une remise de 2 pour cent.',ar:'للطلبات الأكبر يمكننا منح خصم 2 في المئة',es:'Para pedidos mayores podemos dar un descuento del 2 por ciento.',de:'Bei größeren Bestellungen gewähren wir 2 Prozent Rabatt.',ru:'При большем заказе мы можем дать скидку 2 процента.'},
+{cat:'付款与物流',zh:'付款方式：T/T，30% 定金，70% 见提单副本',en:'Payment terms: T/T, 30% deposit, 70% against B/L copy.',it:'Pagamento: T/T, 30% acconto e 70% contro copia della polizza.',fr:'Paiement : T/T, 30% d\'acompte, 70% contre copie du connaissement.',ar:'شروط الدفع: تحويل بنكي، 30% عربون و70% مقابل نسخة بوليصة الشحن',es:'Pago: T/T, 30% de anticipo y 70% contra copia del conocimiento de embarque.',de:'Zahlung: T/T, 30% Anzahlung, 70% gegen B/L-Kopie.',ru:'Оплата: T/T, 30% предоплата, 70% против копии коносамента.'},
+{cat:'付款与物流',zh:'我们可以提供免费样品，运费到付',en:'We can offer a free sample; freight collect.',it:'Possiamo offrire un campione gratuito, trasporto a carico del destinatario.',fr:'Nous pouvons offrir un échantillon gratuit, fret à la charge du destinataire.',ar:'يمكننا تقديم عينة مجانية، والشحن على حساب المستلم',es:'Podemos ofrecer una muestra gratis; flete por cobrar.',de:'Wir bieten ein kostenloses Muster an; Fracht zahlt der Empfänger.',ru:'Мы можем предоставить бесплатный образец; фрахт за счёт получателя.'},
+{cat:'付款与物流',zh:'货已发出，提单副本见附件',en:'The goods have been shipped; please find the B/L copy attached.',it:'La merce è stata spedita; in allegato la copia della polizza.',fr:'La marchandise a été expédiée ; veuillez trouver la copie du connaissement en pièce jointe.',ar:'تم شحن البضاعة، وتجدون نسخة بوليصة الشحن في المرفقات',es:'La mercancía ya fue enviada; adjunto la copia del conocimiento de embarque.',de:'Die Ware wurde verschickt; die B/L-Kopie liegt bei.',ru:'Товар отгружен; копия коносамента во вложении.'},
+{cat:'礼貌与祝福',zh:'抱歉回复晚了',en:'Sorry for the late reply.',it:'Scusi per la risposta tardiva.',fr:'Désolé pour la réponse tardive.',ar:'آسف على الرد المتأخر',es:'Disculpe la respuesta tardía.',de:'Entschuldigung für die späte Antwort.',ru:'Извините за поздний ответ.'},
+{cat:'礼貌与祝福',zh:'祝生意兴隆',en:'Wish you a prosperous business.',it:'Le auguro ottimi affari.',fr:"Je vous souhaite d'excellentes affaires.",ar:'أتمنى لكم تجارة مزدهرة',es:'Le deseo prósperos negocios.',de:'Ich wünsche Ihnen gute Geschäfte.',ru:'Желаю вам процветания в бизнесе.'},
+{cat:'礼貌与祝福',zh:'圣诞快乐，新年快乐',en:'Merry Christmas and a happy new year.',it:'Buon Natale e felice anno nuovo.',fr:'Joyeux Noël et bonne année.',ar:'كريسماس سعيد وسنة جديدة سعيدة',es:'Feliz Navidad y próspero año nuevo.',de:'Frohe Weihnachten und ein glückliches neues Jahr.',ru:'С Рождеством и Новым годом!'},
+{cat:'礼貌与祝福',zh:'开斋节快乐',en:'Eid Mubarak.',it:'Eid Mubarak.',fr:'Eid Moubarak.',ar:'عيد مبارك',es:'Eid Mubarak.',de:'Eid Mubarak.',ru:'Ид мубарак!'}
+],
+/* 目标市场与品类情报（hot 每行一条；带 [待核]/[通用参考] 的勿直接对外承诺） */
+markets:[
+{id:'m01',region:'欧洲',country:'意大利',flag:'🇮🇹',hot:['中小型剪叉升降平台 · 小车间/汽修厂刚需 —— [通用参考]','手动与半电动堆高车 · 轻工业仓储 —— [通用参考]'],packing:'木箱加固；整托清点；重视包装外观',compliance:'CE 为强制门槛：机械指令 2006/42/EC，2027-01-20 起由 Regulation (EU) 2023/1230 取代 —— 已核 04_审核记录/联网核查记录_20260917.md',culture:'重关系、爱打电话；8 月全月假期联络减少；英语可用，意语更亲切',note:'线索 Stefano（巴里港 CIF 方案，运费倒挂教训）—— 02_客户档案 §六'},
+{id:'m02',region:'欧洲',country:'比利时',flag:'🇧🇪',hot:['仓储搬运设备 · 经安特卫普港分拨至欧洲内陆 —— [通用参考]'],packing:'欧标托盘常见；单据需英文/荷语可选',compliance:'CE 强制（同欧盟）',culture:'荷语/法语/英语并用；邮件正式，回复偏慢需跟进',note:'客户档案现有 TRILIGHT 在马来西亚，比利时暂无在跟客户'},
+{id:'m03',region:'欧洲',country:'德国',flag:'🇩🇪',hot:['高品质堆高车/升降台 · 参数敏感型采购 —— [通用参考]'],packing:'包装与标识要求严格，缺件投诉率高',compliance:'CE + 常被要求 TÜV 报告 [待核]',culture:'直接、守时、重合同细节；报价要留余量别报虚价',note:''},
+{id:'m04',region:'欧洲',country:'法国',flag:'🇫🇷',hot:['300kg 钢制/防滑四轮平台手推车 · 区域热卖 —— 来源 06_Prompt/供不应求产品筛选_20260915（图 5）'],packing:'商超/海外仓批量采购常整柜',compliance:'CE 强制（同欧盟）',culture:'法语邮件回复率更高；8 月假期；谈判重礼仪',note:''},
+{id:'m05',region:'欧洲',country:'波兰',flag:'🇵🇱',hot:['仓储与电商仓配设备增长，价格敏感 —— [通用参考]'],packing:'中欧班列/卡航可做急单 —— 21_供应链与货代SOP §三',compliance:'CE 强制（同欧盟）',culture:'务实直接，重价格与交期',note:''},
+{id:'m06',region:'欧洲',country:'克罗地亚',flag:'🇭🇷',hot:['升降类设备 —— 线索 ToroToro（已纠偏 108kg 实测，推 $210 样机）02_客户档案 §六'],packing:'小批量样机先行',compliance:'CE 强制（同欧盟）',culture:'回复慢，需多次温和跟进',note:''},
+{id:'m07',region:'中东',country:'阿联酋',flag:'🇦🇪',hot:['仓储搬运设备 · 迪拜转口整个中东与东非 —— [通用参考]'],packing:'转口货物唛头与单据要干净规范',compliance:'ECAS/ESMA 认证常被提及 [待核]',culture:'英语/阿语；周末安排存在分歧（政府周一至五，私营有周五六）[待核]，约见前先确认',note:''},
+{id:'m08',region:'中东',country:'沙特',flag:'🇸🇦',hot:['大项目采购潜力，重型仓储设备 —— [通用参考]'],packing:'整柜发运为主',compliance:'SASO / SABER 认证平台 [待核]',culture:'周五六周末；谈判节奏慢、重关系与耐心',note:''},
+{id:'m09',region:'中东',country:'土耳其',flag:'🇹🇷',hot:['本地制造能力强、竞争激烈；对欧转口活跃 —— [通用参考]'],packing:'陆运/海陆联运常见',compliance:'CE 常见（对欧出口）',culture:'里拉波动大：报价必须写有效期；忌纯机翻长文 —— Hussein 教训 02_客户档案 §六',note:''},
+{id:'m10',region:'北非',country:'阿尔及利亚',flag:'🇩🇿',hot:['工业与仓储设备 · 公司重点市场（01_主体）'],packing:'清关文件要求严格 [通用参考]',compliance:'进口管制与信用证结算常见 [待核]',culture:'法语为主，阿语亦可；政府项目占比高、节奏慢',note:'公司主体文件明确目标市场含阿尔及利亚 —— 03_distilled/01_主体_公司与团队.md'},
+{id:'m11',region:'北非',country:'埃及',flag:'🇪🇬',hot:['价格敏感型采购；转口非洲腹地 —— [通用参考]'],packing:'单据合规要求高',compliance:'CO 等原产地文件 [通用参考]',culture:'英语/阿语；周五六周末',note:''},
+{id:'m12',region:'东南亚',country:'泰国',flag:'🇹🇭',hot:['剪叉式升降台 · 线索 Wasuphon（350kg/1.3m/台面 915×500，报价 $205 推打样）02_客户档案 §六'],packing:'中泰专线：陆运/海运双清包税，3~5 天，广州/义乌直发曼谷 —— 21_供应链与货代SOP §三',compliance:'TISI 认证部分品类 [待核]',culture:'Line/微信沟通；重人情，先做样品',note:''},
+{id:'m13',region:'东南亚',country:'菲律宾',flag:'🇵🇭',hot:['镀锌带轮铁丝周转箱/折叠物流周转车 · 区域热卖：一次 100~300 台直接塞满 40HQ —— 来源 06_Prompt/爆单品类推荐_20260915','电商仓储基建爆发，本地缺金属加工供应链 —— 同上来源'],packing:'整柜发运、强调可折叠省运费的卖点',compliance:'[待核]',culture:'英语通行；价格敏感但要强调耐用性',note:'可借"手推车/周转车"流量带动店铺权重'},
+{id:'m14',region:'东南亚',country:'马来西亚',flag:'🇲🇾',hot:['现有客户 TRILIGHT（已购 14 台 F20 PDA，潜在二开：防静电推车）02_客户档案 §六'],packing:'北赖自由工业区清关，地址含空格 Kawasan Perusahaan Bebas Perai（易错）',compliance:'SIRIM 部分品类 [待核]',culture:'中文/英语/马来语通行；华人客户沟通直接',note:'发票 Terms 建议注明 CIF Penang'},
+{id:'m15',region:'南亚',country:'印度',flag:'🇮🇳',hot:['价格极度敏感；小型堆高车与手推车 — [通用参考]'],packing:'拼箱常见',compliance:'BIS 认证 [待核]',culture:'英语通行；砍价狠，报价预留空间',note:''},
+{id:'m16',region:'拉美',country:'智利',flag:'🇨🇱',hot:['300kg 钢制平台车 · 区域热卖 —— 来源 06_Prompt/供不应求产品筛选_20260915（图 3）','液压柴油移动式牵引升降工作台 · 区域热卖 —— 同上（图 2）'],packing:'南美专线货代关键；海运周期长',compliance:'[待核]',culture:'西语；线索 Eugenio（400kg 升降车被前任报 $700 运费吓跑）02_客户档案 §六',note:''},
+{id:'m17',region:'拉美',country:'墨西哥',flag:'🇲🇽',hot:['伸缩臂式/移动式液压升降平台 · 区域热卖 —— 来源 06_Prompt/供不应求产品筛选_20260915（图 4）'],packing:'北美内陆运输可拼柜',compliance:'NOM 认证 [待核]',culture:'西语；清关复杂 [通用参考]',note:''},
+{id:'m18',region:'北美',country:'美国',flag:'🇺🇸',hot:['手动 0.5 吨 1600mm 堆高机 · 区域热卖引流款（农场/车库/小商铺刚需）—— 来源 06_Prompt/供不应求产品筛选_20260915（图 1）','伸缩臂式移动高空作业平台 · 区域热卖 —— 同上（图 4）'],packing:'小件快递/整托皆可；注意箱唛英制单位',compliance:'UL/ANSI 常被要求 [待核]',culture:'单位红线：美制磅(lbs)与公制吨必须先锁死再签约 —— Murat 案例 02_客户档案 §六',note:'可做"引流款带高端款"的店铺打法'},
+{id:'m19',region:'北美',country:'加拿大',flag:'🇨🇦',hot:['四轮平台式金属手推车 · 区域热卖 —— 来源 06_Prompt/供不应求产品筛选_20260915（图 5）'],packing:'北美内陆派送，注意偏远附加费',compliance:'CSA/UL [待核]',culture:'英语/法语；沟通礼貌务实',note:''},
+{id:'m20',region:'大洋洲',country:'澳大利亚',flag:'🇦🇺',hot:['300kg 工业四轮防滑平台手推车 · 区域热卖 —— 来源 06_Prompt/供不应求产品筛选_20260915（图 2）'],packing:'海运整柜/拼箱；注意木质包装 IPPC',compliance:'RCM/AS 认证 [待核]；电压 230V/50Hz',culture:'英语；重视售后与备件供应',note:''}
+],
+/* 国际资讯与常用导航 */
+links:[
+{cat:'物流与航运',name:'Splash 247',url:'https://splash247.com/',desc:'全球航运新闻'},
+{cat:'物流与航运',name:'Container News',url:'https://container-news.com/',desc:'集装箱与港口动态'},
+{cat:'物流与航运',name:'The Loadstar',url:'https://theloadstar.com/',desc:'物流供应链深度'},
+{cat:'物流与航运',name:'FreightWaves',url:'https://www.freightwaves.com/',desc:'货运与运价'},
+{cat:'物流与航运',name:'锦程物流网',url:'https://www.jctrans.com/',desc:'找货代/查航线（一手庄家多）'},
+{cat:'物流与航运',name:'福步外贸论坛',url:'https://bbs.fobbusiness.cn/',desc:'货代比价与外贸社区'},
+{cat:'政策与合规',name:'中国海关总署',url:'http://www.customs.gov.cn/',desc:'公告与统计'},
+{cat:'政策与合规',name:'商务部贸易救济',url:'https://trs.mofcom.gov.cn/',desc:'反倾销/贸易摩擦预警'},
+{cat:'政策与合规',name:'自贸区服务网（FTA 税率）',url:'https://fta.mofcom.gov.cn/',desc:'协定关税查询'},
+{cat:'政策与合规',name:'中国国际贸易单一窗口',url:'https://www.singlewindow.cn/',desc:'报关/HS 与申报'},
+{cat:'政策与合规',name:'EUR-Lex 欧盟法规',url:'https://eur-lex.europa.eu/',desc:'CE/机械法规原文'},
+{cat:'汇率与金融',name:'中国银行外汇牌价',url:'https://www.boc.cn/sourcedb/whpj/',desc:'官方牌价（财务口径）'},
+{cat:'汇率与金融',name:'XE 汇率',url:'https://www.xe.com/',desc:'参考汇率与走势'},
+{cat:'客户与市调',name:'阿里国际站',url:'https://www.alibaba.com/',desc:'前台比价与竞品'},
+{cat:'客户与市调',name:'阿里卖家工作台',url:'https://seller.alibaba.com/',desc:'询盘/RFQ 处理'},
+{cat:'客户与市调',name:'Google Trends',url:'https://trends.google.com/',desc:'区域搜索热度'},
+{cat:'客户与市调',name:'天眼查',url:'https://www.tianyancha.com/',desc:'查工厂/客户资质 —— 21_供应链SOP'},
+{cat:'客户与市调',name:'爱企查',url:'https://aiqicha.baidu.com/',desc:'查工厂联系方式 —— 21_供应链SOP'}
+],
+/* 出货前检查清单（可自由增删；勾选状态保存在本地） */
+checkitems:[
+'商业发票 CI：数量×单价=总价复算一致；大小写金额一致',
+'装箱单 PL：箱数/毛净重/尺寸与实物一致',
+'合同或 PI：客户已签回；付款条款与实际一致',
+'唛头：与实物箱唛一致（件数/毛净重/原产地）',
+'HS Code：与申报要素一致，跨文件不冲突',
+'报关资料：报关单/申报要素齐全',
+'原产地证：按客户要求（CO / FORM E / RCEP）',
+'木包装：实木箱/托盘有 IPPC 熏蒸标识',
+'带电/带油：危包证或运输鉴定报告（铅酸 UN2800、液压油）',
+'保险：CIF/CIP 已投保，金额为发票值 110%',
+'提单信息：收货人/通知人/目的港与客户确认一致',
+'交单方式：电放/正本按 PI 约定；尾款到账再放单'
+],
+/* 每日例行（一键生成今日待办） */
+routines:['查看今日汇率与隔夜资讯','清理昨日未回复询盘','给 3 位客户写跟进记录并更新下次跟进日期','检查今日装柜/发货节点'],
+/* 其他字典 */
+channels:['阿里国际站询盘','阿里 RFQ','旺旺/TradeManager','WhatsApp','邮件','展会','独立站/官网','老客户转介','直播间','其他'],
+statuses:['新询盘','已回复','已报价','打样中','待付款','已成交','已丢单','暂停'],
+grades:['A','B','C','D'],
+gradeTip:{A:'明确采购意向（有数量/预算/交期）',B:'有需求，正在比价',C:'潜在需求，待培育',D:'暂无明确需求'},
+categories:['电动叉车','电动堆高车','手动堆高车/地牛','托盘搬运车','升降平台/剪叉台','仓储货架','周转笼车/小推车','叉车配件','吊具/属具','轮子/脚轮','起重葫芦','其他'],
+logTypes:['联系','报价','打样','寄样','待付款','收款','售后','其他'],
+countryTz:{'意大利':'Europe/Rome','比利时':'Europe/Brussels','德国':'Europe/Berlin','法国':'Europe/Paris','西班牙':'Europe/Madrid','荷兰':'Europe/Amsterdam','波兰':'Europe/Warsaw','英国':'Europe/London','土耳其':'Europe/Istanbul','克罗地亚':'Europe/Zagreb','斯洛文尼亚':'Europe/Ljubljana','阿联酋':'Asia/Dubai','沙特':'Asia/Riyadh','卡塔尔':'Asia/Qatar','埃及':'Africa/Cairo','阿尔及利亚':'Africa/Algiers','摩洛哥':'Africa/Casablanca','尼日利亚':'Africa/Lagos','南非':'Africa/Johannesburg','泰国':'Asia/Bangkok','马来西亚':'Asia/Kuala_Lumpur','菲律宾':'Asia/Manila','越南':'Asia/Ho_Chi_Minh','印度尼西亚':'Asia/Jakarta','新加坡':'Asia/Singapore','印度':'Asia/Kolkata','巴基斯坦':'Asia/Karachi','智利':'America/Santiago','墨西哥':'America/Mexico_City','巴西':'America/Sao_Paulo','美国':'America/New_York','加拿大':'America/Toronto','澳大利亚':'Australia/Sydney','韩国':'Asia/Seoul','日本':'Asia/Tokyo','俄罗斯':'Europe/Moscow'},
+/* 客户线索种子（来自 02_客户档案 §六，细节标[待核]，联系方式留空由用户补充） */
+seedCustomers:[
+{company:'Murat（阿拉伯语买家）',contact:'Murat',country:'美国',grade:'B',source:'阿里国际站询盘',note:'手动液压堆高车；已出阿语三方案，首档 $685 FOB。红线：美制磅 vs 公制吨必须先锁死再签 [待核]'},
+{company:'TRILIGHT OPTICS (MALAYSIA) SDN. BHD.',contact:'Jocelyn Chua',country:'马来西亚',grade:'A',source:'老客户转介',note:'已购 14 台 F20 PDA（$6,600）；潜在二开：防静电推车；中文沟通 [待核]'},
+{company:'Wasuphon',contact:'Wasuphon',country:'泰国',grade:'B',source:'阿里国际站询盘',note:'剪叉升降台 350kg/1.3m/台面 915×500；报价 $205，推进 1 台打样'},
+{company:'Stefano（买家待核身份）',contact:'Stefano',country:'意大利',grade:'B',source:'阿里国际站询盘',note:'小型升降台约 57kg；DDP 运费倒挂 → 改报 CIF 巴里港；同名歧义待核'},
+{company:'ToroToro',contact:'ToroToro',country:'克罗地亚',grade:'C',source:'阿里国际站询盘',note:'升降类设备；已纠偏 108kg 实测参数，推 $210 样机'},
+{company:'Hussein Yakub',contact:'Hussein',country:'土耳其',grade:'C',source:'阿里国际站询盘',note:'100 寸智能大屏（前任遗留）；冷场待破冰；忌纯土语机翻长文'},
+{company:'FellSaeed',contact:'FellSaeed',country:'马来西亚',grade:'C',source:'阿里国际站询盘',note:'贴牌定制曾两次问加 Logo；被前任冷场 48 天；策略：1 台样机也打专属 Logo —— 20_破零开单作战方案'},
+{company:'Janez',contact:'Janez',country:'斯洛文尼亚',grade:'C',source:'阿里国际站询盘',note:'普通碳钢地牛；前任误报 $655 不锈钢吓跑 40 天；已推 $160 碳钢底价等唤醒'},
+{company:'Eugenio',contact:'Eugenio',country:'智利',grade:'C',source:'阿里国际站询盘',note:'400kg 升降车；前任报 $700 天价运费吓跑 34 天'},
+{company:'David',contact:'David',country:'德国',grade:'C',source:'阿里国际站询盘',note:'欧洲时段跟进名单成员 [待补全]'},
+{company:'直播间客 Max',contact:'Max',country:'美国',grade:'C',source:'直播间',note:'样品需求（连进 3 次直播间、追问 4 次）；被前任晾死 [待补全]'}
+]
+};
+/* ============================================================
+ * CORE 核心层：状态 / 工具 / 弹窗 / 备份 / 主题
+ * ============================================================ */
+const KEY='ats_wb_v1';
+let S=null, saveT=null, curTab='crm';
+const ACTIONS={};
+const MON=['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];
+const $=(s,r)=>(r||document).querySelector(s);
+const $$=(s,r)=>Array.from((r||document).querySelectorAll(s));
+const esc=s=>String(s==null?'':s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const uid=p=>p+Math.random().toString(36).slice(2,7)+Date.now().toString(36).slice(-3);
+const pad=n=>String(n).padStart(2,'0');
+function todayStr(d){d=d||new Date();return d.getFullYear()+'-'+pad(d.getMonth()+1)+'-'+pad(d.getDate())}
+function nowStamp(){const d=new Date();return todayStr(d)+' '+pad(d.getHours())+':'+pad(d.getMinutes())}
+function ddMonY(s){if(!s)return'';const p=String(s).split('-');return p.length<3?s:(p[2]+' '+MON[+p[1]-1]+' '+p[0])}
+function addDays(s,n){const d=new Date(s+'T00:00:00');d.setDate(d.getDate()+n);return todayStr(d)}
+function diffDays(a,b){return Math.round((new Date(b+'T00:00:00')-new Date(a+'T00:00:00'))/864e5)}
+function money(n,d){n=Number(n);if(!isFinite(n))return'-';return n.toLocaleString('en-US',{minimumFractionDigits:(d==null?2:d),maximumFractionDigits:(d==null?2:d)})}
+
+function defaultState(){
+  const t=todayStr();
+  return {
+    ver:1,
+    settings:{theme:'light',base:'CNY',manual:{},notify:false,
+      my:{name:'Cooper',company:'ATS INTERNATIONAL TRADING',email:'',phone:'',myTz:''}},
+    cities:SEED.cities.map(c=>Object.assign({},c)),
+    templates:SEED.templates.map(x=>Object.assign({},x)),
+    markets:SEED.markets.map(m=>Object.assign({},m)),
+    links:SEED.links.map((l,i)=>Object.assign({id:'l'+i},l)),
+    checklist:SEED.checkitems.map((x,i)=>({id:'k'+i,text:x,done:false})),
+    customers:SEED.seedCustomers.map((c,i)=>Object.assign({id:'cus'+i,createdAt:t,lastAt:'',nextAt:'',logs:[],email:'',whatsapp:'',wechat:'',tz:SEED.countryTz[c.country]||''},c)),
+    inquiries:[],todos:[],
+    rates:{quotes:{},src:'',updated:'',offline:true},
+    fxHistory:[]
+  };
+}
+function loadState(){
+  try{const raw=localStorage.getItem(KEY);if(raw)S=JSON.parse(raw)}catch(e){S=null}
+  if(!S||!S.ver){S=defaultState();saveState(1);toast('已载入工作台，内置 '+S.customers.length+' 条在谈客户线索种子（来自客户档案 §六）','ok')}
+  const d=defaultState();
+  S.settings=Object.assign(d.settings,S.settings||{});
+  S.settings.my=Object.assign(d.settings.my,(S.settings&&S.settings.my)||{});
+  if(!S.settings.manual||typeof S.settings.manual!=='object')S.settings.manual={};
+  ['cities','templates','markets','links','checklist','customers','inquiries','todos','fxHistory'].forEach(k=>{if(!Array.isArray(S[k]))S[k]=[]});
+  if(!S.rates||typeof S.rates!=='object')S.rates=d.rates;
+  if(!S.rates.quotes)S.rates.quotes={};
+}
+function saveState(now){
+  if(now){clearTimeout(saveT);localStorage.setItem(KEY,JSON.stringify(S));return}
+  clearTimeout(saveT);saveT=setTimeout(()=>localStorage.setItem(KEY,JSON.stringify(S)),250);
+}
+
+/* ---- Toast / 弹窗 / 确认框 ---- */
+function toast(msg,type){
+  const el=document.createElement('div');
+  el.className='toast'+(type?' t-'+type:'');
+  el.innerHTML=msg;
+  $('#toastRoot').appendChild(el);
+  setTimeout(()=>{el.style.transition='.25s';el.style.opacity='0';el.style.transform='translateY(6px)';setTimeout(()=>el.remove(),280)},3400);
+}
+function openModal(o){
+  const mask=document.createElement('div');
+  mask.className='mask';
+  mask.innerHTML='<div class="modal '+(o.size||'')+'">'
+    +'<div class="m-hd">'+esc(o.title||'')+'<span class="m-x" data-mclose>✕</span></div>'
+    +'<div class="m-bd">'+(o.body||'')+'</div>'
+    +(o.foot?'<div class="m-ft">'+o.foot+'</div>':'')+'</div>';
+  mask.addEventListener('click',e=>{if(e.target===mask||e.target.closest('[data-mclose]'))mask.remove()});
+  $('#modalRoot').appendChild(mask);
+  if(o.onOpen)o.onOpen(mask);
+  return mask;
+}
+function closeModal(m){m=m||$('#modalRoot .mask:last-child');if(m)m.remove()}
+function confirmBox(msg,onYes,yesTxt){
+  const m=openModal({title:'请确认',size:'sm',body:'<div style="font-size:13.5px;line-height:1.7">'+msg+'</div>',
+    foot:'<button class="btn" data-mclose>取消</button><button class="btn danger" id="__cfy">'+esc(yesTxt||'确认')+'</button>'});
+  m.querySelector('#__cfy').onclick=()=>{m.remove();onYes&&onYes()};
+}
+function copyText(t){
+  if(!t){toast('内容为空','warn');return}
+  const done=()=>toast('已复制到剪贴板','ok');
+  if(navigator.clipboard&&window.isSecureContext){navigator.clipboard.writeText(t).then(done).catch(()=>fallback())}
+  else fallback();
+  function fallback(){
+    const ta=document.createElement('textarea');ta.value=t;ta.style.position='fixed';ta.style.left='-9999px';
+    document.body.appendChild(ta);ta.select();
+    try{document.execCommand('copy');done()}catch(e){toast('复制失败，请手动选中复制','bad')}
+    ta.remove();
+  }
+}
+function download(name,text,mime){
+  const blob=new Blob([text],{type:mime||'text/plain;charset=utf-8'});
+  const a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download=name;
+  document.body.appendChild(a);a.click();setTimeout(()=>{URL.revokeObjectURL(a.href);a.remove()},600);
+}
+function toCSV(rows){
+  return '\ufeff'+rows.map(r=>r.map(c=>{
+    const s=String(c==null?'':c);
+    return /[",\n]/.test(s)?'"'+s.replace(/"/g,'""')+'"':s;
+  }).join(',')).join('\r\n');
+}
+
+/* ---- 主题 / 备份 ---- */
+function applyTheme(){
+  document.documentElement.classList.toggle('dark',S.settings.theme==='dark');
+  const i=$('#btnTheme i');if(i)i.className=S.settings.theme==='dark'?'fa-solid fa-sun':'fa-solid fa-moon';
+}
+function exportBackup(){
+  const d=new Date();
+  const name='ATS工作台备份_'+todayStr().replace(/-/g,'')+'_'+pad(d.getHours())+pad(d.getMinutes())+'.json';
+  download(name,JSON.stringify(S,null,2),'application/json');
+  toast('备份已导出，请保存到 D 盘等固定位置','ok');
+}
+function importBackup(file){
+  const r=new FileReader();
+  r.onload=()=>{
+    let o=null;
+    try{o=JSON.parse(r.result)}catch(e){}
+    if(!o||!o.settings||!Array.isArray(o.customers)){toast('导入失败：不是本工作台导出的备份文件','bad');return}
+    confirmBox('导入将覆盖当前全部数据（建议先导出当前数据留底）。确认覆盖导入？',()=>{
+      localStorage.setItem(KEY,JSON.stringify(o));location.reload();
+    },'覆盖导入');
+  };
+  r.readAsText(file,'utf-8');
+}
+
+/* ---- 到期徽章 / Tab 切换 ---- */
+function dueTodos(){const t=todayStr();return S.todos.filter(x=>!x.done&&x.due&&x.due<=t)}
+function dueCustomers(){const t=todayStr();return S.customers.filter(c=>c.nextAt&&c.nextAt<=t)}
+function refreshBadges(){
+  const b=$('#badgeTodo');
+  if(b){const n=dueTodos().length;b.textContent=n;b.classList.toggle('hidden',!n)}
+  document.title=(dueTodos().length?'('+dueTodos().length+') ':'')+'ATS 外贸工作台';
+}
+const RENDER={};
+function switchTab(name){
+  curTab=name;
+  $$('#tabs .tabbtn').forEach(b=>b.classList.toggle('active',b.dataset.tab===name));
+  ['crm','tpl','market','tools','todo'].forEach(t=>$('#tab-'+t).classList.toggle('hidden',t!==name));
+  if(RENDER[name])RENDER[name]();
+  refreshBadges();
+}
+/* ---- 全局事件委托 ---- */
+document.addEventListener('click',e=>{
+  const el=e.target.closest('[data-act]');if(!el)return;
+  const f=ACTIONS[el.dataset.act];if(f)f(el.dataset,el,e);
+});
+document.addEventListener('change',e=>{
+  const el=e.target.closest('[data-chg]');if(!el)return;
+  const f=ACTIONS[el.dataset.chg];if(f)f(el.dataset,el,e);
+});
+document.addEventListener('input',e=>{
+  const el=e.target.closest('[data-inp]');if(!el)return;
+  const f=ACTIONS[el.dataset.inp];if(f)f(el.dataset,el,e);
+});
+function fillTzList(){
+  const dl=$('#tzlist');if(!dl)return;
+  let list=[];
+  try{list=Intl.supportedValuesOf('timeZone')}catch(e){list=['Asia/Shanghai','Europe/Rome','Europe/Brussels','Europe/London','Europe/Paris','Europe/Berlin','Europe/Madrid','Europe/Warsaw','Europe/Istanbul','Europe/Moscow','Africa/Algiers','Africa/Cairo','Africa/Lagos','Asia/Dubai','Asia/Riyadh','Asia/Bangkok','Asia/Singapore','Asia/Kolkata','America/New_York','America/Los_Angeles','America/Sao_Paulo','America/Mexico_City','Australia/Sydney']}
+  dl.innerHTML=list.map(t=>'<option value="'+t+'">').join('');
+}
+/* ============================================================
+ * 全球商贸时钟（Intl 时区计算，纯本地，离线可用）
+ * ============================================================ */
+const WD={'Sun':0,'Mon':1,'Tue':2,'Wed':3,'Thu':4,'Fri':5,'Sat':6};
+const WDZH=['周日','周一','周二','周三','周四','周五','周六'];
+function tzParts(tz,d){
+  d=d||new Date();
+  try{
+    const fmt=new Intl.DateTimeFormat('en-US',{timeZone:tz,hour12:false,year:'numeric',month:'2-digit',day:'2-digit',hour:'2-digit',minute:'2-digit',second:'2-digit',weekday:'short'});
+    const p={};
+    fmt.formatToParts(d).forEach(x=>{if(x.type!=='literal')p[x.type]=x.value});
+    return {y:p.year,mo:p.month,da:p.day,hh:(+p.hour)%24,mm:+p.minute,ss:+p.second,wd:p.weekday,ok:true};
+  }catch(e){return {ok:false}}
+}
+function hm2min(s){const p=String(s||'09:00').split(':');return (+p[0]||0)*60+(+p[1]||0)}
+function myTz(){return (S&&S.settings&&S.settings.my&&S.settings.my.myTz)||Intl.DateTimeFormat().resolvedOptions().timeZone||'Asia/Shanghai'}
+function tzOffsetMin(tz,d){
+  const p=tzParts(tz,d||new Date());
+  if(!p.ok)return NaN;
+  const asUTC=Date.UTC(+p.y,+p.mo-1,+p.da,p.hh,p.mm,p.ss);
+  return Math.round((asUTC-(d||new Date()).getTime())/60000);
+}
+function offsetLabel(tz){
+  const o=(tzOffsetMin(tz)-tzOffsetMin(myTz()))/60;
+  if(!isFinite(o))return'';
+  if(Math.abs(o)<0.01)return'同时区';
+  const v=Math.abs(o)%1?Math.abs(o).toFixed(1):String(Math.abs(o));
+  return o>0?('快 '+v+' 小时'):('慢 '+v+' 小时');
+}
+function cityStatus(c,p){
+  const wd=WD[p.wd];
+  const days=(c.wd&&c.wd.length)?c.wd:[1,2,3,4,5];
+  if(days.indexOf(wd)<0)return {k:'off',t:'休息日',cls:'b-gray'};
+  const m=p.hh*60+p.mm,a=hm2min(c.ws),b=hm2min(c.we);
+  if(m>=a&&m<b)return {k:'open',t:'营业中',cls:'b-green'};
+  if(m<a)return {k:'before',t:'未上班',cls:'b-gray'};
+  return {k:'after',t:'已下班',cls:'b-gray'};
+}
+function renderClock(){
+  const grid=$('#clockGrid');if(!grid)return;
+  const mt=myTz(),p0=tzParts(mt);
+  const head=$('#clockMyTz');
+  if(head)head.textContent='我的时区 '+mt+(p0.ok?' · 现在 '+pad(p0.hh)+':'+pad(p0.mm):'');
+  const list=S.cities.slice().sort((a,b)=>{
+    const pa=tzParts(a.tz),pb=tzParts(b.tz);
+    const oa=pa.ok&&cityStatus(a,pa).k==='open'?0:1;
+    const ob=pb.ok&&cityStatus(b,pb).k==='open'?0:1;
+    if(oa!==ob)return oa-ob;
+    return (b.star?1:0)-(a.star?1:0);
+  });
+  grid.innerHTML=list.map(c=>{
+    const p=tzParts(c.tz);
+    if(!p.ok)return '';
+    const st=cityStatus(c,p);
+    return '<div class="ccard '+(st.k==='open'?'open':'closed')+'" data-act="clock.edit" data-id="'+c.id+'" title="点击编辑城市与工作时间">'
+      +(c.star?'<span class="cc-star">★</span>':'')
+      +'<div class="cc-hd">'+c.flag+' '+esc(c.name)+'</div>'
+      +'<div class="cc-time num" data-tz="'+esc(c.tz)+'">'+pad(p.hh)+':'+pad(p.mm)+'<span class="xs muted">:'+pad(p.ss)+'</span></div>'
+      +'<div class="cc-sub">'+p.mo+'-'+p.da+' '+WDZH[WD[p.wd]]+' · '+esc(offsetLabel(c.tz))+'</div>'
+      +'<div class="cc-badge"><span class="b '+st.cls+'">'+st.t+'</span> <span class="xs muted">'+esc(c.ws)+'-'+esc(c.we)+'</span></div>'
+      +'</div>';
+  }).join('')||'<div class="empty">暂无城市，点右上「城市」添加</div>';
+  let hint=$('#clockHint');
+  if(!hint){hint=document.createElement('div');hint.id='clockHint';hint.className='sm mt8';grid.parentNode.appendChild(hint)}
+  const opens=[];
+  S.cities.forEach(c=>{const p=tzParts(c.tz);if(p.ok&&cityStatus(c,p).k==='open')opens.push(c.flag+c.name)});
+  hint.innerHTML=opens.length
+    ? '<span class="b b-green">现在可联系</span> '+esc(opens.slice(0,10).join('、'))+(opens.length>10?' 等 '+opens.length+' 个市场':'')
+      +' <span class="muted xs">（对方正在工作时间，是打电话/发消息的好时机）</span>'
+    : '<span class="b b-gray">当前无市场处于工作时间</span> <span class="muted xs">可发邮件，等对方上班再看</span>';
+}
+function tickClock(){
+  $$('#clockGrid .cc-time[data-tz]').forEach(el=>{
+    const p=tzParts(el.dataset.tz);if(!p.ok)return;
+    el.innerHTML=pad(p.hh)+':'+pad(p.mm)+'<span class="xs muted">:'+pad(p.ss)+'</span>';
+  });
+}
+ACTIONS['clock.edit']=ds=>{
+  const c=S.cities.filter(x=>x.id===ds.id)[0];
+  const isNew=!c;
+  const city=c||{id:uid('c'),name:'',flag:'🌍',tz:'Asia/Shanghai',ws:'09:00',we:'18:00',wd:[1,2,3,4,5],star:0};
+  const wdBox=[0,1,2,3,4,5,6].map(i=>'<label class="row nb xs" style="gap:4px"><input type="checkbox" id="cw'+i+'" '+(city.wd.indexOf(i)>=0?'checked':'')+'> '+WDZH[i]+'</label>').join('');
+  openModal({title:isNew?'添加城市':'编辑城市 · '+city.name,size:'sm',
+    body:'<div class="col">'
+      +'<div class="grid2">'
+      +'<div class="fld"><span class="lb">城市名</span><input class="input" id="cName" value="'+esc(city.name)+'"></div>'
+      +'<div class="fld"><span class="lb">旗帜 / 图标</span><input class="input" id="cFlag" value="'+esc(city.flag)+'"></div>'
+      +'</div>'
+      +'<div class="fld"><span class="lb">时区（IANA 名称，可输入关键字搜索）</span><input class="input" id="cTz" list="tzlist" value="'+esc(city.tz)+'" placeholder="如 Europe/Rome"></div>'
+      +'<div class="grid2">'
+      +'<div class="fld"><span class="lb">上班时间</span><input class="input" type="time" id="cWs" value="'+esc(city.ws)+'"></div>'
+      +'<div class="fld"><span class="lb">下班时间</span><input class="input" type="time" id="cWe" value="'+esc(city.we)+'"></div>'
+      +'</div>'
+      +'<div class="fld"><span class="lb">工作日</span><div class="row">'+wdBox+'</div></div>'
+      +'<label class="row nb"><input type="checkbox" id="cStar" '+(city.star?'checked':'')+'> <span class="sm">标为重点市场 ★</span></label>'
+      +'</div>',
+    foot:(isNew?'':'<button class="btn danger" id="cDel">删除</button>')
+      +'<button class="btn" data-mclose>取消</button><button class="btn primary" id="cSave">保存</button>',
+    onOpen:root=>{
+      root.querySelector('#cSave').onclick=()=>{
+        const tz=root.querySelector('#cTz').value.trim();
+        if(!tzParts(tz).ok){toast('时区无效，请从下拉建议里选择一个','bad');return}
+        const wd=[0,1,2,3,4,5,6].filter(i=>root.querySelector('#cw'+i).checked);
+        if(!wd.length){toast('至少选择一个工作日','bad');return}
+        Object.assign(city,{name:root.querySelector('#cName').value.trim()||tz,flag:root.querySelector('#cFlag').value.trim()||'🌍',
+          tz:tz,ws:root.querySelector('#cWs').value||'09:00',we:root.querySelector('#cWe').value||'18:00',wd:wd,
+          star:root.querySelector('#cStar').checked?1:0});
+        if(isNew)S.cities.push(city);
+        saveState();renderClock();root.remove();toast('已保存','ok');
+      };
+      const d=root.querySelector('#cDel');
+      if(d)d.onclick=()=>{confirmBox('删除城市「'+esc(city.name)+'」？',()=>{
+        S.cities=S.cities.filter(x=>x.id!==city.id);saveState();renderClock();root.remove();
+      },'删除')};
+    }});
+};
+/* ============================================================
+ * 汇率：三源自动降级（open.er-api → jsDelivr → frankfurter），失败降级为离线参考值
+ * 内部统一口径：rates.quotes[X] = 1 单位 X 折人民币；手动微调优先级最高
+ * ============================================================ */
+function effRate(c){
+  if(!c)return NaN;
+  if(c==='CNY')return 1;
+  if(S.settings.manual&&S.settings.manual[c])return +S.settings.manual[c];
+  if(S.rates.quotes&&S.rates.quotes[c])return +S.rates.quotes[c];
+  return SEED.fxFallback[c]||NaN;
+}
+function isManual(c){return !!(S.settings.manual&&S.settings.manual[c])}
+function conv(amount,from,to){
+  const a=effRate(from),b=effRate(to);
+  if(!isFinite(a)||!isFinite(b)||!b)return NaN;
+  return amount*a/b;
+}
+function fmtRate(v){
+  if(!isFinite(v))return'-';
+  if(v>=100)return v.toFixed(2);
+  if(v>=1)return v.toFixed(4);
+  if(v>=0.01)return v.toFixed(5);
+  return v.toFixed(7);
+}
+function renderFx(){
+  const g=$('#fxGrid');if(!g)return;
+  const base=S.settings.base||'CNY';
+  const sel=$('#fxBase');
+  if(sel){
+    const opts=['CNY'].concat(SEED.fxAll);
+    sel.innerHTML=opts.map(c=>'<option value="'+c+'" '+(c===base?'selected':'')+'>'+c+' · '+esc(c==='CNY'?'人民币':(SEED.fxName[c]||''))+'</option>').join('');
+  }
+  const up=$('#fxUpdated');
+  if(up){
+    up.innerHTML=S.rates.updated
+      ? '更新于 '+esc(S.rates.updated)+' · 来源 '+esc(S.rates.src||'-')+(S.rates.offline?' <span class="b b-amber">离线参考值</span>':' <span class="b b-green">实时</span>')
+      : '尚未获取，点「刷新」联网获取（离线也能用手动微调）';
+  }
+  const prev=(S.fxHistory&&S.fxHistory.length)?S.fxHistory[S.fxHistory.length-1]:null;
+  g.innerHTML=SEED.fxShow.map(c=>{
+    const v=effRate(c)/effRate(base);
+    let delta='';
+    if(prev&&prev.rates&&prev.rates[c]&&prev.rates[base]){
+      const pv=prev.rates[c]/prev.rates[base];
+      const pct=(v-pv)/pv*100;
+      if(isFinite(pct)&&Math.abs(pct)>=0.005){
+        delta='<span class="f-delta '+(pct>0?'up':'down')+'">'+(pct>0?'▲':'▼')+Math.abs(pct).toFixed(2)+'%</span>';
+      }
+    }
+    return '<div class="fcard" data-act="fx.use" data-code="'+c+'" title="点击用该币种打开换算器">'
+      +'<div class="f-code">'+c+' <span class="xs muted">'+esc(SEED.fxName[c]||'')+'</span>'+(isManual(c)?' <span class="b b-amber">手</span>':'')+'</div>'
+      +'<div class="f-val num">'+fmtRate(v)+'</div>'
+      +'<div class="f-sub">1 '+c+' = '+fmtRate(v)+' '+base+' '+delta+'</div>'
+      +'</div>';
+  }).join('');
+}
+async function fetchJSON(url,ms){
+  let ctl=null;
+  try{ctl=new AbortController()}catch(e){}
+  const t=setTimeout(()=>{try{ctl&&ctl.abort()}catch(e){}},ms||9000);
+  try{
+    const r=await fetch(url,ctl?{signal:ctl.signal,cache:'no-store'}:{cache:'no-store'});
+    if(!r.ok)throw new Error('HTTP '+r.status);
+    return await r.json();
+  }finally{clearTimeout(t)}
+}
+let fxLoading=false;
+async function fetchRates(){
+  if(fxLoading)return;
+  fxLoading=true;
+  const btn=$('#btnFxRefresh');if(btn)btn.disabled=true;
+  const sources=[
+    {name:'open.er-api',url:'https://open.er-api.com/v6/latest/USD',pick:j=>j&&j.rates?j.rates:null},
+    {name:'jsDelivr currency-api',url:'https://cdn.jsdelivr.net/npm/@fawazahmed0/currency-api@latest/v1/currencies/usd.json',pick:j=>j&&j.usd?j.usd:null},
+    {name:'currency-api（备用镜像）',url:'https://latest.currency-api.pages.dev/v1/currencies/usd.json',pick:j=>j&&j.usd?j.usd:null},
+    {name:'frankfurter.dev',url:'https://api.frankfurter.dev/v1/latest?base=USD',pick:j=>j&&j.rates?j.rates:null},
+    {name:'frankfurter.app',url:'https://api.frankfurter.app/latest?from=USD',pick:j=>j&&j.rates?j.rates:null}
+  ];
+  for(let i=0;i<sources.length;i++){
+    const src=sources[i];
+    try{
+      const j=await fetchJSON(src.url,12000);
+      const raw=src.pick(j);
+      if(!raw)continue;
+      const R={};
+      Object.keys(raw).forEach(k=>{const v=+raw[k];if(isFinite(v)&&v>0)R[k.toUpperCase()]=v});
+      if(!R.CNY)continue;
+      const quotes={};
+      SEED.fxAll.forEach(c=>{if(R[c]&&R[c]>0)quotes[c]=R.CNY/R[c]});
+      if(Object.keys(quotes).length<5)continue;
+      S.rates={quotes:quotes,src:src.name,updated:nowStamp(),offline:false};
+      const t=todayStr();
+      const last=S.fxHistory.length?S.fxHistory[S.fxHistory.length-1]:null;
+      const snap=Object.assign({},quotes,{CNY:1});
+      if(!last||last.date!==t){S.fxHistory.push({date:t,rates:snap});if(S.fxHistory.length>60)S.fxHistory.shift()}
+      else last.rates=snap;
+      saveState();renderFx();
+      toast('汇率已更新（'+esc(src.name)+'）','ok');
+      fxLoading=false;if(btn)btn.disabled=false;return true;
+    }catch(e){/* 换下一个源 */}
+  }
+  S.rates.quotes=Object.assign({},SEED.fxFallback);
+  S.rates.offline=true;
+  S.rates.src='内置离线参考值';
+  saveState();renderFx();
+  toast('联网获取汇率失败，已用内置参考值兜底。<b>请勿直接用于对外报价</b>','warn');
+  fxLoading=false;if(btn)btn.disabled=false;return false;
+}
+function fxOptionsHtml(sel){
+  return ['CNY'].concat(SEED.fxAll).map(c=>'<option value="'+c+'" '+(c===sel?'selected':'')+'>'+c+' · '+esc(c==='CNY'?'人民币':(SEED.fxName[c]||''))+'</option>').join('');
+}
+ACTIONS['fx.refresh']=()=>fetchRates();
+ACTIONS['fx.use']=ds=>openConverter(ds.code);
+function openConverter(presetFrom){
+  const base=S.settings.base||'CNY';
+  const from=presetFrom||'USD',to=(from==='CNY')?'USD':'CNY';
+  openModal({title:'汇率换算器',size:'sm',
+    body:'<div class="col">'
+      +'<div class="fld"><span class="lb">金额</span><input class="input num" id="cxAmt" type="number" value="1000" step="any"></div>'
+      +'<div class="grid2">'
+      +'<div class="fld"><span class="lb">从</span><select class="select" id="cxFrom">'+fxOptionsHtml(from)+'</select></div>'
+      +'<div class="fld"><span class="lb">到</span><select class="select" id="cxTo">'+fxOptionsHtml(to)+'</select></div>'
+      +'</div>'
+      +'<div class="infobox" id="cxRes" style="font-size:15px;font-weight:700"></div>'
+      +'<div class="xs muted">口径：1 单位外币 = X 人民币'+(S.rates.offline?'（当前为离线参考值）':'（来源 '+esc(S.rates.src||'-')+'）')+'；手动微调优先。</div>'
+      +'</div>',
+    foot:'<button class="btn" data-mclose>关闭</button><button class="btn primary" id="cxCopy">复制结果</button>',
+    onOpen:root=>{
+      const calc=()=>{
+        const a=+root.querySelector('#cxAmt').value||0;
+        const f=root.querySelector('#cxFrom').value,t=root.querySelector('#cxTo').value;
+        const r=conv(a,f,t);
+        root.querySelector('#cxRes').innerHTML=isFinite(r)
+          ? money(a,2)+' '+esc(f)+' = <span style="color:var(--brand)">'+money(r,2)+' '+esc(t)+'</span><div class="xs muted mt4" style="font-weight:400">1 '+esc(f)+' = '+fmtRate(conv(1,f,t))+' '+esc(t)+'</div>'
+          : '无法计算（缺少该币种汇率）';
+      };
+      ['#cxAmt','#cxFrom','#cxTo'].forEach(s=>{
+        const el=root.querySelector(s);
+        el.addEventListener('input',calc);el.addEventListener('change',calc);
+      });
+      root.querySelector('#cxCopy').onclick=()=>{
+        copyText(root.querySelector('#cxRes').innerText.replace(/\s+/g,' ').trim());
+      };
+      calc();
+    }});
+}
+ACTIONS['fx.manual']=()=>{
+  const rows=SEED.fxAll.map(c=>{
+    const m=isManual(c)?S.settings.manual[c]:'';
+    return '<tr><td><b>'+c+'</b> <span class="xs muted">'+esc(SEED.fxName[c]||'')+'</span></td>'
+      +'<td><input class="input num mr" data-c="'+c+'" value="'+esc(m)+'" placeholder="'+fmtRate(SEED.fxFallback[c]||'')+'" style="width:110px"></td>'
+      +'<td class="xs muted">1 '+c+' = ? 人民币</td></tr>';
+  }).join('');
+  openModal({title:'手动微调汇率基准',size:'lg',
+    body:'<div class="infobox mb12">用途：当公司按固定汇率核算报价时，把口径写死在这里（如 USD 填 7.10）。留空 = 跟随自动获取。手动值的优先级最高，界面会显示「手」标记。</div>'
+      +'<div class="scrollx" style="max-height:46vh"><table class="tbl"><thead><tr><th>币种</th><th>手动值（1 外币 = ? 人民币）</th><th></th></tr></thead><tbody>'+rows+'</tbody></table></div>',
+    foot:'<button class="btn" id="mrClear">全部恢复自动</button><button class="btn" data-mclose>取消</button><button class="btn primary" id="mrSave">保存</button>',
+    onOpen:root=>{
+      root.querySelector('#mrSave').onclick=()=>{
+        const man={};
+        $$('.mr',root).forEach(inp=>{
+          const v=parseFloat(inp.value);
+          if(isFinite(v)&&v>0)man[inp.dataset.c]=v;
+        });
+        S.settings.manual=man;saveState();renderFx();root.remove();
+        toast('已保存手动汇率（覆盖项 '+Object.keys(man).length+' 个）','ok');
+      };
+      root.querySelector('#mrClear').onclick=()=>{
+        confirmBox('清空全部手动汇率，恢复自动获取？',()=>{
+          S.settings.manual={};saveState();renderFx();root.remove();toast('已恢复自动','ok');
+        },'恢复自动');
+      };
+    }});
+};
+/* ============================================================
+ * CRM：询盘登记 + 客户跟进
+ * ============================================================ */
+const STATUS_CLS={'新询盘':'b-blue','已回复':'b-teal','已报价':'b-amber','打样中':'b-violet','待付款':'b-orange','已成交':'b-green','已丢单':'b-gray','暂停':'b-gray'};
+const GRADE_CLS={A:'b-red',B:'b-amber',C:'b-blue',D:'b-gray'};
+function flagOf(country){
+  if(!country)return '';
+  const m=SEED.markets.filter(x=>String(country).indexOf(x.country)>=0||x.country.indexOf(String(country))>=0)[0];
+  return m?m.flag:'🌐';
+}
+function custOf(id){return S.customers.filter(c=>c.id===id)[0]}
+let crmF={month:todayStr().slice(0,7),status:'',grade:'',q:'',cq:'',cg:''};
+function monthOf(d){return String(d||'').slice(0,7)}
+function inquirySet(){return S.inquiries.filter(x=>monthOf(x.date)===crmF.month)}
+function inquiryFiltered(){
+  return inquirySet().filter(x=>{
+    if(crmF.status&&x.status!==crmF.status)return false;
+    if(crmF.grade&&x.grade!==crmF.grade)return false;
+    if(crmF.q){
+      const k=crmF.q.toLowerCase();
+      const hay=((x.customer||'')+(x.country||'')+(x.category||'')+(x.note||'')+(x.channel||'')).toLowerCase();
+      if(hay.indexOf(k)<0)return false;
+    }
+    return true;
+  }).sort((a,b)=>(b.date||'').localeCompare(a.date||''));
+}
+function customerFiltered(){
+  return S.customers.filter(c=>{
+    if(crmF.cg&&c.grade!==crmF.cg)return false;
+    if(crmF.cq){
+      const k=crmF.cq.toLowerCase();
+      const hay=((c.company||'')+(c.contact||'')+(c.country||'')+(c.note||'')+(c.source||'')).toLowerCase();
+      if(hay.indexOf(k)<0)return false;
+    }
+    return true;
+  }).sort((a,b)=>{
+    const da=a.nextAt||'9999-99-99',db=b.nextAt||'9999-99-99';
+    if(da!==db)return da.localeCompare(db);
+    return (b.lastAt||'').localeCompare(a.lastAt||'');
+  });
+}
+RENDER.crm=function(){
+  $('#tab-crm').innerHTML=
+   '<div class="grid2" style="gap:14px;align-items:start">'
+  +'<div class="card">'
+    +'<div class="card-hd"><div class="card-tt">📋 询盘登记与记录</div>'
+      +'<div class="card-tools">'
+      +'<input type="month" class="input" style="width:140px" data-chg="crm.month" value="'+esc(crmF.month)+'">'
+      +'<select class="select" style="width:auto" data-chg="crm.f.status"><option value="">全部状态</option>'+SEED.statuses.map(s=>'<option '+(crmF.status===s?'selected':'')+'>'+s+'</option>').join('')+'</select>'
+      +'<select class="select" style="width:auto" data-chg="crm.f.grade"><option value="">全部等级</option>'+SEED.grades.map(g=>'<option '+(crmF.grade===g?'selected':'')+'>'+g+'</option>').join('')+'</select>'
+      +'<input class="input" style="width:130px" placeholder="搜索客户/产品" data-inp="crm.q" value="'+esc(crmF.q)+'">'
+      +'<button class="btn sm" data-act="inq.csv">导出 CSV</button>'
+      +'<button class="btn sm primary" data-act="inq.new">+ 新增询盘</button>'
+      +'</div></div>'
+    +'<div class="card-bd" style="padding-top:10px"><div id="inqStats" class="row nb mb12" style="gap:8px"></div>'
+      +'<div class="scrollx"><table class="tbl"><thead><tr>'
+      +'<th>日期</th><th>客户</th><th>渠道</th><th>产品</th><th>数量</th><th>目标价</th><th>等级</th><th>状态</th><th>下次跟进</th><th></th>'
+      +'</tr></thead><tbody id="inqTbody"></tbody></table></div>'
+    +'</div>'
+  +'</div>'
+  +'<div class="card">'
+    +'<div class="card-hd"><div class="card-tt">👥 客户跟进</div>'
+      +'<div class="card-tools">'
+      +'<select class="select" style="width:auto" data-chg="crm.f.cg"><option value="">全部等级</option>'+SEED.grades.map(g=>'<option '+(crmF.cg===g?'selected':'')+'>'+g+'</option>').join('')+'</select>'
+      +'<input class="input" style="width:130px" placeholder="搜索客户/国家" data-inp="crm.cq" value="'+esc(crmF.cq)+'">'
+      +'<button class="btn sm primary" data-act="cust.new">+ 新增客户</button>'
+      +'</div></div>'
+    +'<div class="card-bd" style="padding-top:10px"><div id="custList" class="col" style="gap:8px"></div></div>'
+  +'</div>'
+  +'</div>';
+  refreshInquiry();
+  refreshCustomers();
+};
+function refreshInquiry(){
+  const set=inquirySet(),rows=inquiryFiltered();
+  const stat=(v,l)=>'<div class="kpi"><div class="v num">'+v+'</div><div class="l">'+l+'</div></div>';
+  const deal=set.filter(x=>x.status==='已成交').length;
+  const rate=set.length?Math.round(deal/set.length*100):0;
+  const box=$('#inqStats');
+  if(box)box.innerHTML=stat(set.length,'本月询盘')+stat(set.filter(x=>x.status==='已报价').length,'已报价')
+    +stat(set.filter(x=>x.status==='打样中').length,'打样中')+stat(deal,'已成交')+stat(rate+'%','转化率')
+    +stat(set.filter(x=>x.grade==='A').length,'A 级需求');
+  const tb=$('#inqTbody');if(!tb)return;
+  tb.innerHTML=rows.length?rows.map(x=>{
+    const overdue=x.nextAt&&x.nextAt<=todayStr()&&x.status!=='已成交'&&x.status!=='已丢单';
+    return '<tr>'
+    +'<td class="num">'+esc(x.date||'')+'</td>'
+    +'<td>'+flagOf(x.country)+' <b>'+esc(x.customer||'-')+'</b><div class="xs muted">'+esc(x.country||'')+'</div></td>'
+    +'<td class="xs">'+esc(x.channel||'')+'</td>'
+    +'<td class="xs">'+esc(x.category||'')+'</td>'
+    +'<td class="xs">'+esc(x.qty||'')+'</td>'
+    +'<td class="xs num">'+esc(x.price?((x.currency||'USD')+' '+x.price):'')+'</td>'
+    +'<td><span class="b '+(GRADE_CLS[x.grade]||'b-gray')+'">'+esc(x.grade||'-')+'</span></td>'
+    +'<td><span class="b '+(STATUS_CLS[x.status]||'b-gray')+'">'+esc(x.status||'-')+'</span></td>'
+    +'<td class="xs num">'+(x.nextAt?(overdue?'<span class="b b-red">'+esc(x.nextAt)+'</span>':esc(x.nextAt)):'')+'</td>'
+    +'<td class="act"><button class="btn sm ghost" data-act="inq.edit" data-id="'+x.id+'">编辑</button>'
+      +'<button class="btn sm ghost" data-act="inq.tocus" data-id="'+x.id+'">转客户</button>'
+      +'<button class="btn sm ghost danger" data-act="inq.del" data-id="'+x.id+'">删</button></td>'
+    +'</tr>';
+  }).join(''):'<tr><td colspan="10"><div class="empty">本月暂无询盘记录，点右上「+ 新增询盘」开始记录</div></td></tr>';
+}
+ACTIONS['crm.month']=(ds,el)=>{crmF.month=el.value||todayStr().slice(0,7);refreshInquiry()};
+ACTIONS['crm.f.status']=(ds,el)=>{crmF.status=el.value;refreshInquiry()};
+ACTIONS['crm.f.grade']=(ds,el)=>{crmF.grade=el.value;refreshInquiry()};
+ACTIONS['crm.f.cg']=(ds,el)=>{crmF.cg=el.value;refreshCustomers()};
+ACTIONS['crm.q']=(ds,el)=>{crmF.q=el.value;refreshInquiry()};
+ACTIONS['crm.cq']=(ds,el)=>{crmF.cq=el.value;refreshCustomers()};
+function countryDatalist(){
+  return '<datalist id="ctryList">'+SEED.markets.map(m=>'<option value="'+esc(m.country)+'">').join('')+'</datalist>';
+}
+function customerDatalist(){
+  return '<datalist id="custList2">'+S.customers.map(c=>'<option value="'+esc(c.company)+'">').join('')
+    +S.customers.filter(c=>c.contact).map(c=>'<option value="'+esc(c.contact)+'">').join('')+'</datalist>';
+}
+function inquiryForm(x){
+  const isNew=!x;
+  const o=x||{id:uid('i'),date:todayStr(),customer:'',country:'',channel:'阿里国际站询盘',category:'',grade:'C',qty:'',price:'',currency:'USD',status:'新询盘',nextAt:'',note:'',custId:''};
+  openModal({title:isNew?'新增询盘':'编辑询盘',size:'lg',
+    body:countryDatalist()+customerDatalist()
+      +'<div class="grid3">'
+      +'<div class="fld"><span class="lb">询盘日期</span><input class="input" type="date" id="iDate" value="'+esc(o.date)+'"></div>'
+      +'<div class="fld"><span class="lb">客户（公司或联系人）</span><input class="input" id="iCust" list="custList2" value="'+esc(o.customer)+'" placeholder="可输入新客户"></div>'
+      +'<div class="fld"><span class="lb">国家 / 地区</span><input class="input" id="iCountry" list="ctryList" value="'+esc(o.country)+'"></div>'
+      +'</div>'
+      +'<div class="grid3 mt8">'
+      +'<div class="fld"><span class="lb">来源渠道</span><select class="select" id="iChannel">'+SEED.channels.map(c=>'<option '+(o.channel===c?'selected':'')+'>'+c+'</option>').join('')+'</select></div>'
+      +'<div class="fld"><span class="lb">产品品类</span><select class="select" id="iCat"><option value="">未指定</option>'+SEED.categories.map(c=>'<option '+(o.category===c?'selected':'')+'>'+c+'</option>').join('')+'</select></div>'
+      +'<div class="fld"><span class="lb">需求等级</span><select class="select" id="iGrade">'+SEED.grades.map(g=>'<option value="'+g+'" '+(o.grade===g?'selected':'')+'>'+g+' — '+SEED.gradeTip[g]+'</option>').join('')+'</select></div>'
+      +'</div>'
+      +'<div class="grid3 mt8">'
+      +'<div class="fld"><span class="lb">数量 / 规格</span><input class="input" id="iQty" value="'+esc(o.qty)+'" placeholder="如 2 台 / 350kg-1.3m"></div>'
+      +'<div class="fld"><span class="lb">客户目标价</span><input class="input" id="iPrice" value="'+esc(o.price)+'" placeholder="如 210"></div>'
+      +'<div class="fld"><span class="lb">币种</span><select class="select" id="iCur">'+['USD','CNY','EUR','GBP','AED'].map(c=>'<option '+(o.currency===c?'selected':'')+'>'+c+'</option>').join('')+'</select></div>'
+      +'</div>'
+      +'<div class="grid3 mt8">'
+      +'<div class="fld"><span class="lb">当前状态</span><select class="select" id="iStatus">'+SEED.statuses.map(s=>'<option '+(o.status===s?'selected':'')+'>'+s+'</option>').join('')+'</select></div>'
+      +'<div class="fld"><span class="lb">下次跟进日期</span><input class="input" type="date" id="iNext" value="'+esc(o.nextAt)+'"></div>'
+      +'<div class="fld"><span class="lb">关联客户档案</span><select class="select" id="iLink"><option value="">不关联</option>'+S.customers.map(c=>'<option value="'+c.id+'" '+(o.custId===c.id?'selected':'')+'>'+esc(c.company)+'</option>').join('')+'</select></div>'
+      +'</div>'
+      +'<div class="fld mt8"><span class="lb">备注（需求要点 / 报价口径 / 风险）</span><textarea class="textarea" id="iNote" placeholder="如：单位口径必须锁死（磅 vs 吨）；报价含木箱">'+esc(o.note)+'</textarea></div>',
+    foot:'<button class="btn" data-mclose>取消</button><button class="btn primary" id="iSave">保存</button>',
+    onOpen:root=>{
+      root.querySelector('#iSave').onclick=()=>{
+        const g=s=>{const el=root.querySelector(s);return el?el.value.trim():''};
+        o.date=g('#iDate')||todayStr();o.customer=g('#iCust');o.country=g('#iCountry');
+        o.channel=g('#iChannel');o.category=g('#iCat');o.grade=g('#iGrade');
+        o.qty=g('#iQty');o.price=g('#iPrice');o.currency=g('#iCur');o.status=g('#iStatus');
+        o.nextAt=g('#iNext');o.custId=g('#iLink');o.note=g('#iNote');
+        if(!o.customer){toast('请填写客户名','bad');return}
+        if(isNew)S.inquiries.push(o);
+        saveState();refreshInquiry();root.remove();toast(isNew?'询盘已登记':'已更新','ok');
+      };
+      if(!isNew){
+        root.querySelector('#iLink').addEventListener('change',()=>{});
+      }
+    }});
+}
+ACTIONS['inq.new']=()=>inquiryForm(null);
+ACTIONS['inq.edit']=ds=>{const x=S.inquiries.filter(i=>i.id===ds.id)[0];if(x)inquiryForm(x)};
+ACTIONS['inq.del']=ds=>{
+  const x=S.inquiries.filter(i=>i.id===ds.id)[0];if(!x)return;
+  confirmBox('删除询盘记录「'+esc(x.customer||'')+' '+esc(x.date||'')+'」？',()=>{
+    S.inquiries=S.inquiries.filter(i=>i.id!==ds.id);saveState();refreshInquiry();toast('已删除','ok');
+  },'删除');
+};
+ACTIONS['inq.csv']=()=>{
+  const rows=[['日期','客户','国家','渠道','产品品类','等级','数量','目标价','币种','状态','下次跟进','备注']]
+    .concat(inquiryFiltered().map(x=>[x.date,x.customer,x.country,x.channel,x.category,x.grade,x.qty,x.price,x.currency,x.status,x.nextAt,x.note]));
+  download('询盘记录_'+crmF.month+'.csv',toCSV(rows),'text/csv;charset=utf-8');
+  toast('已导出 '+crmF.month+' 询盘 CSV（Excel 可直接打开）','ok');
+};
+ACTIONS['inq.tocus']=ds=>{
+  const x=S.inquiries.filter(i=>i.id===ds.id)[0];if(!x)return;
+  const c={id:uid('cus'),company:x.customer||'未命名客户',contact:'',country:x.country||'',tz:SEED.countryTz[x.country]||'',
+    grade:x.grade||'C',source:x.channel||'',email:'',whatsapp:'',wechat:'',note:'由询盘转入：'+(x.note||''),
+    createdAt:todayStr(),lastAt:x.date||todayStr(),nextAt:x.nextAt||'',logs:[]};
+  S.customers.push(c);
+  x.custId=c.id;
+  saveState();refreshCustomers();refreshInquiry();
+  toast('已建立客户档案，可在右侧继续记跟进','ok');
+};
+function refreshCustomers(){
+  const box=$('#custList');if(!box)return;
+  const rows=customerFiltered(),t=todayStr();
+  box.innerHTML=rows.length?rows.map(c=>{
+    const overdue=c.nextAt&&c.nextAt<=t;
+    const days=c.lastAt?diffDays(c.lastAt,t):null;
+    const stale=days!=null&&days>=7;
+    let right='';
+    if(overdue)right='<span class="b b-red" style="margin-left:auto">待跟进 '+esc(c.nextAt)+'</span>';
+    else if(stale)right='<span class="b b-amber" style="margin-left:auto">'+days+' 天未跟进</span>';
+    else if(c.nextAt)right='<span class="b b-gray" style="margin-left:auto">下次 '+esc(c.nextAt)+'</span>';
+    return '<div class="fcard-mini">'
+      +'<div class="row nb"><span style="font-weight:700">'+flagOf(c.country)+' '+esc(c.company)+'</span>'
+        +'<span class="b '+(GRADE_CLS[c.grade]||'b-gray')+'">'+esc(c.grade||'-')+'</span>'+right+'</div>'
+      +'<div class="xs muted mt4">'+esc(c.contact||'—')+' · '+esc(c.country||'')+' · '+esc(c.source||'')
+        +(c.lastAt?' · 最近跟进 '+esc(c.lastAt):'')+(c.logs&&c.logs.length?' · 共 '+c.logs.length+' 条记录':'')+'</div>'
+      +'<div class="row mt8">'
+        +'<button class="btn sm primary" data-act="log.new" data-id="'+c.id+'">记跟进</button>'
+        +'<button class="btn sm" data-act="cust.detail" data-id="'+c.id+'">详情 / 时间线</button>'
+        +'<button class="btn sm ghost" data-act="cust.edit" data-id="'+c.id+'">编辑</button>'
+        +'<button class="btn sm ghost danger" data-act="cust.del" data-id="'+c.id+'">删</button>'
+      +'</div></div>';
+  }).join(''):'<div class="empty">暂无客户，点右上「+ 新增客户」</div>';
+}
+function customerForm(c){
+  const isNew=!c;
+  const o=c||{id:uid('cus'),company:'',contact:'',country:'',tz:'',grade:'C',source:'阿里国际站询盘',email:'',whatsapp:'',wechat:'',note:'',createdAt:todayStr(),lastAt:'',nextAt:'',logs:[]};
+  openModal({title:isNew?'新增客户':'编辑客户',size:'lg',
+    body:countryDatalist()
+      +'<div class="grid2">'
+      +'<div class="fld"><span class="lb">公司名称 / 客户代号</span><input class="input" id="uCompany" value="'+esc(o.company)+'"></div>'
+      +'<div class="fld"><span class="lb">联系人</span><input class="input" id="uContact" value="'+esc(o.contact)+'"></div>'
+      +'</div>'
+      +'<div class="grid3 mt8">'
+      +'<div class="fld"><span class="lb">国家 / 地区</span><input class="input" id="uCountry" list="ctryList" value="'+esc(o.country)+'"></div>'
+      +'<div class="fld"><span class="lb">时区（留空自动匹配国家）</span><input class="input" id="uTz" list="tzlist" value="'+esc(o.tz)+'"></div>'
+      +'<div class="fld"><span class="lb">等级</span><select class="select" id="uGrade">'+SEED.grades.map(g=>'<option value="'+g+'" '+(o.grade===g?'selected':'')+'>'+g+' — '+SEED.gradeTip[g]+'</option>').join('')+'</select></div>'
+      +'</div>'
+      +'<div class="grid3 mt8">'
+      +'<div class="fld"><span class="lb">来源渠道</span><select class="select" id="uSource">'+SEED.channels.map(x=>'<option '+(o.source===x?'selected':'')+'>'+x+'</option>').join('')+'</select></div>'
+      +'<div class="fld"><span class="lb">邮箱</span><input class="input" id="uEmail" value="'+esc(o.email)+'"></div>'
+      +'<div class="fld"><span class="lb">WhatsApp / 电话</span><input class="input" id="uWa" value="'+esc(o.whatsapp)+'"></div>'
+      +'</div>'
+      +'<div class="grid3 mt8">'
+      +'<div class="fld"><span class="lb">微信 / 其他</span><input class="input" id="uWc" value="'+esc(o.wechat)+'"></div>'
+      +'<div class="fld"><span class="lb">下次跟进日期</span><input class="input" type="date" id="uNext" value="'+esc(o.nextAt)+'"></div>'
+      +'<div class="fld"><span class="lb">首次接触</span><input class="input" type="date" id="uCreated" value="'+esc(o.createdAt)+'"></div>'
+      +'</div>'
+      +'<div class="fld mt8"><span class="lb">备注（需求 / 风险 / 沟通偏好）</span><textarea class="textarea" id="uNote">'+esc(o.note)+'</textarea></div>'
+      +'<div class="xs muted mt8">提示：客户联系方式属敏感信息，对外发送任何材料前请先脱敏；导出备份文件也不建议通过公开渠道传输。</div>',
+    foot:'<button class="btn" data-mclose>取消</button><button class="btn primary" id="uSave">保存</button>',
+    onOpen:root=>{
+      root.querySelector('#uSave').onclick=()=>{
+        const g=s=>{const el=root.querySelector(s);return el?el.value.trim():''};
+        const country=g('#uCountry');
+        o.company=g('#uCompany')||'未命名客户';o.contact=g('#uContact');o.country=country;
+        o.tz=g('#uTz')||SEED.countryTz[country]||'';o.grade=g('#uGrade');o.source=g('#uSource');
+        o.email=g('#uEmail');o.whatsapp=g('#uWa');o.wechat=g('#uWc');
+        o.nextAt=g('#uNext');o.createdAt=g('#uCreated')||todayStr();o.note=g('#uNote');
+        if(isNew)S.customers.push(o);
+        saveState();refreshCustomers();root.remove();toast(isNew?'客户已建立':'已更新','ok');
+      };
+    }});
+}
+function customerLocalLine(c){
+  if(!c.tz)return '<span class="muted">未设置时区</span>';
+  const p=tzParts(c.tz);if(!p.ok)return '<span class="muted">时区无效</span>';
+  const st=cityStatus({wd:[1,2,3,4,5],ws:'09:00',we:'18:00'},p);
+  return esc(p.hh+':'+pad(p.mm))+' '+WDZH[WD[p.wd]]+' · '+esc(offsetLabel(c.tz))+' · '
+    +(st.k==='open'?'<span class="b b-green">对方工作时间</span>':(st.k==='off'?'<span class="b b-gray">休息日</span>':'<span class="b b-gray">非工作时间</span>'));
+}
+function timelineHtml(c){
+  if(!c.logs||!c.logs.length)return '<div class="empty">还没有跟进记录，点下面「＋ 记一条跟进」</div>';
+  return '<div class="tl">'+c.logs.slice().sort((a,b)=>String(b.date||'').localeCompare(String(a.date||''))).map(l=>
+    '<div class="tl-item"><div class="tl-hd"><b>'+esc(l.date||'')+'</b><span class="b b-blue">'+esc(l.type||'联系')+'</span>'
+    +(l.next?'<span class="xs muted">下次跟进 '+esc(l.next)+'</span>':'')
+    +'<button class="btn sm ghost danger" style="margin-left:auto" data-act="log.del" data-id="'+c.id+'" data-log="'+l.id+'">删除</button></div>'
+    +'<div class="tl-txt">'+esc(l.text||'')+'</div></div>').join('')+'</div>';
+}
+function openCustDetail(id){
+  const c=custOf(id);if(!c)return;
+  const inqs=S.inquiries.filter(i=>i.custId===c.id);
+  openModal({title:'客户档案 · '+c.company,size:'lg',
+    body:'<div class="grid2" style="gap:10px">'
+      +'<div class="fcard-mini"><div class="xs muted">联系人</div><b>'+esc(c.contact||'—')+'</b></div>'
+      +'<div class="fcard-mini"><div class="xs muted">国家 / 当地现在</div><b>'+flagOf(c.country)+' '+esc(c.country||'—')+'</b><div class="xs">'+customerLocalLine(c)+'</div></div>'
+      +'<div class="fcard-mini"><div class="xs muted">等级 / 来源</div><b><span class="b '+(GRADE_CLS[c.grade]||'b-gray')+'">'+esc(c.grade||'-')+'</span> '+esc(c.source||'')+'</b></div>'
+      +'<div class="fcard-mini"><div class="xs muted">最近跟进 / 下次跟进</div><b>'+esc(c.lastAt||'—')+' → '+esc(c.nextAt||'未设置')+'</b></div>'
+      +'<div class="fcard-mini"><div class="xs muted">邮箱</div>'+esc(c.email||'—')+'</div>'
+      +'<div class="fcard-mini"><div class="xs muted">WhatsApp / 微信</div>'+esc(c.whatsapp||'—')+' / '+esc(c.wechat||'—')+'</div>'
+      +'</div>'
+      +(c.note?'<div class="infobox mt12">'+esc(c.note)+'</div>':'')
+      +(inqs.length?'<div class="sec-tt">关联询盘（'+inqs.length+'）</div>'+inqs.map(i=>'<div class="fcard-mini mb8"><b>'+esc(i.date)+'</b> · '+esc(i.category||'')+' · '+esc(i.qty||'')+' · <span class="b '+(STATUS_CLS[i.status]||'b-gray')+'">'+esc(i.status)+'</span></div>').join(''):'')
+      +'<div class="sec-tt">跟进时间线</div>'+timelineHtml(c),
+    foot:'<button class="btn" data-mclose>关闭</button><button class="btn" data-act="cust.edit" data-id="'+c.id+'">编辑资料</button>'
+      +'<button class="btn primary" data-act="log.new" data-id="'+c.id+'" data-reopen="1">＋ 记一条跟进</button>'});
+}
+ACTIONS['cust.new']=()=>customerForm(null);
+ACTIONS['cust.edit']=ds=>{const c=custOf(ds.id);if(c)customerForm(c)};
+ACTIONS['cust.detail']=ds=>openCustDetail(ds.id);
+ACTIONS['cust.del']=ds=>{
+  const c=custOf(ds.id);if(!c)return;
+  confirmBox('删除客户「'+esc(c.company)+'」及其 '+((c.logs||[]).length)+' 条跟进记录？',()=>{
+    S.customers=S.customers.filter(x=>x.id!==ds.id);saveState();refreshCustomers();refreshBadges();toast('已删除','ok');
+  },'删除');
+};
+ACTIONS['log.new']=ds=>{
+  const c=custOf(ds.id);if(!c)return;
+  const reopen=ds.reopen==='1';
+  const def=addDays(todayStr(),3);
+  openModal({title:'记录跟进 · '+c.company,size:'sm',
+    body:'<div class="col">'
+      +'<div class="grid2">'
+      +'<div class="fld"><span class="lb">跟进日期</span><input class="input" type="date" id="lDate" value="'+todayStr()+'"></div>'
+      +'<div class="fld"><span class="lb">节点类型</span><select class="select" id="lType">'+SEED.logTypes.map(t=>'<option>'+t+'</option>').join('')+'</select></div>'
+      +'</div>'
+      +'<div class="fld"><span class="lb">跟进内容（客户说了什么 / 我做了什么 / 待办）</span><textarea class="textarea" id="lText" style="min-height:96px" placeholder="例：已发 CIF 巴里港报价，客户嫌运费高，说明天回复是否拼柜"></textarea></div>'
+      +'<div class="fld"><span class="lb">下次跟进日期</span><input class="input" type="date" id="lNext" value="'+def+'"></div>'
+      +'<div class="xs muted">保存后自动更新「最近跟进」与「下次跟进」，到期会在待办角标和提醒里出现。</div>'
+      +'</div>',
+    foot:'<button class="btn" data-mclose>取消</button><button class="btn primary" id="lSave">保存</button>',
+    onOpen:root=>{
+      root.querySelector('#lSave').onclick=()=>{
+        const g=s=>{const el=root.querySelector(s);return el?el.value.trim():''};
+        const log={id:uid('g'),date:g('#lDate')||todayStr(),type:g('#lType'),text:g('#lText'),next:g('#lNext')};
+        if(!log.text){toast('请写点跟进内容','bad');return}
+        c.logs=c.logs||[];c.logs.push(log);
+        c.lastAt=log.date;
+        if(log.next)c.nextAt=log.next;
+        saveState();refreshCustomers();refreshBadges();root.remove();
+        toast('已记录，下次跟进 '+esc(c.nextAt||'未设置'),'ok');
+        if(reopen)openCustDetail(c.id);
+      };
+    }});
+};
+ACTIONS['log.del']=ds=>{
+  const c=custOf(ds.id);if(!c)return;
+  confirmBox('删除这条跟进记录？',()=>{
+    c.logs=(c.logs||[]).filter(l=>l.id!==ds.log);
+    const last=(c.logs||[]).slice().sort((a,b)=>String(a.date).localeCompare(String(b.date))).pop();
+    c.lastAt=last?last.date:'';
+    saveState();refreshCustomers();
+    $$('#modalRoot .mask').forEach(m=>m.remove());
+    openCustDetail(c.id);
+    toast('已删除','ok');
+  },'删除');
+};
+/* ============================================================
+ * 开发信模板库：分类 / 编辑 / 变量填充 / 预览 / 一键复制
+ * 英文写法遵守 project_rules：单句≤25词、去 AI 腔、日期用 DD Mon YYYY
+ * ============================================================ */
+let tplF={cat:'',q:'',id:''};
+function curTpl(){return S.templates.filter(t=>t.id===tplF.id)[0]}
+function tplVars(t){
+  const set={};
+  String((t.subject||'')+'\n'+(t.body||'')).replace(/\{([A-Za-z0-9_]+)\}/g,(m,k)=>{set[k]=1;return m});
+  return Object.keys(set);
+}
+function fillTpl(s){
+  const vals=S.settings.vars||{};
+  return String(s==null?'':s).replace(/\{([A-Za-z0-9_]+)\}/g,(m,k)=>(vals[k]!=null&&vals[k]!=='')?vals[k]:m);
+}
+RENDER.tpl=function(){
+  $('#tab-tpl').innerHTML=
+   '<div class="grid2" style="grid-template-columns:.85fr 1.15fr;gap:14px;align-items:start">'
+  +'<div class="card"><div class="card-hd"><div class="card-tt">✉️ 模板库 <span class="xs muted" style="font-weight:400">'+S.templates.length+' 个</span></div>'
+    +'<div class="card-tools"><input class="input" style="width:120px" placeholder="搜索" data-inp="tpl.q">'
+    +'<button class="btn sm primary" data-act="tpl.new">+ 新建</button></div></div>'
+    +'<div class="card-bd" style="padding-top:10px"><div class="chips mb12" id="tplCats"></div><div id="tplList" class="col" style="gap:8px"></div></div></div>'
+  +'<div class="card" id="tplView"></div>'
+  +'</div>';
+  if(!tplF.id&&S.templates.length)tplF.id=S.templates[0].id;
+  refreshTplCats();refreshTplList();refreshTplView();
+};
+function refreshTplCats(){
+  const box=$('#tplCats');if(!box)return;
+  const cats=[{k:'',t:'全部'}].concat(SEED.tplCats.map(c=>({k:c,t:c})));
+  box.innerHTML=cats.map(c=>'<span class="chip '+(tplF.cat===c.k?'on':'')+'" data-act="tpl.cat" data-cat="'+esc(c.k)+'">'+esc(c.t)+'</span>').join('');
+}
+function refreshTplList(){
+  const box=$('#tplList');if(!box)return;
+  const q=(tplF.q||'').toLowerCase();
+  const rows=S.templates.filter(t=>{
+    if(tplF.cat&&t.cat!==tplF.cat)return false;
+    if(q&&((t.name||'')+(t.subject||'')+(t.body||'')).toLowerCase().indexOf(q)<0)return false;
+    return true;
+  });
+  box.innerHTML=rows.length?rows.map(t=>
+    '<div class="fcard-mini" style="cursor:pointer;'+(tplF.id===t.id?'border-color:var(--brand);border-style:solid':'')+'" data-act="tpl.pick" data-id="'+t.id+'">'
+    +'<div class="row nb"><b class="sm">'+esc(t.name)+'</b><span class="b b-gray" style="margin-left:auto">'+esc(t.cat||'未分类')+'</span></div>'
+    +'<div class="xs muted mt4" style="overflow:hidden;text-overflow:ellipsis;white-space:nowrap">'+esc(t.subject||'(无主题)')+'</div>'
+    +'</div>').join(''):'<div class="empty">没有匹配的模板</div>';
+}
+function refreshTplView(){
+  const box=$('#tplView');if(!box)return;
+  const t=curTpl();
+  if(!t){box.innerHTML='<div class="empty">左侧选择一个模板，或点「+ 新建」</div>';return}
+  const vars=tplVars(t);
+  const vals=S.settings.vars||{};
+  const varRows=vars.length?vars.map(v=>
+    '<div class="fld"><span class="lb">{'+esc(v)+'}</span><input class="input" data-inp="tplvar" data-v="'+esc(v)+'" value="'+esc(vals[v]||'')+'" placeholder="'+esc(tplVarHint(v))+'"></div>').join('')
+    :'<div class="xs muted">该模板没有占位符</div>';
+  box.innerHTML=
+   '<div class="card-hd"><div class="card-tt">编辑模板</div><div class="card-tools">'
+    +'<select class="select" style="width:auto" data-chg="tpl.fillcust"><option value="">从客户带入变量</option>'+S.customers.map(c=>'<option value="'+c.id+'">'+esc(c.company)+'</option>').join('')+'</select>'
+    +'<button class="btn sm" data-act="tpl.copySubj">复制主题</button>'
+    +'<button class="btn sm" data-act="tpl.copyBody">复制正文</button>'
+    +'<button class="btn sm" data-act="tpl.dup">复制为新模板</button>'
+    +'<button class="btn sm" data-act="tpl.save">保存</button>'
+    +'<button class="btn sm ghost danger" data-act="tpl.del">删除</button>'
+   +'</div></div>'
+   +'<div class="card-bd">'
+    +'<div class="grid2">'
+      +'<div class="fld"><span class="lb">模板名称</span><input class="input" data-inp="tpl.field" data-f="name" value="'+esc(t.name)+'"></div>'
+      +'<div class="fld"><span class="lb">分类</span><select class="select" data-chg="tpl.field" data-f="cat">'+SEED.tplCats.map(c=>'<option '+(t.cat===c?'selected':'')+'>'+c+'</option>').join('')+'</select></div>'
+    +'</div>'
+    +'<div class="fld mt8"><span class="lb">Subject（主题行）</span><input class="input" data-inp="tpl.field" data-f="subject" value="'+esc(t.subject)+'"></div>'
+    +'<div class="fld mt8"><span class="lb">正文（英文）</span><textarea class="textarea" style="min-height:230px" data-inp="tpl.field" data-f="body">'+esc(t.body)+'</textarea></div>'
+    +'<div class="hr"></div>'
+    +'<div class="sec-tt">① 变量填充（{CustomerName} 这类占位符会替换成下面的值）</div>'
+    +'<div class="grid3">'+varRows+'</div>'
+    +'<div class="sec-tt">② 最终预览（复制这段发给客户）</div>'
+    +'<div class="fcard-mini mb8">Subject: <b id="tplSubj">'+esc(fillTpl(t.subject))+'</b></div>'
+    +'<div id="tplPreview"><pre class="msg">'+esc(fillTpl(t.body))+'</pre></div>'
+    +'<div class="xs muted mt8">发送前自查：单句≤25 词；日期写成 03 Sep 2026；不承诺价格/交期以外的事项；附件别忘上传。</div>'
+   +'</div>';
+}
+function tplVarHint(v){
+  return {CustomerName:'客户联系人，如 Jocelyn',Company:'客户公司全称',Product:'产品/型号，如 CDD15RN',
+    Country:'客户国家',Qty:'数量，如 14 pcs',Price:'报价，如 USD 619.00',ValidUntil:'报价有效期，如 30 Sep 2026',
+    Event:'展会名，如 CeMAT Asia 2026',PINo:'PI 号，如 ATS20260817',Date:'日期 03 Sep 2026',
+    Date1:'起始日期',Date2:'结束日期',Port:'目的港，如 Port of Bari',MyName:'我的名字',MyCompany:'我的公司名',
+    MyEmail:'我的邮箱',MyPhone:'我的电话/WhatsApp'}[v]||'';
+}
+function updTplPreview(){
+  const t=curTpl();if(!t)return;
+  const s=$('#tplSubj');if(s)s.textContent=fillTpl(t.subject);
+  const p=$('#tplPreview');if(p)p.innerHTML='<pre class="msg">'+esc(fillTpl(t.body))+'</pre>';
+}
+ACTIONS['tpl.cat']=ds=>{tplF.cat=ds.cat;refreshTplCats();refreshTplList()};
+ACTIONS['tpl.pick']=ds=>{tplF.id=ds.id;refreshTplList();refreshTplView()};
+ACTIONS['tpl.q']=(ds,el)=>{tplF.q=el.value;refreshTplList()};
+ACTIONS['tpl.field']=(ds,el)=>{
+  const t=curTpl();if(!t)return;
+  t[ds.f]=el.value;saveState();
+  if(ds.f==='subject'||ds.f==='body')updTplPreview();
+  if(ds.f==='name'||ds.f==='cat'){refreshTplList();refreshTplCats()}
+};
+ACTIONS['tplvar']=(ds,el)=>{
+  S.settings.vars=S.settings.vars||{};
+  S.settings.vars[ds.v]=el.value;saveState();updTplPreview();
+};
+ACTIONS['tpl.fillcust']=(ds,el)=>{
+  const c=custOf(el.value);if(!c)return;
+  S.settings.vars=S.settings.vars||{};
+  const m={CustomerName:c.contact||c.company,Company:c.company,Country:c.country};
+  Object.keys(m).forEach(k=>{if(m[k])S.settings.vars[k]=m[k]});
+  saveState();
+  $$('#tplView input[data-inp="tplvar"]').forEach(inp=>{
+    const v=inp.dataset.v;
+    if(S.settings.vars[v]!=null)inp.value=S.settings.vars[v];
+  });
+  updTplPreview();toast('已带入客户变量','ok');
+};
+ACTIONS['tpl.new']=()=>{
+  const t={id:uid('t'),cat:tplF.cat||SEED.tplCats[0],name:'新模板',subject:'',body:''};
+  S.templates.push(t);tplF.id=t.id;saveState();refreshTplList();refreshTplView();
+  toast('已创建，直接在右侧编辑即可','ok');
+};
+ACTIONS['tpl.dup']=()=>{
+  const t=curTpl();if(!t)return;
+  const c=Object.assign({},t,{id:uid('t'),name:t.name+'（副本）'});
+  S.templates.push(c);tplF.id=c.id;saveState();refreshTplList();refreshTplView();toast('已复制为新模板','ok');
+};
+ACTIONS['tpl.del']=()=>{
+  const t=curTpl();if(!t)return;
+  confirmBox('删除模板「'+esc(t.name)+'」？',()=>{
+    S.templates=S.templates.filter(x=>x.id!==t.id);tplF.id=S.templates.length?S.templates[0].id:'';
+    saveState();refreshTplList();refreshTplView();toast('已删除','ok');
+  },'删除');
+};
+ACTIONS['tpl.save']=()=>{saveState(1);updTplPreview();toast('已保存到本地','ok')};
+ACTIONS['tpl.copySubj']=()=>{const t=curTpl();if(t)copyText(fillTpl(t.subject))};
+ACTIONS['tpl.copyBody']=()=>{
+  const t=curTpl();if(!t)return;
+  copyText(fillTpl(t.body));
+};
+/* ============================================================
+ * 市场情报：区域 → 国家卡（热销款式/包装/合规/习惯），可自主编辑
+ * 数据来源见各卡标注；[待核]/[通用参考] 内容不得直接对外承诺
+ * ============================================================ */
+let mktF={region:''};
+RENDER.market=function(){
+  const regions=[];S.markets.forEach(m=>{if(regions.indexOf(m.region)<0)regions.push(m.region)});
+  $('#tab-market').innerHTML=
+   '<div class="card mb12"><div class="card-hd"><div class="card-tt">🧭 我的产品线速查</div>'
+    +'<span class="xs muted">来源：03_distilled/01_主体_公司与团队.md、18_定向征品发品实盘记录.md</span></div>'
+    +'<div class="card-bd sm">仓储搬运整机（电动叉车 / 电动堆高车 / 手动地牛 / 升降平台剪叉台）· 仓储设备（货架 / 穿梭车货架 / 周转笼车 / 平台手推车）'
+    +'· 属具（叉车双叉套吊钩 ATS-FFH1000）· 配件（900+ SKU 易损件 / 轮子脚轮 / 叉车传动轴 / 环链电动葫芦）</div></div>'
+   +'<div class="card"><div class="card-hd"><div class="card-tt">🌐 目标市场与品类情报</div>'
+    +'<div class="card-tools"><span class="xs muted">[待核]/[通用参考] 的内容勿直接对外承诺</span>'
+    +'<button class="btn sm primary" data-act="mkt.new">+ 添加国家/地区</button></div></div>'
+    +'<div class="card-bd" style="padding-top:10px"><div class="chips mb12" id="mktRegions"></div>'
+    +'<div id="mktList" class="grid2" style="gap:12px;align-items:start"></div></div></div>';
+  refreshMktRegions();refreshMktList();
+};
+function refreshMktRegions(){
+  const box=$('#mktRegions');if(!box)return;
+  const regions=[];S.markets.forEach(m=>{if(regions.indexOf(m.region)<0)regions.push(m.region)});
+  box.innerHTML=[{k:'',t:'全部'}].concat(regions.map(r=>({k:r,t:r})))
+    .map(r=>'<span class="chip '+(mktF.region===r.k?'on':'')+'" data-act="mkt.region" data-r="'+esc(r.k)+'">'+esc(r.t)+'</span>').join('');
+}
+function hotLine(line){
+  let main=String(line),src='';
+  const i=main.indexOf('——');
+  if(i>=0){src=main.slice(i+2).trim();main=main.slice(0,i).trim()}
+  const warn=line.indexOf('[待核]')>=0;
+  const gen=line.indexOf('[通用参考]')>=0;
+  main=main.replace('[通用参考]','').replace('[待核]','').trim();
+  return '<li style="margin-bottom:7px">'+esc(main)
+    +(warn?' <span class="b b-amber">待核</span>':'')
+    +(gen?' <span class="b b-gray">通用参考</span>':'')
+    +(src?'<div class="src mt4">来源：'+esc(src)+'</div>':'')+'</li>';
+}
+function refreshMktList(){
+  const box=$('#mktList');if(!box)return;
+  const rows=S.markets.filter(m=>!mktF.region||m.region===mktF.region);
+  box.innerHTML=rows.length?rows.map(m=>
+    '<div class="card"><div class="card-hd" style="padding:10px 14px">'
+      +'<div class="card-tt">'+m.flag+' '+esc(m.country)+' <span class="b b-gray">'+esc(m.region)+'</span></div>'
+      +'<div class="card-tools"><button class="btn sm ghost" data-act="mkt.edit" data-id="'+m.id+'">编辑</button>'
+      +'<button class="btn sm ghost danger" data-act="mkt.del" data-id="'+m.id+'">删</button></div></div>'
+      +'<div class="card-bd" style="padding:12px 14px">'
+      +(m.hot&&m.hot.length?'<div class="sec-tt" style="margin-top:0">🔥 热销品类与款式偏好</div><ul style="margin:0;padding-left:18px">'+m.hot.map(hotLine).join('')+'</ul>':'')
+      +(m.packing?'<div class="sec-tt">📦 包装与物流要点</div><div class="sm">'+esc(m.packing)+'</div>':'')
+      +(m.compliance?'<div class="sec-tt">✅ 合规与认证</div><div class="sm">'+esc(m.compliance)+'</div>':'')
+      +(m.culture?'<div class="sec-tt">🤝 商贸习惯与沟通</div><div class="sm">'+esc(m.culture)+'</div>':'')
+      +(m.note?'<div class="infobox mt12">✏️ '+esc(m.note)+'</div>':'')
+      +'</div></div>').join(''):'<div class="empty">该区域暂无记录，点「+ 添加国家/地区」补充</div>';
+}
+ACTIONS['mkt.region']=ds=>{mktF.region=ds.r;refreshMktRegions();refreshMktList()};
+function marketForm(m){
+  const isNew=!m;
+  const o=m||{id:uid('mk'),region:'欧洲',country:'',flag:'🌐',hot:[],packing:'',compliance:'',culture:'',note:''};
+  const regions=['欧洲','中东','北非','非洲其他','东南亚','南亚','东亚','拉美','北美','大洋洲'];
+  openModal({title:isNew?'添加国家/地区':'编辑 · '+o.country,size:'lg',
+    body:'<div class="grid3">'
+      +'<div class="fld"><span class="lb">国家/地区</span><input class="input" id="mCountry" value="'+esc(o.country)+'"></div>'
+      +'<div class="fld"><span class="lb">所属区域</span><input class="input" id="mRegion" list="mktRegions2" value="'+esc(o.region)+'"><datalist id="mktRegions2">'+regions.map(r=>'<option value="'+r+'">').join('')+'</datalist></div>'
+      +'<div class="fld"><span class="lb">旗帜</span><input class="input" id="mFlag" value="'+esc(o.flag)+'"></div>'
+      +'</div>'
+      +'<div class="fld mt8"><span class="lb">热销品类与款式偏好（每行一条；可用「—— 来源」标注出处）</span>'
+      +'<textarea class="textarea" id="mHot" style="min-height:100px" placeholder="手动 0.5 吨堆高机 · 农场/车库引流款 —— 来源 06_Prompt/供不应求_20260915">'+esc((o.hot||[]).join('\n'))+'</textarea></div>'
+      +'<div class="grid2 mt8">'
+      +'<div class="fld"><span class="lb">包装与物流要点</span><textarea class="textarea" id="mPack">'+esc(o.packing)+'</textarea></div>'
+      +'<div class="fld"><span class="lb">合规与认证（写清 [待核]）</span><textarea class="textarea" id="mComp">'+esc(o.compliance)+'</textarea></div>'
+      +'</div>'
+      +'<div class="fld mt8"><span class="lb">商贸习惯与沟通</span><textarea class="textarea" id="mCult">'+esc(o.culture)+'</textarea></div>'
+      +'<div class="fld mt8"><span class="lb">备注 / 我的补充</span><textarea class="textarea" id="mNote">'+esc(o.note)+'</textarea></div>',
+    foot:'<button class="btn" data-mclose>取消</button><button class="btn primary" id="mSave">保存</button>',
+    onOpen:root=>{
+      root.querySelector('#mSave').onclick=()=>{
+        const g=s=>{const el=root.querySelector(s);return el?el.value.trim():''};
+        o.country=g('#mCountry')||'未命名';o.region=g('#mRegion')||'其他';o.flag=g('#mFlag')||'🌐';
+        o.hot=g('#mHot').split('\n').map(s=>s.trim()).filter(Boolean);
+        o.packing=g('#mPack');o.compliance=g('#mComp');o.culture=g('#mCult');o.note=g('#mNote');
+        if(isNew)S.markets.push(o);
+        saveState();refreshMktRegions();refreshMktList();root.remove();toast(isNew?'已添加':'已更新','ok');
+      };
+    }});
+}
+ACTIONS['mkt.new']=()=>marketForm(null);
+ACTIONS['mkt.edit']=ds=>{const m=S.markets.filter(x=>x.id===ds.id)[0];if(m)marketForm(m)};
+ACTIONS['mkt.del']=ds=>{
+  const m=S.markets.filter(x=>x.id===ds.id)[0];if(!m)return;
+  confirmBox('删除市场档案「'+esc(m.country)+'」？',()=>{
+    S.markets=S.markets.filter(x=>x.id!==ds.id);saveState();refreshMktRegions();refreshMktList();toast('已删除','ok');
+  },'删除');
+};
+/* ============================================================
+ * 工具箱 ① 装柜计算器  ② 报价速算
+ * 柜型内尺寸为行业参考值，一切以船司/货代实测为准；装柜数为理论值建议留 5~10% 余量
+ * ============================================================ */
+function packCfg(){
+  S.settings.pack=S.settings.pack||{ctn:'40HQ',custom:{L:1203,W:235,H:270,maxLoad:26000},rows:[{name:'',L:'',W:'',H:'',kg:'',qty:''}]};
+  const p=S.settings.pack;
+  if(!Array.isArray(p.rows)||!p.rows.length)p.rows=[{name:'',L:'',W:'',H:'',kg:'',qty:''}];
+  p.custom=p.custom||{L:1203,W:235,H:270,maxLoad:26000};
+  return p;
+}
+function currentCtn(){
+  const p=packCfg();
+  if(p.ctn==='custom'){
+    const c=p.custom;
+    const vol=(+c.L)*(+c.W)*(+c.H)/1e6;
+    return {id:'custom',name:'自定义柜',L:+c.L,W:+c.W,H:+c.H,vol:vol,maxLoad:+c.maxLoad,note:'自定义参数'};
+  }
+  return SEED.containers.filter(c=>c.id===p.ctn)[0]||SEED.containers[2];
+}
+function maxBoxes(box,ctn){
+  const d=[+box.L,+box.W,+box.H];
+  if(!(d[0]>0&&d[1]>0&&d[2]>0))return 0;
+  const perms=[[0,1,2],[0,2,1],[1,0,2],[1,2,0],[2,0,1],[2,1,0]];
+  let best=0;
+  perms.forEach(p=>{
+    const n=Math.floor(ctn.L/d[p[0]])*Math.floor(ctn.W/d[p[1]])*Math.floor(ctn.H/d[p[2]]);
+    if(n>best)best=n;
+  });
+  return best;
+}
+let packRes=null;
+RENDER.tools=function(){
+  packCfg();
+  $('#tab-tools').innerHTML=
+   '<div class="grid2" style="gap:14px;align-items:start">'
+   +'<div class="card" id="packCard"></div>'
+   +'<div class="card" id="quoteCard"></div>'
+   +'</div>'
+   +'<div class="grid2 mt12" style="gap:14px;align-items:start">'
+   +'<div class="card" id="checkCard"></div>'
+   +'<div class="card" id="navCard"></div>'
+   +'</div>'
+   +'<div class="card mt12" id="phraseCard"></div>';
+  renderPack();renderQuote();renderCheck();renderNav();renderPhrase();
+};
+/* ---------------- ① 装柜计算器 ---------------- */
+function renderPack(){
+  const box=$('#packCard');if(!box)return;
+  const p=packCfg(),ctn=currentCtn();
+  box.innerHTML=
+   '<div class="card-hd"><div class="card-tt">📦 装柜计算器</div>'
+    +'<div class="card-tools">'
+    +'<select class="select" style="width:auto" data-chg="pack.ctn">'
+      +SEED.containers.map(c=>'<option value="'+c.id+'" '+(p.ctn===c.id?'selected':'')+'>'+c.name+'（约'+c.vol+' m³）</option>').join('')
+      +'<option value="custom" '+(p.ctn==='custom'?'selected':'')+'>自定义柜型</option></select>'
+    +'<button class="btn sm" data-act="pack.addrow">+ 货物行</button>'
+    +'<button class="btn sm primary" data-act="pack.calc">计算</button>'
+    +'</div></div>'
+   +'<div class="card-bd">'
+    +'<div class="grid4 mb12">'
+      +'<div class="fcard-mini"><div class="xs muted">柜型内尺寸（cm）</div><b class="num">'+ctn.L+' × '+ctn.W+' × '+ctn.H+'</b></div>'
+      +'<div class="fcard-mini"><div class="xs muted">参考容积</div><b class="num">'+ctn.vol+' m³</b></div>'
+      +'<div class="fcard-mini"><div class="xs muted">常用限重</div><b class="num">'+(ctn.maxLoad/1000)+' t</b></div>'
+      +'<div class="fcard-mini"><div class="xs muted">说明</div><span class="xs">'+esc(ctn.note||'')+'</span></div>'
+    +'</div>'
+    +(p.ctn==='custom'?'<div class="grid4 mb12">'
+      +'<div class="fld"><span class="lb">内长 cm</span><input class="input num" data-inp="pack.custom" data-k="L" value="'+p.custom.L+'"></div>'
+      +'<div class="fld"><span class="lb">内宽 cm</span><input class="input num" data-inp="pack.custom" data-k="W" value="'+p.custom.W+'"></div>'
+      +'<div class="fld"><span class="lb">内高 cm</span><input class="input num" data-inp="pack.custom" data-k="H" value="'+p.custom.H+'"></div>'
+      +'<div class="fld"><span class="lb">限重 kg</span><input class="input num" data-inp="pack.custom" data-k="maxLoad" value="'+p.custom.maxLoad+'"></div>'
+      +'</div>':'')
+    +'<div class="scrollx"><table class="tbl"><thead><tr><th>品名</th><th>长 cm</th><th>宽 cm</th><th>高 cm</th><th>单箱毛重 kg</th><th>箱数</th><th>体积 m³</th><th></th></tr></thead><tbody>'
+    +p.rows.map((r,i)=>'<tr>'
+      +'<td><input class="input" style="width:120px" data-inp="pack.cell" data-i="'+i+'" data-k="name" value="'+esc(r.name)+'" placeholder="如 CDD15RN"></td>'
+      +'<td><input class="input num" style="width:72px" data-inp="pack.cell" data-i="'+i+'" data-k="L" value="'+esc(r.L)+'"></td>'
+      +'<td><input class="input num" style="width:72px" data-inp="pack.cell" data-i="'+i+'" data-k="W" value="'+esc(r.W)+'"></td>'
+      +'<td><input class="input num" style="width:72px" data-inp="pack.cell" data-i="'+i+'" data-k="H" value="'+esc(r.H)+'"></td>'
+      +'<td><input class="input num" style="width:88px" data-inp="pack.cell" data-i="'+i+'" data-k="kg" value="'+esc(r.kg)+'"></td>'
+      +'<td><input class="input num" style="width:70px" data-inp="pack.cell" data-i="'+i+'" data-k="qty" value="'+esc(r.qty)+'"></td>'
+      +'<td class="xs num">'+(rowVol(r)*+r.qty>0?(rowVol(r)*+r.qty).toFixed(3):'')+'</td>'
+      +'<td><button class="btn sm ghost danger" data-act="pack.delrow" data-i="'+i+'">删</button></td>'
+    +'</tr>').join('')
+    +'</tbody></table></div>'
+    +'<div class="row mt8"><button class="btn sm ghost" data-act="pack.reset">清空重填</button>'
+      +'<span class="xs muted">尺寸单位 cm；多行货物按体积/重量累加估算（不含加固缝隙，建议再留 5~10% 余量）</span></div>'
+    +'<div id="packRes" class="mt12"></div>'
+   +'</div>';
+  if(packRes)renderPackResult();
+}
+function rowVol(r){const L=+r.L,W=+r.W,H=+r.H;return (L>0&&W>0&&H>0)?L*W*H/1e6:0}
+ACTIONS['pack.ctn']=(ds,el)=>{packCfg().ctn=el.value;saveState();renderPack();if(packRes)calcPack()};
+ACTIONS['pack.cell']=(ds,el)=>{const p=packCfg();p.rows[+ds.i][ds.k]=el.value;saveState()};
+ACTIONS['pack.custom']=(ds,el)=>{const p=packCfg();p.custom[ds.k]=el.value;saveState()};
+ACTIONS['pack.addrow']=()=>{packCfg().rows.push({name:'',L:'',W:'',H:'',kg:'',qty:''});saveState();renderPack()};
+ACTIONS['pack.delrow']=ds=>{const p=packCfg();p.rows.splice(+ds.i,1);if(!p.rows.length)p.rows.push({name:'',L:'',W:'',H:'',kg:'',qty:''});saveState();renderPack()};
+ACTIONS['pack.reset']=()=>{const p=packCfg();p.rows=[{name:'',L:'',W:'',H:'',kg:'',qty:''}];packRes=null;saveState();renderPack()};
+ACTIONS['pack.calc']=()=>calcPack();
+function calcPack(){
+  const p=packCfg(),rows=p.rows.filter(r=>rowVol(r)>0&&+r.qty>0);
+  if(!rows.length){toast('请至少填一行：尺寸 + 箱数','bad');return}
+  let cbm=0,kg=0;
+  rows.forEach(r=>{cbm+=rowVol(r)*+r.qty;kg+=((+r.kg)||0)*(+r.qty)});
+  packRes={cbm:cbm,kg:kg,rows:rows.map(r=>({name:r.name||'未命名',vol:rowVol(r),qty:+r.qty,kg:+r.kg||0,
+    L:+r.L,W:+r.W,H:+r.H}))};
+  renderPackResult();
+}
+function renderPackResult(){
+  const box=$('#packRes');if(!box||!packRes)return;
+  const {cbm,kg}=packRes;
+  const list=SEED.containers.map(c=>{
+    const vu=cbm/c.vol*100,wu=kg/c.maxLoad*100;
+    const ok=vu<=100&&wu<=100;
+    const single=(packRes.rows.length===1)?maxBoxes(packRes.rows[0],c):0;
+    const need=single?Math.ceil(packRes.rows[0].qty/single):0;
+    return {c:c,vu:vu,wu:wu,ok:ok,single:single,need:need};
+  });
+  const reco=list.filter(x=>x.ok).sort((a,b)=>a.c.vol-b.c.vol)[0];
+  const fmt=v=>'<span class="b '+v.cls+'">'+v.t+'</span>';
+  box.innerHTML=
+   '<div class="grid4">'
+    +'<div class="kpi"><div class="v num">'+cbm.toFixed(3)+'</div><div class="l">总体积 m³</div></div>'
+    +'<div class="kpi"><div class="v num">'+(kg/1000).toFixed(2)+'</div><div class="l">总毛重 t</div></div>'
+    +'<div class="kpi"><div class="v num">'+(reco?reco.vu.toFixed(0)+'%':'—')+'</div><div class="l">体积利用率（推荐柜）</div></div>'
+    +'<div class="kpi"><div class="v num">'+(reco?reco.wu.toFixed(0)+'%':'—')+'</div><div class="l">重量利用率（推荐柜）</div></div>'
+   +'</div>'
+   +'<div class="mt12 '+(reco?'infobox':'warnbox')+'">'
+    +(reco?('推荐柜型：<b>'+reco.c.name+'</b>（约 '+reco.c.vol+' m³ / 限重 '+(reco.c.maxLoad/1000)+' t）；剩余体积约 '+(reco.c.vol-cbm).toFixed(2)+' m³。')
+          :'⚠ 一柜装不下或超重：请核对尺寸/箱数，或拆分多个柜 / 改用高柜。')
+   +'</div>'
+   +'<div class="scrollx mt12"><table class="tbl"><thead><tr><th>柜型</th><th>容积 m³</th><th>体积利用率</th><th>重量利用率</th><th>单规格理论可装（按第 1 行）</th><th>结论</th></tr></thead><tbody>'
+   +list.map(x=>'<tr>'
+     +'<td><b>'+x.c.id+'</b> <span class="xs muted">'+esc(x.c.name)+'</span></td>'
+     +'<td class="num">'+x.c.vol+'</td>'
+     +'<td class="num">'+x.vu.toFixed(1)+'%</td>'
+     +'<td class="num">'+x.wu.toFixed(1)+'%</td>'
+     +'<td class="num">'+(x.single?(x.single+' 箱'+(x.need>1?'（需 '+x.need+' 柜）':'')):'—')+'</td>'
+     +'<td>'+fmt(x.ok?{cls:'b-green',t:'可装'}:{cls:'b-red',t:(x.wu>100?'超重':'超容积')})+'</td>'
+   +'</tr>').join('')
+   +'</tbody></table></div>'
+   +'<div class="xs muted mt8">理论装柜数按 6 种摆放方向取最优，未计木架/加固/装卸缝隙；实际订舱数量请再与货代确认，并预留 5~10% 余量。</div>';
+}
+/* ---------------- ② 报价速算 ---------------- */
+function renderQuote(){
+  const box=$('#quoteCard');if(!box)return;
+  S.settings.quote=S.settings.quote||{cost:'',qty:'1',fee:'',rate:'',k:'1.25',freight:''};
+  const q=S.settings.quote;
+  const rate=q.rate||(isFinite(effRate('USD'))?String(effRate('USD').toFixed(4)):'');
+  box.innerHTML=
+   '<div class="card-hd"><div class="card-tt">🧮 报价速算</div>'
+    +'<div class="card-tools"><span class="xs muted">[推导] 仅粗估，须以工厂实价 + 货代实价为准</span>'
+    +'<button class="btn sm primary" data-act="quote.calc">计算</button></div></div>'
+   +'<div class="card-bd">'
+    +'<div class="grid3">'
+      +'<div class="fld"><span class="lb">出厂单价 ¥ / 台</span><input class="input num" data-inp="quote.f" data-k="cost" value="'+esc(q.cost)+'"></div>'
+      +'<div class="fld"><span class="lb">数量（台）</span><input class="input num" data-inp="quote.f" data-k="qty" value="'+esc(q.qty)+'"></div>'
+      +'<div class="fld"><span class="lb">国内费用合计 ¥</span><input class="input num" data-inp="quote.f" data-k="fee" value="'+esc(q.fee)+'" placeholder="拖车/报关/单证等"></div>'
+    +'</div>'
+    +'<div class="grid3 mt8">'
+      +'<div class="fld"><span class="lb">汇率 ¥/USD</span><input class="input num" data-inp="quote.f" data-k="rate" value="'+esc(rate)+'"></div>'
+      +'<div class="fld"><span class="lb">报价系数（推荐 1.2~1.3）</span><input class="input num" data-inp="quote.f" data-k="k" value="'+esc(q.k)+'"></div>'
+      +'<div class="fld"><span class="lb">海运费 USD 合计</span><input class="input num" data-inp="quote.f" data-k="freight" value="'+esc(q.freight)+'" placeholder="CIF 才需填"></div>'
+    +'</div>'
+    +'<div id="quoteRes" class="mt12"></div>'
+    +'<div class="xs muted mt8">口径：FOB 单价 =（出厂价×系数 + 国内费用/台）÷ 汇率；CIF ≈ FOB + 海运费/台。系数按量与竞争度调整（历史口径 1.2~1.3 按量递减 —— 03_distilled/14_定价方法论，系 AI 推算仅粗估）。</div>'
+   +'</div>';
+  renderQuoteRes();
+}
+ACTIONS['quote.f']=(ds,el)=>{const q=S.settings.quote;q[ds.k]=el.value;saveState()};
+ACTIONS['quote.calc']=()=>{renderQuoteRes();toast('已重新计算','ok')};
+function renderQuoteRes(){
+  const box=$('#quoteRes');if(!box)return;
+  const q=S.settings.quote||{};
+  const cost=+q.cost,qty=Math.max(1,+q.qty||1),fee=+q.fee||0,rate=+q.rate||effRate('USD'),k=+q.k||1.25,frt=+q.freight||0;
+  if(!(cost>0)||!(rate>0)){box.innerHTML='<div class="empty">填入出厂价与汇率后自动出结果</div>';return}
+  const feePer=fee/qty;
+  const fob=(cost*k+feePer)/rate;
+  const fob0=(cost+feePer)/rate;
+  const cif=fob+frt/qty;
+  const total=cost*qty+fee;
+  box.innerHTML='<div class="grid4">'
+    +'<div class="kpi"><div class="v num">USD '+fob.toFixed(2)+'</div><div class="l">FOB 单价（系数 '+k+'）</div></div>'
+    +'<div class="kpi"><div class="v num">USD '+fob0.toFixed(2)+'</div><div class="l">保本单价（系数 1.0）</div></div>'
+    +'<div class="kpi"><div class="v num">USD '+cif.toFixed(2)+'</div><div class="l">CIF 单价（含海运）</div></div>'
+    +'<div class="kpi"><div class="v num">¥ '+(total/10000).toFixed(2)+' 万</div><div class="l">采购成本合计</div></div>'
+   +'</div>'
+   +'<div class="infobox mt12">订单总额（FOB）：<b>USD '+(fob*qty).toFixed(2)+'</b> · 毛利粗估 <b>'+(k>0?((1-1/k)*100).toFixed(0):'0')+'%</b>（按 1−1/系数，未含退税与财务费用）</div>'
+   +'<div class="row mt8"><button class="btn sm" id="quoteCopy">复制报价口径</button></div>';
+  const cb=box.querySelector('#quoteCopy');
+  if(cb)cb.onclick=()=>copyText('FOB USD '+fob.toFixed(2)+'/unit x '+qty+' units = USD '+(fob*qty).toFixed(2)+' (rate '+rate.toFixed(4)+')');
+}
+/* ---------------- ③ 出货前检查清单 ---------------- */
+function renderCheck(){
+  const box=$('#checkCard');if(!box)return;
+  const done=S.checklist.filter(x=>x.done).length;
+  box.innerHTML=
+   '<div class="card-hd"><div class="card-tt">✅ 出货前检查清单 <span class="xs muted" style="font-weight:400">'+done+'/'+S.checklist.length+'</span></div>'
+    +'<div class="card-tools"><button class="btn sm" data-act="check.add">+ 加一条</button>'
+    +'<button class="btn sm ghost" data-act="check.reset">全部取消勾选</button></div></div>'
+   +'<div class="card-bd"><div class="col" style="gap:6px">'
+    +S.checklist.map((x,i)=>'<label class="row nb" style="gap:8px;cursor:pointer">'
+      +'<input type="checkbox" data-chg="check.toggle" data-id="'+x.id+'" '+(x.done?'checked':'')+'>'
+      +'<span class="sm grow'+(x.done?' muted':'')+'" style="'+(x.done?'text-decoration:line-through':'')+'">'+esc(x.text)+'</span>'
+      +'<button class="btn sm ghost danger" data-act="check.del" data-id="'+x.id+'">×</button></label>').join('')
+   +'</div>'
+   +'<div class="xs muted mt12">清单来源：单证审核规则（rules/trade-doc_rules.md R1~R15）与实务经验整理；每票货出货前从头勾一遍，勾选状态保存在本机。</div>'
+   +'</div>';
+}
+ACTIONS['check.toggle']=(ds,el)=>{const x=S.checklist.filter(i=>i.id===ds.id)[0];if(x){x.done=el.checked;saveState();renderCheck()}};
+ACTIONS['check.del']=ds=>{S.checklist=S.checklist.filter(i=>i.id!==ds.id);saveState();renderCheck()};
+ACTIONS['check.reset']=()=>{S.checklist.forEach(x=>x.done=false);saveState();renderCheck();toast('已重置，可开始新一票货','ok')};
+ACTIONS['check.add']=()=>{
+  openModal({title:'新增检查项',size:'sm',body:'<div class="fld"><span class="lb">检查内容</span><input class="input" id="ckText" placeholder="如：确认客户已确认包装唛头"></div>',
+    foot:'<button class="btn" data-mclose>取消</button><button class="btn primary" id="ckSave">保存</button>',
+    onOpen:root=>{root.querySelector('#ckSave').onclick=()=>{
+      const v=root.querySelector('#ckText').value.trim();if(!v)return;
+      S.checklist.push({id:uid('k'),text:v,done:false});saveState();renderCheck();root.remove();toast('已添加','ok');
+    }}});
+};
+/* ---------------- ④ 国际资讯与常用导航 ---------------- */
+function renderNav(){
+  const box=$('#navCard');if(!box)return;
+  const cats=[];S.links.forEach(l=>{if(cats.indexOf(l.cat)<0)cats.push(l.cat)});
+  box.innerHTML=
+   '<div class="card-hd"><div class="card-tt">📰 国际资讯与常用导航</div>'
+    +'<div class="card-tools"><button class="btn sm" data-act="nav.add">+ 加链接</button></div></div>'
+   +'<div class="card-bd"><div class="col" style="gap:14px">'
+    +cats.map(c=>'<div><div class="sec-tt" style="margin-top:0">'+esc(c)+'</div><div class="col" style="gap:6px">'
+      +S.links.filter(l=>l.cat===c).map(l=>'<div class="row nb">'
+        +'<a class="linkcard grow" href="'+esc(l.url)+'" target="_blank" rel="noopener"><span class="ic">↗</span>'
+        +'<span class="grow"><b>'+esc(l.name)+'</b><div class="xs muted">'+esc(l.desc||l.url)+'</div></span></a>'
+        +'<button class="btn sm ghost danger" data-act="nav.del" data-id="'+l.id+'">×</button></div>').join('')
+    +'</div></div>').join('')
+   +'</div></div>';
+}
+ACTIONS['nav.del']=ds=>{S.links=S.links.filter(l=>l.id!==ds.id);saveState();renderNav();toast('已删除','ok')};
+ACTIONS['nav.add']=()=>{
+  openModal({title:'新增导航链接',size:'sm',
+    body:'<div class="col">'
+      +'<div class="fld"><span class="lb">分类</span><input class="input" id="lnCat" value="我的链接"></div>'
+      +'<div class="fld"><span class="lb">名称</span><input class="input" id="lnName"></div>'
+      +'<div class="fld"><span class="lb">网址</span><input class="input" id="lnUrl" placeholder="https://"></div>'
+      +'<div class="fld"><span class="lb">备注</span><input class="input" id="lnDesc"></div>'
+      +'</div>',
+    foot:'<button class="btn" data-mclose>取消</button><button class="btn primary" id="lnSave">保存</button>',
+    onOpen:root=>{root.querySelector('#lnSave').onclick=()=>{
+      const g=s=>{const el=root.querySelector(s);return el.value.trim()};
+      let url=g('#lnUrl');if(!url)return;
+      if(!/^https?:\/\//.test(url))url='https://'+url;
+      S.links.push({id:uid('l'),cat:g('#lnCat')||'我的链接',name:g('#lnName')||url,url:url,desc:g('#lnDesc')});
+      saveState();renderNav();root.remove();toast('已添加','ok');
+    }}});
+};
+/* ---------------- ⑤ 多语言短语速查 ---------------- */
+let phF={cat:'',lang:'en'};
+const PH_LANGS=[{k:'en',t:'English'},{k:'it',t:'Italiano'},{k:'fr',t:'Français'},{k:'ar',t:'العربية'},{k:'es',t:'Español'},{k:'de',t:'Deutsch'},{k:'ru',t:'Русский'}];
+function renderPhrase(){
+  const box=$('#phraseCard');if(!box)return;
+  const lang=phF.lang;
+  const rows=SEED.phrases.filter(p=>!phF.cat||p.cat===phF.cat);
+  box.innerHTML=
+   '<div class="card-hd"><div class="card-tt">🗣️ 多语言商务短语速查</div>'
+    +'<div class="card-tools">'
+    +'<span class="xs muted">目标语言</span><select class="select" style="width:auto" data-chg="ph.lang">'
+      +PH_LANGS.map(l=>'<option value="'+l.k+'" '+(lang===l.k?'selected':'')+'>'+l.t+'</option>').join('')+'</select>'
+    +'</div></div>'
+   +'<div class="card-bd"><div class="chips mb12">'
+    +'<span class="chip '+(phF.cat?'':'on')+'" data-act="ph.cat" data-c="">全部</span>'
+    +SEED.phraseCats.map(c=>'<span class="chip '+(phF.cat===c?'on':'')+'" data-act="ph.cat" data-c="'+esc(c)+'">'+esc(c)+'</span>').join('')
+   +'</div>'
+   +'<div class="scrollx"><table class="tbl"><thead><tr><th style="width:32%">中文意思</th><th>'+esc((PH_LANGS.filter(l=>l.k===lang)[0]||{}).t||'English')+'</th><th style="width:70px"></th></tr></thead><tbody>'
+    +rows.map(p=>'<tr><td class="sm">'+esc(p.zh)+'</td><td class="'+(lang==='ar'?'rtl':'')+'">'+esc(p[lang]||'')+'</td>'
+      +'<td><button class="btn sm ghost" data-act="ph.copy" data-zh="'+esc(p.zh)+'" data-txt="'+esc(p[lang]||'')+'">复制</button></td></tr>').join('')
+   +'</tbody></table></div>'
+   +'<div class="xs muted mt8">短语为离线内置（机器整理），正式邮件/合同用语请再人工核对；中文→外语在线翻译可用：'
+   +'<a href="https://www.deepl.com/translator" target="_blank" rel="noopener">DeepL</a> · '
+   +'<a href="https://translate.google.com/" target="_blank" rel="noopener">Google 翻译</a>'
+   +'（把上面英文复制过去，再让对方语言润色）。</div>'
+   +'</div>';
+}
+ACTIONS['ph.lang']=(ds,el)=>{phF.lang=el.value;renderPhrase()};
+ACTIONS['ph.cat']=ds=>{phF.cat=ds.c;renderPhrase()};
+ACTIONS['ph.copy']=ds=>copyText(ds.txt||'');
+/* ============================================================
+ * 今日待办与提醒：到期红标 / 优先级 / 每日例行 / 桌面通知
+ * ============================================================ */
+let todoF={view:'today'};
+const PRIO={high:{t:'高',cls:'b-red'},mid:{t:'中',cls:'b-amber'},low:{t:'低',cls:'b-gray'}};
+RENDER.todo=function(){
+  $('#tab-todo').innerHTML=
+   '<div class="card mb12"><div class="card-hd"><div class="card-tt">✅ 今日待办</div>'
+    +'<div class="card-tools">'
+    +'<input class="input" style="width:230px" id="tdTitle" placeholder="写一条待办，回车即可保存">'
+    +'<input class="input" type="date" style="width:150px" id="tdDue" value="'+todayStr()+'">'
+    +'<select class="select" style="width:auto" id="tdPrio"><option value="high">高</option><option value="mid" selected>中</option><option value="low">低</option></select>'
+    +'<select class="select" style="width:auto" id="tdCust"><option value="">不关联客户</option>'+S.customers.map(c=>'<option value="'+c.id+'">'+esc(c.company)+'</option>').join('')+'</select>'
+    +'<button class="btn primary" data-act="todo.add">添加</button>'
+    +'</div></div>'
+    +'<div class="card-bd" style="padding-top:10px">'
+    +'<div class="chips mb12" id="todoChips"></div>'
+    +'<div id="todoList" class="col" style="gap:6px"></div>'
+    +'</div></div>'
+   +'<div class="grid2" style="gap:14px;align-items:start">'
+    +'<div class="card" id="routineCard"></div>'
+    +'<div class="card" id="remindCard"></div>'
+   +'</div>';
+  refreshTodoChips();refreshTodoList();renderRoutine();renderRemind();
+  const t=$('#tdTitle');
+  if(t)t.addEventListener('keydown',e=>{if(e.key==='Enter')ACTIONS['todo.add']()});
+};
+function refreshTodoChips(){
+  const box=$('#todoChips');if(!box)return;
+  const t=todayStr();
+  const views=[{k:'today',t:'今日（'+S.todos.filter(x=>!x.done&&x.due===t).length+'）'},
+    {k:'overdue',t:'逾期（'+S.todos.filter(x=>!x.done&&x.due&&x.due<t).length+'）'},
+    {k:'week',t:'未来 7 天（'+S.todos.filter(x=>!x.done&&x.due&&x.due>t&&x.due<=addDays(t,7)).length+'）'},
+    {k:'all',t:'全部未完成（'+S.todos.filter(x=>!x.done).length+'）'},
+    {k:'done',t:'已完成（'+S.todos.filter(x=>x.done).length+'）'}];
+  box.innerHTML=views.map(v=>'<span class="chip '+(todoF.view===v.k?'on':'')+'" data-act="todo.view" data-v="'+v.k+'">'+v.t+'</span>').join('');
+}
+function todoSet(){
+  const t=todayStr();
+  return S.todos.filter(x=>{
+    if(todoF.view==='today')return !x.done&&x.due===t;
+    if(todoF.view==='overdue')return !x.done&&x.due&&x.due<t;
+    if(todoF.view==='week')return !x.done&&x.due&&x.due>t&&x.due<=addDays(t,7);
+    if(todoF.view==='all')return !x.done;
+    return x.done;
+  }).sort((a,b)=>{
+    const pa={high:0,mid:1,low:2}[a.prio]||1,pb={high:0,mid:1,low:2}[b.prio]||1;
+    if(pa!==pb)return pa-pb;
+    return String(a.due||'').localeCompare(String(b.due||''));
+  });
+}
+function refreshTodoList(){
+  const box=$('#todoList');if(!box)return;
+  const t=todayStr(),rows=todoSet();
+  box.innerHTML=rows.length?rows.map(x=>{
+    const od=!x.done&&x.due&&x.due<t;
+    const c=x.custId?custOf(x.custId):null;
+    return '<label class="row nb fcard-mini" style="gap:8px;cursor:pointer;'+(od?'border-color:rgba(220,38,38,.5)':'')+'">'
+      +'<input type="checkbox" data-chg="todo.done" data-id="'+x.id+'" '+(x.done?'checked':'')+'>'
+      +'<span class="b '+((PRIO[x.prio]||PRIO.mid).cls)+'">'+((PRIO[x.prio]||PRIO.mid).t)+'</span>'
+      +'<span class="grow sm" style="'+(x.done?'text-decoration:line-through'+(x.doneAt?'':'')+'':'')+'">'+esc(x.title)
+        +(c?' <span class="xs muted">· '+esc(c.company)+'</span>':'')+'</span>'
+      +'<span class="xs num '+(od?'b b-red':'muted')+'">'+esc(x.due||'')+'</span>'
+      +(c?'<button class="btn sm ghost" data-act="log.new" data-id="'+c.id+'">记跟进</button>':'')
+      +'<button class="btn sm ghost danger" data-act="todo.del" data-id="'+x.id+'">×</button>'
+    +'</label>';
+  }).join(''):'<div class="empty">这个分类下没有任务</div>';
+  refreshBadges();
+}
+ACTIONS['todo.view']=ds=>{todoF.view=ds.v;refreshTodoChips();refreshTodoList()};
+ACTIONS['todo.add']=()=>{
+  const ti=$('#tdTitle');if(!ti)return;
+  const title=ti.value.trim();
+  if(!title){toast('先写点内容','bad');return}
+  S.todos.push({id:uid('td'),title:title,due:$('#tdDue').value||todayStr(),
+    prio:$('#tdPrio').value,custId:$('#tdCust')?$('#tdCust').value:'',done:false,doneAt:''});
+  saveState();ti.value='';refreshTodoChips();refreshTodoList();renderRemind();
+  toast('已加入待办','ok');
+};
+ACTIONS['todo.done']=(ds,el)=>{
+  const x=S.todos.filter(i=>i.id===ds.id)[0];if(!x)return;
+  x.done=el.checked;x.doneAt=el.checked?nowStamp():'';
+  saveState();refreshTodoChips();refreshTodoList();renderRemind();
+};
+ACTIONS['todo.del']=ds=>{S.todos=S.todos.filter(i=>i.id!==ds.id);saveState();refreshTodoChips();refreshTodoList();toast('已删除','ok')};
+function renderRoutine(){
+  const box=$('#routineCard');if(!box)return;
+  box.innerHTML='<div class="card-hd"><div class="card-tt">🔁 每日例行</div>'
+    +'<div class="card-tools"><button class="btn sm primary" data-act="todo.genRoutine">一键加入今日待办</button></div></div>'
+   +'<div class="card-bd"><ul style="margin:0;padding-left:18px">'+SEED.routines.map(r=>'<li class="sm" style="margin-bottom:5px">'+esc(r)+'</li>').join('')+'</ul>'
+   +'<div class="xs muted mt8">每天上班过一遍、下班再收一次口，是外贸业务最稳的节奏。点上方按钮会把这 4 条加进今日待办。</div></div>';
+}
+ACTIONS['todo.genRoutine']=()=>{
+  const t=todayStr();let n=0;
+  SEED.routines.forEach(r=>{
+    if(S.todos.filter(x=>!x.done&&x.title===r&&x.due===t).length)return;
+    S.todos.push({id:uid('td'),title:r,due:t,prio:'mid',custId:'',done:false,doneAt:''});n++;
+  });
+  saveState();refreshTodoChips();refreshTodoList();
+  toast(n?('已加入 '+n+' 条例行任务'):'今日例行任务已存在，无需重复添加','ok');
+};
+function renderRemind(){
+  const box=$('#remindCard');if(!box)return;
+  const cs=dueCustomers();
+  box.innerHTML='<div class="card-hd"><div class="card-tt">🔔 跟进提醒</div>'
+    +'<div class="card-tools"><button class="btn sm" data-act="remind.notify">'+(S.settings.notify?'桌面通知：开':'开启桌面通知')+'</button></div></div>'
+   +'<div class="card-bd">'
+   +'<div class="sm mb12">页面打开时每 60 秒自动检查：<b>待办到期</b>与<b>客户下次跟进到期</b>会在右下角弹提示，并计入顶部页签角标（逾期数字）。</div>'
+   +'<div class="sec-tt">今日/逾期需跟进客户（'+cs.length+'）</div>'
+   +(cs.length?cs.map(c=>'<div class="row nb fcard-mini mb8"><span class="grow"><b>'+esc(c.company)+'</b> <span class="xs muted">计划 '+esc(c.nextAt)+' · '+esc(c.country||'')+'</span></span>'
+      +'<button class="btn sm" data-act="cust.detail" data-id="'+c.id+'">详情</button>'
+      +'<button class="btn sm primary" data-act="log.new" data-id="'+c.id+'">记跟进</button></div>').join('')
+     :'<div class="empty">今天没有到期需跟进的客户</div>')
+   +'</div>';
+}
+ACTIONS['remind.notify']=askNotify;
+function notifySys(title,body){
+  if(!S.settings.notify)return;
+  try{if(window.Notification&&Notification.permission==='granted')new Notification(title,{body:body})}catch(e){}
+}
+function askNotify(){
+  S.settings.notify=!S.settings.notify;
+  if(S.settings.notify){
+    if(!window.Notification){toast('此浏览器不支持桌面通知，页面内提醒仍有效','warn');S.settings.notify=false;saveState();renderRemind();return}
+    if(Notification.permission==='granted'){saveState();renderRemind();toast('桌面通知已开启','ok');return}
+    Notification.requestPermission().then(p=>{
+      if(p!=='granted'){S.settings.notify=false;toast('未授权桌面通知，将只做页面内提醒','warn')}
+      else toast('桌面通知已开启','ok');
+      saveState();renderRemind();
+    });
+    return;
+  }
+  saveState();renderRemind();toast('已关闭桌面通知（页面内提醒仍有效）','ok');
+}
+let remindSeen={};
+function tickRemind(){
+  dueTodos().forEach(x=>{
+    if(remindSeen['t'+x.id])return;remindSeen['t'+x.id]=1;
+    toast('⏰ 待办到期：'+esc(x.title),x.prio==='high'?'bad':'warn');
+    notifySys('待办到期',x.title+'（'+x.due+'）');
+  });
+  dueCustomers().forEach(c=>{
+    if(remindSeen['c'+c.id])return;remindSeen['c'+c.id]=1;
+    toast('👤 该联系客户：'+esc(c.company)+'（计划 '+esc(c.nextAt)+'）','warn');
+    notifySys('客户跟进提醒',c.company+' 计划 '+c.nextAt+' 跟进');
+  });
+  refreshBadges();
+}
+/* ============================================================
+ * 设置 / 启动
+ * ============================================================ */
+function openSettings(){
+  const my=S.settings.my;
+  const m=openModal({title:'设置',size:'lg',
+    body:'<div class="sec-tt" style="margin-top:0">我的落款（用于模板变量 {MyName} 等与邮件签名）</div>'
+      +'<div class="grid2">'
+      +'<div class="fld"><span class="lb">姓名 / 英文名</span><input class="input" id="stName" value="'+esc(my.name)+'"></div>'
+      +'<div class="fld"><span class="lb">公司英文名</span><input class="input" id="stCompany" value="'+esc(my.company)+'"></div>'
+      +'</div>'
+      +'<div class="grid3 mt8">'
+      +'<div class="fld"><span class="lb">邮箱</span><input class="input" id="stEmail" value="'+esc(my.email)+'"></div>'
+      +'<div class="fld"><span class="lb">电话 / WhatsApp</span><input class="input" id="stPhone" value="'+esc(my.phone)+'"></div>'
+      +'<div class="fld"><span class="lb">我的时区（留空自动识别）</span><input class="input" id="stTz" list="tzlist" value="'+esc(my.myTz)+'"></div>'
+      +'</div>'
+      +'<div class="sec-tt">提醒</div>'
+      +'<label class="row nb"><input type="checkbox" id="stNotify" '+(S.settings.notify?'checked':'')+'> <span class="sm">开启浏览器桌面通知（页面需保持打开）</span></label>'
+      +'<div class="sec-tt">数据管理</div>'
+      +'<div class="row"><button class="btn" id="stExport">导出备份 JSON</button>'
+      +'<button class="btn" id="stImport">从备份导入</button>'
+      +'<button class="btn danger" id="stClear">清空并恢复默认</button></div>'
+      +'<div class="xs muted mt8">数据只保存在本机浏览器（localStorage）。建议每周导出一次备份存到 D 盘固定目录；换电脑或清理浏览器缓存都会导致数据丢失。</div>'
+      +'<div class="sec-tt">关于</div>'
+      +'<div class="xs muted">ATS 外贸工作台 v1.0 · 汇率来自公开接口（open.er-api → jsDelivr → frankfurter 自动降级），全部失败时使用内置参考值并显著标注；时钟按 IANA 时区规则本地计算，离线可用；'
+      +'市场情报中 [待核]/[通用参考] 属未核验线索，对外承诺前请逐条核查。单证与承诺类内容一律人工终审。</div>',
+    foot:'<button class="btn" data-mclose>关闭</button><button class="btn primary" id="stSave">保存</button>',
+    onOpen:root=>{
+      root.querySelector('#stSave').onclick=()=>{
+        const g=s=>{const el=root.querySelector(s);return el?el.value.trim():''};
+        S.settings.my={name:g('#stName'),company:g('#stCompany'),email:g('#stEmail'),phone:g('#stPhone'),myTz:g('#stTz')};
+        S.settings.notify=root.querySelector('#stNotify').checked;
+        saveState();applyTheme();renderClock();renderFx();root.remove();toast('设置已保存','ok');
+      };
+      root.querySelector('#stExport').onclick=exportBackup;
+      root.querySelector('#stImport').onclick=()=>$('#fileImport').click();
+      root.querySelector('#stClear').onclick=()=>confirmBox(
+        '将清空全部本地数据（客户 / 询盘 / 待办 / 模板修改 / 市场补充），恢复为内置默认。<br><b>此操作不可撤销</b>，建议先导出备份。确认清空？',
+        ()=>{localStorage.removeItem(KEY);location.reload()},'清空并恢复');
+    }});
+}
+function stripToggle(target,btn){
+  const t=$(target);if(!t)return;
+  const hid=t.classList.toggle('hidden');
+  const i=btn.querySelector('i');
+  if(i)i.className='fa-solid '+(hid?'fa-chevron-down':'fa-chevron-up');
+}
+function maybeFetchRates(){
+  const u=S.rates&&S.rates.updated;
+  let stale=true;
+  if(u){try{stale=(Date.now()-new Date(u.replace(/-/g,'/')).getTime())>6*3600*1000}catch(e){stale=true}}
+  if(stale&&navigator.onLine!==false)fetchRates();
+}
+function boot(){
+  loadState();
+  applyTheme();
+  fillTzList();
+  $('#btnTheme').onclick=()=>{S.settings.theme=(S.settings.theme==='dark')?'light':'dark';saveState();applyTheme()};
+  $('#btnExport').onclick=exportBackup;
+  $('#btnImport').onclick=()=>$('#fileImport').click();
+  $('#btnSettings').onclick=openSettings;
+  $('#btnNotify').onclick=askNotify;
+  $('#btnCityAdd').onclick=()=>ACTIONS['clock.edit']({});
+  $('#btnFxCalc').onclick=()=>openConverter();
+  $('#btnFxManual').onclick=()=>ACTIONS['fx.manual']();
+  $('#btnFxRefresh').onclick=()=>fetchRates();
+  $('#btnStripClock').onclick=()=>stripToggle('#clockGrid',$('#btnStripClock'));
+  $('#btnStripFx').onclick=()=>stripToggle('#fxGrid',$('#btnStripFx'));
+  $('#fxBase').onchange=e=>{S.settings.base=e.target.value;saveState();renderFx()};
+  $('#fileImport').addEventListener('change',e=>{
+    const f=e.target.files&&e.target.files[0];
+    if(f)importBackup(f);
+    e.target.value='';
+  });
+  $$('#tabs .tabbtn').forEach(b=>b.onclick=()=>{
+    switchTab(b.dataset.tab);
+    try{history.replaceState(null,'','#'+b.dataset.tab)}catch(e){}
+  });
+  window.addEventListener('online',()=>{if(S.rates.offline)toast('网络已恢复，可点汇率区「刷新」更新','ok')});
+  window.addEventListener('offline',()=>toast('网络已断开：汇率使用缓存/参考值，其余功能不受影响','warn'));
+  renderClock();
+  renderFx();
+  const hash=(location.hash||'').replace('#','');
+  switchTab(RENDER[hash]?hash:'crm');
+  setInterval(tickClock,1000);
+  setInterval(renderClock,60000);
+  setInterval(tickRemind,60000);
+  setTimeout(tickRemind,3000);
+  setTimeout(maybeFetchRates,1500);
+}
+boot();
+</script>
+</body>
+</html>
