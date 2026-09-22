@@ -14,7 +14,8 @@
 - 网页存档转文本：`pandoc -t plain --wrap=none`（别用 `-t gfm`）。
 - 工程元数据：`.codebuddy/todo.md`+`implementation.md`；活文件变更追加 `CHANGELOG.md`。
 - **工作台（09-21 建）**：`07_工作台/index.html`＝单文件外贸工作台（顶部常驻时钟 24 城 + 汇率五源降级；页签＝客户与询盘 / 开发信模板 / 市场情报 / 工具箱 / 今日待办），双击即用，数据存浏览器 localStorage（KEY `ats_wb_v1`），右上角一键导出/导入 JSON 备份＝唯一防灾手段。种子来源标注在文件内（模板依商务英文标准；热卖品类引 `06_Prompt`；客户引 `02_客户档案 §六`）。前端冒烟测试法：Edge `--headless=new --dump-dom` 导出 + node 正则断言关键字。
-- **云备份体系（09-21 起）**：GitHub **私有**仓库 `{{GITHUB_REPO_URL}}`（待用户建仓后回填）+ skill `repo-sync`（提交前三查：体积/敏感/意外文件；禁 force push）+ 三个 automation（周五 17:00 工作台导出提醒 / 工作日 21:00 云端同步巡检 / 周日 10:00 本地磁盘备份提醒）。Git 只管文本：`Acciowork installation/`（919MB）、`*.zip`（759MB）、`.tmp_imgedit/`、`.obsidian/` 已忽略；工作台备份放 `07_工作台/backup/` 随仓库上云。
+- **云备份体系（09-21 起，已上线）**：GitHub **私有**仓库 `https://github.com/Cooper1307/ats-trade-workspace`（账号 Cooper1307，分支 `main`，首次推送 09-21 完成）+ skill `repo-sync`（提交前三查：体积/敏感/意外文件；敏感门禁；禁 force push）+ 三个 automation（周五 17:00 工作台导出提醒 / 工作日 21:00 云端同步巡检 / 周日 10:00 本地磁盘备份提醒）。Git 只管文本：`Acciowork installation/`（919MB）、`*.zip`（759MB）、`.tmp_imgedit/`、`.obsidian/`、`_私密_勿入库/`、`.git_old_20260921/` 均已忽略。
+- **工作台备份路径（09-21 起）**：`07_工作台/index.html` 的「导出备份」用 File System Access API + IndexedDB 记住目录句柄，**授权一次后直写 `07_工作台/backup/`**（随 Git 上云），不支持的环境降级为浏览器下载；设置面板内有「工作台数据备份目录」可更改/清除。本人敏感值（身份证/手机/银行卡）已脱敏入库，原件在 `_私密_勿入库/原件备份_20260921/`。
 - 转写→蒸馏分工：AI Studio 只转写（P1 prompt），蒸馏/入库/JSON 归 CodeBuddy（P2）；蒸馏只留事实，冲突并列「⚠ 冲突」，错误前提入「🔧 纠偏」，敏感标「🔒」。
 
 ## 工程约定
@@ -30,6 +31,7 @@
 
 ## 网络（Clash Verge Rev）
 - 混合端口 **7897**；控制只走命名管道 `\\.\pipe\verge-mihomo`（用 `tools/clash_api.py`）；服务商魔法喵（mofmiao.com）；上网=手机热点 SAMSUNG Galaxy S24+。
+- **git 全局代理**：`http.proxy`/`https.proxy` = `http://127.0.0.1:7897`（09-21 修正）。此前指向已废弃的 7890，导致推送报 `Failed to connect to 127.0.0.1 port 7890`；凡是 git 网络类报错，先查这一项（用 `git config --global --get http.proxy` 与端口探测确认）。
 - 09-18 现状：订阅 09-18 新导入（300GiB），旧 token 已废；`aistudio`/`gemini`/`generativelanguage` 三域名全部 38 节点 TLS 握手即断（SNI 触发，机场/Google 对 HK AS138997 机房 IP 的 AI 域名限制）→ 需换解锁 Google AI 的线路并向客服确认；节点列表顶部「剩余流量/到期/发布页」是假信息节点；Verge 设系统代理 true 但注册表 ProxyEnable=0（浏览器自走 7897，非主因）。
 
 ## 业务知识点
@@ -41,6 +43,9 @@
 - CE/贴牌（09-17 联网核查，`04_审核记录/联网核查记录_20260917.md`）：贴牌方在欧盟=法律制造商，须自行合格评定、签 DoC、贴 CE、对整机负责，技术文件与 DoC 留 ≥10 年；机械指令 2006/42/EC 附录 I §1.7.3 铭牌法定最低 6 项，**禁对 CE 标 pre/post-date**；2006/42/EC 至 2027-01-20 由 Regulation (EU) 2023/1230 取代。严禁自行加贴 CE 或改原铭牌/年份；后台型号必须与实物铭牌一致（型号字段疑非必填 `[待核]`，无法保证兑付前宁可不填）。属公司合规架构，上升 Max 决策。
 - 对外身份口径（待 Max 确认）：不自称「采购负责人」；建议「ATS 跨境电商部 Cooper，负责欧洲市场供应链选品与产品参数对接」；不承诺公司不认的价格/账期、不虚构资质、不签无权签的文件。
 - 对外 WhatsApp `wa.me/8615927204010`=Max 手机（`ats_master.json` 谭舒俊）；设个人业务号前先确认公司规定。
+- 意大利大客户 Faizanè/Martino 案（09-21 活跃；审核见 `04_审核记录/对外邮件_Faizane_Martino_20260921_审核.md`）：500 kg/1.3 m 堆高车，报价 USD 269 FOB Shanghai（07-10 出、08-09 过期、买家已读未回 70+ 天）。**破冰稿（外站 AI）判定不可发送**：零工厂/零 CE 文件/零授权；其 VDI 参数表与 DoC「框架」严禁作附件；"与 Mirco 商定顺延至 10-31"不实。已核资产：官网 atstrading.cn ✓；飞书通讯录「销售部」四位商务经理（黄成楠 Federico / Mirco Candiani / 倪毓棠 Tommy / Stefano Santachiara，`federico.h@` `mirco.c@` `tommy.n@` `stefano.s@atstrading.cn`）✓；Mirco 公开身份＝Argo Tractors Head of Product Management。对外引用/抄送须本人同意 + Max 授权。
+- 标准时效（09-21 核查）：**EN 1757-1:2001 已废止**（被 EN ISO 3691-5 取代；EN 1757:2022 仅平台车）；对外标准引用一律以工厂 DoC 为准；意大利语说明书系 2006/42/CE 法定要求。
+- 判「编造」前先要证据（09-21 教训）：外站 AI 材料断真伪时，「工作区检索无出处」≠ 不存在（截图类证据常未入库）；先向用户索取原始截图再下结论。
 - 产品档案（09-21 建，同日二次复核改判）：`01_原始素材/产品发布素材/2026年9月21日市场热卖/产品档案_基准图GroundTruth_20260921.md`＝Roll Container with Liner（主称谓唯一值；洗涤场景叫 Laundry/Linen Roll Trolley；拣货车剔除）基准图特征档案 + 6 条红线 + 5 维排查。改判：图内"前高后低/上宽下窄"＝**拍摄透视畸变**（keystone+近大远小，高机位俯拍），实物标准直角长方体 `[厂家正侧图/图纸待确认]`；颜色属性唯一值 Beige（RAL 色号待厂家）；尺寸图必须画直角长方体；网传 850×735×1700mm 系欧洲标准规格参考值，不得当本品尺寸填写。盲区（长方体确认/布套固定方式/后轮/材质/尺寸承重/型号铭牌）未核实禁写。同日存档同目录《平台反馈_防尘围帘架商品纠错_20260921.md》（对竞品误标"防尘围帘/隔断"的平台纠错反馈，正文 274 字复核 ✔，备注含内部 [建议] 不随文提交）。
 
 ## 数据落盘（硬性要求）
