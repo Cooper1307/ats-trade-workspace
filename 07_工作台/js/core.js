@@ -1,0 +1,236 @@
+'use strict';
+/*
+ * CORE 核心层：状态 / 工具 / 弹窗 / 备份 / 主题
+
+ * ============================================================ */
+const KEY='ats_wb_v1';
+let S=null, saveT=null, curTab='crm';
+const ACTIONS={};
+const MON=['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];
+const $=(s,r)=>(r||document).querySelector(s);
+const $$=(s,r)=>Array.from((r||document).querySelectorAll(s));
+const esc=s=>String(s==null?'':s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const uid=p=>p+Math.random().toString(36).slice(2,7)+Date.now().toString(36).slice(-3);
+const pad=n=>String(n).padStart(2,'0');
+function todayStr(d){d=d||new Date();return d.getFullYear()+'-'+pad(d.getMonth()+1)+'-'+pad(d.getDate())}
+function nowStamp(){const d=new Date();return todayStr(d)+' '+pad(d.getHours())+':'+pad(d.getMinutes())}
+function addDays(s,n){const d=new Date(s+'T00:00:00');d.setDate(d.getDate()+n);return todayStr(d)}
+function diffDays(a,b){return Math.round((new Date(b+'T00:00:00')-new Date(a+'T00:00:00'))/864e5)}
+function money(n,d){n=Number(n);if(!isFinite(n))return'-';return n.toLocaleString('en-US',{minimumFractionDigits:(d==null?2:d),maximumFractionDigits:(d==null?2:d)})}
+
+function defaultState(){
+  const t=todayStr();
+  return {
+    ver:1,
+    settings:{theme:'light',base:'CNY',manual:{},notify:false,backupDir:'',
+      my:{name:'Cooper',company:'ATS INTERNATIONAL TRADING',email:'',phone:'',myTz:''}},
+    cities:SEED.cities.map(c=>Object.assign({},c)),
+    templates:SEED.templates.map(x=>Object.assign({},x)),
+    markets:SEED.markets.map(m=>Object.assign({},m)),
+    links:SEED.links.map((l,i)=>Object.assign({id:'l'+i},l)),
+    checklist:SEED.checkitems.map((x,i)=>({id:'k'+i,text:x,done:false})),
+    customers:SEED.seedCustomers.map((c,i)=>Object.assign({id:'cus'+i,createdAt:t,lastAt:'',nextAt:'',logs:[],email:'',whatsapp:'',wechat:'',tz:SEED.countryTz[c.country]||''},c)),
+    inquiries:[],todos:[],
+    rates:{quotes:{},src:'',updated:'',offline:true},
+    fxHistory:[]
+  };
+}
+function loadState(){
+  try{const raw=localStorage.getItem(KEY);if(raw)S=JSON.parse(raw)}catch(e){S=null}
+  if(!S||!S.ver){S=defaultState();saveState(1);toast('已载入工作台，内置 '+S.customers.length+' 条在谈客户线索种子（来自客户档案 §六）','ok')}
+  const d=defaultState();
+  S.settings=Object.assign(d.settings,S.settings||{});
+  S.settings.my=Object.assign(d.settings.my,(S.settings&&S.settings.my)||{});
+  if(!S.settings.manual||typeof S.settings.manual!=='object')S.settings.manual={};
+  ['cities','templates','markets','links','checklist','customers','inquiries','todos','fxHistory'].forEach(k=>{if(!Array.isArray(S[k]))S[k]=[]});
+  if(!S.rates||typeof S.rates!=='object')S.rates=d.rates;
+  if(!S.rates.quotes)S.rates.quotes={};
+}
+function saveState(now){
+  if(now){clearTimeout(saveT);localStorage.setItem(KEY,JSON.stringify(S));return}
+  clearTimeout(saveT);saveT=setTimeout(()=>localStorage.setItem(KEY,JSON.stringify(S)),250);
+}
+
+/* ---- Toast / 弹窗 / 确认框 ---- */
+function toast(msg,type){
+  const el=document.createElement('div');
+  el.className='toast'+(type?' t-'+type:'');
+  el.innerHTML=msg;
+  $('#toastRoot').appendChild(el);
+  setTimeout(()=>{el.style.transition='.25s';el.style.opacity='0';el.style.transform='translateY(6px)';setTimeout(()=>el.remove(),280)},3400);
+}
+function openModal(o){
+  const mask=document.createElement('div');
+  mask.className='mask';
+  mask.innerHTML='<div class="modal '+(o.size||'')+'">'
+    +'<div class="m-hd">'+esc(o.title||'')+'<span class="m-x" data-mclose>✕</span></div>'
+    +'<div class="m-bd">'+(o.body||'')+'</div>'
+    +(o.foot?'<div class="m-ft">'+o.foot+'</div>':'')+'</div>';
+  mask.addEventListener('click',e=>{if(e.target===mask||e.target.closest('[data-mclose]'))mask.remove()});
+  $('#modalRoot').appendChild(mask);
+  if(o.onOpen)o.onOpen(mask);
+  return mask;
+}
+function closeModal(m){m=m||$('#modalRoot .mask:last-child');if(m)m.remove()}
+function confirmBox(msg,onYes,yesTxt){
+  const m=openModal({title:'请确认',size:'sm',body:'<div style="font-size:13.5px;line-height:1.7">'+msg+'</div>',
+    foot:'<button class="btn" data-mclose>取消</button><button class="btn danger" id="__cfy">'+esc(yesTxt||'确认')+'</button>'});
+  m.querySelector('#__cfy').onclick=()=>{m.remove();onYes&&onYes()};
+}
+function copyText(t){
+  if(!t){toast('内容为空','warn');return}
+  const done=()=>toast('已复制到剪贴板','ok');
+  if(navigator.clipboard&&window.isSecureContext){navigator.clipboard.writeText(t).then(done).catch(()=>fallback())}
+  else fallback();
+  function fallback(){
+    const ta=document.createElement('textarea');ta.value=t;ta.style.position='fixed';ta.style.left='-9999px';
+    document.body.appendChild(ta);ta.select();
+    try{document.execCommand('copy');done()}catch(e){toast('复制失败，请手动选中复制','bad')}
+    ta.remove();
+  }
+}
+function download(name,text,mime){
+  const blob=new Blob([text],{type:mime||'text/plain;charset=utf-8'});
+  const a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download=name;
+  document.body.appendChild(a);a.click();setTimeout(()=>{URL.revokeObjectURL(a.href);a.remove()},600);
+}
+function toCSV(rows){
+  return '\ufeff'+rows.map(r=>r.map(c=>{
+    let s=String(c==null?'':c);
+    if(/^[=+\-@\t]/.test(s))s="'"+s;
+    return /[",\n]/.test(s)?'"'+s.replace(/"/g,'""')+'"':s;
+  }).join(',')).join('\r\n');
+}
+
+/* ---- 主题 / 备份 ---- */
+function applyTheme(){
+  document.documentElement.classList.toggle('dark',S.settings.theme==='dark');
+  const i=$('#btnTheme i');if(i)i.className=S.settings.theme==='dark'?'fa-solid fa-sun':'fa-solid fa-moon';
+}
+/* ---- 备份目录：授权一次后，「导出备份」直接写入工作区 07_工作台/backup/ ----
+ * 原理：File System Access API（showDirectoryPicker）+ IndexedDB 持久化目录句柄
+ * 降级：浏览器不支持或权限被拒 → 退回普通下载 */
+const IDB_NAME='ats_wb_fs', IDB_ST='handles';
+function idbOpen(){
+  return new Promise(function(res,rej){
+    const r=indexedDB.open(IDB_NAME,1);
+    r.onupgradeneeded=function(){try{r.result.createObjectStore(IDB_ST)}catch(e){}};
+    r.onsuccess=function(){res(r.result)};
+    r.onerror=function(){rej(r.error)};
+  });
+}
+function idbSet(k,v){return idbOpen().then(function(db){return new Promise(function(res,rej){const tx=db.transaction(IDB_ST,'readwrite');tx.objectStore(IDB_ST).put(v,k);tx.oncomplete=function(){res(1)};tx.onerror=function(){rej(tx.error)}})})}
+function idbGet(k){return idbOpen().then(function(db){return new Promise(function(res,rej){const tx=db.transaction(IDB_ST,'readonly');const rq=tx.objectStore(IDB_ST).get(k);rq.onsuccess=function(){res(rq.result)};rq.onerror=function(){rej(rq.error)}})})}
+function idbDel(k){return idbOpen().then(function(db){return new Promise(function(res,rej){const tx=db.transaction(IDB_ST,'readwrite');tx.objectStore(IDB_ST).delete(k);tx.oncomplete=function(){res(1)};tx.onerror=function(){rej(tx.error)}})})}
+function fsSupported(){return !!window.showDirectoryPicker}
+function backupName(){const d=new Date();return 'ATS工作台备份_'+todayStr().replace(/-/g,'')+'_'+pad(d.getHours())+pad(d.getMinutes())+'.json'}
+async function getBackupDirHandle(){try{return await idbGet('backupDir')}catch(e){return null}}
+async function ensurePerm(h){
+  try{
+    let p=await h.queryPermission({mode:'readwrite'});
+    if(p==='granted')return true;
+    p=await h.requestPermission({mode:'readwrite'});
+    return p==='granted';
+  }catch(e){return false}
+}
+async function writeBackup(h){
+  const name=backupName();
+  const fh=await h.getFileHandle(name,{create:true});
+  const w=await fh.createWritable();
+  await w.write(JSON.stringify(S,null,2));
+  await w.close();
+  return name;
+}
+async function pickBackupDir(){
+  if(!fsSupported()){toast('当前浏览器不支持直接写入文件夹（需 Edge / Chrome）。可先用「仅下载」，再把文件移动到 07_工作台/backup/','warn');return false}
+  try{
+    const h=await window.showDirectoryPicker({id:'ats_backup',mode:'readwrite',startIn:'documents'});
+    await idbSet('backupDir',h);
+    S.settings.backupDir=h.name;saveState();
+    let fn='';
+    try{fn=await writeBackup(h)}catch(e){}
+    toast('备份目录已设为「'+esc(h.name)+'」'+(fn?'，并已写入一份 <b>'+esc(fn)+'</b>':'')+'。之后点「导出备份」会自动写入这里','ok');
+    return true;
+  }catch(e){
+    if(e&&e.name==='AbortError')return false;
+    toast('选择目录失败：'+esc((e&&e.message)||e),'bad');return false;
+  }
+}
+async function exportBackup(){
+  const name=backupName(), text=JSON.stringify(S,null,2);
+  const h=await getBackupDirHandle();
+  if(h&&await ensurePerm(h)){
+    try{
+      const fn=await writeBackup(h);
+      toast('已存入工作区备份目录：<b>'+esc(fn)+'</b>（'+esc(h.name)+'）','ok');
+      return;
+    }catch(e){toast('写入目录失败，改用下载方式','warn')}
+  }
+  if(h){
+    download(name,text,'application/json');
+    toast('未获得目录写入权限，已改为下载到浏览器下载夹','warn');
+    return;
+  }
+  openModal({title:'导出备份到哪里？',size:'sm',
+    body:'<div class="col"><div class="sm">推荐直接写入工作区的 <b>07_工作台/backup/</b> 目录 —— 授权一次后，以后每次导出都自动写入，并随 Git 备份到云端。</div>'
+      +(fsSupported()?'':'<div class="warnbox">当前浏览器不支持「直接写入文件夹」，请用「仅下载」后再把文件移动到 07_工作台/backup/。</div>')
+      +'</div>',
+    foot:'<button class="btn" data-mclose>取消</button><button class="btn" id="__dl">仅下载</button>'
+      +(fsSupported()?'<button class="btn primary" id="__pick">选择工作区备份目录</button>':''),
+    onOpen:function(root){
+      const b=root.querySelector('#__pick');
+      if(b)b.onclick=function(){root.remove();pickBackupDir()};
+      root.querySelector('#__dl').onclick=function(){
+        root.remove();download(backupName(),text,'application/json');
+        toast('已下载，请手动移动到 07_工作台/backup/','ok');
+      };
+    }});
+}
+function importBackup(file){
+  const r=new FileReader();
+  r.onload=()=>{
+    let o=null;
+    try{o=JSON.parse(r.result)}catch(e){}
+    if(!o||!o.settings||!Array.isArray(o.customers)){toast('导入失败：不是本工作台导出的备份文件','bad');return}
+    confirmBox('导入将覆盖当前全部数据（建议先导出当前数据留底）。确认覆盖导入？',()=>{
+      clearTimeout(saveT);localStorage.setItem(KEY,JSON.stringify(o));location.reload();
+    },'覆盖导入');
+  };
+  r.readAsText(file,'utf-8');
+}
+
+/* ---- 到期徽章 / Tab 切换 ---- */
+function dueTodos(){const t=todayStr();return S.todos.filter(x=>!x.done&&x.due&&x.due<=t)}
+function dueCustomers(){const t=todayStr();return S.customers.filter(c=>c.nextAt&&c.nextAt<=t)}
+function refreshBadges(){
+  const b=$('#badgeTodo');
+  if(b){const n=dueTodos().length;b.textContent=n;b.classList.toggle('hidden',!n)}
+  document.title=(dueTodos().length?'('+dueTodos().length+') ':'')+'ATS 外贸工作台';
+}
+const RENDER={};
+function switchTab(name){
+  curTab=name;
+  $$('#tabs .tabbtn').forEach(b=>b.classList.toggle('active',b.dataset.tab===name));
+  ['crm','tpl','market','tools','todo'].forEach(t=>$('#tab-'+t).classList.toggle('hidden',t!==name));
+  if(RENDER[name])RENDER[name]();
+  refreshBadges();
+}
+/* ---- 全局事件委托 ---- */
+document.addEventListener('click',e=>{
+  const el=e.target.closest('[data-act]');if(!el)return;
+  const f=ACTIONS[el.dataset.act];if(f)f(el.dataset,el,e);
+});
+document.addEventListener('change',e=>{
+  const el=e.target.closest('[data-chg]');if(!el)return;
+  const f=ACTIONS[el.dataset.chg];if(f)f(el.dataset,el,e);
+});
+document.addEventListener('input',e=>{
+  const el=e.target.closest('[data-inp]');if(!el)return;
+  const f=ACTIONS[el.dataset.inp];if(f)f(el.dataset,el,e);
+});
+function fillTzList(){
+  const dl=$('#tzlist');if(!dl)return;
+  let list=[];
+  try{list=Intl.supportedValuesOf('timeZone')}catch(e){list=['Asia/Shanghai','Europe/Rome','Europe/Brussels','Europe/London','Europe/Paris','Europe/Berlin','Europe/Madrid','Europe/Warsaw','Europe/Istanbul','Europe/Moscow','Africa/Algiers','Africa/Cairo','Africa/Lagos','Asia/Dubai','Asia/Riyadh','Asia/Bangkok','Asia/Singapore','Asia/Kolkata','America/New_York','America/Los_Angeles','America/Sao_Paulo','America/Mexico_City','Australia/Sydney']}
+  dl.innerHTML=list.map(t=>'<option value="'+t+'">').join('');
+}

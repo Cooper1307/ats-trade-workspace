@@ -7,8 +7,8 @@
 - 协作铁律：①术语附一句人话定义，机械/流程先讲是什么、为什么重要；②复杂判断=结论+依据+下一步；③回复说人话少格式，写文件可结构化（humanize 只约束对外英文）；④填写值必溯源（`文件:行号` 或 图内位置），口头指示先逐字照录存档再引用；⑤时间只取系统时间（`Get-Date`），禁止 AI 推断；⑥一次性/存档文件名带 YYYYMMDD；⑦外贸=零度忠实，结论一律 `[建议]`，终裁权在用户。
 
 ## 目录与数据流
-- 目录：00_Inbox(唯一入口) / 01_原始素材(只读) / 02_转写稿 / 03_distilled(唯一真源，编号01~21) / 04_审核记录(命名 `[类型]_[对象]_[YYYYMMDD]_审核.md`) / 05_归档 / .codebuddy
-- 03_distilled：README=索引；`data/ats_master.json`=机器可读主数据；新素材→更新编号文件+JSON。18=定向征品发品实盘；19=AI Studio 上传硬门槛；20=破零开单作战方案（三武器 RFQ/访客营销/数字人直播截流）；21=供应链与货代SOP（来源为幕布网页存档，数量断言 `[待核]`）。
+- 目录：00_Inbox(唯一入口) / 01_原始素材(只读) / 02_转写稿 / 03_distilled(唯一真源，编号01~22) / 04_审核记录(命名 `[类型]_[对象]_[YYYYMMDD]_审核.md`) / 05_归档 / .codebuddy
+- 03_distilled：README=索引；`data/ats_master.json`=机器可读主数据；新素材→更新编号文件+JSON。18=定向征品发品实盘；19=AI Studio 上传硬门槛；20=破零开单作战方案（三武器 RFQ/访客营销/数字人直播截流）；21=供应链与货代SOP（来源为幕布网页存档，数量断言 `[待核]`）；22=工位接待直播SOP（用户提供、生成方未标明；算法/时段/阈值等 8 条平台规则断言 `[待核]`，与 20 号武器3互补）。
 - `prompts/P3_AIStudio_总控SOP`=SI v4 快照，升级只追加不删 v4。02号§六=在谈线索（Murat/Jocelyn/Wasuphon/Stefano/ToroToro/Hussein/FellSaeed/Janez/Eugenio/David/直播Max）。
 - AI Studio 上传硬门槛：图片仅 PNG/JPEG/WEBP/HEIC/HEIF（AVIF 不行，淘宝素材常伪装扩展名须魔数归一）；≤10MB/文件；音频先切片 mono 24kHz 64kbps；文本直接粘贴；历史导出 JSON 永不回传。
 - 网页存档转文本：`pandoc -t plain --wrap=none`（别用 `-t gfm`）。
@@ -24,7 +24,7 @@
 
 ## 工具链与环境坑（Windows/PowerShell）
 - 工具选型铁律：优先通用 CLI，不写一次性脚本；非管理员装工具 `winget --scope user`；工具可装 C:，数据必须落 D:。
-- 已装：ffmpeg 7.1.1+ffprobe、PyMuPDF/pypdf、Pillow 11+（原生 AVIF）。未装：ImageMagick/pngquant/exiftool/tesseract。假阳性：`convert`=磁盘工具、`gm`=Get-Member。
+- 已装：ffmpeg 7.1.1+ffprobe、PyMuPDF/pypdf、Pillow 11+（原生 AVIF）、yuque-dl 1.0.86（npm -g，抓语雀知识库：目录还原+图片本地化+`--incremental` 增量）。未装：ImageMagick/pngquant/exiftool/tesseract。假阳性：`convert`=磁盘工具、`gm`=Get-Member。
 - tools/ 自研：`img_1x1.ps1`（阿里主图1:1批转；单文件作 `-In` 触发参数歧义→先复制到临时目录按目录处理）、`img_norm.ps1`（图片归一）、`aistudio_extract.py`（导出去噪；`Branch of`=链式快照最深前缀=活会话，createTime+8h=北京时间）、`ai_upload_prep.py`（上传体检，`--go` 出 `_upload/`+MANIFEST）、`disk_scan.py`/`rm_tree.py`/`ditto_orphan_clean.py`（默认干跑 `--go` 才删）、`clash_api.py`（Clash 诊断）、`media_rename.py`/`contact_sheet.py`（批量改名/编号联络表，均支持 `--filter notprefix:ats-`）、`video_firstframe.py`、`dup_scan.py`（MD5 查重）。
 - PS 坑：命令通道吞 `$` → 复杂逻辑写 Python；`Get-ChildItem` 通配符仅最后一段生效；`python -c` 内联中文不可靠（写临时 .py 跑完删）；pip 不在 PATH（`python -m pip`）；删除勿 `shutil.rmtree`（用 os.remove+os.rmdir，大批量用 `cmd /c rmdir /s /q`，批准超时≠拒绝）；重写 .ps1 必须重存 UTF-8 BOM（`[IO.File]::WriteAllText`）；双引号内 `$x:` 被当作用域限定符须反引号转义。
 - ffmpeg 7.x：单图输出必须 `-frames:v 1 -update 1`；RGBA 压白底 `color=white[bg];[bg][0:v]overlay,format=rgb24`。看图三件套：24×24 灰度字符矩阵 / geq 白像素占比（白底主图 60–80%）/ 四角 crop+signalstats 查贴边。保真增强：AI 生图必改内容；preserve exactly 一律算法增强（hqdn3d+lanczos+unsharp 仅亮度）。
@@ -39,7 +39,9 @@
 - 产品归属纠偏（09-19 MD5）：universial propeller=**叉车传动轴**；麦克纳姆轮夹 Weixin 513–529=传动轴重复图；CDD10R/260918-180051=AGV 场景图；氢燃料夹=绿色 telehandler 展会图。全目录重复 65 组 137 文件约 112MB（未删）。
 - 定价边界：14 号方法论系 AI 推算仅粗估不得定稿；顺序=先工厂实价再套系数公式；大件运杂费实付 ¥200–400；上架前必做竞品前 10 比价。BDD 口径：汇率 6.7、系数 1.2–1.3（按量递减）、单配置单链接×16 条。CBD15C 价格冲突未决（等厂家实价）。
 - **汇率口径（09-22 核查，记录 `04_审核记录/联网核查记录_20260922.md`）**：USD/CNY 实测 **6.7102**（open.er-api，UTC 00:02 更新；欧洲央行 6.6954；中间价 6.7487、在岸 6.6955）→ 与 BDD 口径 6.7 吻合。**免费公开接口均为日更，没有分钟级实时行情**；对外报价/PI 汇率以**中行现汇价**或公司核算口径为准，且须注明汇率基准日。工作台 `SEED.fxFallback` 已刷新为 09-22 值并标注"非实时"（旧值 7.12 偏差 −5.8%，TRY/INR/PHP 等偏差 −16%~−34%，用旧值报价会吞毛利）。
+- **阿里国际站官方规则库（语雀）已全量落盘（09-22）**：源 `alibabaproduct.yuque.com/hf48q2/tomcfg`（公开库）→ `00_Inbox/yuque_国际站商品空间/`（99 篇 md + 1043 图，约 1.06GB，图片已本地化）；更新：`yuque-dl "<url>" -d "<dir>" --incremental`。2 篇需登录未抓（Excel发品使用教程、商品卖点上线）。
 - 阿里硬门槛：主图 1:1（>640×640、≤1000×1000、≤5M、jpg/png）比例不合规即出局；详情图宽 ≥1200 只收 jpg/png。商品分组=自定义货架（三级、一级≤20、总数≤200）。卖点新规（09-16）：`Title: Content` 格式、大写开头、建议正好 5 条、≤2000 字符；**禁 `Φ` `%` `&` `/` `"` `•` 及手写序号**（`%`→Percent、`&`→and、`/`→to/or）；5 维度=核心亮点/重要功能/材质规格尺寸/场景体验/配件支持。多证书：最大风险「品证不符」，绑 1 张激活质量分；ISO9001 属体系证书发品处无法勾。定招「支持英国」由运费模板覆盖国家决定，全球统一美金价一律不勾。参数表对外遵 VDI 2198（`Φ` 可用），**阿里后台字段禁 `Φ`**。
+- **多语言标题三条约定（09-22 与外站 AI 锁定，存档 `06_Prompt/标题多语言设置笔记_20260922.md`）**：①多语言标题按阿里后台弹窗从上到下顺序**线性输出**（方便从上往下复制粘贴；弹窗真实顺序 `[待核]`——外站 AI 两份清单不一致：18 语种版英语打头 vs 17 语种版德语打头无英语，疑英语=主语言单独填，序号"19"系渲染错乱）；②标题一律**不加 "ATS"**；③字符**≤128**。下次发品须截后台弹窗图核实顺序。
 - 主题 18291824=叉车双叉套吊钩 Forklift Fork Hook Attachment：$65/$55、MOQ≤1、交期≤8 天、到货保障英国、包装 50×25×25cm/14kg、HS 84312000、SKU `ATS-FFH1000`。
 - CE/贴牌（09-17 联网核查，`04_审核记录/联网核查记录_20260917.md`）：贴牌方在欧盟=法律制造商，须自行合格评定、签 DoC、贴 CE、对整机负责，技术文件与 DoC 留 ≥10 年；机械指令 2006/42/EC 附录 I §1.7.3 铭牌法定最低 6 项，**禁对 CE 标 pre/post-date**；2006/42/EC 至 2027-01-20 由 Regulation (EU) 2023/1230 取代。严禁自行加贴 CE 或改原铭牌/年份；后台型号必须与实物铭牌一致（型号字段疑非必填 `[待核]`，无法保证兑付前宁可不填）。属公司合规架构，上升 Max 决策。
 - 对外身份口径（待 Max 确认）：不自称「采购负责人」；建议「ATS 跨境电商部 Cooper，负责欧洲市场供应链选品与产品参数对接」；不承诺公司不认的价格/账期、不虚构资质、不签无权签的文件。
@@ -48,6 +50,7 @@
 - 标准时效（09-21 核查）：**EN 1757-1:2001 已废止**（被 EN ISO 3691-5 取代；EN 1757:2022 仅平台车）；对外标准引用一律以工厂 DoC 为准；意大利语说明书系 2006/42/CE 法定要求。
 - 判「编造」前先要证据（09-21 教训）：外站 AI 材料断真伪时，「工作区检索无出处」≠ 不存在（截图类证据常未入库）；先向用户索取原始截图再下结论。
 - 产品档案（09-21 建，同日二次复核改判）：`01_原始素材/产品发布素材/2026年9月21日市场热卖/产品档案_基准图GroundTruth_20260921.md`＝Roll Container with Liner（主称谓唯一值；洗涤场景叫 Laundry/Linen Roll Trolley；拣货车剔除）基准图特征档案 + 6 条红线 + 5 维排查。改判：图内"前高后低/上宽下窄"＝**拍摄透视畸变**（keystone+近大远小，高机位俯拍），实物标准直角长方体 `[厂家正侧图/图纸待确认]`；颜色属性唯一值 Beige（RAL 色号待厂家）；尺寸图必须画直角长方体；网传 850×735×1700mm 系欧洲标准规格参考值，不得当本品尺寸填写。盲区（长方体确认/布套固定方式/后轮/材质/尺寸承重/型号铭牌）未核实禁写。同日存档同目录《平台反馈_防尘围帘架商品纠错_20260921.md》（对竞品误标"防尘围帘/隔断"的平台纠错反馈，正文 274 字复核 ✔，备注含内部 [建议] 不随文提交）。
+- 产品档案（09-22 建）：`01_原始素材/产品发布素材/2026年9月22日/产品档案_基准图GroundTruth_托盘货架_20260922.md`（+同目录基准图 PNG 已落盘）＝**Selective Pallet Racking 横梁式托盘货架**：2 跨×3 层、3 立柱框连体（1主+1副）、蓝柱橙梁、8 木托盘点数一致；**疑 3D 渲染图非实拍**（实物细节不可确证）；图中木托盘判展示道具非供货范围 `[推断]`；孔型/承重/尺寸全盲区禁写；归属疑似 slug `heavy-duty-pallet-rack` 待确认。体例＝外站 AI 归档逐字照录 + CodeBuddy 独立复核判定表双轨。
 
 ## 数据落盘（硬性要求）
 - 全部数据尽量落 D 盘：OneDrive Personal=`D:\MyData\OneDrive`；工作区=`D:\MyData\projects\...`；OneDrive Business1=`D:\MyData\OneDriveBusiness1`；坚果云登录时同步目录指 D 盘。

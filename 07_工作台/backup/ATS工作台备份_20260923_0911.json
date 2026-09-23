@@ -1,0 +1,1397 @@
+{
+  "ver": 1,
+  "settings": {
+    "theme": "light",
+    "base": "CNY",
+    "manual": {},
+    "notify": true,
+    "backupDir": "backup",
+    "my": {
+      "name": "Cooper",
+      "company": "ATS INTERNATIONAL TRADING",
+      "email": "",
+      "phone": "",
+      "myTz": ""
+    },
+    "pack": {
+      "ctn": "custom",
+      "custom": {
+        "L": 1203,
+        "W": 235,
+        "H": 270,
+        "maxLoad": 26000
+      },
+      "rows": [
+        {
+          "name": "",
+          "L": "",
+          "W": "",
+          "H": "",
+          "kg": "",
+          "qty": ""
+        }
+      ]
+    },
+    "quote": {
+      "cost": "",
+      "qty": "1",
+      "fee": "",
+      "rate": "",
+      "k": "1.25",
+      "freight": ""
+    }
+  },
+  "cities": [
+    {
+      "id": "c01",
+      "name": "米兰",
+      "flag": "🇮🇹",
+      "tz": "Europe/Rome",
+      "ws": "09:00",
+      "we": "18:00",
+      "wd": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "star": 1
+    },
+    {
+      "id": "c02",
+      "name": "布鲁塞尔",
+      "flag": "🇧🇪",
+      "tz": "Europe/Brussels",
+      "ws": "09:00",
+      "we": "18:00",
+      "wd": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "star": 1
+    },
+    {
+      "id": "c03",
+      "name": "阿尔及尔",
+      "flag": "🇩🇿",
+      "tz": "Africa/Algiers",
+      "ws": "09:00",
+      "we": "17:00",
+      "wd": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "star": 1
+    },
+    {
+      "id": "c04",
+      "name": "迪拜",
+      "flag": "🇦🇪",
+      "tz": "Asia/Dubai",
+      "ws": "09:00",
+      "we": "18:00",
+      "wd": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "star": 1
+    },
+    {
+      "id": "c05",
+      "name": "利雅得",
+      "flag": "🇸🇦",
+      "tz": "Asia/Riyadh",
+      "ws": "09:00",
+      "we": "18:00",
+      "wd": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "star": 1
+    },
+    {
+      "id": "c06",
+      "name": "伊斯坦布尔",
+      "flag": "🇹🇷",
+      "tz": "Europe/Istanbul",
+      "ws": "09:00",
+      "we": "18:00",
+      "wd": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "star": 1
+    },
+    {
+      "id": "c07",
+      "name": "伦敦",
+      "flag": "🇬🇧",
+      "tz": "Europe/London",
+      "ws": "09:00",
+      "we": "18:00",
+      "wd": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "id": "c08",
+      "name": "纽约",
+      "flag": "🇺🇸",
+      "tz": "America/New_York",
+      "ws": "09:00",
+      "we": "18:00",
+      "wd": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "id": "c09",
+      "name": "洛杉矶",
+      "flag": "🇺🇸",
+      "tz": "America/Los_Angeles",
+      "ws": "09:00",
+      "we": "18:00",
+      "wd": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "id": "c10",
+      "name": "圣保罗",
+      "flag": "🇧🇷",
+      "tz": "America/Sao_Paulo",
+      "ws": "09:00",
+      "we": "18:00",
+      "wd": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "id": "c11",
+      "name": "墨西哥城",
+      "flag": "🇲🇽",
+      "tz": "America/Mexico_City",
+      "ws": "09:00",
+      "we": "18:00",
+      "wd": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "id": "c12",
+      "name": "华沙",
+      "flag": "🇵🇱",
+      "tz": "Europe/Warsaw",
+      "ws": "09:00",
+      "we": "17:00",
+      "wd": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "id": "c13",
+      "name": "马德里",
+      "flag": "🇪🇸",
+      "tz": "Europe/Madrid",
+      "ws": "09:00",
+      "we": "18:00",
+      "wd": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "id": "c14",
+      "name": "阿姆斯特丹",
+      "flag": "🇳🇱",
+      "tz": "Europe/Amsterdam",
+      "ws": "09:00",
+      "we": "18:00",
+      "wd": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "id": "c15",
+      "name": "开罗",
+      "flag": "🇪🇬",
+      "tz": "Africa/Cairo",
+      "ws": "09:00",
+      "we": "17:00",
+      "wd": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ]
+    },
+    {
+      "id": "c16",
+      "name": "拉各斯",
+      "flag": "🇳🇬",
+      "tz": "Africa/Lagos",
+      "ws": "09:00",
+      "we": "17:00",
+      "wd": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "id": "c17",
+      "name": "约翰内斯堡",
+      "flag": "🇿🇦",
+      "tz": "Africa/Johannesburg",
+      "ws": "09:00",
+      "we": "17:00",
+      "wd": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "id": "c18",
+      "name": "孟买",
+      "flag": "🇮🇳",
+      "tz": "Asia/Kolkata",
+      "ws": "10:00",
+      "we": "19:00",
+      "wd": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "id": "c19",
+      "name": "曼谷",
+      "flag": "🇹🇭",
+      "tz": "Asia/Bangkok",
+      "ws": "09:00",
+      "we": "18:00",
+      "wd": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "id": "c20",
+      "name": "新加坡",
+      "flag": "🇸🇬",
+      "tz": "Asia/Singapore",
+      "ws": "09:00",
+      "we": "18:00",
+      "wd": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "id": "c21",
+      "name": "吉隆坡",
+      "flag": "🇲🇾",
+      "tz": "Asia/Kuala_Lumpur",
+      "ws": "09:00",
+      "we": "18:00",
+      "wd": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "id": "c22",
+      "name": "雅加达",
+      "flag": "🇮🇩",
+      "tz": "Asia/Jakarta",
+      "ws": "09:00",
+      "we": "17:00",
+      "wd": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "id": "c23",
+      "name": "悉尼",
+      "flag": "🇦🇺",
+      "tz": "Australia/Sydney",
+      "ws": "09:00",
+      "we": "17:30",
+      "wd": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "id": "c24",
+      "name": "莫斯科",
+      "flag": "🇷🇺",
+      "tz": "Europe/Moscow",
+      "ws": "09:00",
+      "we": "18:00",
+      "wd": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ]
+    }
+  ],
+  "templates": [
+    {
+      "id": "t01",
+      "cat": "首次破冰",
+      "name": "首次开发信 · 仓储搬运设备",
+      "subject": "Warehouse equipment supply for {Country} -- electric stackers and spare parts",
+      "body": "Dear {CustomerName},\n\nThis is {MyName} from {MyCompany} in China. We supply warehouse and light construction equipment to overseas distributors.\n\nOur main lines: electric stackers, pallet trucks, scissor lift tables, racking and 900+ forklift spare part SKUs.\n\nWhich models sell well in {Country}? Send me your target specs and I will quote FOB prices within 24 hours.\n\nBest regards,\n{MyName}\n{MyCompany}\n{MyEmail} | {MyPhone}"
+    },
+    {
+      "id": "t02",
+      "cat": "首次破冰",
+      "name": "RFQ 首次回复并报价",
+      "subject": "Re: RFQ {Product} -- offer from {MyCompany}",
+      "body": "Dear {CustomerName},\n\nThank you for your RFQ on {Product}. Please see our offer:\n- Model: {Product}\n- Quantity: {Qty}\n- Unit price: {Price} FOB Shanghai\n- Valid until: {ValidUntil}\n\nLead time is 25 days after deposit. If your specs differ, send the details and I will adjust the offer today.\n\nBest regards,\n{MyName} | {MyCompany}"
+    },
+    {
+      "id": "t03",
+      "cat": "报价后追踪",
+      "name": "报价后 3 天跟进",
+      "subject": "Follow-up: our offer for {Product}",
+      "body": "Dear {CustomerName},\n\nI am following up on our offer for {Product} sent on {Date}.\n\nDo you need any clarification on specs, price or lead time? If the price is above your target, tell me your target and I will check with the factory.\n\nLooking forward to your feedback.\n\nBest regards,\n{MyName}"
+    },
+    {
+      "id": "t04",
+      "cat": "报价后追踪",
+      "name": "报价有效期最后提醒",
+      "subject": "Price valid until {ValidUntil} -- {Product}",
+      "body": "Dear {CustomerName},\n\nA quick reminder: our quotation for {Product} is valid until {ValidUntil}.\n\nMaterial costs may change after that date. If you plan to order, please confirm this week so I can lock the current price for you.\n\nBest regards,\n{MyName}"
+    },
+    {
+      "id": "t05",
+      "cat": "展会后跟进",
+      "name": "展会认识后跟进",
+      "subject": "Great meeting you at {Event} -- {Product}",
+      "body": "Dear {CustomerName},\n\nThank you for visiting our booth at {Event}. It was a pleasure to discuss {Product} with you.\n\nAs promised, the catalogue and price list are attached. Tell me the models you prefer and I will prepare a formal quotation with FOB and CIF prices.\n\nBest regards,\n{MyName}"
+    },
+    {
+      "id": "t06",
+      "cat": "激活老客户",
+      "name": "长期未回复激活（不纠缠）",
+      "subject": "Any update on {Product}?",
+      "body": "Dear {CustomerName},\n\nI wrote to you earlier about {Product} but have not heard back.\n\nIf the project is on hold, just let me know and I will keep the file open. If your priorities changed, I am still glad to help when the timing is right.\n\nMay I ask about your current plan?\n\nBest regards,\n{MyName}"
+    },
+    {
+      "id": "t07",
+      "cat": "订单与物流",
+      "name": "交期与发货通知",
+      "subject": "Shipment update -- PI {PINo}",
+      "body": "Dear {CustomerName},\n\nGoods under PI {PINo} are ready. ETD is {Date1} and ETA at {Port} is around {Date2}.\n\nI will send the packing list, loading photos and B/L copy right after loading. Please arrange the balance payment so we can release the documents on time.\n\nBest regards,\n{MyName}"
+    },
+    {
+      "id": "t08",
+      "cat": "订单与物流",
+      "name": "礼貌催付尾款",
+      "subject": "Payment reminder -- PI {PINo}",
+      "body": "Dear {CustomerName},\n\nA kind reminder that the balance of PI {PINo} ({Price}) is due, and we have not received it yet.\n\nDocuments will be released right after payment arrives. If the payment is already arranged, please share the bank slip and ignore this message.\n\nBest regards,\n{MyName}"
+    },
+    {
+      "id": "t09",
+      "cat": "节日问候",
+      "name": "圣诞与新年祝福",
+      "subject": "Season greetings from {MyCompany}",
+      "body": "Dear {CustomerName},\n\nThank you for your trust and support this year. Wish you a merry Christmas and a prosperous new year.\n\nOur office will be closed from {Date1} to {Date2}. For urgent matters, reach me by email or WhatsApp anytime.\n\nBest regards,\n{MyName}"
+    },
+    {
+      "id": "t10",
+      "cat": "节日问候",
+      "name": "开斋节祝福 Eid Mubarak",
+      "subject": "Eid Mubarak from {MyCompany}",
+      "body": "Dear {CustomerName},\n\nEid Mubarak to you and your family. Thank you for your trust and support over the past months.\n\nMay this festive season bring health, happiness and good business to you.\n\nBest regards,\n{MyName}"
+    },
+    {
+      "id": "t11",
+      "cat": "售后与复购",
+      "name": "发货后回访与复购引导",
+      "subject": "How is the {Product} working?",
+      "body": "Dear {CustomerName},\n\nThe {Product} shipped on {Date1} -- how is it running so far? Feedback on quality or packing is always welcome.\n\nIf you need spare parts, we keep 900+ SKUs in stock for fast dispatch. Tell me your next purchase plan and I will prepare prices in advance.\n\nBest regards,\n{MyName}"
+    }
+  ],
+  "markets": [
+    {
+      "id": "m01",
+      "region": "欧洲",
+      "country": "意大利",
+      "flag": "🇮🇹",
+      "hot": [
+        "中小型剪叉升降平台 · 小车间/汽修厂刚需 —— [通用参考]",
+        "手动与半电动堆高车 · 轻工业仓储 —— [通用参考]"
+      ],
+      "packing": "木箱加固；整托清点；重视包装外观",
+      "compliance": "CE 为强制门槛：机械指令 2006/42/EC，2027-01-20 起由 Regulation (EU) 2023/1230 取代 —— 已核 04_审核记录/联网核查记录_20260917.md",
+      "culture": "重关系、爱打电话；8 月全月假期联络减少；英语可用，意语更亲切",
+      "note": "线索 Stefano（巴里港 CIF 方案，运费倒挂教训）—— 02_客户档案 §六"
+    },
+    {
+      "id": "m02",
+      "region": "欧洲",
+      "country": "比利时",
+      "flag": "🇧🇪",
+      "hot": [
+        "仓储搬运设备 · 经安特卫普港分拨至欧洲内陆 —— [通用参考]"
+      ],
+      "packing": "欧标托盘常见；单据需英文/荷语可选",
+      "compliance": "CE 强制（同欧盟）",
+      "culture": "荷语/法语/英语并用；邮件正式，回复偏慢需跟进",
+      "note": "客户档案现有 TRILIGHT 在马来西亚，比利时暂无在跟客户"
+    },
+    {
+      "id": "m03",
+      "region": "欧洲",
+      "country": "德国",
+      "flag": "🇩🇪",
+      "hot": [
+        "高品质堆高车/升降台 · 参数敏感型采购 —— [通用参考]"
+      ],
+      "packing": "包装与标识要求严格，缺件投诉率高",
+      "compliance": "CE + 常被要求 TÜV 报告 [待核]",
+      "culture": "直接、守时、重合同细节；报价要留余量别报虚价",
+      "note": ""
+    },
+    {
+      "id": "m04",
+      "region": "欧洲",
+      "country": "法国",
+      "flag": "🇫🇷",
+      "hot": [
+        "300kg 钢制/防滑四轮平台手推车 · 区域热卖 —— 来源 06_Prompt/供不应求产品筛选_20260915（图 5）"
+      ],
+      "packing": "商超/海外仓批量采购常整柜",
+      "compliance": "CE 强制（同欧盟）",
+      "culture": "法语邮件回复率更高；8 月假期；谈判重礼仪",
+      "note": ""
+    },
+    {
+      "id": "m05",
+      "region": "欧洲",
+      "country": "波兰",
+      "flag": "🇵🇱",
+      "hot": [
+        "仓储与电商仓配设备增长，价格敏感 —— [通用参考]"
+      ],
+      "packing": "中欧班列/卡航可做急单 —— 21_供应链与货代SOP §三",
+      "compliance": "CE 强制（同欧盟）",
+      "culture": "务实直接，重价格与交期",
+      "note": ""
+    },
+    {
+      "id": "m06",
+      "region": "欧洲",
+      "country": "克罗地亚",
+      "flag": "🇭🇷",
+      "hot": [
+        "升降类设备 —— 线索 ToroToro（已纠偏 108kg 实测，推 $210 样机）02_客户档案 §六"
+      ],
+      "packing": "小批量样机先行",
+      "compliance": "CE 强制（同欧盟）",
+      "culture": "回复慢，需多次温和跟进",
+      "note": ""
+    },
+    {
+      "id": "m07",
+      "region": "中东",
+      "country": "阿联酋",
+      "flag": "🇦🇪",
+      "hot": [
+        "仓储搬运设备 · 迪拜转口整个中东与东非 —— [通用参考]"
+      ],
+      "packing": "转口货物唛头与单据要干净规范",
+      "compliance": "ECAS/ESMA 认证常被提及 [待核]",
+      "culture": "英语/阿语；周末安排存在分歧（政府周一至五，私营有周五六）[待核]，约见前先确认",
+      "note": ""
+    },
+    {
+      "id": "m08",
+      "region": "中东",
+      "country": "沙特",
+      "flag": "🇸🇦",
+      "hot": [
+        "大项目采购潜力，重型仓储设备 —— [通用参考]"
+      ],
+      "packing": "整柜发运为主",
+      "compliance": "SASO / SABER 认证平台 [待核]",
+      "culture": "周五六周末；谈判节奏慢、重关系与耐心",
+      "note": ""
+    },
+    {
+      "id": "m09",
+      "region": "中东",
+      "country": "土耳其",
+      "flag": "🇹🇷",
+      "hot": [
+        "本地制造能力强、竞争激烈；对欧转口活跃 —— [通用参考]"
+      ],
+      "packing": "陆运/海陆联运常见",
+      "compliance": "CE 常见（对欧出口）",
+      "culture": "里拉波动大：报价必须写有效期；忌纯机翻长文 —— Hussein 教训 02_客户档案 §六",
+      "note": ""
+    },
+    {
+      "id": "m10",
+      "region": "北非",
+      "country": "阿尔及利亚",
+      "flag": "🇩🇿",
+      "hot": [
+        "工业与仓储设备 · 公司重点市场（01_主体）"
+      ],
+      "packing": "清关文件要求严格 [通用参考]",
+      "compliance": "进口管制与信用证结算常见 [待核]",
+      "culture": "法语为主，阿语亦可；政府项目占比高、节奏慢",
+      "note": "公司主体文件明确目标市场含阿尔及利亚 —— 03_distilled/01_主体_公司与团队.md"
+    },
+    {
+      "id": "m11",
+      "region": "北非",
+      "country": "埃及",
+      "flag": "🇪🇬",
+      "hot": [
+        "价格敏感型采购；转口非洲腹地 —— [通用参考]"
+      ],
+      "packing": "单据合规要求高",
+      "compliance": "CO 等原产地文件 [通用参考]",
+      "culture": "英语/阿语；周五六周末",
+      "note": ""
+    },
+    {
+      "id": "m12",
+      "region": "东南亚",
+      "country": "泰国",
+      "flag": "🇹🇭",
+      "hot": [
+        "剪叉式升降台 · 线索 Wasuphon（350kg/1.3m/台面 915×500，报价 $205 推打样）02_客户档案 §六"
+      ],
+      "packing": "中泰专线：陆运/海运双清包税，3~5 天，广州/义乌直发曼谷 —— 21_供应链与货代SOP §三",
+      "compliance": "TISI 认证部分品类 [待核]",
+      "culture": "Line/微信沟通；重人情，先做样品",
+      "note": ""
+    },
+    {
+      "id": "m13",
+      "region": "东南亚",
+      "country": "菲律宾",
+      "flag": "🇵🇭",
+      "hot": [
+        "镀锌带轮铁丝周转箱/折叠物流周转车 · 区域热卖：一次 100~300 台直接塞满 40HQ —— 来源 06_Prompt/爆单品类推荐_20260915",
+        "电商仓储基建爆发，本地缺金属加工供应链 —— 同上来源"
+      ],
+      "packing": "整柜发运、强调可折叠省运费的卖点",
+      "compliance": "[待核]",
+      "culture": "英语通行；价格敏感但要强调耐用性",
+      "note": "可借\"手推车/周转车\"流量带动店铺权重"
+    },
+    {
+      "id": "m14",
+      "region": "东南亚",
+      "country": "马来西亚",
+      "flag": "🇲🇾",
+      "hot": [
+        "现有客户 TRILIGHT（已购 14 台 F20 PDA，潜在二开：防静电推车）02_客户档案 §六"
+      ],
+      "packing": "北赖自由工业区清关，地址含空格 Kawasan Perusahaan Bebas Perai（易错）",
+      "compliance": "SIRIM 部分品类 [待核]",
+      "culture": "中文/英语/马来语通行；华人客户沟通直接",
+      "note": "发票 Terms 建议注明 CIF Penang"
+    },
+    {
+      "id": "m15",
+      "region": "南亚",
+      "country": "印度",
+      "flag": "🇮🇳",
+      "hot": [
+        "价格极度敏感；小型堆高车与手推车 — [通用参考]"
+      ],
+      "packing": "拼箱常见",
+      "compliance": "BIS 认证 [待核]",
+      "culture": "英语通行；砍价狠，报价预留空间",
+      "note": ""
+    },
+    {
+      "id": "m16",
+      "region": "拉美",
+      "country": "智利",
+      "flag": "🇨🇱",
+      "hot": [
+        "300kg 钢制平台车 · 区域热卖 —— 来源 06_Prompt/供不应求产品筛选_20260915（图 3）",
+        "液压柴油移动式牵引升降工作台 · 区域热卖 —— 同上（图 2）"
+      ],
+      "packing": "南美专线货代关键；海运周期长",
+      "compliance": "[待核]",
+      "culture": "西语；线索 Eugenio（400kg 升降车被前任报 $700 运费吓跑）02_客户档案 §六",
+      "note": ""
+    },
+    {
+      "id": "m17",
+      "region": "拉美",
+      "country": "墨西哥",
+      "flag": "🇲🇽",
+      "hot": [
+        "伸缩臂式/移动式液压升降平台 · 区域热卖 —— 来源 06_Prompt/供不应求产品筛选_20260915（图 4）"
+      ],
+      "packing": "北美内陆运输可拼柜",
+      "compliance": "NOM 认证 [待核]",
+      "culture": "西语；清关复杂 [通用参考]",
+      "note": ""
+    },
+    {
+      "id": "m18",
+      "region": "北美",
+      "country": "美国",
+      "flag": "🇺🇸",
+      "hot": [
+        "手动 0.5 吨 1600mm 堆高机 · 区域热卖引流款（农场/车库/小商铺刚需）—— 来源 06_Prompt/供不应求产品筛选_20260915（图 1）",
+        "伸缩臂式移动高空作业平台 · 区域热卖 —— 同上（图 4）"
+      ],
+      "packing": "小件快递/整托皆可；注意箱唛英制单位",
+      "compliance": "UL/ANSI 常被要求 [待核]",
+      "culture": "单位红线：美制磅(lbs)与公制吨必须先锁死再签约 —— Murat 案例 02_客户档案 §六",
+      "note": "可做\"引流款带高端款\"的店铺打法"
+    },
+    {
+      "id": "m19",
+      "region": "北美",
+      "country": "加拿大",
+      "flag": "🇨🇦",
+      "hot": [
+        "四轮平台式金属手推车 · 区域热卖 —— 来源 06_Prompt/供不应求产品筛选_20260915（图 5）"
+      ],
+      "packing": "北美内陆派送，注意偏远附加费",
+      "compliance": "CSA/UL [待核]",
+      "culture": "英语/法语；沟通礼貌务实",
+      "note": ""
+    },
+    {
+      "id": "m20",
+      "region": "大洋洲",
+      "country": "澳大利亚",
+      "flag": "🇦🇺",
+      "hot": [
+        "300kg 工业四轮防滑平台手推车 · 区域热卖 —— 来源 06_Prompt/供不应求产品筛选_20260915（图 2）"
+      ],
+      "packing": "海运整柜/拼箱；注意木质包装 IPPC",
+      "compliance": "RCM/AS 认证 [待核]；电压 230V/50Hz",
+      "culture": "英语；重视售后与备件供应",
+      "note": ""
+    }
+  ],
+  "links": [
+    {
+      "id": "l0",
+      "cat": "物流与航运",
+      "name": "Splash 247",
+      "url": "https://splash247.com/",
+      "desc": "全球航运新闻"
+    },
+    {
+      "id": "l1",
+      "cat": "物流与航运",
+      "name": "Container News",
+      "url": "https://container-news.com/",
+      "desc": "集装箱与港口动态"
+    },
+    {
+      "id": "l2",
+      "cat": "物流与航运",
+      "name": "The Loadstar",
+      "url": "https://theloadstar.com/",
+      "desc": "物流供应链深度"
+    },
+    {
+      "id": "l3",
+      "cat": "物流与航运",
+      "name": "FreightWaves",
+      "url": "https://www.freightwaves.com/",
+      "desc": "货运与运价"
+    },
+    {
+      "id": "l4",
+      "cat": "物流与航运",
+      "name": "锦程物流网",
+      "url": "https://www.jctrans.com/",
+      "desc": "找货代/查航线（一手庄家多）"
+    },
+    {
+      "id": "l5",
+      "cat": "物流与航运",
+      "name": "福步外贸论坛",
+      "url": "https://bbs.fobbusiness.cn/",
+      "desc": "货代比价与外贸社区"
+    },
+    {
+      "id": "l6",
+      "cat": "政策与合规",
+      "name": "中国海关总署",
+      "url": "http://www.customs.gov.cn/",
+      "desc": "公告与统计"
+    },
+    {
+      "id": "l7",
+      "cat": "政策与合规",
+      "name": "商务部贸易救济",
+      "url": "https://trs.mofcom.gov.cn/",
+      "desc": "反倾销/贸易摩擦预警"
+    },
+    {
+      "id": "l8",
+      "cat": "政策与合规",
+      "name": "自贸区服务网（FTA 税率）",
+      "url": "https://fta.mofcom.gov.cn/",
+      "desc": "协定关税查询"
+    },
+    {
+      "id": "l9",
+      "cat": "政策与合规",
+      "name": "中国国际贸易单一窗口",
+      "url": "https://www.singlewindow.cn/",
+      "desc": "报关/HS 与申报"
+    },
+    {
+      "id": "l10",
+      "cat": "政策与合规",
+      "name": "EUR-Lex 欧盟法规",
+      "url": "https://eur-lex.europa.eu/",
+      "desc": "CE/机械法规原文"
+    },
+    {
+      "id": "l11",
+      "cat": "汇率与金融",
+      "name": "中国银行外汇牌价",
+      "url": "https://www.boc.cn/sourcedb/whpj/",
+      "desc": "官方牌价（财务口径）"
+    },
+    {
+      "id": "l12",
+      "cat": "汇率与金融",
+      "name": "XE 汇率",
+      "url": "https://www.xe.com/",
+      "desc": "参考汇率与走势"
+    },
+    {
+      "id": "l13",
+      "cat": "客户与市调",
+      "name": "阿里国际站",
+      "url": "https://www.alibaba.com/",
+      "desc": "前台比价与竞品"
+    },
+    {
+      "id": "l14",
+      "cat": "客户与市调",
+      "name": "阿里卖家工作台",
+      "url": "https://seller.alibaba.com/",
+      "desc": "询盘/RFQ 处理"
+    },
+    {
+      "id": "l15",
+      "cat": "客户与市调",
+      "name": "Google Trends",
+      "url": "https://trends.google.com/",
+      "desc": "区域搜索热度"
+    },
+    {
+      "id": "l16",
+      "cat": "客户与市调",
+      "name": "天眼查",
+      "url": "https://www.tianyancha.com/",
+      "desc": "查工厂/客户资质 —— 21_供应链SOP"
+    },
+    {
+      "id": "l17",
+      "cat": "客户与市调",
+      "name": "爱企查",
+      "url": "https://aiqicha.baidu.com/",
+      "desc": "查工厂联系方式 —— 21_供应链SOP"
+    }
+  ],
+  "checklist": [
+    {
+      "id": "k0",
+      "text": "商业发票 CI：数量×单价=总价复算一致；大小写金额一致",
+      "done": false
+    },
+    {
+      "id": "k1",
+      "text": "装箱单 PL：箱数/毛净重/尺寸与实物一致",
+      "done": false
+    },
+    {
+      "id": "k2",
+      "text": "合同或 PI：客户已签回；付款条款与实际一致",
+      "done": false
+    },
+    {
+      "id": "k3",
+      "text": "唛头：与实物箱唛一致（件数/毛净重/原产地）",
+      "done": false
+    },
+    {
+      "id": "k4",
+      "text": "HS Code：与申报要素一致，跨文件不冲突",
+      "done": false
+    },
+    {
+      "id": "k5",
+      "text": "报关资料：报关单/申报要素齐全",
+      "done": false
+    },
+    {
+      "id": "k6",
+      "text": "原产地证：按客户要求（CO / FORM E / RCEP）",
+      "done": false
+    },
+    {
+      "id": "k7",
+      "text": "木包装：实木箱/托盘有 IPPC 熏蒸标识",
+      "done": false
+    },
+    {
+      "id": "k8",
+      "text": "带电/带油：危包证或运输鉴定报告（铅酸 UN2800、液压油）",
+      "done": false
+    },
+    {
+      "id": "k9",
+      "text": "保险：CIF/CIP 已投保，金额为发票值 110%",
+      "done": false
+    },
+    {
+      "id": "k10",
+      "text": "提单信息：收货人/通知人/目的港与客户确认一致",
+      "done": false
+    },
+    {
+      "id": "k11",
+      "text": "交单方式：电放/正本按 PI 约定；尾款到账再放单",
+      "done": false
+    }
+  ],
+  "customers": [
+    {
+      "id": "cus0",
+      "createdAt": "2026-09-21",
+      "lastAt": "",
+      "nextAt": "",
+      "logs": [],
+      "email": "",
+      "whatsapp": "",
+      "wechat": "",
+      "tz": "America/New_York",
+      "company": "Murat（阿拉伯语买家）",
+      "contact": "Murat",
+      "country": "美国",
+      "grade": "B",
+      "source": "阿里国际站询盘",
+      "note": "手动液压堆高车；已出阿语三方案，首档 $685 FOB。红线：美制磅 vs 公制吨必须先锁死再签 [待核]"
+    },
+    {
+      "id": "cus1",
+      "createdAt": "2026-09-21",
+      "lastAt": "",
+      "nextAt": "",
+      "logs": [],
+      "email": "",
+      "whatsapp": "",
+      "wechat": "",
+      "tz": "Asia/Kuala_Lumpur",
+      "company": "TRILIGHT OPTICS (MALAYSIA) SDN. BHD.",
+      "contact": "Jocelyn Chua",
+      "country": "马来西亚",
+      "grade": "A",
+      "source": "老客户转介",
+      "note": "已购 14 台 F20 PDA（$6,600）；潜在二开：防静电推车；中文沟通 [待核]"
+    },
+    {
+      "id": "cus2",
+      "createdAt": "2026-09-21",
+      "lastAt": "",
+      "nextAt": "",
+      "logs": [],
+      "email": "",
+      "whatsapp": "",
+      "wechat": "",
+      "tz": "Asia/Bangkok",
+      "company": "Wasuphon",
+      "contact": "Wasuphon",
+      "country": "泰国",
+      "grade": "B",
+      "source": "阿里国际站询盘",
+      "note": "剪叉升降台 350kg/1.3m/台面 915×500；报价 $205，推进 1 台打样"
+    },
+    {
+      "id": "cus3",
+      "createdAt": "2026-09-21",
+      "lastAt": "",
+      "nextAt": "",
+      "logs": [],
+      "email": "",
+      "whatsapp": "",
+      "wechat": "",
+      "tz": "Europe/Rome",
+      "company": "Stefano（买家待核身份）",
+      "contact": "Stefano",
+      "country": "意大利",
+      "grade": "B",
+      "source": "阿里国际站询盘",
+      "note": "小型升降台约 57kg；DDP 运费倒挂 → 改报 CIF 巴里港；同名歧义待核"
+    },
+    {
+      "id": "cus4",
+      "createdAt": "2026-09-21",
+      "lastAt": "",
+      "nextAt": "",
+      "logs": [],
+      "email": "",
+      "whatsapp": "",
+      "wechat": "",
+      "tz": "Europe/Zagreb",
+      "company": "ToroToro",
+      "contact": "ToroToro",
+      "country": "克罗地亚",
+      "grade": "C",
+      "source": "阿里国际站询盘",
+      "note": "升降类设备；已纠偏 108kg 实测参数，推 $210 样机"
+    },
+    {
+      "id": "cus5",
+      "createdAt": "2026-09-21",
+      "lastAt": "",
+      "nextAt": "",
+      "logs": [],
+      "email": "",
+      "whatsapp": "",
+      "wechat": "",
+      "tz": "Europe/Istanbul",
+      "company": "Hussein Yakub",
+      "contact": "Hussein",
+      "country": "土耳其",
+      "grade": "C",
+      "source": "阿里国际站询盘",
+      "note": "100 寸智能大屏（前任遗留）；冷场待破冰；忌纯土语机翻长文"
+    },
+    {
+      "id": "cus6",
+      "createdAt": "2026-09-21",
+      "lastAt": "",
+      "nextAt": "",
+      "logs": [],
+      "email": "",
+      "whatsapp": "",
+      "wechat": "",
+      "tz": "Asia/Kuala_Lumpur",
+      "company": "FellSaeed",
+      "contact": "FellSaeed",
+      "country": "马来西亚",
+      "grade": "C",
+      "source": "阿里国际站询盘",
+      "note": "贴牌定制曾两次问加 Logo；被前任冷场 48 天；策略：1 台样机也打专属 Logo —— 20_破零开单作战方案"
+    },
+    {
+      "id": "cus7",
+      "createdAt": "2026-09-21",
+      "lastAt": "",
+      "nextAt": "",
+      "logs": [],
+      "email": "",
+      "whatsapp": "",
+      "wechat": "",
+      "tz": "Europe/Ljubljana",
+      "company": "Janez",
+      "contact": "Janez",
+      "country": "斯洛文尼亚",
+      "grade": "C",
+      "source": "阿里国际站询盘",
+      "note": "普通碳钢地牛；前任误报 $655 不锈钢吓跑 40 天；已推 $160 碳钢底价等唤醒"
+    },
+    {
+      "id": "cus8",
+      "createdAt": "2026-09-21",
+      "lastAt": "",
+      "nextAt": "",
+      "logs": [],
+      "email": "",
+      "whatsapp": "",
+      "wechat": "",
+      "tz": "America/Santiago",
+      "company": "Eugenio",
+      "contact": "Eugenio",
+      "country": "智利",
+      "grade": "C",
+      "source": "阿里国际站询盘",
+      "note": "400kg 升降车；前任报 $700 天价运费吓跑 34 天"
+    },
+    {
+      "id": "cus9",
+      "createdAt": "2026-09-21",
+      "lastAt": "",
+      "nextAt": "",
+      "logs": [],
+      "email": "",
+      "whatsapp": "",
+      "wechat": "",
+      "tz": "Europe/Berlin",
+      "company": "David",
+      "contact": "David",
+      "country": "德国",
+      "grade": "C",
+      "source": "阿里国际站询盘",
+      "note": "欧洲时段跟进名单成员 [待补全]"
+    },
+    {
+      "id": "cus10",
+      "createdAt": "2026-09-21",
+      "lastAt": "",
+      "nextAt": "",
+      "logs": [],
+      "email": "",
+      "whatsapp": "",
+      "wechat": "",
+      "tz": "America/New_York",
+      "company": "直播间客 Max",
+      "contact": "Max",
+      "country": "美国",
+      "grade": "C",
+      "source": "直播间",
+      "note": "样品需求（连进 3 次直播间、追问 4 次）；被前任晾死 [待补全]"
+    }
+  ],
+  "inquiries": [],
+  "todos": [
+    {
+      "id": "td5tetwled",
+      "title": "单层带内衬物流周转笼车商品上架",
+      "due": "2026-09-21",
+      "prio": "mid",
+      "custId": "",
+      "done": true,
+      "doneAt": "2026-09-22 08:08"
+    },
+    {
+      "id": "tdyy6uk0mf",
+      "title": "差13个市场热卖到“大海景”",
+      "due": "2026-09-21",
+      "prio": "mid",
+      "custId": "",
+      "done": false,
+      "doneAt": ""
+    },
+    {
+      "id": "tdc3ks4ozh",
+      "title": "跟进Martino",
+      "due": "2026-09-21",
+      "prio": "mid",
+      "custId": "",
+      "done": false,
+      "doneAt": ""
+    },
+    {
+      "id": "td0uqpj6c3",
+      "title": "看一下租房合同的签名，以及可以发官网的产品",
+      "due": "2026-09-21",
+      "prio": "mid",
+      "custId": "",
+      "done": false,
+      "doneAt": ""
+    },
+    {
+      "id": "tdk8t31tx2",
+      "title": "邀请好评",
+      "due": "2026-09-22",
+      "prio": "mid",
+      "custId": "",
+      "done": false,
+      "doneAt": ""
+    },
+    {
+      "id": "tdvo6xgile",
+      "title": "发两个产品",
+      "due": "2026-09-22",
+      "prio": "mid",
+      "custId": "",
+      "done": false,
+      "doneAt": ""
+    },
+    {
+      "id": "tdldww0i4o",
+      "title": "多语言标题没修改的都修改一下",
+      "due": "2026-09-22",
+      "prio": "mid",
+      "custId": "",
+      "done": false,
+      "doneAt": ""
+    },
+    {
+      "id": "tdnwqtcal9",
+      "title": "小号能作弊直播间挂着先搞流量吗？",
+      "due": "2026-09-22",
+      "prio": "mid",
+      "custId": "",
+      "done": true,
+      "doneAt": "2026-09-22 13:51"
+    },
+    {
+      "id": "td79ztlvag",
+      "title": "横梁式托盘货架（Selective Pallet Racking）",
+      "due": "2026-09-22",
+      "prio": "mid",
+      "custId": "",
+      "done": false,
+      "doneAt": ""
+    },
+    {
+      "id": "tdtjwpyvw5",
+      "title": "官网的品能发吗",
+      "due": "2026-09-22",
+      "prio": "mid",
+      "custId": "",
+      "done": false,
+      "doneAt": ""
+    },
+    {
+      "id": "tdfacvn5yo",
+      "title": "第一梯队：快速补齐【Metal Shelves / Stacking Racks】（指标：做足 20~30 款）\\",
+      "due": "2026-09-22",
+      "prio": "mid",
+      "custId": "",
+      "done": false,
+      "doneAt": ""
+    },
+    {
+      "id": "td79dz5h2g",
+      "title": "第二梯队：扩充【Plastic Pallets 塑料托盘】（指标：做足 15~20 款）",
+      "due": "2026-09-22",
+      "prio": "mid",
+      "custId": "",
+      "done": false,
+      "doneAt": ""
+    },
+    {
+      "id": "tdpriuhmvb",
+      "title": "关联推荐策略： 业务员在发货架详情页时，底部放托盘和叉车的快捷链接；在发叉车详情页时，放货架和托盘的链接，实现全店流量内循环！",
+      "due": "2026-09-22",
+      "prio": "mid",
+      "custId": "",
+      "done": false,
+      "doneAt": ""
+    }
+  ],
+  "rates": {
+    "quotes": {
+      "USD": 6.71347,
+      "EUR": 7.688291550571629,
+      "GBP": 8.959320884846155,
+      "JPY": 0.0426481098735075,
+      "AED": 1.8280381211708645,
+      "SAR": 1.7902586666666667,
+      "TRY": 0.13748219670807563,
+      "EGP": 0.12996636443455464,
+      "DZD": 0.050135608334381826,
+      "AUD": 4.773544483717544,
+      "CAD": 4.776764336938602,
+      "CHF": 8.179497738703263,
+      "SGD": 5.264289943032342,
+      "MYR": 1.6477793597992074,
+      "INR": 0.07018945529174139,
+      "THB": 0.20244584990334966,
+      "VND": 0.0002584924586550435,
+      "PHP": 0.10727914332007893,
+      "IDR": 0.0003763563045641217,
+      "KRW": 0.004959335457809804,
+      "RUB": 0.0797540103758964,
+      "BRL": 1.3132259965725108,
+      "MXN": 0.38843004996470354,
+      "PLN": 1.7676506505331018,
+      "SEK": 0.682903641748583,
+      "NZD": 3.8434525332779157,
+      "ZAR": 0.41416721634215453,
+      "NGN": 0.0050539108655565015
+    },
+    "src": "open.er-api",
+    "updated": "2026-09-23 09:10",
+    "offline": false,
+    "dataDate": "2026-09-23",
+    "failInfo": ""
+  },
+  "fxHistory": [
+    {
+      "date": "2026-09-21",
+      "rates": {
+        "USD": 6.704712,
+        "EUR": 7.695111299846779,
+        "GBP": 8.970582450619538,
+        "JPY": 0.04272730825812999,
+        "AED": 1.8256533696392103,
+        "SAR": 1.7879232,
+        "TRY": 0.13740699063346176,
+        "EGP": 0.12883112523055854,
+        "DZD": 0.049950481710953704,
+        "AUD": 4.773412976694349,
+        "CAD": 4.791393558604011,
+        "CHF": 8.146465278528737,
+        "SGD": 5.251949297125051,
+        "MYR": 1.6431454365036087,
+        "INR": 0.06981385712045506,
+        "THB": 0.201096827107637,
+        "VND": 0.0002579237656924571,
+        "PHP": 0.10661319272571984,
+        "IDR": 0.00037687092507091805,
+        "KRW": 0.004837396569989593,
+        "RUB": 0.07957017773418287,
+        "BRL": 1.3049251606411438,
+        "MXN": 0.3891769224946842,
+        "PLN": 1.763262446524567,
+        "SEK": 0.6816235149779605,
+        "NZD": 3.8347942019767913,
+        "ZAR": 0.4123680550054345,
+        "NGN": 0.0050304163780358485,
+        "CNY": 1
+      }
+    },
+    {
+      "date": "2026-09-22",
+      "rates": {
+        "USD": 6.710202,
+        "EUR": 7.697304303936863,
+        "GBP": 8.973869573881075,
+        "JPY": 0.04264409909737806,
+        "AED": 1.8271482641252552,
+        "SAR": 1.7893872,
+        "TRY": 0.13743591424134227,
+        "EGP": 0.12922055621092518,
+        "DZD": 0.050150538640555485,
+        "AUD": 4.778209457294348,
+        "CAD": 4.785177663092273,
+        "CHF": 8.168111969149567,
+        "SGD": 5.258873788477379,
+        "MYR": 1.645888945821469,
+        "INR": 0.06999024223540311,
+        "THB": 0.2017639107368004,
+        "VND": 0.00025838626744222016,
+        "PHP": 0.10681017064536104,
+        "IDR": 0.00037612316960136845,
+        "KRW": 0.004877868628710169,
+        "RUB": 0.07991103109398243,
+        "BRL": 1.307739440662963,
+        "MXN": 0.38978806913807323,
+        "PLN": 1.7699181008902078,
+        "SEK": 0.6823601384325694,
+        "NZD": 3.8350980349572095,
+        "ZAR": 0.41299393680373614,
+        "NGN": 0.005042644658939298,
+        "CNY": 1
+      }
+    },
+    {
+      "date": "2026-09-23",
+      "rates": {
+        "USD": 6.71347,
+        "EUR": 7.688291550571629,
+        "GBP": 8.959320884846155,
+        "JPY": 0.0426481098735075,
+        "AED": 1.8280381211708645,
+        "SAR": 1.7902586666666667,
+        "TRY": 0.13748219670807563,
+        "EGP": 0.12996636443455464,
+        "DZD": 0.050135608334381826,
+        "AUD": 4.773544483717544,
+        "CAD": 4.776764336938602,
+        "CHF": 8.179497738703263,
+        "SGD": 5.264289943032342,
+        "MYR": 1.6477793597992074,
+        "INR": 0.07018945529174139,
+        "THB": 0.20244584990334966,
+        "VND": 0.0002584924586550435,
+        "PHP": 0.10727914332007893,
+        "IDR": 0.0003763563045641217,
+        "KRW": 0.004959335457809804,
+        "RUB": 0.0797540103758964,
+        "BRL": 1.3132259965725108,
+        "MXN": 0.38843004996470354,
+        "PLN": 1.7676506505331018,
+        "SEK": 0.682903641748583,
+        "NZD": 3.8434525332779157,
+        "ZAR": 0.41416721634215453,
+        "NGN": 0.0050539108655565015,
+        "CNY": 1
+      }
+    }
+  ]
+}

@@ -57,10 +57,13 @@ git push origin main
 # 体积：暂存区里 >5MB 的文件
 git diff --cached --name-only | ForEach-Object { if(Test-Path $_){ $i=Get-Item $_; if($i.Length -gt 5MB){ [PSCustomObject]@{MB=[math]::Round($i.Length/1MB,2); F=$_} } } }
 
-# 敏感：身份证 / 银行卡 / 密钥（AI 侧用 search_content 更快）
-#   \d{17}[\dXx]
-#   \b\d{16,19}\b
-#   (?i)(swift|iban|api[_-]?key|password|passwd|secret|bearer|token)\s*[:=]
+# 敏感：身份证 / 手机号 / 银行卡 / 密钥
+#   身份证（精确，必须带前后边界）：(^|[^0-9.])[0-9]{17}[0-9Xx]([^0-9]|$)
+#     ⚠ 不可简写成 [0-9]{17}[0-9Xx]：JSON 高精度小数（汇率如 0.050135608334381826）会误命中，
+#       2026-09-23 实测在 07_工作台/backup/*.json 上误报 20 行
+#   手机号：1[3-9][0-9]{9}
+#   银行卡：[0-9]{4} [0-9]{4} [0-9]{4} [0-9]{4}
+#   密钥：(api[_-]?key|password|secret|bearer|token)[ ]*[:=]
 ```
 
 ## 4. 关联自动化（已配置，改动后不要重复创建）

@@ -1,0 +1,26 @@
+# 交易品美国HS编码维护-新产品功能上线
+
+![1743510616694-ca37b1f6-c3df-4cae-8cde-5b7982b1dd07.png](./img/8Jp9AUQvvBL543Xj/1743510616694-ca37b1f6-c3df-4cae-8cde-5b7982b1dd07-105789.png)
+
+
+
+![1743510619530-adfb56ef-56c1-448d-bfe4-e4fa2fbb7b13.png](./img/8Jp9AUQvvBL543Xj/1743510619530-adfb56ef-56c1-448d-bfe4-e4fa2fbb7b13-628764.png)
+
+![1743510620374-d6880bce-a02f-473e-8b2a-38ff61368a4b.png](./img/8Jp9AUQvvBL543Xj/1743510620374-d6880bce-a02f-473e-8b2a-38ff61368a4b-682897.png)
+
+![1743510619343-197a63f8-f61d-430f-9c5a-b871f12f4261.png](./img/8Jp9AUQvvBL543Xj/1743510619343-197a63f8-f61d-430f-9c5a-b871f12f4261-609834.png)
+
+![1743510619013-9f9be6be-487c-4dd5-9445-2899f1a6314b.png](./img/8Jp9AUQvvBL543Xj/1743510619013-9f9be6be-487c-4dd5-9445-2899f1a6314b-370080.png)
+
+
+
+![1743510621648-ced9bc1d-1ebf-45b8-befd-4b87fc02f68a.png](./img/8Jp9AUQvvBL543Xj/1743510621648-ced9bc1d-1ebf-45b8-befd-4b87fc02f68a-141973.png)
+
+![1743510621886-bad521f7-f44b-4528-bc19-e905c0938e93.png](./img/8Jp9AUQvvBL543Xj/1743510621886-bad521f7-f44b-4528-bc19-e905c0938e93-484741.png)
+
+
+
+
+
+> 更新: 2025-04-16 12:06:01  
+> 原文: <https://alibabaproduct.yuque.com/hf48q2/tomcfg/pebkka6u914oskhc>
