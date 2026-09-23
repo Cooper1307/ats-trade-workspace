@@ -5,12 +5,19 @@
  * ============================================================ */
 const WD={'Sun':0,'Mon':1,'Tue':2,'Wed':3,'Thu':4,'Fri':5,'Sat':6};
 const WDZH=['周日','周一','周二','周三','周四','周五','周六'];
+/* Intl.DateTimeFormat 构造较贵：时钟每秒刷新 × 24 城，必须复用实例（缓存失败不入表） */
+const _tzFmt={};
+function tzFmt(tz){
+  if(!_tzFmt[tz]){
+    _tzFmt[tz]=new Intl.DateTimeFormat('en-US',{timeZone:tz,hour12:false,year:'numeric',month:'2-digit',day:'2-digit',hour:'2-digit',minute:'2-digit',second:'2-digit',weekday:'short'});
+  }
+  return _tzFmt[tz];
+}
 function tzParts(tz,d){
   d=d||new Date();
   try{
-    const fmt=new Intl.DateTimeFormat('en-US',{timeZone:tz,hour12:false,year:'numeric',month:'2-digit',day:'2-digit',hour:'2-digit',minute:'2-digit',second:'2-digit',weekday:'short'});
     const p={};
-    fmt.formatToParts(d).forEach(x=>{if(x.type!=='literal')p[x.type]=x.value});
+    tzFmt(tz).formatToParts(d).forEach(x=>{if(x.type!=='literal')p[x.type]=x.value});
     return {y:p.year,mo:p.month,da:p.day,hh:(+p.hour)%24,mm:+p.minute,ss:+p.second,wd:p.weekday,ok:true};
   }catch(e){return {ok:false}}
 }

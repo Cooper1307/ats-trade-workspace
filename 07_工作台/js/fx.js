@@ -55,8 +55,15 @@ function renderFx(){
         delta='<span class="f-delta '+(pct>0?'up':'down')+'">'+(pct>0?'▲':'▼')+Math.abs(pct).toFixed(2)+'%</span>';
       }
     }
+    let dev='';
+    if(isManual(c)&&S.rates.quotes&&S.rates.quotes[c]){
+      const rt=+S.rates.quotes[c],mn=+S.settings.manual[c];
+      if(rt>0&&mn>0&&Math.abs(mn-rt)/rt>0.02){
+        dev=' <span class="b b-red" title="手动核算值与联网值偏差超过 2%，请确认是不是忘记更新公司口径">偏离联网 '+(Math.abs(mn-rt)/rt*100).toFixed(1)+'%</span>';
+      }
+    }
     return '<div class="fcard" data-act="fx.use" data-code="'+c+'" title="点击用该币种打开换算器">'
-      +'<div class="f-code">'+c+' <span class="xs muted">'+esc(SEED.fxName[c]||'')+'</span>'+(isManual(c)?' <span class="b b-amber">手</span>':'')+'</div>'
+      +'<div class="f-code">'+c+' <span class="xs muted">'+esc(SEED.fxName[c]||'')+'</span>'+(isManual(c)?' <span class="b b-amber">手</span>':'')+dev+'</div>'
       +'<div class="f-val num">'+fmtRate(v)+'</div>'
       +'<div class="f-sub">1 '+c+' = '+fmtRate(v)+' '+base+' '+delta+'</div>'
       +'</div>';

@@ -6,7 +6,9 @@
  *   node tools/wb_audit.js "07_工作台"                                   # 目录或 index.html 均可
  *   node tools/wb_audit.js "07_工作台/index.html" --full                 # 显示全部可疑项
  *   node tools/wb_audit.js "07_工作台" --baseline "07_工作台/index.html.bak-20260922"
- *                                                                        # 与旧版对比函数/接线清单
+ *                                                                        # 与旧版文件对比（函数/处理函数/CSS 类丢失检查）
+ *   node tools/wb_audit.js "07_工作台" --baseline-git "HEAD~1:07_工作台/index.html"
+ *                                                                        # 换机器/无 .bak 时，从 git 历史取基线
  *
  * 检查项：
  *   A 语法      —— 每个 JS 单元单独做语法解析
@@ -22,10 +24,14 @@
  */
 const fs = require('fs');
 const path = require('path');
+const os = require('os');
+const { execFileSync } = require('child_process');
 
 const argv = process.argv.slice(2);
 const target = argv.find(a => !a.startsWith('--'));
 const baselineArg = argv.includes('--baseline') ? argv[argv.indexOf('--baseline') + 1] : null;
+// --baseline-git <rev>:<path>：从 git 历史取基线（换机器、没有 .bak 文件时用，例 HEAD~1:07_工作台/index.html）
+const baselineGit = argv.includes('--baseline-git') ? argv[argv.indexOf('--baseline-git') + 1] : null;
 const full = argv.includes('--full');
 if (!target) { console.log('用法: node tools/wb_audit.js <工作台目录|index.html> [--full] [--baseline 旧版文件]'); process.exit(2); }
 
@@ -219,10 +225,24 @@ if (isSplit) {
   if (dupWarn.length) WARN('  var/function 重复定义（后者覆盖前者，确认是否有意）: ' + dupWarn.join('; '));
 }
 
+/* ---------- 基线来源解析：本地文件 或 git 历史 ---------- */
+let baselineFile = baselineArg, baselineTmp = null;
+if (baselineGit) {
+  let repoRoot = baseDir;
+  for (let i = 0; i < 6 && !fs.existsSync(path.join(repoRoot, '.git')); i++) repoRoot = path.dirname(repoRoot);
+  try {
+    const buf = execFileSync('git', ['-C', repoRoot, 'show', baselineGit], { maxBuffer: 128 * 1024 * 1024 });
+    baselineTmp = path.join(os.tmpdir(), 'wb_baseline_' + Date.now() + '.html');
+    fs.writeFileSync(baselineTmp, buf);
+    baselineFile = baselineTmp;
+    console.log('\n基线取自 git 历史：' + baselineGit);
+  } catch (e) { console.log('\n!! 从 git 取基线失败：' + (e.message || e)); }
+}
+
 /* ---------- H 基线对比 ---------- */
-if (baselineArg && fs.existsSync(baselineArg)) {
-  console.log('\n=== H 与基线版本对比（' + path.basename(baselineArg) + '） ===');
-  const bHtml = fs.readFileSync(baselineArg, 'utf8');
+if (baselineFile && fs.existsSync(baselineFile)) {
+  console.log('\n=== H 与基线版本对比（' + (baselineGit || path.basename(baselineFile)) + '） ===');
+  const bHtml = fs.readFileSync(baselineFile, 'utf8');
   const bJss = [...bHtml.matchAll(/<script(?![^>]*\bsrc=)[^>]*>([\s\S]*?)<\/script>/g)].map(m => m[1]).join('\n;\n');
   const bFns = new Set([...bJss.matchAll(/function ([A-Za-z0-9_$]+)\s*\(/g)].map(m => m[1]));
   const cFns = new Set(fns);
@@ -245,7 +265,10 @@ if (baselineArg && fs.existsSync(baselineArg)) {
   const lostCss = [...bCssCls].filter(c => !cCssCls.has(c));
   console.log('  基线 CSS 类 ' + bCssCls.size + ' 个 → 当前 ' + cCssCls.size + ' 个');
   if (lostCss.length) P('  样式表中丢失的类 ' + lostCss.length + ' 个: ' + lostCss.join(', ')); else OK('  无样式类丢失');
-} else if (baselineArg) console.log('\n（基线文件不存在，跳过 H：' + baselineArg + '）');
+} else if (baselineFile) console.log('\n（基线不存在，跳过 H：' + baselineFile + '）');
+
+/* 清理 git 基线临时文件 */
+if (baselineTmp) { try { fs.unlinkSync(baselineTmp); } catch (e) {} }
 
 console.log('\n=== 结论：' + (problems ? (problems + ' 项需要处理') : '全部通过') + ' ===');
 process.exit(problems ? 1 : 0);

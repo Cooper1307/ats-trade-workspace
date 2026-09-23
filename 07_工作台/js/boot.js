@@ -101,5 +101,7 @@ function boot(){
   setInterval(tickRemind,60000);
   setTimeout(tickRemind,3000);
   setTimeout(maybeFetchRates,1500);
+  setTimeout(refreshBackupBadge,4000);
+  setInterval(refreshBackupBadge,30*60*1000);
 }
 boot();
