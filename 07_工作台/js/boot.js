@@ -30,6 +30,10 @@ function openSettings(){
       +'<button class="btn" id="stRollback">恢复本地快照</button>'
       +'<button class="btn danger" id="stClear">清空并恢复默认</button></div>'
       +'<div class="xs muted mt8">数据只保存在本机浏览器（localStorage）。每天首次打开会自动留一份<b>本地快照</b>（可回滚到当天打开时的状态）；建议每周再导出一次备份存到 D 盘固定目录 —— 换电脑或清理浏览器缓存都会导致数据丢失。</div>'
+      +'<div class="sec-tt">当前数据源（重要）</div>'
+      +'<div class="xs muted">地址：<code>'+esc(location.href)+'</code><br>客户 <b>'+S.customers.length+'</b> · 询盘 <b>'+S.inquiries.length+'</b> · 未完成待办 <b>'+S.todos.filter(x=>!x.done).length+'</b>'
+      +(S.settings.backupDir?' · 备份目录 '+esc(S.settings.backupDir):'')+'</div>'
+      +'<div class="xs" style="color:var(--warn);margin-top:6px">⚠ 双击打开（file://）与本地服务（127.0.0.1:8899）是<b>两份互不相通的数据</b>。请固定用同一种方式打开，否则会"看不到自己的数据"。</div>'
       +'<div class="sec-tt">关于</div>'
       +'<div class="xs muted">ATS 外贸工作台 v1.1 · 模块化结构（css/ + js/ 分文件，双击 index.html 仍可离线运行）· 汇率来自公开接口（open.er-api → jsDelivr → frankfurter 自动降级），全部失败时使用内置参考值并显著标注；时钟按 IANA 时区规则本地计算，离线可用；'
       +'市场情报中 [待核]/[通用参考] 属未核验线索，对外承诺前请逐条核查。单证与承诺类内容一律人工终审。</div>',

@@ -260,7 +260,12 @@ function importBackup(file){
     let o=null;
     try{o=JSON.parse(r.result)}catch(e){}
     if(!o||!o.settings||!Array.isArray(o.customers)){toast('导入失败：不是本工作台导出的备份文件','bad');return}
-    confirmBox('导入将覆盖当前全部数据（建议先导出当前数据留底）。确认覆盖导入？',()=>{
+    confirmBox('导入将覆盖当前全部数据。确认覆盖？<br>系统会<b>先自动下载一份当前数据留底</b>到浏览器下载夹（防误覆盖）。',()=>{
+      try{
+        const d=new Date();
+        download('ATS工作台备份_导入前留底_'+todayStr().replace(/-/g,'')+'_'+pad(d.getHours())+pad(d.getMinutes())+'.json',
+          localStorage.getItem(KEY)||'{}','application/json');
+      }catch(e){}
       clearTimeout(saveT);localStorage.setItem(KEY,JSON.stringify(o));location.reload();
     },'覆盖导入');
   };
