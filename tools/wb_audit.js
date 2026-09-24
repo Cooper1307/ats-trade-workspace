@@ -151,7 +151,10 @@ try {
   const end = jsAll.indexOf('\n};', start);
   if (start < 0) throw new Error('未找到 const SEED = {');
   SEED = eval('(' + jsAll.slice(start + 'const SEED = '.length, end + 2).trim() + ')');
-} catch (e) { P('  SEED 数据无法解析: ' + e.message); }
+} catch (e) {
+  if (jsAll.indexOf('const SEED = {') < 0) WARN('  未找到 SEED 数据块 —— 本页不含工作台种子数据，F 项跳过（正常）');
+  else P('  SEED 数据无法解析: ' + e.message);
+}
 
 if (SEED) {
   const banned = ['delve', 'leverage', 'robust', 'seamless', 'cutting-edge', 'game-chang', 'unlock',

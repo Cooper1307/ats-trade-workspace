@@ -36,8 +36,15 @@ function defaultState(){
   };
 }
 function loadState(){
-  try{const raw=localStorage.getItem(KEY);if(raw)S=JSON.parse(raw)}catch(e){S=null}
-  if(!S||!S.ver){S=defaultState();saveState(1);toast('已载入工作台，内置 '+S.customers.length+' 条在谈客户线索种子（来自客户档案 §六）','ok')}
+  let raw=null;
+  try{raw=localStorage.getItem(KEY);if(raw)S=JSON.parse(raw)}catch(e){S=null}
+  if(!S||!S.ver){
+    let prev=null;
+    try{prev=localStorage.getItem(KEY+'_prev')}catch(e){}
+    S=defaultState();saveState(1);
+    if(prev)setTimeout(()=>offerRollback(prev),1500);   // 数据空了但本地有快照 → 主动询问是否回滚
+    else toast('已载入工作台，内置 '+S.customers.length+' 条在谈客户线索种子（来自客户档案 §六）','ok');
+  }
   const d=defaultState();
   S.settings=Object.assign(d.settings,S.settings||{});
   S.settings.my=Object.assign(d.settings.my,(S.settings&&S.settings.my)||{});
@@ -45,7 +52,34 @@ function loadState(){
   ['cities','templates','markets','links','checklist','customers','inquiries','todos','fxHistory'].forEach(k=>{if(!Array.isArray(S[k]))S[k]=[]});
   if(!S.rates||typeof S.rates!=='object')S.rates=d.rates;
   if(!S.rates.quotes)S.rates.quotes={};
+  /* 每日快照：当天首次打开时，把现有数据留一份到 KEY+'_prev'（数据被清空/误导入时可回滚） */
+  try{
+    const t=todayStr();
+    if(raw&&S.settings.snapshotDay!==t){
+      S.settings.snapshotDay=t;
+      localStorage.setItem(KEY+'_prev',raw);
+      saveState(1);
+    }
+  }catch(e){}
 }
+function offerRollback(prevJson){
+  let p=null;
+  try{p=JSON.parse(prevJson)}catch(e){}
+  if(!p)return;
+  const nc=(p.customers||[]).length,ni=(p.inquiries||[]).length,nt=(p.todos||[]).length;
+  if(!(nc+ni+nt))return;
+  confirmBox('检测到工作台主数据为空，但存在一份<b>本地快照</b>（'+nc+' 客户 · '+ni+' 询盘 · '+nt+' 待办）。<br>要用这份快照恢复吗？',
+    ()=>{clearTimeout(saveT);localStorage.setItem(KEY,prevJson);location.reload()},'用快照恢复');
+}
+ACTIONS['data.rollback']=()=>{
+  let prev=null;
+  try{prev=localStorage.getItem(KEY+'_prev')}catch(e){}
+  if(!prev){toast('没有可用的本地快照（快照在每天首次打开时自动生成）','warn');return}
+  let p=null;try{p=JSON.parse(prev)}catch(e){}
+  if(!p){toast('快照已损坏，无法恢复','bad');return}
+  confirmBox('用本地快照覆盖当前数据？<br>快照内容：客户 '+((p.customers||[]).length)+' · 询盘 '+((p.inquiries||[]).length)+' · 待办 '+((p.todos||[]).length)+'<br><b>当前数据会被覆盖</b>，建议先导出备份。',
+    ()=>{clearTimeout(saveT);localStorage.setItem(KEY,prev);location.reload()},'用快照恢复');
+};
 function saveState(now){
   if(now){clearTimeout(saveT);localStorage.setItem(KEY,JSON.stringify(S));return}
   clearTimeout(saveT);saveT=setTimeout(()=>localStorage.setItem(KEY,JSON.stringify(S)),250);

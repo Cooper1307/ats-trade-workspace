@@ -27,8 +27,9 @@ function openSettings(){
       +'<div class="sec-tt">数据管理</div>'
       +'<div class="row"><button class="btn" id="stExport">导出备份 JSON</button>'
       +'<button class="btn" id="stImport">从备份导入</button>'
+      +'<button class="btn" id="stRollback">恢复本地快照</button>'
       +'<button class="btn danger" id="stClear">清空并恢复默认</button></div>'
-      +'<div class="xs muted mt8">数据只保存在本机浏览器（localStorage）。建议每周导出一次备份存到 D 盘固定目录；换电脑或清理浏览器缓存都会导致数据丢失。</div>'
+      +'<div class="xs muted mt8">数据只保存在本机浏览器（localStorage）。每天首次打开会自动留一份<b>本地快照</b>（可回滚到当天打开时的状态）；建议每周再导出一次备份存到 D 盘固定目录 —— 换电脑或清理浏览器缓存都会导致数据丢失。</div>'
       +'<div class="sec-tt">关于</div>'
       +'<div class="xs muted">ATS 外贸工作台 v1.1 · 模块化结构（css/ + js/ 分文件，双击 index.html 仍可离线运行）· 汇率来自公开接口（open.er-api → jsDelivr → frankfurter 自动降级），全部失败时使用内置参考值并显著标注；时钟按 IANA 时区规则本地计算，离线可用；'
       +'市场情报中 [待核]/[通用参考] 属未核验线索，对外承诺前请逐条核查。单证与承诺类内容一律人工终审。</div>',
@@ -48,6 +49,8 @@ function openSettings(){
       const cd=root.querySelector('#stClearDir');
       if(cd)cd.onclick=function(){idbDel('backupDir');S.settings.backupDir='';saveState();toast('已清除备份目录设置','ok')};
       root.querySelector('#stImport').onclick=()=>$('#fileImport').click();
+      const rb=root.querySelector('#stRollback');
+      if(rb)rb.onclick=function(){root.remove();ACTIONS['data.rollback']()};
       root.querySelector('#stClear').onclick=()=>confirmBox(
         '将清空全部本地数据（客户 / 询盘 / 待办 / 模板修改 / 市场补充），恢复为内置默认。<br><b>此操作不可撤销</b>，建议先导出备份。确认清空？',
         ()=>{clearTimeout(saveT);localStorage.removeItem(KEY);location.reload()},'清空并恢复');

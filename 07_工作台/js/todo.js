@@ -3,7 +3,7 @@
  * 今日待办与提醒：到期红标 / 优先级 / 每日例行 / 桌面通知
 
  * ============================================================ */
-let todoF={view:'today'};
+let todoF={view:'pending'};   // 默认"待处理（逾期+今日）"：只显示"今天"会让人误以为数据被清空（2026-09-24 实际发生）
 const PRIO={high:{t:'高',cls:'b-red'},mid:{t:'中',cls:'b-amber'},low:{t:'低',cls:'b-gray'}};
 RENDER.todo=function(){
   $('#tab-todo').innerHTML=
@@ -30,7 +30,8 @@ RENDER.todo=function(){
 function refreshTodoChips(){
   const box=$('#todoChips');if(!box)return;
   const t=todayStr();
-  const views=[{k:'today',t:'今日（'+S.todos.filter(x=>!x.done&&x.due===t).length+'）'},
+  const views=[{k:'pending',t:'待处理（'+S.todos.filter(x=>!x.done&&x.due&&x.due<=t).length+'）'},
+    {k:'today',t:'今日（'+S.todos.filter(x=>!x.done&&x.due===t).length+'）'},
     {k:'overdue',t:'逾期（'+S.todos.filter(x=>!x.done&&x.due&&x.due<t).length+'）'},
     {k:'week',t:'未来 7 天（'+S.todos.filter(x=>!x.done&&x.due&&x.due>t&&x.due<=addDays(t,7)).length+'）'},
     {k:'all',t:'全部未完成（'+S.todos.filter(x=>!x.done).length+'）'},
@@ -40,6 +41,7 @@ function refreshTodoChips(){
 function todoSet(){
   const t=todayStr();
   return S.todos.filter(x=>{
+    if(todoF.view==='pending')return !x.done&&x.due&&x.due<=t;   // 逾期 + 今日
     if(todoF.view==='today')return !x.done&&x.due===t;
     if(todoF.view==='overdue')return !x.done&&x.due&&x.due<t;
     if(todoF.view==='week')return !x.done&&x.due&&x.due>t&&x.due<=addDays(t,7);
@@ -66,8 +68,21 @@ function refreshTodoList(){
       +(c?'<button class="btn sm ghost" data-act="log.new" data-id="'+c.id+'">记跟进</button>':'')
       +'<button class="btn sm ghost danger" data-act="todo.del" data-id="'+x.id+'">×</button>'
     +'</label>';
-  }).join(''):'<div class="empty">这个分类下没有任务</div>';
+  }).join(''):emptyTodoHint();
   refreshBadges();
+}
+function emptyTodoHint(){
+  const t=todayStr();
+  const undone=S.todos.filter(x=>!x.done).length;
+  const done=S.todos.filter(x=>x.done).length;
+  if(todoF.view==='done')return '<div class="empty">还没有已完成的任务</div>';
+  if(undone===0){
+    return '<div class="empty">'+(done?('没有未完成的任务（已完成 '+done+' 条，可点上排「已完成」查看）'):'还没有任何待办 —— 在上方输入框写一条，或到下面「每日例行」一键加入')+'</div>';
+  }
+  const pend=S.todos.filter(x=>!x.done&&x.due&&x.due<=t).length;
+  const week=S.todos.filter(x=>!x.done&&x.due&&x.due>t&&x.due<=addDays(t,7)).length;
+  const nodue=S.todos.filter(x=>!x.done&&!x.due).length;
+  return '<div class="empty">这个分类下没有任务 —— 但<b>未完成合计 '+undone+' 条</b>（待处理 '+pend+' · 未来 7 天 '+week+(nodue?' · 无日期 '+nodue:'')+'），点上排「全部未完成」一次看全</div>';
 }
 ACTIONS['todo.view']=ds=>{todoF.view=ds.v;refreshTodoChips();refreshTodoList()};
 ACTIONS['todo.add']=()=>{

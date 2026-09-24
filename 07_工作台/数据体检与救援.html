@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ATS 工作台 · 数据体检与救援</title>
+<style>
+body{font-family:system-ui,-apple-system,"Segoe UI","Microsoft YaHei",sans-serif;background:#eef2f7;color:#0f172a;margin:0;padding:20px;font-size:14px;line-height:1.6}
+.card{background:#fff;border:1px solid #e2e8f0;border-radius:12px;padding:16px 18px;margin:0 auto 14px;box-shadow:0 1px 3px rgba(15,23,42,.06);max-width:1000px}
+h1{font-size:18px;margin:0 0 6px}
+h2{font-size:14px;margin:14px 0 6px;color:#334155}
+h2:first-child{margin-top:0}
+.kpi{display:inline-block;background:#f1f5f9;border:1px solid #e2e8f0;border-radius:10px;padding:8px 14px;margin:0 8px 8px 0}
+.kpi b{font-size:18px}
+table{width:100%;border-collapse:collapse;font-size:13px;margin-top:4px}
+th,td{border-bottom:1px solid #e2e8f0;padding:6px 8px;text-align:left;vertical-align:top}
+th{background:#f8fafc;color:#64748b;font-size:12px;white-space:nowrap}
+.btn{display:inline-block;padding:8px 14px;border:1px solid #cbd5e1;border-radius:9px;background:#fff;color:#0f172a;cursor:pointer;font-size:13px;margin:0 8px 8px 0}
+.btn:hover{border-color:#2563eb;color:#2563eb}
+.btn.p{background:#2563eb;border-color:#2563eb;color:#fff}
+.btn.p:hover{background:#1d4ed8;color:#fff}
+.warn{background:rgba(217,119,6,.1);border:1px solid rgba(217,119,6,.4);color:#b45309;border-radius:10px;padding:10px 12px;margin:8px 0}
+.ok{background:rgba(22,163,74,.1);border:1px solid rgba(22,163,74,.4);color:#15803d;border-radius:10px;padding:10px 12px;margin:8px 0}
+.mut{color:#64748b;font-size:12px}
+.pill{display:inline-block;border-radius:999px;padding:1px 8px;font-size:11.5px;font-weight:600}
+.p-red{background:rgba(220,38,38,.12);color:#dc2626}
+.p-green{background:rgba(22,163,74,.12);color:#15803d}
+.p-gray{background:#f1f5f9;color:#64748b}
+</style>
+</head>
+<body>
+
+<div class="card">
+  <h1>🔍 ATS 工作台 · 数据体检与救援</h1>
+  <div class="mut" id="origin">读取中…</div>
+  <div id="out">检测中…</div>
+</div>
+
+<div class="card" id="actCard" style="display:none">
+  <h2>救援操作</h2>
+  <div class="mut" id="actMsg" style="margin-bottom:8px"></div>
+  <button class="btn p" id="btnWrite">① 写入工作台 backup 目录</button>
+  <button class="btn" id="btnDl">② 下载当前数据 JSON</button>
+  <button class="btn" id="btnRep">③ 下载诊断报告 TXT</button>
+  <div class="mut" style="margin-top:6px">
+    ① 复用工作台已授权的备份目录句柄，直接写一份到 <code>07_工作台/backup/</code>（最省事，写完我就能从磁盘读到）。<br>
+    ② 若没授权过目录，点②下载到浏览器下载夹，再手动移动到 <code>07_工作台/backup/</code>。<br>
+    本页面**只读数据**，不会修改工作台的任何内容。
+  </div>
+</div>
+
+<script>
+'use strict';
+(function(){
+  var KEY='ats_wb_v1';
+  var IDB_NAME='ats_wb_fs', IDB_ST='handles';
+  var esc=function(s){return String(s==null?'':s).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})};
+  var pad=function(n){return String(n).padStart(2,'0')};
+  var d=new Date(), today=d.getFullYear()+'-'+pad(d.getMonth()+1)+'-'+pad(d.getDate());
+
+  document.getElementById('origin').innerHTML='当前数据源（地址）：<b>'+esc(location.href)+'</b>　·　检测时间 '+today+' '+pad(d.getHours())+':'+pad(d.getMinutes());
+
+  function load(k){try{var r=localStorage.getItem(k);return r?JSON.parse(r):null}catch(e){return null}}
+  function raw(k){try{return localStorage.getItem(k)||''}catch(e){return ''}}
+
+  var S=load(KEY), P=load(KEY+'_prev');
+  var allKeys=Object.keys(localStorage);
+  var html='';
+
+  /* ---------- 键清单 ---------- */
+  html+='<h2>① 本数据源里的键</h2><table><tr><th>键名</th><th>大小</th></tr>';
+  allKeys.forEach(function(k){ html+='<tr><td>'+esc(k)+'</td><td>'+Math.round(raw(k).length/1024)+' KB</td></tr>'; });
+  html+='</table>';
+
+  if(!S){
+    html+='<div class="warn"><b>这个数据源里没有工作台数据。</b><br>说明你打开工作台的方式（或浏览器）和这份数据不匹配 —— 数据在别的入口里。请换一种打开方式再试：'
+      +'<br>· 若你现在是双击打开的 → 换另一个浏览器（Edge / Chrome）双击同一文件试试'
+      +'<br>· 若你在 IDE 预览或 http://127.0.0.1:8899 里打开 → 改双击 <code>07_工作台/index.html</code></div>';
+  }else{
+    var todos=S.todos||[], undone=todos.filter(function(x){return !x.done}), done=todos.filter(function(x){return x.done});
+    var pend=undone.filter(function(x){return x.due&&x.due<=today}), future=undone.filter(function(x){return x.due&&x.due>today}), nodue=undone.filter(function(x){return !x.due});
+    var cust=S.customers||[], inq=S.inquiries||[];
+    var logN=cust.reduce(function(a,c){return a+((c.logs||[]).length)},0);
+    html+='<h2>② 数据概况</h2>'
+      +'<div class="kpi">客户 <b>'+cust.length+'</b></div>'
+      +'<div class="kpi">跟进记录 <b>'+logN+'</b></div>'
+      +'<div class="kpi">询盘 <b>'+inq.length+'</b></div>'
+      +'<div class="kpi">待办 <b>'+todos.length+'</b>（未完成 '+undone.length+' / 已完成 '+done.length+'）</div>'
+      +'<div class="kpi">模板 <b>'+(S.templates||[]).length+'</b></div>'
+      +'<div class="kpi">市场卡 <b>'+(S.markets||[]).length+'</b></div>'
+      +'<div class="kpi">已保存的汇率数据日期 <b>'+esc((S.rates&&S.rates.dataDate)||'—')+'</b></div>';
+    html+='<div class="mut" style="margin-top:6px">待办分布：待处理（逾期+今日）<b>'+pend.length+'</b> · 未来 <b>'+future.length+'</b> · 无日期 <b>'+nodue.length+'</b>'
+      +'　|　备份目录设置：'+esc((S.settings&&S.settings.backupDir)||'未设置')+'</div>';
+
+    if(undone.length){
+      html+='<h2>③ 未完成待办明细（'+undone.length+' 条）</h2><table><tr><th>截止日期</th><th>优先级</th><th>任务</th><th>关联客户</th></tr>';
+      undone.slice().sort(function(a,b){return String(a.due||'').localeCompare(String(b.due||''))}).forEach(function(x){
+        var late=x.due&&x.due<=today;
+        var c=x.custId?cust.filter(function(y){return y.id===x.custId})[0]:null;
+        html+='<tr><td>'+(late?'<span class="pill p-red">'+esc(x.due||'')+'</span>':esc(x.due||'—'))+'</td><td>'+esc(x.prio||'')+'</td><td>'+esc(x.title)+'</td><td class="mut">'+esc(c?c.company:'')+'</td></tr>';
+      });
+      html+='</table>';
+    }
+    if(cust.length){
+      html+='<h2>④ 客户与跟进记录</h2><table><tr><th>公司</th><th>国家</th><th>等级</th><th>最近跟进</th><th>下次跟进</th><th>记录数</th></tr>';
+      cust.forEach(function(c){
+        html+='<tr><td>'+esc(c.company)+'</td><td>'+esc(c.country||'')+'</td><td>'+esc(c.grade||'')+'</td><td>'+esc(c.lastAt||'—')+'</td><td>'+esc(c.nextAt||'—')+'</td><td>'+((c.logs||[]).length)+'</td></tr>';
+      });
+      html+='</table>';
+    }
+    if(P){
+      var pu=(P.todos||[]).filter(function(x){return !x.done}).length;
+      html+='<h2>⑤ 本地快照（上一份）</h2><div class="ok">存在一份快照：客户 '+(P.customers||[]).length+' · 待办未完成 '+pu+' 条 —— 若当前数据不对，可在工作台设置里用快照恢复。</div>';
+    }else{
+      html+='<h2>⑤ 本地快照（上一份）</h2><div class="mut">暂无快照（快照功能在本次更新中新增，之后每天首次打开会自动留一份）。</div>';
+    }
+    document.getElementById('actCard').style.display='block';
+    document.getElementById('actMsg').innerHTML='当前数据源：<b>'+esc(location.href)+'</b>　客户 '+cust.length+' · 待办未完成 '+undone.length+' 条';
+  }
+
+  document.getElementById('out').innerHTML=html;
+
+  /* ---------- 救援操作 ---------- */
+  function stamp(){return today.replace(/-/g,'')+'_'+pad(d.getHours())+pad(d.getMinutes())}
+  function download(name,text,mime){
+    var blob=new Blob([text],{type:mime||'text/plain;charset=utf-8'});
+    var a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download=name;
+    document.body.appendChild(a);a.click();setTimeout(function(){URL.revokeObjectURL(a.href);a.remove()},600);
+  }
+  function idbOpen(){return new Promise(function(res,rej){var r=indexedDB.open(IDB_NAME,1);r.onupgradeneeded=function(){try{r.result.createObjectStore(IDB_ST)}catch(e){}};r.onsuccess=function(){res(r.result)};r.onerror=function(){rej(r.error)}})}
+  function idbGet(k){return idbOpen().then(function(db){return new Promise(function(res,rej){var tx=db.transaction(IDB_ST,'readonly'),rq=tx.objectStore(IDB_ST).get(k);rq.onsuccess=function(){res(rq.result)};rq.onerror=function(){rej(rq.error)}})})}
+
+  document.getElementById('btnDl').onclick=function(){
+    if(!S){alert('这个数据源里没有工作台数据');return}
+    download('ATS工作台备份_救援_'+stamp()+'.json',JSON.stringify(S,null,2),'application/json');
+  };
+  document.getElementById('btnRep').onclick=function(){
+    var txt='ATS 工作台数据体检报告\n数据源：'+location.href+'\n检测时间：'+today+' '+pad(d.getHours())+':'+pad(d.getMinutes())+'\n\n';
+    txt+='键清单：'+allKeys.join(', ')+'\n\n';
+    if(S){
+      txt+='客户 '+(S.customers||[]).length+' · 询盘 '+(S.inquiries||[]).length+' · 待办 '+(S.todos||[]).length+'\n';
+      (S.todos||[]).filter(function(x){return !x.done}).forEach(function(x){txt+='  [ ] '+x.due+'  '+x.title+'\n'});
+    }else{ txt+='（无数据）\n' }
+    download('工作台数据体检报告_'+stamp()+'.txt',txt,'text/plain;charset=utf-8');
+  };
+  document.getElementById('btnWrite').onclick=function(){
+    if(!S){alert('这个数据源里没有工作台数据，无法写入');return}
+    idbGet('backupDir').then(function(h){
+      if(!h){alert('这个数据源里没有已授权的备份目录句柄。\n请改用「② 下载当前数据 JSON」，然后手动移动到 07_工作台/backup/，\n或者先打开工作台点一次「导出备份」并选好目录。');return}
+      return Promise.resolve(h.queryPermission({mode:'readwrite'})).then(function(p){
+        if(p!=='granted')p=h.requestPermission({mode:'readwrite'});
+        return Promise.resolve(p).then(function(pp){
+          if(pp!=='granted'){alert('未获得目录写入权限');return}
+          var name='ATS工作台备份_救援_'+stamp()+'.json';
+          return h.getFileHandle(name,{create:true}).then(function(fh){
+            return fh.createWritable().then(function(w){
+              return w.write(JSON.stringify(S,null,2)).then(function(){return w.close()});
+            });
+          }).then(function(){
+            document.getElementById('actMsg').innerHTML='✅ 已写入备份目录：<b>'+esc(name)+'</b>（目录名 '+esc(h.name)+'）—— 请把这句话告诉 AI，它会从磁盘读取。';
+          });
+        });
+      });
+    }).catch(function(e){alert('写入失败：'+(e&&e.message||e))});
+  };
+})();
+</script>
+</body>
+</html>
