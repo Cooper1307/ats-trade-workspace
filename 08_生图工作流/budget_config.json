@@ -1,0 +1,19 @@
+{
+  "mode": "local_only",
+  "monthly_budget_usd": 0.0,
+  "max_paid_calls_per_sku": 0,
+  "max_paid_cost_usd_per_sku": 0.0,
+  "paid_api_allowed_tasks": [
+    "complex_background_replacement",
+    "occluded_edge_restoration"
+  ],
+  "always_local_tasks": [
+    "text_layout",
+    "dimension_annotations",
+    "component_callouts",
+    "spec_tables",
+    "crop_resize_compress",
+    "white_background_cutout_when_source_background_is_near_white"
+  ],
+  "notes": "默认零成本。接入 API key 后，仅将 mode 改为 metered，并填写月预算和单 SKU 上限；无需修改代码。"
+}

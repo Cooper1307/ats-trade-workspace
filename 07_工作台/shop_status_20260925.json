@@ -1,0 +1,133 @@
+{
+  "snapshot_timestamp": "2026-09-25T20:00:00+08:00",
+  "data_cutoff_time": "2026-09-25 19:50:00",
+  "store_info": {
+    "store_name": "ATS International Trading",
+    "account_id": "cn1576111446nyhz",
+    "connector_id": "8f2d29ed9bbc",
+    "data_advisory_date": "2026-09-23"
+  },
+  "star_rating": {
+    "current_display_star": 1,
+    "direct_enabled": false,
+    "predict_highest_track": "custom",
+    "tracks": {
+      "custom_track": {
+        "name": "商机赛道",
+        "score": 67,
+        "cate_lv2_beat_rate": 0.7328,
+        "predict_star": 1,
+        "opportunity_index": {
+          "current": 762,
+          "target_star_2": 763.6875,
+          "status": "near_target",
+          "gap": 1.6875
+        },
+        "insite_gmv_90d": {
+          "current": 33566.77,
+          "target_star_2": 155096.06,
+          "status": "gap",
+          "gap": 121529.29
+        },
+        "acp_gmv_90d": {
+          "current": 8824.48,
+          "target_star_2": 5467.70,
+          "status": "achieved"
+        }
+      },
+      "rts_track": {
+        "name": "交易赛道",
+        "score": 66,
+        "cate_lv2_beat_rate": 0.7328,
+        "predict_star": 1,
+        "opportunity_index": {
+          "current": 762,
+          "target_star_2": 759.58,
+          "status": "achieved"
+        },
+        "insite_gmv_60d": {
+          "current": 13695.25,
+          "target_star_2": 124942.43,
+          "status": "gap",
+          "gap": 111247.18
+        },
+        "acp_gmv_60d": {
+          "current": 320.00,
+          "target_star_2": 2814.80,
+          "status": "gap",
+          "gap": 2494.80
+        },
+        "repeat_purchase_rate_90d": {
+          "current": 0.30,
+          "target_star_2": 0.22,
+          "status": "achieved"
+        }
+      }
+    }
+  },
+  "recruitment_catalog": {
+    "category_lv1": "物料搬运 (Material Handling)",
+    "category_lv1_id": 201725504,
+    "total_approved_topics": 1133,
+    "sub_categories": {
+      "warehousing": {
+        "name": "仓储",
+        "topics_count": 141
+      },
+      "transport": {
+        "name": "运输",
+        "topics_count": 879
+      },
+      "lifting": {
+        "name": "起重升降",
+        "topics_count": 113
+      }
+    },
+    "asset_files": {
+      "csv": "00_Inbox/仓储与物流_定向征品明细_20260925.csv",
+      "markdown": "00_Inbox/仓储与物流_定向征品目录_20260925.md"
+    }
+  },
+  "top_exposure_products_20260923": [
+    {
+      "id": 1601781321962,
+      "name": "ATS 100/98/75 inch Redmi Max LCD TV Monitor",
+      "views": 208,
+      "clicks": 6,
+      "inquiries": 0,
+      "type": "non_core"
+    },
+    {
+      "id": 1601867605169,
+      "name": "Four Wheel Metal Frame Electric Self-unloading Hand Trolley",
+      "views": 91,
+      "clicks": 0,
+      "inquiries": 0,
+      "type": "core_machinery"
+    },
+    {
+      "id": 1601864151704,
+      "name": "Portable 500kg Hydraulic Hand Scissor Lift Trolley",
+      "views": 57,
+      "clicks": 2,
+      "inquiries": 1,
+      "type": "core_machinery_active"
+    },
+    {
+      "id": 1601843439637,
+      "name": "Electric Pallet Jack Handle for HE-LI CBD15/20J",
+      "views": 31,
+      "clicks": 0,
+      "inquiries": 0,
+      "type": "parts_accessory"
+    },
+    {
+      "id": 1601739881789,
+      "name": "1Ton Truck-Mounted Self-Loading Stacker 1.3m",
+      "views": 29,
+      "clicks": 0,
+      "inquiries": 0,
+      "type": "core_machinery"
+    }
+  ]
+}

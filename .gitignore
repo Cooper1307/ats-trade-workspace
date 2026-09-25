@@ -76,3 +76,30 @@ _私密_勿入库/
 *.bak-*
 _tmp_*.txt
 07_工作台/_tmp_*
+
+# ---------- Python / Node / browser runtime caches ----------
+**/__pycache__/
+**/*.py[cod]
+node-compile-cache/
+HeadlessEdge*/
+.workctl_tmp/
+image_generate/
+
+# ---------- Local query exports and runtime reports ----------
+brief_result.json
+star_rating_raw.json
+08_生图工作流/cache/
+08_生图工作流/output_showcase/
+08_生图工作流/run_manifests/
+08_生图工作流/cost_and_efficiency_audit.json
+
+# ---------- Secrets and local API configuration ----------
+.env
+.env.*
+!.env.example
+**/*api_key*
+**/*apikey*
+**/*secret*
+**/credentials*.json
+**/secrets*.json
+08_生图工作流/*local*.json

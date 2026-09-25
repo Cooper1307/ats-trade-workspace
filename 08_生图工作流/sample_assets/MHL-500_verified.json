@@ -1,0 +1,49 @@
+{
+  "topic_id": "19491620",
+  "model": "MHL-500",
+  "short_name": "Hydraulic Scissor Lift Table",
+  "category": "Lifting Equipment",
+  "source_image": "sample_lift.jpg",
+  "sources": {
+    "model": "用户截图：顶部型号 MHL-500",
+    "short_name": "用户截图：Hydraulic Scissor Lift Table",
+    "capacity": "用户截图：产品铭牌可见 150kg",
+    "category": "用户截图：产品为剪叉式液压升降台"
+  },
+  "capacity": "150 kg",
+  "callouts": [
+    {
+      "title": "Push Handle",
+      "description": "Visible handle assembly",
+      "anchor": [0.88, 0.16],
+      "source": "用户截图：右侧把手清晰可见"
+    },
+    {
+      "title": "Steel Platform",
+      "description": "Raised platform surface",
+      "anchor": [0.48, 0.24],
+      "source": "用户截图：红色台面清晰可见"
+    },
+    {
+      "title": "Scissor Mechanism",
+      "description": "Visible crossed lifting arms",
+      "anchor": [0.43, 0.53],
+      "source": "用户截图：黑色剪叉结构清晰可见"
+    },
+    {
+      "title": "Foot Pedal",
+      "description": "Visible pedal assembly",
+      "anchor": [0.91, 0.82],
+      "source": "用户截图：右下脚踏组件清晰可见"
+    }
+  ],
+  "claims": [
+    {
+      "title": "Move. Lift. Position.",
+      "description": "Manual material handling in work areas",
+      "source": "用户截图：可见产品类型和手动搬运结构"
+    }
+  ],
+  "certifications": [],
+  "comparison_models": []
+}
