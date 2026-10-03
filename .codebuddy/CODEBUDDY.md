@@ -18,6 +18,7 @@
 - **审核 agent**：`agents/trade-reviewer.md`（字段 / 英文质量 / 反幻觉三维度）
 - **工程防坑**：`skills/engineering-ops/`
 - **联网核查**：`skills/web-verify/`；**需求澄清**：`skills/prompt-sharpener/`
+- **改图指令封装**：`skills/image-edit-brief/`（主图/详情图中文改图需求 → 英文 image editing prompt + 中文对照表）
 - **蒸馏真源**：`03_distilled/`（`data/ats_master.json` 机器可读主数据）
 - **记忆系统**：`.codebuddy/memory/`（MEMORY.md 长期 + 每日日志）
 

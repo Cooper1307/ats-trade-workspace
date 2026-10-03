@@ -1,0 +1,182 @@
+{
+  "schema_version": "1.0",
+  "status": "completed",
+  "subagent_id": "alibaba-com-seller-assistant.skill-executor",
+  "selected_skill": "alibaba-cco-rag",
+  "delivery_dir": "D:\\MyData\\projects\\01-活跃项目\\07_外贸业务\\deliveries\\20260926\\se-20260926-162343",
+  "summary_path": "D:\\MyData\\projects\\01-活跃项目\\07_外贸业务\\deliveries\\20260926\\se-20260926-162343\\final_report.md",
+  "artifacts": [
+    {
+      "path": "D:\\MyData\\projects\\01-活跃项目\\07_外贸业务\\deliveries\\20260926\\se-20260926-162343\\final_report.md",
+      "type": "report",
+      "visibility": "user",
+      "summary": "塑料托盘上架：CE 认证与远程质保挂靠合规问答，含结论速览、CE 品证关联链路与红线、远程质保开通与履约要求、操作清单、15 条官方 QA 引用、未覆盖说明"
+    },
+    {
+      "path": "D:\\MyData\\projects\\01-活跃项目\\07_外贸业务\\deliveries\\20260926\\se-20260926-162343\\direct_answer.md",
+      "type": "document",
+      "visibility": "internal",
+      "summary": "交付正文原文，与最终 delivery 内容一致"
+    }
+  ],
+  "facts": {
+    "用户问题": "塑料托盘上架时能否挂 CE 认证以及远程质保",
+    "结论_CE认证": "可以挂，但须走证书上传→验真→关联类目→品证关联链路，非商品属性直接填写",
+    "结论_远程质保": "可以挂，但须先报名开通申请并通过审核后2个工作日才可在发品时勾选",
+    "CE证书上传路径": "My Alibaba→认证中心→证书管理→证书上传→认证类型[产品证书/产品检测报告]，仅主账号可上传",
+    "品证关联顺序": "产品证书先关联类目再关联产品，最多5个叶子类目，类目3次修改机会",
+    "证书绑品前提": "验真通过且商品已上架",
+    "产品证书有效期规则": "接受5年内颁发的证书；有到期时间以证书为准，无到期时间按颁证时间起5年计算；2025年7月31日执行",
+    "品证一致性处置": "一经发现品证不一致，平台立即执行证书解绑",
+    "塑料托盘专项CE规则": "知识库未检索到塑料托盘（Plastic Pallets）专项CE准入或限售规则",
+    "知识库明确要求CE的管控品类": "肥料产品、电池、医疗器械、消费电子/无线电设备/家用电器、机动车辆零配件、婴幼儿儿童用品",
+    "德国一次性塑料EPR": "须向德国环境署DIVID注册并提交注册号，2025年1月1日起平台检查，不合规商品无法线上交易",
+    "欧盟包装法PPWR": "2026年8月12日起在欧盟成员国实施，带包装产品需办理目的国EPR资质",
+    "GPSR欧盟负责人": "向欧盟销售除食品外绝大多数消费品都需指定欧盟负责人",
+    "远程质保报名路径": "活动中心→官方活动报名→【重磅】1年售后服务（远程质保免费配件寄送服务）开通申请，活动有针对行业的限制说明",
+    "远程质保开启时点": "审核通过后2个工作日可在商品发布时勾选支持远程质保",
+    "远程质保服务内容": "远程安装指导、远程故障诊断、免费配件寄送",
+    "远程质保费用": "远程安装指导与远程故障诊断免费不得收费；配件免费，运费是否免由双方协商",
+    "远程质保时效": "远程服务24小时内响应；免费配件寄送24小时内响应、48小时内寄件（进口件/定制件除外）",
+    "远程质保服务期": "自商家完成该产品全部信保订单发货之日起13个自然月内"
+  },
+  "coverage": {
+    "status": "partial",
+    "sources": [
+      {
+        "name": "workctl icbu cco icbu-faq-knowledge-chunk（CE认证/资质类 query）",
+        "status": "complete",
+        "records": 20,
+        "missing": ""
+      },
+      {
+        "name": "workctl icbu cco icbu-faq-knowledge-chunk（远程质保/售后类 query）",
+        "status": "complete",
+        "records": 20,
+        "missing": ""
+      },
+      {
+        "name": "workctl icbu cco icbu-faq-knowledge-chunk（证书关联/品证关联类 query）",
+        "status": "complete",
+        "records": 20,
+        "missing": ""
+      },
+      {
+        "name": "workctl icbu cco icbu-faq-knowledge-chunk（'CE证书可以关联哪些类目的商品' query）",
+        "status": "partial",
+        "records": 0,
+        "missing": "返回 data 为空数组，无匹配条目"
+      },
+      {
+        "name": "知识库塑料托盘（Plastic Pallets）专项CE准入规则",
+        "status": "failed",
+        "records": null,
+        "missing": "知识库无该品类专项CE准入/限售条目，托盘是否强制CE无法由官方FAQ唯一确认"
+      },
+      {
+        "name": "远程质保报名活动'针对行业的限制说明'具体行业清单",
+        "status": "failed",
+        "records": null,
+        "missing": "知识库只提示活动有行业限制说明，未返回允许行业清单，托盘行业是否可报名需在报名页确认"
+      }
+    ]
+  },
+  "evidence_refs": [
+    {
+      "fact": "发品时勾选支持远程质保需先报名开通申请并通过审核后2个工作日",
+      "source": "tool",
+      "ref": "workctl icbu cco icbu-faq-knowledge-chunk",
+      "field": "data[0].data.aCode=a04000000000000000009nm5 / title=发品时如何选择“支持远程质保”服务？"
+    },
+    {
+      "fact": "1年质保售后服务内容、费用、时效与服务期（13个自然月）",
+      "source": "tool",
+      "ref": "workctl icbu cco icbu-faq-knowledge-chunk",
+      "field": "data[2].data.aCode=a0400000000000000000a28f / title=“1年质保售后服务”是什么？"
+    },
+    {
+      "fact": "售后服务分为远程质保服务和本地售后服务",
+      "source": "tool",
+      "ref": "workctl icbu cco icbu-faq-knowledge-chunk",
+      "field": "data[1].data.aCode=a04000000000000000009whb / title=售后服务商品如何设置"
+    },
+    {
+      "fact": "证书上传及关联操作步骤：产品证书先关联类目再关联产品，最多5个叶子类目，3次修改机会，产品证书接受5年内颁发",
+      "source": "tool",
+      "ref": "workctl icbu cco icbu-faq-knowledge-chunk",
+      "field": "data[1].data.aCode=a0400000000000000000aq4q / title=证书上传及关联商品的操作步骤"
+    },
+    {
+      "fact": "验真不通过的证书不能关联商品",
+      "source": "tool",
+      "ref": "workctl icbu cco icbu-faq-knowledge-chunk",
+      "field": "data[2].data.aCode=a0400000000000000000ar22 / title=验真不通过的证书能不能关联产品？"
+    },
+    {
+      "fact": "证书绑品功能仅支持已上架的商品",
+      "source": "tool",
+      "ref": "workctl icbu cco icbu-faq-knowledge-chunk",
+      "field": "data[0].data.aCode=a0400000000000000000cid2 / title=合规证书已验真，但商品编辑页面关联证书列表不显示什么原因？"
+    },
+    {
+      "fact": "品证一致性要求、五类禁止行为、发现不一致立即证书解绑",
+      "source": "tool",
+      "ref": "workctl icbu cco icbu-faq-knowledge-chunk",
+      "field": "data[15].data.aCode=a0400000000000000000chy5 / title=关于商品绑定证书品证一致性的治理规则"
+    },
+    {
+      "fact": "CE证书上传路径为认证中心-证书管理-证书上传，仅主账号可上传",
+      "source": "tool",
+      "ref": "workctl icbu cco icbu-faq-knowledge-chunk",
+      "field": "data[10].data.aCode=a0400000000000000000bzsg / title=商家在哪里可以上传婴幼儿、儿童用品的检测报告和CE证书？"
+    },
+    {
+      "fact": "检测报告及CE证书平台审核1-3个工作日，审核通过后品证关联，未通过则对欧盟及英国屏蔽",
+      "source": "tool",
+      "ref": "workctl icbu cco icbu-faq-knowledge-chunk",
+      "field": "data[0].data.aCode=a0400000000000000000bzqr / title=平台审核婴幼儿、儿童用品的检测报告和CE证书流程是什么？"
+    },
+    {
+      "fact": "知识库中明确要求CE并对不合规商品执行欧盟屏蔽的品类示例：肥料产品",
+      "source": "tool",
+      "ref": "workctl icbu cco icbu-faq-knowledge-chunk",
+      "field": "aCode=a04000000000000000009x4g / title=【限售规则】关于肥料产品销往欧盟的合规要求"
+    },
+    {
+      "fact": "电池销往欧盟实行限售柔性管控，抽检欧盟CE证书",
+      "source": "tool",
+      "ref": "workctl icbu cco icbu-faq-knowledge-chunk",
+      "field": "aCode=a04000000000000000009r5t / title=电池销往欧盟合规要求是什么？"
+    },
+    {
+      "fact": "消费电子、无线电设备和家用电器销往欧盟适用RoHS/LVD/EMC/RED等指令",
+      "source": "tool",
+      "ref": "workctl icbu cco icbu-faq-knowledge-chunk",
+      "field": "aCode=a0400000000000000000cght / title=【限售规则】关于消费电子、无线电设备和家用电器销往欧盟的合规要求"
+    },
+    {
+      "fact": "机动车辆零配件销往欧盟需ECE型式批准及E/e-Mark标志图片",
+      "source": "tool",
+      "ref": "workctl icbu cco icbu-faq-knowledge-chunk",
+      "field": "aCode=a0400000000000000000a4ev / title=【限售规则】关于机动车辆零配件销往欧盟的合规要求"
+    },
+    {
+      "fact": "销往德国一次性塑料制品须向DIVID注册并提交注册号，2025年1月1日起平台检查",
+      "source": "tool",
+      "ref": "workctl icbu cco icbu-faq-knowledge-chunk",
+      "field": "data[6].data.aCode=a04000000000000000009wx7"
+    },
+    {
+      "fact": "欧盟包装及包装废弃物EPR（PPWR）2026年8月12日起实施，需办理目的国EPR资质并上传",
+      "source": "tool",
+      "ref": "workctl icbu cco icbu-faq-knowledge-chunk",
+      "field": "data[19].data.aCode=a0400000000000000000ck36"
+    },
+    {
+      "fact": "GPSR下向欧盟销售除食品外绝大多数消费品需指定欧盟负责人",
+      "source": "tool",
+      "ref": "workctl icbu cco icbu-faq-knowledge-chunk",
+      "field": "aCode=a0400000000000000000a66x / title=如何判断我的商品是否需要欧盟负责人？"
+    }
+  ]
+}

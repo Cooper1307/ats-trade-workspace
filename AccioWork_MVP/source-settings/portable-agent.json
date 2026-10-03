@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "name": "AccioWork Core MVP",
+  "runtime": "cross-ai-ide-workspace",
+  "toolPreset": "target-ide-native",
+  "portableEntry": "../AGENTS.portable.md",
+  "toolCompatibility": "../TOOL-COMPATIBILITY.md",
+  "settings": [
+    "IDENTITY.md",
+    "AGENTS.md",
+    "SOUL.md",
+    "BOOTSTRAP.md"
+  ],
+  "skillsRegistry": "../skills-registry.json",
+  "excludedState": [
+    "USER.md",
+    "MEMORY.md",
+    "diary",
+    "sessions",
+    "databases",
+    "credentials",
+    "connector-state",
+    "plugin-cache"
+  ]
+}

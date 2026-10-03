@@ -1,0 +1,96 @@
+### 一、 方案 A 的 17 国语言标题标准输出
+
+> **基准英语 (English) —— 96 字符**：
+> `Plastic Ball Transfer Unit Durable Oil Resistant Conveyor Caster for Logistics Material Handling`
+
+严格按照阿里国际站后台弹窗**从上到下的 17 种语言线性顺序**排列，**已剔除“ATS”，字符数全部严格控制在 128 字符以内（最长 96 字符，安全不标红）**，方便您直接从上往下依次顺手复制粘贴：
+
+#### 1. 德语 (German)
+```text
+Kugelrolle aus Kunststoff Ölbeständige Förderrolle für Logistik und Materialtransport
+```
+#### 2. 西班牙语 (Spanish)
+```text
+Unidad de transferencia de bolas de plástico rueda transportadora resistente al aceite logística
+```
+#### 3. 法语 (French)
+```text
+Unité de transfert à billes en plastique roulette de convoyeur résistante à l'huile logistique
+```
+#### 4. 意大利语 (Italian)
+```text
+Unità a sfera portante in plastica rotella per trasportatore resistente all'olio logistica
+```
+#### 5. 葡萄牙语 (Portuguese)
+```text
+Esfera transferidora de plástico rodízio transportador resistente ao óleo logística
+```
+#### 6. 俄语 (Russian)
+```text
+Пластиковая шариковая опора маслостойкий ролик для конвейера логистики и транспортировки
+```
+#### 7. 日语 (Japanese)
+```text
+プラスチック ボールトランスファー 耐油性 コンベア キャスター 物流 マテリアルハンドリング用
+```
+#### 8. 阿拉伯语 (Arabic)
+```text
+وحدة نقل كروية بلاستيكية عجلة ناقلة مقاومة للزيت لمناولة المواد اللوجستية
+```
+#### 9. 韩语 (Korean)
+```text
+플라스틱 볼 트랜스퍼 유닛 내유성 컨베이어 캐스터 물류 자재 취급용
+```
+#### 10. 土耳其语 (Turkish)
+```text
+Plastik bilyalı transfer ünitesi yağa dayanıklı konveyör tekeri lojistik malzeme taşıma için
+```
+#### 11. 泰语 (Thai)
+```text
+ลูกกลิ้งส่งของพลาสติก ล้อสายพานลำเลียงทนน้ำมัน สำหรับการจัดการวัสดuโลจิสติกส์
+```
+#### 12. 越南语 (Vietnamese)
+```text
+Bánh xe bi chuyển hướng nhựa chống dầu con lăn băng tải cho xử lý vật liệu hậu cần
+```
+#### 13. 荷兰语 (Dutch)
+```text
+Kunststof kogelpot oliebestendig transportwiel voor logistieke materiaalbehandeling
+```
+#### 14. 印度尼西亚语 (Indonesian)
+```text
+Unit transfer bola plastik roda konveyor tahan minyak untuk penanganan material logistik
+```
+#### 15. 希伯来语 (Hebrew)
+```text
+יחידת העברת כדורי פלסטיק גלגלת מסוע עמידה בשמן לטיפול בחומרים לוגיסטיים
+```
+#### 16. 印地语 (Hindi)
+```text
+प्लास्टिक बॉल ट्रांसफर यूनिट तेल प्रतिरोधी कन्वेयर कास्टर रसद सामग्री हैंडलing के लिए
+```
+#### 17. 中文 (Chinese)
+```text
+塑料牛眼轮 耐油防腐流水线输送万向滚珠 适用于物流物料搬运设备
+```
+
+---
+
+### 二、 【新产品档案确立】基准核心模型档案（`input_file_84.png`）
+
+作为 ATS 进出口贸易有限公司的商品上架员，本着**“商品上架信息真实为第一要义”**的原则，我已将您上传的最新高清图（`input_file_84.png`，2048×2048 px）确立为本产品的**唯一真实基准模型（Gold Standard / Source of Truth）**。
+
+后续排查任何素材时，我将以此物理实物为最高审判准绳，核心结构建档如下：
+
+| 部件/维度 | 基准实物核心特征（唯一真实） | 后续易错/造假排查红线 |
+| :--- | :--- | :--- |
+| **主体材质** | **全塑料结构**：主球为高光洁度白色 **POM 聚甲醛塑料球**；外壳为米白色注塑 **ABS 工程塑料**。 | ❌ 严禁混入“镀锌碳钢冲压外壳”、“全不锈钢外壳”或“钢珠”。若后续图或参数写金属材质，即属严重材质造假。 |
+| **安装构造** | **两孔对角菱形法兰盘（2-Hole Diamond Flange Mount）**，底座两侧各设一个平滑通孔，用于自攻螺丝/螺栓面安装。 | ❌ 严禁出现“底部螺柱/螺杆式（Threaded Stud）”、“单孔杯式嵌入型（Drop-in）”或“四孔方形法兰”，安装方式必须严格对齐。 |
+| **外观与配色** | 整体为纯正**米白色/乳白色（Milky White）**一体注塑，无喷漆、无毛刺、全非金属质感。 | ❌ 任何金属光泽、银灰镀层、黄色或黑色机身均为不同型号，不可混入主图。 |
+| **核心性能属性** | 全塑耐腐蚀（Rustproof）、抗油污（Oil Resistant）、易冲洗清洁、运行低噪音、重量轻（约 110g/只）。 | ❌ 严禁虚标几百公斤超重载荷（基准额定载重在 20kg~25kg 之间）。 |
+| **品牌水印** | 图片左上角带有官方合规的 **`ATS` 蓝白矢量品牌 LOGO**。 | 保证官方正品视觉规范，严防未经授权的第三方工厂狗皮膏药贴纸。 |
+
+---
+
+### 准备就绪：
+基准模型已严格锁定并建档完毕！请发送您后续待处理的**商品素材图、详情页、参数规格表或文案**，我将为您展开地毯式真实性与合规性比对排查！

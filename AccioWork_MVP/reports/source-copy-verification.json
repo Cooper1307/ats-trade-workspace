@@ -1,0 +1,22 @@
+{
+  "sourceAccountRoot": "C:\\Users\\Lenovo\\.accio\\accounts\\1789756650",
+  "destination": "D:\\MyData\\projects\\01-活跃项目\\07_外贸业务\\AccioWork_MVP\\skills",
+  "copyMode": "robocopy /E /COPY:DAT /DCOPY:DAT",
+  "skills": [
+    {"name": "skill-finder", "sourceFiles": 5, "destinationFiles": 5, "hashSetsEqual": true},
+    {"name": "skill-creator", "sourceFiles": 18, "destinationFiles": 18, "hashSetsEqual": true},
+    {"name": "self-improvement", "sourceFiles": 7, "destinationFiles": 7, "hashSetsEqual": true},
+    {"name": "accio-mcp-cli", "sourceFiles": 1, "destinationFiles": 1, "hashSetsEqual": true},
+    {"name": "image-prompt-guide", "sourceFiles": 24, "destinationFiles": 24, "hashSetsEqual": true}
+  ],
+  "excluded": [
+    "account-bound agent.json",
+    "USER.md",
+    "MEMORY.md",
+    "diary",
+    "sessions",
+    "databases",
+    "credentials and connector state",
+    "plugin caches and generated runtimes"
+  ]
+}

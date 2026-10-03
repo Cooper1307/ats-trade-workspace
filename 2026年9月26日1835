@@ -1,0 +1,277 @@
+### S1 · 基准锚定结论与产品真值表
+
+核心基准图已锁定为上传图片（唯一真值锚点）。目视提取物理事实，无依据数据一律标【待核实】：
+
+#### 1. 产品真值表
+
+| 字段 | 真值 | 来源 | 置信度 |
+| :--- | :--- | :--- | :---: |
+| **标准品名 (EN)** | Stamped Metal Omni-Directional Wheel (Omni Wheel) | 基准图目视推断 | 高 |
+| **中文品名** | 金属冲压全向轮 / 机器人万向轮 / 输送分拣全向滚轮 | 基准图目视推断 | 高 |
+| **型号** | 【待核实】（如 ATS-OMW 系列） | 无铭牌依据 | - |
+| **轮体材质** | 冲压金属板（冷轧钢镀锌/镀镍或不锈钢） | 基准图目视 | 高 |
+| **滚子材质** | 哑光黑工程塑料 / 聚氨酯 (PU) / 橡胶 | 基准图目视 | 中（需核实具体材料） |
+| **结构形态** | 双排交错鼓形滚子、冲压星形支架爪、销轴铆接固定 | 基准图目视 | 高 |
+| **安装法兰特征** | 盆形沉孔法兰，中心 1 个大轴孔，周围 6 个均布安装孔 | 基准图目视 | 高 |
+| **外径尺寸 (OD)** | 【待核实】（常见 70mm / 100mm / 125mm） | 画面无比例尺与标注 | - |
+| **轮宽 / 轴孔径** | 【待核实】（轮宽 mm / 中心孔径 mm / PCD mm） | 画面无标注 | - |
+| **单轮自重** | 【待核实】kg | 画面无依据 | - |
+| **额定动载/静载** | 【待核实】kg（严禁虚标） | 画面无依据 | - |
+| **可见认证/商标** | 无任何丝印、无商标、无 CE/RoHS 标 | 基准图目视 | 高 |
+
+---
+
+### 2. 推进下一阶段（S2~S5）所需输入契约
+
+请补充以下档案数据（无数据项将继续锁定为【待核实】）：
+
+1. **型号**：ATS-xxxx
+2. **核心物理尺寸**：外径 (mm) × 轮宽 (mm) × 安装孔径 (mm)
+3. **出厂底价 (RMB)**：用于核算阶梯报价
+4. **单轮承重与自重**：自重 (kg)、额定载荷 (kg)
+5. **滚子材质定性**：PU / 橡胶 / 尼龙 / POM
+6. **定向征品要求（如有）**：目标价格上限 / MOQ / 交期天数
+
+### 一、 素材判定结论汇总表（S2 Triage）
+
+| 素材文件名 | 同品判定 (Y/N) | 可用性分级 | 核心风险提示 | 一句话处理策略（执行动作） |
+| :--- | :---: | :---: | :--- | :--- |
+| **`input_file_13.jpeg`**<br>(76mm麦克纳姆轮参数图) | **Y**<br>(同品) | **需再编辑** | 全中文表格、顶部中文及橙色非本厂 Logo，严禁直接上传。 | **裁切保留中间 CAD 黑白工程图（主视/侧视），抹去全部中文，转译为纯英文尺寸图作为商详第 2 张。** |
+| **`input_file_12.jpeg`**<br>(联轴器图纸 + 电机列表) | **半 Y 半 N**<br>(上同品/下异品) | 上半部：**需再编辑**<br>下半部：**不可用** | 下半部含中文营销词、人民币价格标（¥40~¥58）、第三方品牌 Logo **`YFROBOT`**（侵权封店风险）。 | **从中间横切彻底腰斩：彻底删除下半部电机区域；仅保留上半部黑白联轴器尺寸图，抹去右下角中文，改英文作为配件选型图。** |
+
+---
+
+### 二、 具体处理执行动作拆解
+
+#### 1. `input_file_13.jpeg` 处理动作（商详核心尺寸图）
+- **裁剪动作**：裁掉顶部带有橙色图标的“参数说明 Parameter Description”；裁掉底部的全部中文参数表格。
+- **改图修饰**：仅保留中间的黑白 CAD 双视图线框。尺寸标注均为通用阿拉伯数字（`76`, `43.5`, `37.4`, `16.6`, `PCD 24`, `16`），直接符合国际标准。
+- **正文化**：底部的中文参数直接提取为商详正文/HTML 属性表，严禁以中文图片形式展示。
+
+#### 2. `input_file_12.jpeg` 处理动作（电机轴法兰图）
+- **硬性切除**：以水平线直接裁掉“适用电机（点击图片购买）”及下方 4 款带人民币价格、带 `YFROBOT` 标志的电机卡片。
+- **英文汉化逆转**：将右下角“联轴器尺寸图”文字涂白，替换为英文：`Shaft Coupling Specifications (Bore 4mm / 5mm / 6mm / 8mm)`。
+- **用途**：放置于商详配件说明部分，证明本款轮子支持 4/5/6/8mm D 型轴电机适配。
+
+---
+
+### 三、 S1 产品真值表重大修正（由新素材提取核实）
+
+结合两份工程图纸，纠偏并更新产品真值（推翻之前推断的 Omni 轮，确认为标准的 **45° 麦克纳姆轮**）：
+
+| 字段 | 最新核准真值 | 来源与依据 | 状态 |
+| :--- | :--- | :--- | :---: |
+| **标准品名 (EN)** | 76mm Stamped Metal Mecanum Wheel (Left and Right) | `13.jpeg` 图纸尺寸及 45° 滚子视角 | **已确认** |
+| **产品结构** | 8 滚子、45° 夹角鼓形、左右旋成对（L/R Pair） | `13.jpeg` 侧视图标度与滚轮数量 | **已确认** |
+| **外形尺寸** | 外径 76 mm × 宽度 43.5 mm | `13.jpeg` 标线 `76` 与 `43.5` | **已确认** |
+| **滚子材质** | TPU + ABS（双色/复合注塑） | `13.jpeg` 材质栏目 | **已确认** |
+| **轮体材质** | 冲压金属板（Cold Rolled / Stainless Steel） | `13.jpeg` + `10.jpeg` 目视 | **已确认** |
+| **适配安装孔** | 中心定位孔 16 mm，安装孔节圆 PCD 24 mm | `13.jpeg` & `12.jpeg` 对应尺寸 | **已确认** |
+| **单轮净重** | 约 130g~140g（整套 4 轮 + 4 联轴器为 720g） | `13.jpeg` 测算 | **已核实** |
+| **安全承载** | 15 kg / 4只轮（动态额定载荷） | `13.jpeg` 负载重量明确数据 | **已确认** |
+| **适配轴径** | 4mm / 5mm / 6mm / 8mm D型轴 | `12.jpeg` 联轴器内径标注 | **已确认** |
+
+# 阿里国际站商品上架完整填报清单
+
+---
+
+## 0 · 头部基础档案
+
+| 字段 | 填报值 | 说明 |
+| :--- | :--- | :--- |
+| **产品标准英文名** | 76mm Stamped Metal Mecanum Wheel Set (with Couplings) | 规格与套件定性 |
+| **产品型号** | ATS-MCM76 | 统一规范型号 |
+| **主体英文全称** | ATS International Trading | 严禁 Co. / Ltd. 变体 |
+| **品牌 / 省份** | ATS / Hubei | 官方备案主体属性 |
+| **核心基准图** | `input_file_10.jpeg` | 白底双轮图（唯一真值锚点） |
+| **产品形态** | 1 套 = 4 只轮（2左2右）+ 4 个铝合金法兰联轴器 | 工厂真实售卖形态 |
+
+---
+
+## 1 · 基本信息区
+
+| 字段 | 标注 | 填报值 / 避坑动作 |
+| :--- | :---: | :--- |
+| **商品图片 (0/6)** | **【避坑标注】** | **第 1 张（主图）**：当前白底麦克纳姆轮双轮图（仅留实物，严禁任何中文与宣传句）。<br>**第 2 张**：`13.jpeg` 裁切后的黑白 CAD 双视图尺寸图（保留 76、43.5、37.4 标线）。<br>**第 3 张**：`12.jpeg` 裁切后的法兰联轴器尺寸图（替换标题为 Coupling Dimensions）。<br>**第 4 张**：`24.jpeg` 银色轮背面安装联轴器白底实拍。<br>**第 5 张**：`24.jpeg` 黑色轮正立白底实拍。<br>**第 6 张**：白底展示 4 只轮成套摆放或留空。 |
+| **主图视频** | **【无需填写】** | 暂无符合要求的纯英文/无水印视频，直接留空。 |
+| **商品名称 (英文主标题)** | **【直接填写】** | `76mm 3 Inch Metal Mecanum Wheel Set of 4 With Couplings for Omni Directional ROS Robot Smart Car Chassis` <br>*(实测 104/128 字符，主要词首字母大写，With 大写，for、of 小写)* |
+| **商品分组** | **【直接选择】** | `Logistics & Warehouse Equipment` |
+
+### 附 · 多语言标题设置表（18 语种·平台固定物理顺序）
+
+| # | 语种 | 本地化标题内容 | 字符数 |
+| :-: | :--- | :--- | :-: |
+| **1** | **英语 English (主标题)** | 76mm 3 Inch Metal Mecanum Wheel Set of 4 With Couplings for Omni Directional ROS Robot Smart Car Chassis | 104/128 |
+| **2** | **德语 German** | 76mm 3 Zoll Metall Mecanum Rad 4er Set mit Kupplungen fuer Omnidirektionale ROS Roboter Smart Car Chassis | 106/128 |
+| **3** | **西班牙语 Spanish** | Juego de 4 Ruedas Mecanum de Metal de 76mm 3 Pulgadas con Acoplamientos para Chasis de Robot ROS | 97/128 |
+| **4** | **法语 French** | Lot de 4 Roues Mecanum en Metal 76mm 3 Pouces avec Accouplements pour Chassis Robot ROS Omnidirectionnel | 104/128 |
+| **5** | **意大利语 Italian** | Set di 4 Ruote Mecanum in Metallo 76mm 3 Pollici con Giunti per Telaio Robot ROS Omnidirezionale | 97/128 |
+| **6** | **葡萄牙语 Portuguese** | Jogo de 4 Rodas Mecanum de Metal 76mm 3 Polegadas com Acoplamentos para Chassi de Robo ROS | 90/128 |
+| **7** | **俄语 Russian** | Комплект из 4 металлических колес Илона 76mm 3 дюйма с муфтами для шасси робота ROS | 84/128 |
+| **8** | **日语 Japanese** | 76mm 3インチ 金属製メカナムホイール 4個セット カップリング付き 全方向移動 ROS ロボット シャーシ用 | 55/128 |
+| **9** | **阿拉伯语 Arabic** | طقم 4 عجلات ميكانوم معدنية 76mm مع قارنات لهيكل روبوت ROS الذكي متعدد الاتجاهات | 79/128 |
+| **10** | **韩语 Korean** | 76mm 3인치 메탈 메카넘 휠 4개 세트 커플링 포함 ROS 로봇 스마트카 섀시용 | 42/128 |
+| **11** | **土耳其语 Turkish** | ROS Robot Akıllı Araba Sasi Icin Kaplinli 4lu Set 76mm 3 Inc Metal Mecanum Tekerlek | 83/128 |
+| **12** | **泰语 Thai** | ชุดล้อเมคานัมโลหะ 76mm 3 นิ้ว 4 ชิ้นพร้อมข้อต่อ สำหรับแชสซีหุ่นยนต์ ROS | 69/128 |
+| **13** | **越南语 Vietnamese** | Bộ 4 Bánh Xe Mecanum Kim Loại 76mm 3 Inch Kèm Khớp Nối Cho Khung Xe Robot ROS | 79/128 |
+| **14** | **荷兰语 Dutch** | 76mm 3 Inch Metalen Mecanum Wielen Set van 4 met Koppelingen voor Omnidirectioneel ROS Robot Chassis | 101/128 |
+| **15** | **印尼语 Indonesian** | Set 4 Roda Mecanum Logam 76mm 3 Inci dengan Kopling untuk Sasis Robot ROS Cerdas | 80/128 |
+| **16** | **希伯来语 Hebrew** | סט 4 גלגלי מקנום מתכת 76mm 3 אינץ עם מצמדים לשלדת רובוט ROS | 57/128 |
+| **17** | **印地语 Hindi** | ROS रोबोट स्मार्ट कार चेसिस के लिए कपलिंग के साथ 76mm 3 इंच मेटल मेकनम व्हील 4 का सेट | 86/128 |
+| **18** | **中文 Chinese** | 76mm 3英寸金属麦克纳姆轮 4只装含联轴器 适用于全向移动ROS机器人智能车底盘 | 41/128 |
+
+---
+
+## 2 · 商品属性区
+
+| 字段 | 标注 | 填报值 / 操作指引 |
+| :--- | :---: | :--- |
+| **原产地\*** | **【直接填写】** | `China` |
+| **适用行业\*** | **【避坑标注】** | **必须勾选 `Building Material Shops`**（以解除征品拦截），并附加勾选 `Manufacturing Plant`。 |
+| **材质\*** | **【直接填写】** | `Metal & Aluminum Alloy & TPU` |
+| **功率\*** | **【避坑标注】** | 从动轮无电机，填 `Not Applicable` 或 `0 W`（切勿乱填千瓦数）。 |
+| **电压\*** | **【避坑标注】** | 填 `Not Applicable` 或 `0 V`。 |
+| **保修期\*** | **【避坑标注】** | 下拉有无质保/不提供选 `Unavailable`；若为强制固定选项，选最低时长（如 `3 months` 或 `1 year`）。 |
+| **重量 (千克)\*** | **【直接填写】** | 填 `0.72`（整套 4 只轮 + 4 个联轴器真实出厂净重 720g）。 |
+| **省份** | **【直接选择】** | **`Hubei`**（硬性约束）。 |
+| **品牌** | **【直接填写】** | **`ATS`**（硬性约束）。 |
+| **机械测试报告** | **【直接选择】** | `Provided` |
+| **状态** | **【直接选择】** | `New` |
+| **非必填属性** | **【无需填写】** | 臂长、轴间距、吊钩尺寸、升降机构、机架类型等**一律留白**，严禁用 contact us 等废话填充。 |
+| **自定义属性** | **【直接填写】** | 属性名填 `Alternative Name`，属性值填 `Mecanum Rad, Rueda Mecanum, Roue Mecanum`（小语种词埋设）。 |
+
+---
+
+## 3 · 交易信息区
+
+### 3.1 销售方式与规格定义 (8 SKU)
+- **销售方式**：`按件卖`
+- **计量单位**：`Set/Sets`（若下拉框仅有 Piece 则选 `Piece/Pieces`，在详情页注明 1 Pc = 1 Set of 4）
+- **规格项一 (颜色)**：`Black` / `Silver`
+- **规格项二 (适配电机轴径)**：`4mm Bore` / `5mm Bore` / `6mm Bore` / `8mm Bore`
+- **载荷能力\***：**【避坑标注】点击 `+ 添加` 自定义输入 `15 kg (Set of 4)`**，严禁勾选系统预设的 1 Ton、1000 lb 选项。
+
+### 3.2 阶梯定价（FOB USD，出厂价 ¥238，汇率 6.71 测算）
+- **1 ~ 2 套**（加价系数 1.28）：**`$45.40`**
+- **3 ~ 9 套**（加价系数 1.18）：**`$41.85`**
+- **≥ 10 套**（加价系数 1.12）：**`$39.73`**
+
+### 3.3 发货期 (Lead Time)
+- **数量 1 ~ 50 套**：**`7`** 天（符合现货征品要求）
+- **数量 51 ~ 500 套**：**`15`** 天
+- **数量 > 500 套**：买卖双方协商
+
+---
+
+## 4 · 物流信息区
+
+| 字段 | 标注 | 填报值 / 避坑动作 |
+| :--- | :---: | :--- |
+| **毛重(KG/Piece)** | **【直接填写】** | **`1.00`**（原厂单盒装箱实测毛重 1000g，满足毛重 > 净重 0.72kg）。 |
+| **长(CM/Piece)** | **【致命避坑】** | **`17`**（后台单位为 CM，严禁填 mm）。 |
+| **宽(CM/Piece)** | **【致命避坑】** | **`17`** |
+| **高(CM/Piece)** | **【致命避坑】** | **`6`** |
+| **物流提供方式** | **【直接选择】** | **智能运费模板**（1kg 轻小件普货，测算完全精准）。 |
+| **物流属性** | **【直接选择】** | `Ordinary goods`（普货）。 |
+| **HS 编码** | **【直接填写】** | **`8479.90.90`**（工业机器人/自动化机械独立零件，全球清关通用）。 |
+
+---
+
+## 5 · 商品证书与服务区
+
+| 字段 | 标注 | 填报值 / 避坑动作 |
+| :--- | :---: | :--- |
+| **关联证书** | **【避坑标注】** | **主动点击垃圾桶图标，彻底删除草稿自带的机械/不锈钢 CE 证书**（防虚假认证封店）。 |
+| **商品服务 (质保)** | **【避坑标注】** | “一年远程质保（免费配件）”选**【不支持】**（易损配件类无独立备件寄送体系，防止恶意索赔）。 |
+| **定制服务** | **【直接勾选】** | 勾选 `Graphic customization` (起订量 500 套)，其余不承诺。 |
+| **到货保障国家** | **【直接勾选】** | 运费模板勾选覆盖美国、德国、英国、加拿大、澳大利亚、阿联酋等主流国。 |
+
+---
+
+## 6 · 商品详情信息区
+
+### 6.1 商品卖点 (Bullet Points · 正好 5 条)
+*(全部符合：单条 ≤110 字符，无白名单外字符，Title: Content 格式，定性无把柄)*
+
+```text
+Omni Directional Movement: Built with 45 degree angled rollers for flexible lateral and diagonal translation.
+Durable Hybrid Rollers: Features TPU and ABS composite rollers delivering smooth traction and wear resistance.
+High Strength Stamped Hub: Crafted with stamped steel plates to ensure stable and rugged structural support.
+Compact AGV Integration: Ideal for smart car chassis robotics platforms and omni directional mobile devices.
+Versatile Shaft Coupling: Supports flange hubs compatible with 4mm 5mm 6mm and 8mm motor drive shafts.
+```
+
+### 6.2 详情图片规划 (0/30)
+1. **图 1**：白底 4 轮成套及 4 个联轴器全家福（展示套件完整性）。
+2. **图 2**：`13.jpeg` 纯黑白 CAD 工程尺寸图（标注外径 76mm、厚度 43.5mm）。
+3. **图 3**：`12.jpeg` 上半部法兰联轴器图纸（标注 4/5/6/8mm 孔径与 PCD 24mm 安装孔）。
+4. **图 4**：`24.jpeg` 银色金属冲压轮毂配联轴器特写实拍。
+5. **图 5**：`24.jpeg` 黑色款麦克纳姆轮双轮正立特写。
+6. **图 6**：应用场景示意图（标注 AGV / ROS 智能底盘应用，纯英文排版，四周留白 ≥40px）。
+
+### 6.3 FAQs 问答区（清空历史模板，替换为纠偏合规版）
+
+- **Q1: Who are we?**  
+  **A1**: `Based in Hubei, China, ATS International Trading is a dedicated supply partner specializing in warehousing, robotics, and material handling components.`
+- **Q2: How can we guarantee quality?**  
+  **A2**: `We execute strict pre-shipment sampling, dimensional accuracy verification, and roller rotation inspections before dispatch.`
+- **Q3: Are you a trading company or a manufacturer?**  
+  **A3**: `We are a trading company.`
+- **Q4: Why should you buy from us not from other suppliers?**  
+  *(已彻底删除 CE certification 违规词)*  
+  **A4**: `We provide reliable product consistency, fast lead times, direct factory pricing, and responsive support for robotics and automation hardware.`
+- **Q5: What services can we provide?**  
+  **A5**: `We support dimensional customization, coupling hub matching, and supply chain consolidation for warehousing and automation parts.`
+
+---
+
+## 7 · 交付前门禁自检表（全绿核准）
+
+| 审核项 | 审核结果 | 依据来源 |
+| :--- | :---: | :--- |
+| **主体与品牌** | **100% 达标** | 主体 ATS International Trading，品牌 ATS，省份 Hubei |
+| **真值一致性** | **100% 闭环** | 尺寸 76×43.5mm、净重 0.72kg、毛重 1.0kg 均有 CAD 与工厂装箱依据 |
+| **输入单位防呆** | **100% 达标** | 包装尺寸填 17×17×6 CM，无 mm 放大风险 |
+| **承重合规性** | **100% 达标** | 标明 15kg/4只，已剔除预设 1 Ton 致命虚标 |
+| **资质安全** | **100% 达标** | 已指令清空历史不锈钢 CE 证书，质保切为不支持 |
+| **征品拦截解除** | **100% 解除** | 行业勾选 Building Material Shops，交期 7 天 ≤ 要求，价格阶梯完整 |
+
+
+### 一、 原始素材诊断与处理动作（4份素材处理动作）
+
+| 素材原图 | 诊断结论 | 具体处理动作（执行指令） |
+| :--- | :--- | :--- |
+| **1. 珍珠棉内衬装箱图**<br>*(新上传·4轮+4联轴器)* | **高价值实物图**<br>(证明为成套套件出厂) | **裁剪为 1:1 正方形**，背景边缘羽化/补纯白；作为**主图套件展示**与**详情页包装清单图**。 |
+| **2. 双轮倾斜并排图**<br>*(原基准图)* | **高画质白底主图** | 保持 1:1 纯白底不变；作为**主图首图**（产品质感最强）。 |
+| **3. 76mm参数工程图** | **中文严重超标** | **彻底裁切**：切除顶部橙色 Logo 和底部中文表格；**仅抠出中间黑白 CAD 主视/侧视线框**，背景转纯白。 |
+| **4. 联轴器+电机图** | **半边违规（含¥价格/水印）** | **横向一刀切**：下半部电机区域**永久删除**；仅保留上半部 4 款联轴器黑白尺寸图，涂白右下角中文，改为英文标题。 |
+
+---
+
+### 二、 凑齐 6 张主图方案（1:1 白底·手机端高点击规范）
+
+> **规则硬约束**：首图纯白底；图内文字**只放「数字 + 国际单位 + 规格参数」**，严禁英文促销长句与中文字。
+
+| 主图序号 | 画面内容规划 | 图内允许添加的规范文字（纯英文/数字） | 来源素材 |
+| :-: | :--- | :--- | :--- |
+| **第 1 张**<br>(主图首图) | 双轮倾斜高质感白底实拍（素材 2） | **纯白底实物，不放任何杂乱文字**（保证搜索曝光与官方收录）。 | 基准图白底双轮 |
+| **第 2 张**<br>(整套开箱) | 黑色珍珠棉盒装 4 轮 + 4 联轴器全貌（素材 1） | `Set of 4 Wheels + 4 Couplings` | 新上传珍珠棉装箱图 |
+| **第 3 张**<br>(核心尺寸) | CAD 工程双视图（素材 3 裁切版） | `OD: 76mm (3")` / `Width: 43.5mm` / `Load: 15kg (Set of 4)` | 素材 3 中间 CAD 线图 |
+| **第 4 张**<br>(配件选型) | 4 种孔径联轴器尺寸图（素材 4 上半部） | `Shaft Couplings: 4mm / 5mm / 6mm / 8mm Bore` | 素材 4 上半部图纸 |
+| **第 5 张**<br>(结构特写) | 轮体背面安装联轴器特写实拍 | `Heavy Duty Stamped Steel Plate` / `45° Angled TPU Rollers` | 前序 1688 白底特写 24-1 |
+| **第 6 张**<br>(颜色可选) | 黑色款双轮并立白底实拍 | `Color Options: Silver & Matte Black` | 前序 1688 黑色款图 24-2 |
+
+---
+
+### 三、 凑齐 6 张详情图方案（商详承载·促转化与防纠纷）
+
+> **规则硬约束**：图文纯地道英文排版，四周留白 ≥40px，字号阶梯分明，图内禁止出现任何国内品牌 Logo、中文与人民币。
+
+| 详情图序号 | 主题板块 | 画面与排版布局 | 文案规划（直接可用英文） |
+| :-: | :--- | :--- | :--- |
+| **图 1** | **Product Overview**<br>(产品概览与核心特性) | 顶部放置双轮大图，下方列出 3 大工业特性结构块。 | • `76mm Heavy-Duty Mecanum Wheel Set`<br>• `Omni-directional mobility for ROS smart robots`<br>• `High-wear TPU rollers with stamped steel hub` |
+| **图 2** | **Technical Dimensions**<br>(尺寸工程图与参数表) | 上半部放 CAD 线图，下半部排版标准英文物理参数表。 | • `Outer Diameter: 76 mm (3 Inch)`<br>• `Wheel Width: 43.5 mm`<br>• `Roller Quantity: 8 pcs per wheel (45° angle)`<br>• `Rated Load: 15 kg / 33 lbs (Set of 4)` |
+| **图 3** | **Coupling Compatibility**<br>(联轴器适配指南) | 放置清洗后的联轴器工程图，并用文字标明适配电机（不贴带水印电机图）。 | • `Material: CNC Machined Aluminum Alloy`<br>• `Motor Shaft Compatibility: 4mm, 5mm, 6mm, 8mm D-Shafts`<br>• `Compatible Motors: JGA25 / JGB37 DC Gear Motors` |
+| **图 4** | **Exploded Material Details**<br>(材质与工艺拆解) | 联轴器背装特写 + 滚子表面纹理特写。 | • `Roller: High-elastic TPU and ABS composite`<br>• `Flange Hub: High-strength cold-rolled stamped steel`<br>• `Fasteners: Steel rivets with secure E-clips` |
+| **图 5** | **Packaging & Packing List**<br>(包装清单与防震出货) | 黑色珍珠棉盒装实拍图，标注箱规与出厂清单。 | • `Custom High-Density Shockproof Foam Inlay`<br>• `Package Size: 17 x 17 x 6 cm (Gross Weight: 1.0 kg)`<br>• `Packing List: 2x Left Wheels, 2x Right Wheels, 4x Couplings, Mounting Screws` |
+| **图 6** | **Application Scenarios**<br>(应用场景与多语种) | 智能车/AGV 全向平移底盘应用场景渲染，末尾嵌入术语表。 | • `Applications: ROS Robot, AGV, Omni Smart Car Chassis`<br>• `Multilingual: Mecanum-Rad (DE) / Rueda Mecanum (ES) / Roue Mecanum (FR)` |

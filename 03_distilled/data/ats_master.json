@@ -26,8 +26,8 @@
       "AI 基于错误前提的结论单独标注 correction"
     ],
     "distilled_at": "2026-09-03",
-    "last_updated": "2026-09-16T14:58:04",
-    "last_change": "新增 targeted_rfp（定向征品实盘 7 项 + 平台规则 7 条），来源 15 个 AI Studio 导出（2026-09-08~09-16）"
+    "last_updated": "2026-10-02T00:00:00",
+    "last_change": "products[] 新增 ATS-ESTC500-HA 电动石材翻板安装车（2026-10-02 主数据入库授权；全部参数标 pending_unverified，尚未取得工厂实证）；master_data_ref 新增文件"
   },
   "company": {
     "name_zh": "武汉艾特斯进出口贸易有限公司",
@@ -701,6 +701,134 @@
         "蓄电池电芯具体型号",
         "侧移器配置（推断无）"
       ]
+    },
+    {
+      "model": "ATS-ESTC500-HA",
+      "name_zh": "电动石材翻板安装车",
+      "name_en": "Electric slab tilting installation cart",
+      "master_data_ref": "03_distilled/11_产品主数据_ATS-ESTC500-HA.md",
+      "factory_model_internal": "FBYS-HA（三德 / SANDE TOOLS，仅内部，严禁对外）",
+      "model_meaning": "ATS Electric Slab Tilting Cart · 500 kg · Dual Actuator · HA 款（'HA 款'含义未定义，待核）",
+      "category": "物料搬运设备（石材搬运-就位工具，非道路车辆）",
+      "drive": "电动 Electric，双电动推杆 Twin electric push-rod actuators",
+      "configurations": "三态：立式运输 → 斜向翻转 → 水平放平（工作台）",
+      "rated_load_kg": 500,
+      "dimensions_mm": {
+        "overall_LWH": "1500 x 750 x 800-950",
+        "crated_LWH": "1570 x 860 x 720",
+        "passage_clearance_width": 650,
+        "flat_table_working_height": "800-950",
+        "actuator_lift_stroke": 150
+      },
+      "imperial_conversion": {
+        "overall": "59\" x 29-1/2\" x 31-1/2\" to 37-3/8\"",
+        "crated": "61-7/8\" x 33-7/8\" x 28-3/8\"",
+        "passage_width": "25-5/8\"",
+        "lift_stroke": "5-7/8\"",
+        "load": "1,100 lbs",
+        "net_weight": "258 lbs",
+        "gross_weight": "375 lbs",
+        "self_check": "2026-10-02 本机自算复核 11 组换算全部正确（换算无误 ≠ 公制原值正确）"
+      },
+      "weight_kg": {
+        "net": 117,
+        "gross_crated": 170
+      },
+      "tabletop_components": "不锈钢滚珠 + UHMW-PE 滑条 / Stainless Steel Ball Rollers with UHMW-PE Glides（配置待实物确认）",
+      "vdi2198_symbols_suggested": {
+        "Q": "额定载荷 500 kg",
+        "l1": "外形长度 1500 mm",
+        "b1": "外形宽度 750 mm",
+        "Ast": "放平工作高度 800-950 mm",
+        "h3": "升降行程 150 mm（语义待核）",
+        "note": "VDI 2198 = Typenblätter für Flurförderzeuge（工业车辆型号表规范，面向叉车）；本品属类比套用，非适用认证。图内写 'Symbol conventions per VDI 2198 (industrial trucks)'，严禁写成认证/合规声明。"
+      },
+      "unresolved_source_cell": {
+        "value": "19-5/8\"",
+        "analysis": "19-5/8\" = 19.625 in x 25.4 = 498.5 mm ≈ 500 mm，量纲属长度而非载荷（500 kg = 1,100 lbs）",
+        "verdict": "列归属未定。500 mm 不匹配外形 1500/750/800-950 任何一项",
+        "p0": "禁止在查证前删除该格（三批交办均误判为承重行错值并要求删除，可能改错列）；须以产品册 PDF 高清渲染确认"
+      },
+      "colors": {
+        "primary": "amber-orange #EA580C（粉末涂层，待实物取样）",
+        "tabletop_glides": "白色 UHMW-PE #F1F5F9 / #F8FAFC（待核）",
+        "rollers": "不锈钢 #E2E8F0-#94A3B8（待核）"
+      },
+      "forbidden_claims": [
+        "ATS HEAVY MACHINERY MANUFACTURING & ASSEMBLY BASE（供应商厂房宣称自有制造基地，事实性虚假陈述 + 防飞单红线）",
+        "zero-scratch（绝对化）→ smooth low-friction slab sliding",
+        "vibration-free（绝对化）→ smooth, controlled electric tilting",
+        "Passes Standard Elevators & Doors（未限定电梯规格）→ Compact 650mm chassis engineered for common residential elevators and doorway openings",
+        "up to 3.2m（零来源）→ Telescoping Extension Arms for Oversized Slabs",
+        "24V DC（电压待铭牌）→ Twin Electric Push-Rod Actuators",
+        "Industrial IP-Rated Control Unit（合规声明无实证）→ Electrical Control Unit",
+        "Stepless angular adjustment up to 90°（新造断言）→ Motorized tilting up to 90°",
+        "ISPM 15 / 免熏蒸木箱（无实证不得对外宣称）"
+      ],
+      "inpaint_freeze_constraint": "100% freeze machinery geometry; ControlNet Lineart/Canny 1.1; Depth 锁透视; IP-Adapter >=0.8; Denoising <=0.35",
+      "image_slots": {
+        "01": "放平工作台态 · 纯白底 · 零文字零角标 · 底图待指认",
+        "02": "立式运输态 · 零文字（禁加尺寸标注）· 底图待指认",
+        "03": "载大理石岩板斜升工况 · 纯白底 · ≤4 词 · 底图待指认",
+        "04": "机械特写 · ≤6 词（3 条引线）· 底图待指认 · 禁写 24V DC / IP-Rated",
+        "05": "多态拼图 · ≤6 词（序号）· 缺三态高分源",
+        "06": "装箱出货 · 零文字 · 素材已找到（通用图-工厂图/货源图01 3000x3010）· 用户定「另议」",
+        "detail_d1_param": "详情参数图首图 · 底图 FBYS-HA/平台页01.pdf 高清渲染 · 750px 宽 <=3M · 普通编辑表格宽度硬性 750px 超出不展示 · 逐格 mask 改字",
+        "detail_d2_scrape": "细节图 大板防刮 · 底图 FBYS-HA/货源图07（3000x4000）",
+        "detail_d3_telescoping": "细节图 伸缩限位 · 底图 FBYS-HA/货源图08（3072x4096）· 货源图09 为重复副本",
+        "detail_d4_crating": "公司实力 木箱打托 · 底图 通用图-工厂图/货源图01（3000x3010）",
+        "detail_d5_loading": "公司实力 集装箱装柜 · 底图 通用图-工厂图/货源图03（2940x3920）",
+        "detail_d6_sealing": "公司实力 集装箱封箱 · 底图 通用图-工厂图/货源图04（3000x4000）· 与 D5 同车牌同箱号，禁并排",
+        "detail_d7_workshop": "公司实力 车间行车 · 底图 通用图-工厂图/货源图08（3000x2250）· 禁加归属落款",
+        "detail_d8_front": "车间实拍 正面立放 · 底图 FBYS-HA/货源图04（2250x3000）",
+        "detail_d9_hall": "大跨度车间全景 · 底图 FBYS-HA/货源图05（3000x2250）· 仅调色不重绘"
+      },
+      "execution_method": "mask 局部重绘（POST /v1/images/edits，gpt-image-2.5-sunburst）· 禁止生成式重绘 · 生成后必须回贴蒙版外原始像素",
+      "instruction_file": "06_Prompt/全套改图指令_ATS-ESTC500-HA_定稿_20261002.md（覆盖全目录 29 个文件）",
+      "material_inventory_20261002": {
+        "root": "01_原始素材/产品发布素材/2026年10月2日/",
+        "measured_by": "ffprobe 2026-10-02",
+        "unusable_lowres": [
+          "石料-三德相关/翻板运输车电动/…_截图01~08.jpg（143x177 ~ 401x370，全部低于官方建议 >640x640，仅可作姿态参考）",
+          "石料-三德相关/翻板运输车电动/…_截图09.jpg（663x57，11.63:1 窄条，非表格图）",
+          "石料-三德相关/翻板运输车电动/FBYS-HA/…_截图01.jpg（818x293）",
+          "石料-三德相关/翻板运输车电动/FBYS-HA/…_截图02.jpg（403x292）"
+        ],
+        "unusable_supplier_collateral": [
+          "通用图-工厂图/货源图02.jpg（1000x1852 三德物流海报：SD 齿轮标 / SANDE Machinery Company / 蓝V / 假 view more / VISA·PayPal·UPS·FedEx·DHL 商标）",
+          "通用图-工厂图/货源图05.jpg（1000x904 三德产品矩阵海报：另含臆造品类名 Forklift Boom Attachments / Heavy-Duty Fabrication Tables，不在 ATS 业务线）",
+          "通用图-工厂图/货源图06.jpg（1000x1106 供应商门头照：原指令要求 AI 生成不存在的 ATS 仓库门头 → 编造自有工厂，明确否决）"
+        ],
+        "downgraded_internal_only": [
+          "通用图-工厂图/货源图07.jpg（1000x1243 三德展会展位照：展位背景满屏中文 + 三德版式，建议仅内部参考）"
+        ],
+        "encoding_anomaly": [
+          "FBYS-HA/…_货源图01.png（1024x1024，扩展名 .png 但实际编码为 JPEG/mjpeg yuvj420p → 须转码后方可上传）"
+        ],
+        "duplicates": [
+          "FBYS-HA/…_货源图08.jpg 与 …_货源图09.jpg MD5 完全相同（3072x4096），只保留其一，删除待用户裁定"
+        ],
+        "watermarks": "供应商 SANDE TOOLS 半透明全屏斜排水印（画布层，去除属正常去标）"
+      },
+      "ip_risk_note": "阿里国际站《知识产权保护规则》（更新 2022-02-17 / 生效 2022-02-24）「规避销售假货」定义含「刻意遮挡商标、涂抹商标标识」措辞。去标只针对画布层水印/招牌，绝不涂抹产品本体上的他人合法商标；保留采购凭证与授权链以备申诉。详见 04_审核记录/联网核查记录_20261002.md 核查 1。",
+      "source": "2026-10-02 四批改图交办材料 + 01_原始素材/产品发布素材/2026年10月2日/（全目录 28 图 + 1 PDF，已 ffprobe 实测）",
+      "pending_check": [
+        "主图01-05「姿态 ↔ 高分素材」映射待用户指认（P0）—— A 组 9 张分辨率不达标，本机无法看图",
+        "主图05 三态拼图缺高分源（P0）—— 原指定 143/153/188px 不可用，货源图08/09 为同一张",
+        "19-5/8\" 列归属未定（P0）—— 须从平台页01.pdf 渲染 + 提取文字层确认；确认前禁止删该格",
+        "全部 9 项参数无工厂实证（P0）—— 须取产品册 PDF 高清渲染（fitz 3x）",
+        "「HA 款」含义未定义",
+        "主图06 是否启用木箱打托图（用户定「另议」）；若启用且涉木箱需处理 ISPM 15 声明",
+        "调高机构：螺旋支腿 vs 快锁销，两批材料冲突",
+        "蓝色安全钩 / 黄色导向滚轮 / 镀锌伸缩臂 是否存在",
+        "控制箱电池规格：DC 24V 铅酸 or 24V 锂电，以实物铭牌为准",
+        "VDI 2198 条款原始出处《商品卖点上线》为语雀 401 文档，未二次核验",
+        "官方《首图检测升级》tomcfg/lu77rgw49k7qwvcg 规则表在 9 张图内，未取到",
+        "地坪/墙板色值需人工取样（交办方声称已实测但无报告）",
+        "B 类 4 张三德宣传物料（货源图02/05/06/07）去留待用户裁定",
+        "去标行为规则风险已记录（见 ip_risk_note）"
+      ],
+      "data_quality": "status=unverified；本条进入主数据仅作占位与防错锚点，不得作为对外事实来源"
     }
   ],
   "targeted_rfp": {

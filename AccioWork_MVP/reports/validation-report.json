@@ -1,0 +1,52 @@
+{
+  "status": "PASS",
+  "checkedAtUtc": "2026-09-25T14:56:26.191817+00:00",
+  "checks": [
+    {
+      "check": "frontmatter:skill-finder",
+      "passed": true
+    },
+    {
+      "check": "frontmatter:skill-creator",
+      "passed": true
+    },
+    {
+      "check": "frontmatter:self-improvement",
+      "passed": true
+    },
+    {
+      "check": "frontmatter:accio-mcp-cli",
+      "passed": true
+    },
+    {
+      "check": "frontmatter:image-prompt-guide",
+      "passed": true
+    },
+    {
+      "check": "forbidden-state-absent",
+      "passed": true,
+      "details": []
+    },
+    {
+      "check": "credential-scan",
+      "passed": true,
+      "details": []
+    },
+    {
+      "check": "route-and-load",
+      "passed": true,
+      "stdout": "{\n  \"status\": \"loaded\",\n  \"skill\": \"skill-creator\",\n  \"version\": \"0.0.104\",\n  \"path\": \"D:\\\\MyData\\\\projects\\\\01-活跃项目\\\\07_外贸业务\\\\AccioWork_MVP\\\\skills\\\\skill-creator\",\n  \"description\": \"Create new skills, modify and improve existing skills, and measure skill performance. Use when users want to create a skill from scratch, edit, or optimize an existing skill, run evals to test a skill, benchmark skill performance with variance analysis, or optimize a skill's description for better triggering accuracy.\",\n  \"contentLength\": 34130\n}",
+      "stderr": ""
+    },
+    {
+      "check": "cross-ide-files-present",
+      "passed": true,
+      "details": []
+    },
+    {
+      "check": "cross-ide-context-bundle",
+      "passed": true
+    }
+  ],
+  "fileCount": 79
+}

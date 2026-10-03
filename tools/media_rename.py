@@ -127,9 +127,18 @@ def main():
         if errors:
             print("[abort] 存在错误，未执行任何改名")
         else:
-            for s, d, _, _ in plan:
-                os.rename(s, d)
-            print("[done] 已改名", len(plan))
+            done, failed = 0, []
+            for s, d, rel, new in plan:
+                try:
+                    os.rename(s, d)
+                    done += 1
+                except OSError as e:
+                    failed.append((rel, new, e))
+            print("[done] 已改名", done, "/", len(plan))
+            for rel, new, e in failed:
+                print("[fail]", rel, "->", new, " (%s)" % e)
+            if failed:
+                print("[warn] 有", len(failed), "项未改成功（多为文件被占用）；关闭占用后重跑同一映射即可")
 
 
 if __name__ == "__main__":

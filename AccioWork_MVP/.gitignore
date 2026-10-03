@@ -1,0 +1,17 @@
+# Never commit account or authentication state
+.env
+.env.*
+**/credentials*
+**/*token*
+**/*cookie*
+**/store_auth/
+**/connectors/data/
+**/sessions/
+**/*.db
+**/*.db-wal
+**/*.db-shm
+**/*.log
+**/__pycache__/
+**/.venv/
+**/node_modules/
+reports/*.tmp

@@ -1,0 +1,47 @@
+### 一、 客户画像与 RFQ 核心真相（深度诊断）
+
+| 维度 | 事实与排查依据 | 穿透定性 |
+| :--- | :--- | :--- |
+| **买家身份** | **Mohammed Abdulkhafur**（阿联酋 🇦🇪）· 年采购额 **$10,001 - $100,000** | 阿联酋本地工程机械维修/备件贸易商（常见于迪拜或沙迦工业区） |
+| **RFQ 乌龙真相** | • 标题带入：成都航发「OmniTurtle 麦克纳姆轮机器人」<br>• 单位填报：**`100 Bag/Bags`（袋/包）**<br>• 手填核心句：**`product: Heavy equipment parts for hyundai heavy industries`** | **典型的「错选底板发布的零配件询盘」**。重型 AGV 单台价值 5 万美元、重 2 吨，绝不可能按 `Bag` 采购 100 台。其实际需求是**现代重工（Hyundai）挖掘机/重载设备的底盘件、密封包、液压齿轮泵与钣金易损件**。 |
+| **竞对现状** | 3 家同行在同一时间（01:29 PST）用**自动化软件批量抢单** | 竞对必然按“重载机器人”报出几万美元的天价模板，买家已完全无视，**目前尚无任何针对「现代工程配件」的有效报价**。 |
+| **ATS 优势** | ATS 主营产品库精准涵盖 **工程机械易损零配件（900+ SKU）** | **本询盘正中 ATS 核心供应链能力**，属于被同行全部误判的“捡漏单”。 |
+
+---
+
+### 二、 拦截抢单报价方案（直接在 RFQ 发送）
+
+> **策略**：第一句直接点破“系统模板混淆”，明确告知我们能做**现代重工工程机械备件**，同时给出备件清单与图纸索取流程，瞬间在竞对机器回复中脱颖而出。
+
+#### RFQ 报价正文（地道工业外贸英文）：
+
+**Subject**: Quotation for Hyundai Heavy Industries Equipment Parts (Noted the RFQ Spec Update) - ATS
+
+Dear Mohammed,
+
+Greetings from ATS International Trading (atstrading.cn).
+
+We carefully reviewed your RFQ. While Alibaba automatically populated the title with the "OmniTurtle Mecanum robot", we specifically noted your actual handwritten requirement: **Heavy equipment parts for Hyundai Heavy Industries (Quantity: 100 bags/units)**.
+
+As an industrial machinery and construction equipment parts specialist with over 900+ SKUs in stock, we regularly supply parts for Hyundai excavators and heavy loaders to the Middle East (UAE/Saudi):
+
+1. **Parts We Supply for Hyundai Heavy Industries**:
+   - **Hydraulic & Power**: Hydraulic main pumps, gear pumps, control valves, seal kits (packed by bags/sets).
+   - **Chassis & Undercarriage**: Track rollers, idlers, sprockets, track links, and sheet metal fabrication brackets.
+   - **Transmission & Wear Parts**: Gears, bearings, swing bearings, bucket teeth, and filter kits.
+
+2. **Supply & Packaging**:
+   - High-grade OEM/aftermarket replacement parts meeting Hyundai technical tolerances.
+   - Packaging customized per set/bag with clear part numbers for fast warehouse sorting.
+   - Ready for quick sea/air shipping to Dubai / Sharjah / Jebel Ali (FOB/CIF terms).
+
+*(Note: If your workshop does require heavy-duty omnidirectional transport platforms for plant assembly, we can supply that as well.)*
+
+Could you please share your **parts list (OEM Part Numbers, machine models, or photos)** so we can provide the line-by-line itemized quote and drawings immediately?
+
+Best regards,  
+Cooper Chen | Technical Sales Director  
+ATS International Trading  
+WhatsApp/Mobile: +86-15282651307 [5]  
+Email: cooper.c@atstrading.cn  
+Website: atstrading.cn

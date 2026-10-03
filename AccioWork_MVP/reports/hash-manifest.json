@@ -1,0 +1,479 @@
+{
+  "algorithm": "SHA-256",
+  "files": [
+    {
+      "path": ".gitignore",
+      "size": 244,
+      "mtimeUtc": "2026-09-25T14:41:29.874887+00:00",
+      "sha256": "8622ca060a7bbde259edd27a2d0cc32341558f7f5e2e693ea3f97fb25bc99d97"
+    },
+    {
+      "path": "AGENTS.portable.md",
+      "size": 3259,
+      "mtimeUtc": "2026-09-25T14:52:37.513922+00:00",
+      "sha256": "1c464fd861c357901926260b98d6fea6c9cbcf54f1f98ebd1ad1bfd0d8bc2b42"
+    },
+    {
+      "path": "IDE-INTEGRATION.md",
+      "size": 3441,
+      "mtimeUtc": "2026-09-25T14:51:33.816667+00:00",
+      "sha256": "2d37a674513914c9bdf53ed5962fd892501697745a9d43ba43dc9cb544a0aff2"
+    },
+    {
+      "path": "packages/accio-mcp-cli.skill",
+      "size": 1702,
+      "mtimeUtc": "2026-09-25T14:42:59.881566+00:00",
+      "sha256": "6b1d6fbb74086a7b0fdcd023415d07a932c8c2f34b43b7d92ed68f6fdb03b55f"
+    },
+    {
+      "path": "packages/image-prompt-guide.skill",
+      "size": 185358,
+      "mtimeUtc": "2026-09-25T14:43:00.104742+00:00",
+      "sha256": "7cb8b4f3bb7fa6e885c6d28bf4f545757d8383a0f6acebb3e2b25020dae71a90"
+    },
+    {
+      "path": "packages/self-improvement.skill",
+      "size": 17588,
+      "mtimeUtc": "2026-09-25T14:42:59.692715+00:00",
+      "sha256": "3938924e1220c819391f4e1a953659be54ec106d3d466c3a8fc01b3b2818d218"
+    },
+    {
+      "path": "packages/skill-creator.skill",
+      "size": 73457,
+      "mtimeUtc": "2026-09-25T14:42:59.536327+00:00",
+      "sha256": "6dddab220d35dfdba2047594904f0e04f5b2b5fe6518544697cd4d64b3770dd0"
+    },
+    {
+      "path": "packages/skill-finder.skill",
+      "size": 20232,
+      "mtimeUtc": "2026-09-25T14:42:59.373382+00:00",
+      "sha256": "ccf6072bca7cf358a3b2ea6873c2f849968c37dc285404fa3d42976387125e60"
+    },
+    {
+      "path": "README.md",
+      "size": 12800,
+      "mtimeUtc": "2026-09-25T14:55:49.937356+00:00",
+      "sha256": "381a7277ef310267579a7f6a63a4d30da7c68c547a747a14e2daf6b4eaf8b85e"
+    },
+    {
+      "path": "requirements-dev.txt",
+      "size": 17,
+      "mtimeUtc": "2026-09-25T14:40:54.340486+00:00",
+      "sha256": "c9e3d5b71ce6e54e3c1cd3e97da9a4682811879f2ed85455982ccb9a035fd158"
+    },
+    {
+      "path": "scripts/ide_bridge.py",
+      "size": 2169,
+      "mtimeUtc": "2026-09-25T14:54:27.116468+00:00",
+      "sha256": "e07cc7bae32d743c8c10cbc02aa87b2100785a5affb31d421251e6b388c5a1d0"
+    },
+    {
+      "path": "scripts/install_ai_ide.ps1",
+      "size": 2176,
+      "mtimeUtc": "2026-09-25T14:55:49.924063+00:00",
+      "sha256": "e91299583b5d203531525fe3e494da08602b653907fc4c72f1e7611934b808f2"
+    },
+    {
+      "path": "scripts/migrate_core.ps1",
+      "size": 1686,
+      "mtimeUtc": "2026-09-25T14:38:50.881662+00:00",
+      "sha256": "238fe19ef3ab8b368515ba5f4d9914c87cdb7876e1e9a9fa0d4ecc7ea0c63ad9"
+    },
+    {
+      "path": "scripts/mvp_loader.py",
+      "size": 4265,
+      "mtimeUtc": "2026-09-25T14:39:55.659114+00:00",
+      "sha256": "47865f39b29618f3258da8cadc16c7032aa6a58d4607b26c83c01ff454b153d9"
+    },
+    {
+      "path": "scripts/validate_mvp.py",
+      "size": 5096,
+      "mtimeUtc": "2026-09-25T14:53:14.702831+00:00",
+      "sha256": "4e48188f63c2a1406f756e2bf690b2da124b4d1a771c681791b01dbac4b7119f"
+    },
+    {
+      "path": "skills/accio-mcp-cli/SKILL.md",
+      "size": 3277,
+      "mtimeUtc": "2026-09-25T11:57:55.979970+00:00",
+      "sha256": "74ead8226e4462ca43f2f8641dfa238e30246327bbc92ad8df49e4b92c160aa0"
+    },
+    {
+      "path": "skills/image-prompt-guide/references/hd-upscale.md",
+      "size": 4419,
+      "mtimeUtc": "2026-09-25T11:57:56.388554+00:00",
+      "sha256": "d18109d2f159a7be65d3e2276271c3235c743c32925a4a675cdb4ffa82bcfcba"
+    },
+    {
+      "path": "skills/image-prompt-guide/references/image-detail.md",
+      "size": 3379,
+      "mtimeUtc": "2026-09-25T11:57:56.389727+00:00",
+      "sha256": "60ff1079acceeb296782534cc1866a53fd8d7d1e3d8d23529eba63916f548d84"
+    },
+    {
+      "path": "skills/image-prompt-guide/references/image-resize.md",
+      "size": 8077,
+      "mtimeUtc": "2026-09-25T11:57:56.392288+00:00",
+      "sha256": "2aceec7b411fb91eba36a6652874e2ed05e844f20e27d2a385811a80e16f011b"
+    },
+    {
+      "path": "skills/image-prompt-guide/references/image-translation.md",
+      "size": 4112,
+      "mtimeUtc": "2026-09-25T11:57:56.393290+00:00",
+      "sha256": "b73e973d25738d2e824851b89e464d66fae2ce4dc4d7ecef138181814f276b93"
+    },
+    {
+      "path": "skills/image-prompt-guide/references/logo-customization.md",
+      "size": 4820,
+      "mtimeUtc": "2026-09-25T11:57:56.395295+00:00",
+      "sha256": "335310dd17ff8c47c5b4043c385a8ccb8b3e5eb78759c8c9e90b061ce9503ea0"
+    },
+    {
+      "path": "skills/image-prompt-guide/references/logo-design.md",
+      "size": 9164,
+      "mtimeUtc": "2026-09-25T11:57:56.396299+00:00",
+      "sha256": "d5a66c1170a4910402e629e9c4f37212a97e972512e62c7c4a305dc38a5cd2a3"
+    },
+    {
+      "path": "skills/image-prompt-guide/references/marketing-poster.md",
+      "size": 17566,
+      "mtimeUtc": "2026-09-25T11:57:56.397301+00:00",
+      "sha256": "e0e8522c8386ba0bd074e694d66cdd5c00b02b1ee814c345ae872c2b19e21e70"
+    },
+    {
+      "path": "skills/image-prompt-guide/references/model-showcase.md",
+      "size": 7797,
+      "mtimeUtc": "2026-09-25T11:57:56.400481+00:00",
+      "sha256": "ba9f191a2c286307cc9652a7ef64c9900df687e10539d79f5fac7b951e98e4df"
+    },
+    {
+      "path": "skills/image-prompt-guide/references/pdp-platform-specs.md",
+      "size": 22892,
+      "mtimeUtc": "2026-09-25T11:57:56.404174+00:00",
+      "sha256": "d219f3e79c02707c6f2622af1f4fd33fde652a7af007ab8ba694ce57a376a070"
+    },
+    {
+      "path": "skills/image-prompt-guide/references/pdp.md",
+      "size": 41184,
+      "mtimeUtc": "2026-09-25T11:57:56.406687+00:00",
+      "sha256": "1608d35d9a70410735d5c392470081cab388768a57fa5c27770ff9ab831d493f"
+    },
+    {
+      "path": "skills/image-prompt-guide/references/platform-product-guidelines.md",
+      "size": 72702,
+      "mtimeUtc": "2026-09-25T11:57:56.410697+00:00",
+      "sha256": "aadcde961b34d1ba0f6da1940b0da0a00ddd0fbe444097bf6db047961baee5cc"
+    },
+    {
+      "path": "skills/image-prompt-guide/references/platform-specs-china.md",
+      "size": 19936,
+      "mtimeUtc": "2026-09-25T11:57:56.412700+00:00",
+      "sha256": "a5a80ccfef4ece45ba34545880e94a3fd51875498d8214c6331a1c137de4a36f"
+    },
+    {
+      "path": "skills/image-prompt-guide/references/platform-specs-overseas.md",
+      "size": 30281,
+      "mtimeUtc": "2026-09-25T11:57:56.414705+00:00",
+      "sha256": "c29b62c0bd48d4fc2fd6c556a26569fad2f9c8934b2b97a455aca92718572762"
+    },
+    {
+      "path": "skills/image-prompt-guide/references/process-flow.md",
+      "size": 11187,
+      "mtimeUtc": "2026-09-25T11:57:56.416710+00:00",
+      "sha256": "c2c14294d6d99590aee2e4dd0acf3d1f6694e4ae666cce1771e13e7d20c69c0c"
+    },
+    {
+      "path": "skills/image-prompt-guide/references/remove-watermark.md",
+      "size": 4774,
+      "mtimeUtc": "2026-09-25T11:57:56.418715+00:00",
+      "sha256": "622d9bc0c587ab4b29007d5b5841f4823cc5c65b144024bad6685cf9dc741a91"
+    },
+    {
+      "path": "skills/image-prompt-guide/references/resolution-routing.md",
+      "size": 4876,
+      "mtimeUtc": "2026-09-25T11:57:56.420721+00:00",
+      "sha256": "20ad930a7649bce26980b583e17b19b76b7e62707c84ff1f055ea8fedc874842"
+    },
+    {
+      "path": "skills/image-prompt-guide/references/scene-image.md",
+      "size": 29629,
+      "mtimeUtc": "2026-09-25T11:57:56.422726+00:00",
+      "sha256": "cb45cf2919c6e85a5a363fbaa09ef93692060b729dbc7403cbaf158855bff439"
+    },
+    {
+      "path": "skills/image-prompt-guide/references/selling-point.md",
+      "size": 47632,
+      "mtimeUtc": "2026-09-25T11:57:56.426241+00:00",
+      "sha256": "c138fe2a8be2a883d96aefc57fc30097ac9170b1ecaafa60adb77eecaa69a54a"
+    },
+    {
+      "path": "skills/image-prompt-guide/references/sku-color-change.md",
+      "size": 3399,
+      "mtimeUtc": "2026-09-25T11:57:56.428246+00:00",
+      "sha256": "d684f7138060c00b6c5ac3584a944f25ff3b6b64958cf4214625ec9499824895"
+    },
+    {
+      "path": "skills/image-prompt-guide/references/style-guide.md",
+      "size": 1973,
+      "mtimeUtc": "2026-09-25T11:57:56.430250+00:00",
+      "sha256": "1c8d900c783b32b871b8cb18453d937ec439fc243316164f57dfe29c2c4800af"
+    },
+    {
+      "path": "skills/image-prompt-guide/references/tech-pack.md",
+      "size": 8390,
+      "mtimeUtc": "2026-09-25T11:57:56.432255+00:00",
+      "sha256": "909a129dfa388d65f9a42705d3d643d59bee8ccca516c3c838727b2457aa3024"
+    },
+    {
+      "path": "skills/image-prompt-guide/references/text-editing.md",
+      "size": 9619,
+      "mtimeUtc": "2026-09-25T11:57:56.434625+00:00",
+      "sha256": "79c1f2462821f2c29e687a294647d065fb77a7e7b2c772be4d554665e85182e0"
+    },
+    {
+      "path": "skills/image-prompt-guide/references/white-background.md",
+      "size": 7551,
+      "mtimeUtc": "2026-09-25T11:57:56.436727+00:00",
+      "sha256": "08d6421f015d41c4b61d7ddcc4c634139b65d718d7539e7d0d0e855c1846484e"
+    },
+    {
+      "path": "skills/image-prompt-guide/SKILL.md",
+      "size": 103481,
+      "mtimeUtc": "2026-09-25T11:57:56.387548+00:00",
+      "sha256": "a14e427f751ba28826b2a12c43162bf9f5f072aa96d13cd2992b08abb6f222ee"
+    },
+    {
+      "path": "skills/self-improvement/assets/SKILL-TEMPLATE.md",
+      "size": 3407,
+      "mtimeUtc": "2026-09-25T11:57:56.587201+00:00",
+      "sha256": "3ee008f80d53e0e576f7e747ac4c4e040ff659f02d3f5689a95524a3696e4881"
+    },
+    {
+      "path": "skills/self-improvement/references/examples.md",
+      "size": 11060,
+      "mtimeUtc": "2026-09-25T11:57:56.588414+00:00",
+      "sha256": "bd93a06d215078cca2921d2193d34d823ec0937ee0097953c9428cbdf372eed0"
+    },
+    {
+      "path": "skills/self-improvement/references/hooks-setup.md",
+      "size": 2855,
+      "mtimeUtc": "2026-09-25T11:57:56.590760+00:00",
+      "sha256": "265c7a2b1697b12d99227a050f1ad22ff229537925c902c39c97417c2cbba4dc"
+    },
+    {
+      "path": "skills/self-improvement/scripts/activator.sh",
+      "size": 880,
+      "mtimeUtc": "2026-09-25T11:57:56.591765+00:00",
+      "sha256": "12f27680d7d83ca82ae7ca4d2be4c1bdce718ada5d7178d3170ef686290f9946"
+    },
+    {
+      "path": "skills/self-improvement/scripts/error-detector.sh",
+      "size": 1339,
+      "mtimeUtc": "2026-09-25T11:57:56.593167+00:00",
+      "sha256": "eec7c3d8e464f3a10f18836702d3b3c0c2166d6633f70a89a1aa8e4be92e2365"
+    },
+    {
+      "path": "skills/self-improvement/scripts/extract-skill.sh",
+      "size": 5210,
+      "mtimeUtc": "2026-09-25T11:57:56.594615+00:00",
+      "sha256": "63de2892d1b3d4fc9aeb52c4ab860a4100476cffaeee562d3d828167982290e6"
+    },
+    {
+      "path": "skills/self-improvement/SKILL.md",
+      "size": 18739,
+      "mtimeUtc": "2026-09-25T11:57:56.585960+00:00",
+      "sha256": "59b7fa2457e10a534806f1cb119bf797d01191db5a5884686427e157ddc847f2"
+    },
+    {
+      "path": "skills/skill-creator/agents/analyzer.md",
+      "size": 10376,
+      "mtimeUtc": "2026-09-25T11:57:56.750046+00:00",
+      "sha256": "bf68f4cac5a56c673a928c2e6d619586c5b93ea364026ab37547772cb45a663a"
+    },
+    {
+      "path": "skills/skill-creator/agents/comparator.md",
+      "size": 7287,
+      "mtimeUtc": "2026-09-25T11:57:56.751901+00:00",
+      "sha256": "fe1fc9787c495d864c5d6eada47396478572325fde1b33a96d78bf4b849b7a3e"
+    },
+    {
+      "path": "skills/skill-creator/agents/grader.md",
+      "size": 9049,
+      "mtimeUtc": "2026-09-25T11:57:56.752961+00:00",
+      "sha256": "57134da0c1a4eea33fbd74a1c9c44aa814f07d6bc64de303edb586f941e5d21a"
+    },
+    {
+      "path": "skills/skill-creator/assets/eval_review.html",
+      "size": 7058,
+      "mtimeUtc": "2026-09-25T11:57:56.754348+00:00",
+      "sha256": "ce477dcc74dc1c0d1d3352646a79167b5a63634e936b1019160025065974e452"
+    },
+    {
+      "path": "skills/skill-creator/eval-viewer/generate_review.py",
+      "size": 16365,
+      "mtimeUtc": "2026-09-25T11:57:56.755368+00:00",
+      "sha256": "fc9d1b9243fe5ab6012ebd579bd76d0035de1b79fd3b969de114defab26478fb"
+    },
+    {
+      "path": "skills/skill-creator/eval-viewer/viewer.html",
+      "size": 45006,
+      "mtimeUtc": "2026-09-25T11:57:56.756789+00:00",
+      "sha256": "9028ba5fd82e8cc42ee64b4a00c2947aa2b56dcad084d89fd9bb0eb02ac6624f"
+    },
+    {
+      "path": "skills/skill-creator/LICENSE.txt",
+      "size": 11357,
+      "mtimeUtc": "2026-09-25T11:57:56.747571+00:00",
+      "sha256": "58d1e17ffe5109a7ae296caafcadfdbe6a7d176f0bc4ab01e12a689b0499d8bd"
+    },
+    {
+      "path": "skills/skill-creator/references/schemas.md",
+      "size": 12061,
+      "mtimeUtc": "2026-09-25T11:57:56.758934+00:00",
+      "sha256": "8e8876180a8989b406a4d3edddf875b04cdfd5805cc8616686d552b11ce4455f"
+    },
+    {
+      "path": "skills/skill-creator/scripts/__init__.py",
+      "size": 0,
+      "mtimeUtc": "2026-09-25T11:57:56.760055+00:00",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "skills/skill-creator/scripts/aggregate_benchmark.py",
+      "size": 14386,
+      "mtimeUtc": "2026-09-25T11:57:56.761059+00:00",
+      "sha256": "123ef128ea5ccc01a4b1ac212ef5567f21e9c13d3d240609780beeb3200c49aa"
+    },
+    {
+      "path": "skills/skill-creator/scripts/generate_report.py",
+      "size": 12853,
+      "mtimeUtc": "2026-09-25T11:57:56.763131+00:00",
+      "sha256": "52d67aae70a1fbbbd30d9f2934c90caee93d80b83022c8084609b5a9b62c02b2"
+    },
+    {
+      "path": "skills/skill-creator/scripts/improve_description.py",
+      "size": 11115,
+      "mtimeUtc": "2026-09-25T11:57:56.764132+00:00",
+      "sha256": "686f346cd682687f16350aa509982f8c7dbc6d9b3bb8a3ad044d565ea21aef24"
+    },
+    {
+      "path": "skills/skill-creator/scripts/package_skill.py",
+      "size": 4234,
+      "mtimeUtc": "2026-09-25T11:57:56.765137+00:00",
+      "sha256": "1a33059b0db1ef73375d46d513e5ea81369d2e8838c970597b0d52ddef8d1c0f"
+    },
+    {
+      "path": "skills/skill-creator/scripts/quick_validate.py",
+      "size": 3972,
+      "mtimeUtc": "2026-09-25T11:57:56.766140+00:00",
+      "sha256": "67cf5703402013936c8fb75ad6a1afecd8841d45cc5e606b634eb05825fde365"
+    },
+    {
+      "path": "skills/skill-creator/scripts/run_eval.py",
+      "size": 11464,
+      "mtimeUtc": "2026-09-25T11:57:56.768458+00:00",
+      "sha256": "43e3b8f80dbf69c343967ba77e268fae991d9fa3ed68b32a0ff02532cd48657f"
+    },
+    {
+      "path": "skills/skill-creator/scripts/run_loop.py",
+      "size": 13605,
+      "mtimeUtc": "2026-09-25T11:57:56.769465+00:00",
+      "sha256": "7bd6f674203168520517eec94c55f493c0d154339b061b4d7c0f0dad187d0f21"
+    },
+    {
+      "path": "skills/skill-creator/scripts/utils.py",
+      "size": 1661,
+      "mtimeUtc": "2026-09-25T11:57:56.770467+00:00",
+      "sha256": "3af8ae62c40c73ab712207436a0d9a981e845f25c5a7040229eb189cc8e45bb1"
+    },
+    {
+      "path": "skills/skill-creator/SKILL.md",
+      "size": 34341,
+      "mtimeUtc": "2026-09-25T11:57:56.749034+00:00",
+      "sha256": "d3603be75f4c1ddd93872a68e989d383e5abdbcfd78f083d725b38be86d494bf"
+    },
+    {
+      "path": "skills/skill-finder/reference/examples.md",
+      "size": 7800,
+      "mtimeUtc": "2026-09-25T11:57:56.922950+00:00",
+      "sha256": "6a526a1e63177e542ad26c63e8522a3ac9d8436489326acf3b4dbca61e1f3393"
+    },
+    {
+      "path": "skills/skill-finder/reference/registries.md",
+      "size": 5153,
+      "mtimeUtc": "2026-09-25T11:57:56.925367+00:00",
+      "sha256": "a45aabb112351151505dcb370f4f05ffa25293c32b413b9d96e77bad0701306a"
+    },
+    {
+      "path": "skills/skill-finder/scripts/github_utils.py",
+      "size": 2164,
+      "mtimeUtc": "2026-09-25T11:57:56.927565+00:00",
+      "sha256": "f0f6c5236d80a8db0003fcc31753ad050601a40d208c6762519161f94af5dad5"
+    },
+    {
+      "path": "skills/skill-finder/scripts/install-skill-from-github.py",
+      "size": 15738,
+      "mtimeUtc": "2026-09-25T11:57:56.928772+00:00",
+      "sha256": "f6202c0dad6f4076d2066cc5d45f2bc8684dbdb2acb41e47a5c532b9cdcf9d63"
+    },
+    {
+      "path": "skills/skill-finder/SKILL.md",
+      "size": 18095,
+      "mtimeUtc": "2026-09-25T11:57:56.921942+00:00",
+      "sha256": "63e47a37b8d7645acbc0a0984a267e7b8987ea7de60816d089712cd2e453098f"
+    },
+    {
+      "path": "skills-registry.json",
+      "size": 761,
+      "mtimeUtc": "2026-09-25T14:38:50.881157+00:00",
+      "sha256": "3d13a15aed892b6341c8bba320cb5a1082c514c8350e5013f984891a0d3d9482"
+    },
+    {
+      "path": "source-settings/AGENTS.md",
+      "size": 9360,
+      "mtimeUtc": "2026-09-11T09:41:36.732150+00:00",
+      "sha256": "fe5dab87b167b77febb21955e1140c3935f9973034b02f076ecf111eab215288"
+    },
+    {
+      "path": "source-settings/BOOTSTRAP.md",
+      "size": 712,
+      "mtimeUtc": "2026-09-25T14:38:50.935225+00:00",
+      "sha256": "7cab1befcce731405154707923eeddf098d718be9c02400a1f6810cacc6245ae"
+    },
+    {
+      "path": "source-settings/IDENTITY.md",
+      "size": 530,
+      "mtimeUtc": "2026-09-25T14:38:50.792794+00:00",
+      "sha256": "7db73b5796f81182e7676a01ff3133c6ae1ab0effc5470ba6d3c2fcce24a9be1"
+    },
+    {
+      "path": "source-settings/portable-agent.json",
+      "size": 531,
+      "mtimeUtc": "2026-09-25T14:52:02.040919+00:00",
+      "sha256": "b2968eced219f0fcc68631222fe3c4e118fc382c3c757fa05852264170aba10f"
+    },
+    {
+      "path": "source-settings/SOUL.md",
+      "size": 1740,
+      "mtimeUtc": "2026-09-11T09:41:36.733177+00:00",
+      "sha256": "2c64af43a527f1f527866e06f56832ee22207b5e569c644782e62d018503e27a"
+    },
+    {
+      "path": "tests/test_ide_bridge.py",
+      "size": 974,
+      "mtimeUtc": "2026-09-25T14:54:27.116468+00:00",
+      "sha256": "02cf92abb137da68096ea03283548ae31d11755a47a513594196a2cb6ed7f3ab"
+    },
+    {
+      "path": "tests/test_loader.py",
+      "size": 1339,
+      "mtimeUtc": "2026-09-25T14:38:50.791616+00:00",
+      "sha256": "6825dd1ac2838f55d88f8f0f1219c1ed7b4d0db122d7181a6b571e276b934382"
+    },
+    {
+      "path": "TOOL-COMPATIBILITY.md",
+      "size": 3060,
+      "mtimeUtc": "2026-09-25T14:51:33.816667+00:00",
+      "sha256": "1a76eadd14c9cd61b8fc6fbdb71fa9a5116c503984c3ea16dfbb13733e79791b"
+    }
+  ]
+}

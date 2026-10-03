@@ -1,0 +1,36 @@
+{
+  "schemaVersion": 1,
+  "scope": "workspace",
+  "skills": [
+    {
+      "id": "skill-finder",
+      "path": "skills/skill-finder",
+      "enabled": true,
+      "sourceVersion": "0.0.104"
+    },
+    {
+      "id": "skill-creator",
+      "path": "skills/skill-creator",
+      "enabled": true,
+      "sourceVersion": "0.0.104"
+    },
+    {
+      "id": "self-improvement",
+      "path": "skills/self-improvement",
+      "enabled": true,
+      "sourceVersion": "0.0.104"
+    },
+    {
+      "id": "accio-mcp-cli",
+      "path": "skills/accio-mcp-cli",
+      "enabled": true,
+      "sourceVersion": "0.0.104"
+    },
+    {
+      "id": "image-prompt-guide",
+      "path": "skills/image-prompt-guide",
+      "enabled": true,
+      "sourceVersion": "0.0.104"
+    }
+  ]
+}

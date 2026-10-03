@@ -1,0 +1,41 @@
+{
+  "sku": "ATS-1008",
+  "product_name_en": "1000x800mm Nestable 9 Leg Grid Plastic Pallet",
+  "product_name_cn": "1008单面九脚网格塑料托盘",
+  "verified_specs": {
+    "dimensions_mm": {
+      "length": 1000,
+      "width": 800,
+      "height": 140
+    },
+    "dimension_chain_1000mm_side": [190, 235, 150, 235, 190],
+    "dimension_chain_800mm_side": [125, 220, 110, 220, 125],
+    "structure": "Single-Deck, 9-Leg Grid Type",
+    "entry_type": "4-Way Entry",
+    "features": [
+      "Nestable design for space saving",
+      "Vented grid deck",
+      "Compatible with manual pallet jacks and forklifts"
+    ],
+    "racking_load_policy": "Racking Load: N/A (Floor Use Recommended)"
+  },
+  "sources": {
+    "dimensions": "01_核心基准主图_三维尺寸标注模型.jpg: 真实标注尺寸链闭合",
+    "model_number": "02_产品册原图_带中英文字.jpg: 标明 1008 九脚网格托盘",
+    "entry_type": "基准图物理结构: 9脚独立立柱无底梁，平地4向贯通",
+    "racking_load": "物理结构约束: 九脚托盘无底梁不可直接上无层板横梁货架"
+  },
+  "pending_verification_do_not_render": [
+    "静载具体吨位 (待工厂实测承重测试报告)",
+    "动载具体吨位 (待工厂实测承重测试报告)",
+    "单片净重/毛重 5.2kg (待样品实称回执)",
+    "精确材质是纯HDPE还是PP再生料混料 (待原料检验单)",
+    "空盘套叠节省精确60%体积 (待集装箱配载装箱实测)",
+    "公差 ±3mm (待模具公差确认单)"
+  ],
+  "forbidden_claims": [
+    "Nine feet (中式英文，严重歧义)",
+    "Racking Load 1T/2T (虚标高空货架载荷)",
+    "Stainless steel / 304 / 316 (历史脏数据残留)"
+  ]
+}

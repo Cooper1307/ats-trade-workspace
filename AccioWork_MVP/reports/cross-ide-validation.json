@@ -1,0 +1,14 @@
+{
+  "result": "PASS",
+  "scenario": "Install into a temporary AI IDE workspace that already contains AGENTS.md",
+  "checks": [
+    {"name": "existing-project-rules-preserved", "passed": true},
+    {"name": "integration-block-appended-once", "passed": true},
+    {"name": "portable-package-copied", "passed": true},
+    {"name": "skill-creator-selected-from-Chinese-prompt", "passed": true},
+    {"name": "skill-body-loaded", "passed": true},
+    {"name": "tool-compatibility-loaded", "passed": true},
+    {"name": "source-machine-absolute-account-path-absent-from-context", "passed": true}
+  ],
+  "cleanup": "The temporary test workspace was moved to the Windows Recycle Bin."
+}
