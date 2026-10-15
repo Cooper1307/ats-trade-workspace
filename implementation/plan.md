@@ -1,6 +1,7 @@
 # 阿里国际站后台 AI 知识库构建实施方案 (Implementation Plan)
 
-- **文档版本**：v1.1 (全量深化实施方案 · 实施定稿评审版)
+- **文档版本**：v1.2 (后台物理对齐修订版 · 英文名与 Emoji 禁令已并入)
+- **修订时间**：2026-10-15 (北京时间 UTC+8)
 - **拟定时间**：2026-10-14 15:46 (北京时间 UTC+8)
 - **业务账号**：阿里国际站 `ats202505` (平台认证 EU top-seller)
 - **执行责任**：Cooper (业务操盘) ⟷ Max (风控与商务终审)
@@ -74,14 +75,14 @@
 
 ### 切片 1：主体资质与实力底牌库 (Company Profile & Credibility)
 
-- **主体唯一规范**：`ATS International Trading`（中文：武汉艾特斯进出口贸易有限公司），严禁后缀混入 `Co., Ltd.`；品牌 `ATS`，省份 `Hubei`。
+- **主体唯一规范**：`ATS INTERNATIONAL TRADING`（中文：武汉艾特斯进出口贸易有限公司），严禁后缀混入 `Co., Ltd.`；品牌 `ATS`，省份 `Hubei`。
 - **对外角色定位**：高确定性重工与仓储设备出海服务商、工程交付与合规品控操盘方。工厂端严格采用 **`contracted manufacturing partner`**（合作主机制造基地），严禁出现“自有工厂”、“自营产线”。
 - **背书权重**：平台认证 **EU top-seller**、多年深耕欧洲工业市场、完备的出口商检与商会认证单证链。
 
 #### 【落地语料示例 1-1】主体介绍（买家问及公司性质）
 
-> **Q**: Where are you based, and what does ATS International Trading do?  
-> **A**: ATS International Trading is based in Hubei, China. As a verified EU top-seller on Alibaba, we specialize in warehouse material handling equipment, electric stackers, and industrial accessories. We work directly with contracted manufacturing partners to provide CE-compliant engineering, strict pre-shipment inspection, export packing reinforcement, and seamless ocean freight dispatch for overseas distributors and plant operators.
+> **Q**: Where are you based, and what does ATS INTERNATIONAL TRADING do?  
+> **A**: ATS INTERNATIONAL TRADING is based in Hubei, China. As a verified EU top-seller on Alibaba, we specialize in warehouse material handling equipment, electric stackers, and industrial accessories. We work directly with contracted manufacturing partners to provide CE-compliant engineering, strict pre-shipment inspection, export packing reinforcement, and seamless ocean freight dispatch for overseas distributors and plant operators.
 
 ---
 
@@ -132,7 +133,7 @@
 - **GitHub Humanize 三大军规**：
   1. **杜绝 AI 公关词**：坚决弃用 `delve`, `testament`, `crucial`, `vibrant`, `landscape`, `I hope this message finds you well`；
   2. **移动端单气泡原则**：阿里卖家 App 回复控制在 1~3 短句、20~30 词以内，首屏秒读完；
-  3. **极简功能 Emoji**：全文至多保留 1 个随性拇指或工业符号（`👍`），严禁花哨堆砌。
+  3. **禁用 Emoji**：知识库语料一律不使用 emoji（2026-10-15 用户裁定：防干扰 RAG 解析、防止平台滥用）。原「极简功能 Emoji：至多保留 1 个 👍」条款作废，移动端短气泡改用标点断句。
 - **买家画像三档语域调频**：
   - **A 档（公事公办 / 技术高知型，北欧/德美工程师/工厂主）**：0 句客套，直接对齐技术指标与工况方案，数据加粗，PC 端列表序列化；
   - **B 档（标准商务 / 中小批量采购，已多次交互）**：1 句轻客套，结论先行，附带透明 FOB 阶梯与装箱毛重参数；
@@ -159,7 +160,7 @@
 #### 【落地语料示例 5-1】贸易商身份化解标准 FAQ
 
 > **Q**: Are you a manufacturer or a trading company? Can I visit your workshop?  
-> **A**: We are ATS International Trading, the export operations company working directly with long-term contracted manufacturing plants in Hubei and Jiangsu. Our setup combines competitive factory gate pricing with dedicated international trade execution: our engineering team manages technical specifications and on-site QC inspection before packing, while our logistics desk handles seaworthy palletizing, export customs clearance, and global ocean booking. Factory audits and video calls with production lines are welcomed upon scheduled order review.
+> **A**: We are ATS INTERNATIONAL TRADING, the export operations company working directly with long-term contracted manufacturing plants in Hubei and Jiangsu. Our setup combines competitive factory gate pricing with dedicated international trade execution: our engineering team manages technical specifications and on-site QC inspection before packing, while our logistics desk handles seaworthy palletizing, export customs clearance, and global ocean booking. Factory audits and video calls with production lines are welcomed upon scheduled order review.
 
 ---
 
@@ -181,7 +182,7 @@
 在 10-14 晚间与 Max 沟通时，无需复读长篇文档，直接按以下结构化提纲汇报拍板：
 
 ```text
-Max 您好，针对 2026-10-14 手写便签部署的【阿里国际站后台 AI 知识库构建】，实施方案已在本地 IDE 落盘 (v1.1)。
+Max 您好，针对 2026-10-14 手写便签部署的【阿里国际站后台 AI 知识库构建】，实施方案已在本地 IDE 落盘 (v1.2)。
 整体规划分 5 大知识切片，目前需要您最终确认以下 4 个商务与风控底牌：
 
 1. 贸易商表述口径：全线统一采用“ATS 出口服务商 + 合同制造主机基地 (Contracted Manufacturing Partner)”，坚决杜绝“自营装配产线”字样，防止虚假陈述与验厂穿帮。
@@ -227,7 +228,7 @@ git grep --cached -I -n -E "our own factory|assembly line|manufacturing base"
 ## 七、 法律与技术免责声明专区 (Disclaimers)
 
 1. **资质与制造主体免责声明**：  
-   武汉艾特斯进出口贸易有限公司（ATS International Trading）系独立进出口商业实体。方案及知识库中涉及的所有制造产能、工程车间与产线描述，均指代本公司长期签约之制造供应链合作方（Contracted Manufacturing Partners），本知识库任何表述均不构成 ATS 拥有重工制造车间物理产权之证明。
+   武汉艾特斯进出口贸易有限公司（ATS INTERNATIONAL TRADING）系独立进出口商业实体。方案及知识库中涉及的所有制造产能、工程车间与产线描述，均指代本公司长期签约之制造供应链合作方（Contracted Manufacturing Partners），本知识库任何表述均不构成 ATS 拥有重工制造车间物理产权之证明。
 2. **结构承重与工况安全免责声明**：  
    知识库中提及的机械吨位、起升高度、托盘动静载荷及适配工况数据，系基于标准工业测试环境之理论参考值。实际承载性能受地面平整度、重心偏移度、操作温度及车载绑扎规范影响。实际工况承重要求必须以正式合同签署的技术协议及出厂铭牌为准，ATS 不承担买方因超载、偏载或违规操作导致的人身或财产衍生损害赔偿责任。
 3. **动态运费与汇率报价有效期声明**：  
@@ -247,3 +248,8 @@ git grep --cached -I -n -E "our own factory|assembly line|manufacturing base"
   4. 拟定 Cooper 直接提交 Max 的结构化汇报话术提纲；
   5. 补齐本地 IDE PowerShell 工程审计与敏感词过滤指令；
   6. 全面扩充并固化《法律与技术免责声明专区》。
+- **v1.2 (2026-10-15)**：后台物理对齐修订，只改口径与机制描述，不动架构。
+  1. 英文全称统一为 `ATS INTERNATIONAL TRADING`（Max 2026-10-15 裁定：无后缀、不中译英），正文、示例语料与免责声明共5 处同步；
+  2. 切片 4 原「极简功能 Emoji：至多保留 1 个 👍」条款改为**全面禁用 emoji**，短气泡改用标点断句；
+  3. 补记真实后台机制：知识库为**文档型 RAG**（上传 PDF / Word / Markdown / Excel 解析，非逐条 Q&A 表单），分商品信息 / 公司信息 / 沟通技巧三大库，每库可分别设置私域可用与公域可用；
+  4. 补记官方模板铁律三条：内容零英文双引号、禁写死产品单价与 MOQ、正文 100% 优先全英文。
