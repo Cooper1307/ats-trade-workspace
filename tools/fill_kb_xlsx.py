@@ -29,6 +29,10 @@ FORBIDDEN = {
     "Max 海外号尾段 5679": re.compile(r"(?<!\d)5679(?!\d)"),
     "连董海外号尾段 8888": re.compile(r"(?<!\d)8888(?!\d)"),
     "国内手机号": re.compile(r"(?<!\d)1[3-9]\d{9}(?!\d)"),
+    "站外引流-即时通讯": re.compile(r"whats\s*app|wechat|telegram|skype|viber", re.I),
+    "站外引流-邮箱": re.compile(r"[a-zA-Z0-9._%-]+@[a-zA-Z0-9.-]+\.[a-zA-Z]{2,}"),
+    "站外引流-网址": re.compile(r"https?://|www\.", re.I),
+    "站外引流-国际拨号": re.compile(r"(?<!\d)\+?\d[\d \-]{9,}\d(?!\d)"),
     "自称自有工厂": re.compile(r"our own factory|assembly line|manufacturing base", re.I),
 }
 

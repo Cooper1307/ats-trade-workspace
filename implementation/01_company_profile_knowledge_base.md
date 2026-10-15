@@ -6,7 +6,8 @@
 - Registered Address: Room 2, 9th Floor, Building 5, Block B, Residential and Commercial Project (Shimao Shili Xinghe), 27 Zuoling Avenue, Donghu New Technology Development Zone, Wuhan, Hubei, China
 - Alibaba Platform Status: Verified EU Top-Seller
 - Quality Management: ISO 9001 quality management system as stated on our official website, with pre-shipment testing capability for the machines we export; the certificate can be shared on request
-- Export Trade Contact: Cooper Chen, Technical Sales Director | cooper.c@atstrading.cn | WhatsApp and mobile +86 152 8265 1307
+- Export Enquiry: please contact us through the Alibaba platform chat window or the inquiry form on this store. Our export sales team replies during China business hours 09:00 to 18:00 (UTC+8)
+- Trading Channel: we communicate and transact through the Alibaba platform only, and we never request deposits, payments or contracts outside the platform
 
 ---
 

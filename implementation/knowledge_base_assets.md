@@ -30,8 +30,8 @@
 
 ### Q04: Where is ATS International Trading located, and how do we contact you directly?
 - **意图标签**：联系方式 / 属地查询
-- **英文回答 (A)**: Our export trading office is located in Wuhan, Hubei Province, China. Our technical sales director Cooper Chen handles all international buyer inquiries directly. Web: www.atstrading.cn | WhatsApp/Mobile: +86 152 8265 1307 | Email: cooper.c@atstrading.cn.
-- **中文含义**: 我们的出口业务设在湖北武汉。技术销售总监 Cooper Chen 直接负责海外买家对接。官网：www.atstrading.cn，WhatsApp/手机：+86 152 8265 1307，邮箱：cooper.c@atstrading.cn。
+- **英文回答 (A)**: Our export trading office is located in Wuhan, Hubei Province, China. Our technical sales director Cooper Chen handles all international buyer inquiries directly through the Alibaba platform chat window. We communicate and transact on the platform only, and we never request deposits or contracts outside it.
+- **中文含义**: 我们的出口业务设在湖北武汉。技术销售总监 Cooper Chen 直接负责海外买家对接，统一通过阿里平台在线会话受理。我们只在平台内沟通与交易，绝不要求站外付款或签约。
 
 ### Q05: What is your Minimum Order Quantity (MOQ)? Do you accept sample orders?
 - **意图标签**：起订量 / 样品测试
@@ -171,10 +171,10 @@
 - **AI 单气泡回复 (Ready-to-Send)**: all good, talk tomorrow with updated sailing schedules 👍
 - **中文含义**: 妥了，明天带最新船期再找您聊 👍
 
-### Q29: Buyer asks for instant WhatsApp chat (转移私域联系方式)
-- **意图标签**：WhatsApp 引导 / 官方 Cooper 口径
-- **AI 单气泡回复 (Ready-to-Send)**: sure, reach me on WhatsApp: +86 152 8265 1307 (Cooper Chen). will send working test videos and loading photos there 👍
-- **中文含义**: 没问题，加我 WhatsApp：+86 152 8265 1307 (Cooper)。我把测试工作视频和装柜照片发给您 👍
+### Q29: Buyer asks to move the chat off the platform (站外转移请求)
+- **意图标签**：站外转移拒答 / 平台留痕保护
+- **AI 单气泡回复 (Ready-to-Send)**: sure, we can keep everything right here in the platform chat. i will send the working test videos and loading photos as attachments here, and your order stays protected by trade assurance 👍
+- **中文含义**: 没问题，我们就在平台在线会话里继续。我把测试工作视频和装柜照片直接在这里发附件给您，这样您的订单全程受阿里信保保障 👍
 
 ### Q30: Buyer inquires during late-night / weekend (非工作时间即时安抚)
 - **意图标签**：夜间挂机安抚 / 锁定现货心智
