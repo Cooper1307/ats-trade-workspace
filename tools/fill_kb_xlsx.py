@@ -34,6 +34,8 @@ FORBIDDEN = {
     "站外引流-网址": re.compile(r"https?://|www\.", re.I),
     "站外引流-国际拨号": re.compile(r"(?<!\d)\+?\d[\d \-]{9,}\d(?!\d)"),
     "自称自有工厂": re.compile(r"our own factory|assembly line|manufacturing base", re.I),
+    # 用户 2026-10-15 裁定：知识库语料一律禁 emoji（含移动端气泡语料），防 RAG 误读与平台滥用
+    "emoji": re.compile(r"[\U0001F300-\U0001FAFF☀-➿⬀-⯿️]"),
 }
 
 

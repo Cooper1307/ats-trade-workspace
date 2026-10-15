@@ -153,13 +153,13 @@
 
 ### Q25: Italian buyer inquiry on electric stacker (意大利语进线破冰)
 - **意图标签**：意大利母语破冰 / 专业英文报价 (落实拍板4)
-- **AI 单气泡回复 (Ready-to-Send)**: ciao! around $248 FOB based on standard spec. if you have a shared container loading in China, we can send it to your agent warehouse in Shuitou/Foshan for free 👍 what fork size and lift height do you need?
-- **中文含义**: 你好！标准配置约 $248 FOB。如果你在中国有拼柜集运，我们可以免费送到你水头或佛山的货代仓库 👍 你需要什么规格的货叉和提升高度？
+- **AI 单气泡回复 (Ready-to-Send)**: ciao! around $248 FOB based on standard spec. if you have a shared container loading in China, we can send it to your agent warehouse in Shuitou/Foshan for free. what fork size and lift height do you need?
+- **中文含义**: 你好！标准配置约 $248 FOB。如果你在中国有拼柜集运，我们可以免费送到你水头或佛山的货代仓库。你需要什么规格的货叉和提升高度？
 
 ### Q26: Spanish buyer inquiry on lifting platforms (西语/拉美进线破冰)
 - **意图标签**：西语母语破冰 / 专业英文报价 (落实拍板4)
-- **AI 单气泡回复 (Ready-to-Send)**: hola amigo! lifting platform is around $680 FOB. if you load other goods in China, we deliver to your container warehouse for free 👍 let me know your required platform size and voltage?
-- **中文含义**: 朋友你好！升降平台标准款约 $680 FOB。如果你在中国有其他货拼柜，我们免运费送仓 👍 告诉我你需要多大台面和多少工作电压？
+- **AI 单气泡回复 (Ready-to-Send)**: hola amigo! lifting platform is around $680 FOB. if you load other goods in China, we deliver to your container warehouse for free. let me know your required platform size and voltage?
+- **中文含义**: 朋友你好！升降平台标准款约 $680 FOB。如果你在中国有其他货拼柜，我们免运费送仓。告诉我你需要多大台面和多少工作电压？
 
 ### Q27: German buyer direct technical query (德语/北欧技术干练回复)
 - **意图标签**：公事公办 / 0 客套直奔参数
@@ -168,15 +168,15 @@
 
 ### Q28: Buyer sends ultra-short "ok / thanks / perfetto" (日常网聊随手收尾)
 - **意图标签**：买家极短回复 / 消除 AI 距离感
-- **AI 单气泡回复 (Ready-to-Send)**: all good, talk tomorrow with updated sailing schedules 👍
-- **中文含义**: 妥了，明天带最新船期再找您聊 👍
+- **AI 单气泡回复 (Ready-to-Send)**: all good, talk tomorrow with updated sailing schedules.
+- **中文含义**: 妥了，明天带最新船期再找您聊。
 
 ### Q29: Buyer asks to move the chat off the platform (站外转移请求)
 - **意图标签**：站外转移拒答 / 平台留痕保护
-- **AI 单气泡回复 (Ready-to-Send)**: sure, we can keep everything right here in the platform chat. i will send the working test videos and loading photos as attachments here, and your order stays protected by trade assurance 👍
-- **中文含义**: 没问题，我们就在平台在线会话里继续。我把测试工作视频和装柜照片直接在这里发附件给您，这样您的订单全程受阿里信保保障 👍
+- **AI 单气泡回复 (Ready-to-Send)**: sure, we can keep everything right here in the platform chat. i will send the working test videos and loading photos as attachments here, and your order stays protected by trade assurance.
+- **中文含义**: 没问题，我们就在平台在线会话里继续。我把测试工作视频和装柜照片直接在这里发附件给您，这样您的订单全程受阿里信保保障。
 
 ### Q30: Buyer inquires during late-night / weekend (非工作时间即时安抚)
 - **意图标签**：夜间挂机安抚 / 锁定现货心智
-- **AI 单气泡回复 (Ready-to-Send)**: got your note! it's late night here in China, will check stock and live freight for you first thing in the morning 👍 have a good evening!
-- **中文含义**: 留言收到了！中国这边已是深夜，我一早先帮您把现货库存和运费核实好同步过来 👍 祝您傍晚愉快！
+- **AI 单气泡回复 (Ready-to-Send)**: got your note! it's late night here in China, will check stock and live freight for you first thing in the morning. have a good evening!
+- **中文含义**: 留言收到了！中国这边已是深夜，我一早先帮您把现货库存和运费核实好同步过来。祝您傍晚愉快！
