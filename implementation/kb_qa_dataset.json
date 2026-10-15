@@ -1,0 +1,272 @@
+{
+  "_meta": {
+    "purpose": "阿里生意助手知识库 官方 Excel 模板填充语料正本（销售技巧表 + 私域问答表）",
+    "templates": {
+      "sales_tactics": "销售技巧.xlsx / Sheet1 / A列 index / B列 content / 第3行起",
+      "private_qa": "私域问答知识模版 (1).xlsx / qa_templates / A列 index / B列 content / 第3行起"
+    },
+    "hard_rules": [
+      "官方铁律1：内容严禁包含任何英文双引号，解析器遇引号会截断错位",
+      "官方铁律2：严禁写死浮动产品单价，只讲阶梯策略、工况价值与运费破局",
+      "官方铁律3：正文 100% 优先全英文，确保 AI 提取后可直接发给买家",
+      "项目红线：对外只留 Cooper 联系方式；禁止写入官网公示的 Maxtan 邮箱与两位海外联络号码（号码见内部台账，不入库）",
+      "项目红线：不做低报，不出具避税路径，不代买家出具合规文件",
+      "无依据不承诺：保修期延长、返差、信贷、锁交期、绝对化法律断言一律不写",
+      "口径统一：现货与标准件 7~8 个工作日，定制 15~25 个工作日（海运航程另计）",
+      "口径统一：付款 30% T/T 定金排产，70% 尾款见原始提单副本与装运前验货照片后放柜",
+      "口径统一：年限写核心团队自 2013 年起、10 余年行业经验；国别写 80+ countries and regions",
+      "口径统一：欧洲只写本地售后与备件支持网络，不公开具体城市与实体"
+    ],
+    "excluded_from_upload": "implementation/knowledge_base_assets.md 的 30 组问答含写死单价、MOQ 数字与折扣比例，违反官方铁律 2，严禁并入上传语料",
+    "version": "v1.1",
+    "date": "2026-10-15"
+  },
+  "sales_tactics": [
+    {
+      "index": "Freight costs are high.",
+      "content": "For heavy machinery and warehouse equipment, ocean LCL carries fixed terminal handling charges that are charged regardless of cargo volume. ATS offers a proven freight rescue solution: if your company purchases other goods in China, then for consolidated commercial orders above 800 USD we provide free domestic trucking delivery directly to your consolidation warehouse in Foshan, Shuitou, Yiwu or Ningbo. Consolidating ATS equipment into your existing container completely bypasses the high LCL freight."
+    },
+    {
+      "index": "Why Alibaba? What are the benefits?",
+      "content": "Ordering through Alibaba Trade Assurance provides end-to-end capital protection. Your payment is held securely and released to ATS only after verified shipping documents and clean bills of lading are matched. It also guarantees contract-backed dispatch terms and official third-party dispute arbitration, so both sides are bound by the terms agreed on the platform."
+    },
+    {
+      "index": "Product quality issues. Some defects found.",
+      "content": "Every ATS machine undergoes strict on-site testing before packing. If any transit or functional defect is found: 1) please share clear photos of the nameplate and of the defective part; 2) our technical team will analyse the cause within 12 hours. We maintain emergency spare parts stock and dispatch express replacements by air courier to minimise your warehouse downtime."
+    },
+    {
+      "index": "High shipping costs. Any cheaper options?",
+      "content": "The most economical approach is container consolidation. Instead of paying standalone sea freight to your door, we can deliver your ATS order to your consolidation warehouse in Foshan, Shuitou, Yiwu or Ningbo free of charge for consolidated commercial orders above 800 USD. Alternatively, switching from door courier delivery to CIF main seaport delivery allows you to clear customs locally and save substantial trucking surcharges."
+    },
+    {
+      "index": "Best possible price?",
+      "content": "Our pricing reflects factory-level production cost and batch efficiency rather than layers of trading margin. As a verified EU Top-Seller we quote export-grade specification at first enquiry, and volume commitments automatically unlock tier discounts through shared crating and dispatch efficiency. Send us the model and quantity and we will quote the applicable tier."
+    },
+    {
+      "index": "Any discount available?",
+      "content": "We provide quantity-tiered pricing: single-unit evaluation is quoted at the standard export baseline, while multi-unit and full-container orders receive volume discounts. If you can combine equipment with wear spares such as rollers, seal kits and electrical harnesses, we can offer a consolidated bundle discount on the combined shipment."
+    },
+    {
+      "index": "We cannot meet your MOQ.",
+      "content": "For machines we normally accept a single unit for evaluation and technical trial, so a trial order does not block your sourcing plan. For injection-moulded plastic pallets and small hardware fittings where production runs require batch minimums, we can often match your requirement with an ongoing production lot or deliver your trial batch to your consolidator warehouse in China. Send us the quantity and the delivery address so we can review the schedule."
+    },
+    {
+      "index": "We are not satisfied with the quality of the samples.",
+      "content": "We take sample evaluation seriously. Please share your test log and tell us whether the issue relates to hydraulic pressure drop, lifting stability or paint finish. Because we work with long-term contracted manufacturing partners, our engineering desk can adjust steel thickness, motor winding specification or hydraulic valve sets to match your job-site benchmark."
+    },
+    {
+      "index": "We have decided to go with another supplier.",
+      "content": "Thank you for letting us know. When comparing alternative quotations, please check three points: whether the motor and electrical system are rated for your local voltage and duty cycle, whether the steel chassis is fully rated, and whether packing uses fully enclosed seaworthy crates instead of cheap plastic wrap. If your situation changes or you need backup capacity, ATS remains ready for rapid dispatch."
+    },
+    {
+      "index": "We identified quality issues with the goods. What options for resolution or compensation are available?",
+      "content": "ATS takes responsibility for confirmed manufacturing defects. Please send photos and videos together with the machine serial number. If the issue falls under our 12-month core component warranty, we dispatch air-expressed replacement assemblies and provide live video troubleshooting with our technical engineers."
+    },
+    {
+      "index": "Your price is higher than what we found from other suppliers.",
+      "content": "Lower prices in heavy industrial machinery usually reflect unstated compromises such as thinner mast steel, recycled battery cells, uncertified controllers or cheap open-pallet crating that rusts at sea. ATS supplies export-grade equipment with model-specific conformity documentation for EU-bound shipments, factory load testing before dispatch, reinforced seaworthy wooden crates, and a European service and spare parts support network after delivery."
+    },
+    {
+      "index": "How can I be sure your quality is as good as you say it is?",
+      "content": "We provide full verification transparency: 1) complete on-site video testing with rated load before balance payment; 2) high-resolution photographs of structural welds, hydraulic connections and nameplate specifications; 3) full protection under Alibaba Trade Assurance; 4) you are welcome to arrange a third-party inspection such as SGS or TUV at the departure terminal."
+    }
+  ],
+  "private_qa": [
+    {
+      "index": "Where is your factory?",
+      "content": "Our export operations office is located in Wuhan, Hubei Province, China. Our contracted manufacturing partners are situated in the core industrial machinery clusters of Hubei and Jiangsu. We also operate a local service and spare parts support network in Europe so that delivered machines can be maintained close to your operation."
+    },
+    {
+      "index": "What is your payment method?",
+      "content": "Our standard term is 30% T/T deposit to initiate production scheduling, with the 70% balance settled against the original bill of lading copy and pre-shipment inspection photographs before container release. Alibaba Trade Assurance is fully supported, and irrevocable letters of credit at sight are accepted for bulk container orders."
+    },
+    {
+      "index": "Do you accept mixed loading in one container?",
+      "content": "Yes. When ocean freight rates are elevated, mixed container loading is our main specialty. We routinely consolidate electric stackers, stainless steel pallet trucks, lift tables and warehouse spare parts into a single 20GP or 40HQ container, which maximises volume utilisation and reduces your per-unit landed freight cost."
+    },
+    {
+      "index": "What new products have you launched recently?",
+      "content": "Our current range covers electric pallet trucks, stainless steel pallet trucks for food processing and chemical environments, stackers, scissor lift tables and forklift spare parts. We continuously develop configurations for specific working conditions. Send us your working condition and we will recommend the most suitable model."
+    },
+    {
+      "index": "Are you a factory or a trading company?",
+      "content": "We are ATS International Trading, an international export engineering company. Our core team has worked in cross-border industrial export since 2013. Under our ATS Premium Selection setup we integrate dedicated contracted manufacturing plants across China: our engineers manage product specification control, on-site pre-shipment quality control and export documentation, while our manufacturing partners handle precision production."
+    },
+    {
+      "index": "Why do you quote a price so much higher than that of the trading company?",
+      "content": "ATS quotes export-grade equipment configured for international market compliance. Our units use certified electrical components, safety cut-off functions, full-thickness frame steel and reinforced wooden crate packaging. We also maintain a European service and spare parts support network, and we keep supporting you after delivery."
+    },
+    {
+      "index": "Are your products suitable for wholesale and retail?",
+      "content": "Yes. We supply regional forklift distributors and equipment rental companies on a wholesale container basis, and we also support commercial end users such as factories, warehouses and logistics centres with single-unit pallet and machine deployments."
+    },
+    {
+      "index": "The goods are urgently needed. What if we do not receive them on time? Is there compensation?",
+      "content": "In-stock equipment is delivered to the Chinese departure port within 7 to 8 working days, and custom machinery within 15 to 25 working days. Lead time and dispatch milestones are recorded in the proforma invoice and in the Alibaba Trade Assurance order for reference. If a factory delay occurs on a confirmed standard order, the resolution follows the contract terms."
+    },
+    {
+      "index": "Can I get a formal quotation with details?",
+      "content": "Yes. Please specify the required model, lifting capacity, lift height, fork length and destination port. Our export sales contact Cooper Chen will issue an official proforma invoice covering technical drawings, HS classification and live ocean freight options. You can reach him at cooper.c@atstrading.cn or WhatsApp and mobile +86 152 8265 1307."
+    },
+    {
+      "index": "Can the deposit be free with monthly payment?",
+      "content": "Industrial machinery production involves custom steel fabrication, motor allocation and export crating, so a 30% deposit is required to lock factory scheduling and material procurement. For verified long-term partners with steady transaction volume, more flexible terms may be reviewed case by case."
+    },
+    {
+      "index": "Can we be your sales agent in our country?",
+      "content": "We warmly welcome regional distribution partnerships. Agency cooperation is evaluated on your local market reach, showroom capability and annual sales commitment. Authorised distributors receive protected regional territories, technical documentation support and priority factory production scheduling."
+    },
+    {
+      "index": "Can we pay by LC or DP?",
+      "content": "We accept irrevocable letters of credit at sight opened through recognised international banks for bulk container orders. The L/C terms and draft documents are submitted to our bank for verification before the order is officially confirmed. For small and medium orders, T/T bank transfer or Alibaba Trade Assurance is required for rapid release. We do not offer delcredere payment terms."
+    },
+    {
+      "index": "Can you accept cash on delivery?",
+      "content": "Due to international customs regulations, export shipments cannot be dispatched on overseas cash on delivery terms. Full payment must be secured against verified shipping documentation before release of the original bill of lading or handover of the destination container."
+    },
+    {
+      "index": "Can you extend the warranty period from 1 year to 2 years?",
+      "content": "Our standard warranty provides 12 months of coverage on core mechanical and electrical components including motor, hydraulic pump and controller, plus a complimentary wear and tear spare parts kit packed inside the crate. Extended coverage can be reviewed case by case and is stated in our written quotation."
+    },
+    {
+      "index": "Can you introduce your company?",
+      "content": "ATS International Trading is a professional material handling and industrial equipment export specialist. Our core team has been engaged in cross-border industrial export since 2013, giving us more than 10 years of practical industry experience. We are certified as an EU Top-Seller on Alibaba and our business covers more than 80 countries and regions, supported by a local service and spare parts network in Europe."
+    },
+    {
+      "index": "Can you lower the invoice value? We can pay less import tax.",
+      "content": "The declared invoice value must match the goods actually shipped and the corresponding HS classification. We cannot lower the declared value or provide customs declarations that are inconsistent with the real transaction, because that exposes your import clearance to customs penalties. If import duty affects your project, we can instead review alternative Incoterms or a mixed-container shipment that may reduce your overall logistics cost."
+    },
+    {
+      "index": "Can you send me the catalogue and quotation of these products?",
+      "content": "Certainly. Please let us know whether you need warehouse stackers, stainless steel pallet trucks, lift tables or forklift spare parts. We will send our complete English PDF catalogue and the applicable FOB quotation directly to your email or WhatsApp."
+    },
+    {
+      "index": "Can you send the goods door to door?",
+      "content": "Yes, for most commercial destinations we can arrange DDP or DAP delivery to a named place of destination, including local customs clearance and tail-lift trucking, subject to destination import rules and clearance capability. For heavy machinery, CIF delivery to your nearest seaport is generally more cost-effective."
+    },
+    {
+      "index": "Could you tell me which items are selling well recently?",
+      "content": "Our best-selling items currently include electric pallet trucks for logistics warehouses, heavy-duty scissor lift tables for assembly workshops, and stainless steel manual pallet trucks for food processing plants."
+    },
+    {
+      "index": "Do I need a customs broker to get this?",
+      "content": "If you order under FOB or CIF terms, you need a local customs broker or freight forwarder to handle the import declaration, duty and value added tax payment and container pickup. If you select our DDP door delivery service, our shipping partners manage the clearance formalities on your behalf."
+    },
+    {
+      "index": "Do you accept L/C payment?",
+      "content": "Yes, we accept irrevocable letters of credit at sight issued by recognised commercial banks for bulk container orders. The L/C terms and draft documents are submitted to our bank for verification before the order is officially confirmed."
+    },
+    {
+      "index": "Do you have a catalogue?",
+      "content": "Yes. We maintain comprehensive English technical catalogues covering electric stackers, pallet trucks, scissor lifts and forklift spare parts. You can browse the full range at www.atstrading.cn or request a PDF download from our sales desk."
+    },
+    {
+      "index": "Do you have CE certification?",
+      "content": "For EU-bound shipments we supply the conformity documentation applicable to the selected model and destination country. Send us the model and the destination country and we will confirm which documents apply, subject to the model configuration, before order confirmation."
+    },
+    {
+      "index": "Do you have any factory audit report?",
+      "content": "Quality management audits form part of our supplier onboarding routine for contracted manufacturing partners. Verified audit summaries and live workshop video inspections can be shared during commercial order review."
+    },
+    {
+      "index": "Do you have any transportation methods that do not require customs declaration?",
+      "content": "No. All industrial equipment dispatched from China must complete formal Chinese export customs declaration and destination import clearance. ATS manages all Chinese export declaration formalities so that paperwork is complete and compliant."
+    },
+    {
+      "index": "Do you have quality control?",
+      "content": "Yes. Quality control is our highest priority. Every unit undergoes structural and weld seam checks, hydraulic pressure load tests, emergency braking verification and electrical function checks. We provide pre-shipment inspection photographs and running videos before crating."
+    },
+    {
+      "index": "Do your products have specific usage scenarios?",
+      "content": "Yes. Our material handling units are engineered for diverse environments: standard warehouses for electric stackers, narrow logistics aisles for reach trucks, food and chemical cleanrooms for stainless steel pallet trucks, and workshop assembly stations for scissor lift tables."
+    },
+    {
+      "index": "Do your products support fast shipping?",
+      "content": "Yes. Standard spare parts such as pumps, controllers and wheels, together with in-stock pallet trucks, are delivered to the departure port within 7 to 8 working days. Custom machinery takes 15 to 25 working days. Rapid courier air freight is available for emergency replacement parts."
+    },
+    {
+      "index": "Does your price include customs duties?",
+      "content": "Standard FOB and CIF prices exclude destination import tariffs and local value added tax, which are payable directly to your destination customs office at local tariff rates. DDP pricing including duties can be quoted on request where destination import rules allow it."
+    },
+    {
+      "index": "Is it possible for us to pay 30% deposit as the first payment?",
+      "content": "Yes, that is our standard commercial term. A 30% deposit initiates factory assembly and material allocation, and the 70% balance is settled against the original bill of lading copy and pre-shipment inspection photographs before container release."
+    },
+    {
+      "index": "How long is your quotation valid?",
+      "content": "Our formal proforma quotation is valid for 14 days. If raw material rates or the exchange rate move beyond plus or minus 2.5 per cent, we re-validate the rates before the deposit invoice is issued. Once the deposit is received the quoted terms are locked for that order."
+    },
+    {
+      "index": "How can I track the status of my order?",
+      "content": "Once your order enters production, ATS provides stage-by-stage photographs and video updates. When the cargo departs the port, we issue the official ocean carrier container number and the bill of lading, allowing continuous container tracking through the carrier portal."
+    },
+    {
+      "index": "How do I place an order?",
+      "content": "Placing an order is straightforward: 1) confirm the technical model and destination port; 2) ATS issues a formal proforma invoice or an Alibaba Trade Assurance order; 3) remit the deposit; 4) we schedule production, conduct quality control and arrange international shipping."
+    },
+    {
+      "index": "Why are the charges at the port of destination so high?",
+      "content": "Destination port charges such as terminal handling, security and documentation fees are set by the local shipping line terminal, not by the Chinese exporter, and for LCL ocean freight these fixed costs are proportionally heavy. Consolidating ATS goods into your existing container in China removes these separate charges entirely."
+    },
+    {
+      "index": "How long does your delivery time usually take?",
+      "content": "Lead time to the Chinese departure port is 7 to 8 working days for stock units and 15 to 25 working days for custom machinery. Ocean transit runs on carrier schedules after loading, approximately 25 to 35 days to Europe."
+    },
+    {
+      "index": "How long is the general production date?",
+      "content": "Standard batch production for electric stackers and hydraulic lift tables takes 15 to 25 working days from formal drawing approval and deposit receipt. Expedited scheduling can be discussed for urgent project deliveries."
+    },
+    {
+      "index": "I am a long-term middleman, please give me your best price",
+      "content": "We value distributor and intermediary partnerships. We provide distributor-tier pricing, laser-engraved neutral nameplates and unbranded documentation. We protect your client confidentiality and supply technical drawings to support your local bidding."
+    },
+    {
+      "index": "I am a middleman, how can you make my customers trust and choose me?",
+      "content": "We support your sales pipeline with neutral high-resolution product photography, unbranded English operation manuals, model-specific conformity documentation and factory test records issued under the ATS entity name, available for your own filing and record keeping."
+    },
+    {
+      "index": "I do not need to order these products. I want a refund.",
+      "content": "For orders processed under Alibaba Trade Assurance, if production has not commenced and cancellation is mutually agreed, deposits are handled according to Trade Assurance rules. Orders already in fabrication are subject to the cancellation terms stated in the proforma invoice, so please confirm the technical specification before we start cutting."
+    },
+    {
+      "index": "Should I cancel the order since you are late and failed to contact me?",
+      "content": "We sincerely apologise for any communication delay caused by international time-zone differences. Please reach our priority contact at cooper.c@atstrading.cn or WhatsApp and mobile +86 152 8265 1307, and our sales team will review your order file and act on it right away."
+    },
+    {
+      "index": "The freight is high.",
+      "content": "If direct LCL ocean shipping is too costly for a single machine, then for consolidated commercial orders above 800 USD we provide free domestic delivery to your consolidation warehouse in Foshan, Shuitou, Yiwu or Ningbo. You can mix our equipment into your other container orders with zero shipping penalty."
+    },
+    {
+      "index": "Can the sample cost be refunded?",
+      "content": "Sample cost terms are stated in the proforma invoice and depend on order volume. For strategic clients and regional distributors, we review credit against a subsequent bulk order case by case."
+    },
+    {
+      "index": "What are your terms of price?",
+      "content": "We quote standard international Incoterms including FOB Chinese ports such as Wuhan, Shanghai, Ningbo and Shenzhen, CIF or CFR to your destination seaport, and DDP or DAP to a named place of destination."
+    },
+    {
+      "index": "What exhibition are you attending?",
+      "content": "We regularly participate in leading industrial expos in China and Europe, and we schedule customer visits across our key European markets each year. If you attend an exhibition, let us know and we will arrange a meeting in advance."
+    },
+    {
+      "index": "What is the most suitable transportation method?",
+      "content": "For whole forklift units and pallet stackers, ocean container shipping in fully enclosed wooden crates is the most secure and cost-effective method, either FCL or consolidated LCL. Emergency replacement spare parts are shipped by express air courier through DHL or FedEx."
+    },
+    {
+      "index": "What is your payment term?",
+      "content": "Our standard term is a 30% T/T deposit to confirm scheduling, with the 70% balance settled against the original bill of lading copy and pre-shipment inspection photographs before container release. Alibaba Trade Assurance, wire transfer and confirmed irrevocable letters of credit at sight are accepted."
+    },
+    {
+      "index": "What is your warranty period?",
+      "content": "Machinery carries a 12-month warranty on primary mechanical and electrical assemblies including motor, hydraulic pump and controller. Export crates include a free wear and tear spare parts package, supported by lifetime remote troubleshooting by video and a European service and spare parts network."
+    },
+    {
+      "index": "Why do I have to go to Alibaba? What are the benefits?",
+      "content": "Alibaba Trade Assurance safeguards your capital and commercial terms. It provides strict contract enforcement, transparent milestone tracking from production to port, and third-party inspection protection, ensuring you receive verified and compliant industrial machinery."
+    },
+    {
+      "index": "Do you have relevant certificates?",
+      "content": "ATS International Trading operates an ISO 9001 quality management system as stated on our official website, and the certificate can be shared on request. Model-specific conformity documentation and test records for the destination market can be provided once the model and destination country are confirmed."
+    }
+  ]
+}
