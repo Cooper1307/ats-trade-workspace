@@ -95,7 +95,7 @@
 
 ### Q15: What payment terms do you support? Is Alibaba Trade Assurance accepted?
 - **意图标签**：付款条件 / 资金安全
-- **英文回答 (A)**: Yes, we 100% support Alibaba Trade Assurance (credit card, bank wire, e-checking), ensuring payment release only after bill of lading dispatch. For standard bulk orders: 30% T/T deposit to initiate scheduling, 70% balance settled against original B/L copies and pre-shipment inspection photos.
+- **英文回答 (A)**: Yes, we 100% support Alibaba Trade Assurance (credit card, bank wire, e-checking). We release payment only after the bill of lading has been issued. For standard bulk orders: 30% T/T deposit to initiate scheduling, 70% balance settled against original B/L copies and pre-shipment inspection photos.
 - **中文含义**: 是的，我们完全支持阿里信保订单（信用卡、电汇、T/T），提单开出才放款，资金全链条担保。大宗采购支持 30% 定金排产、70% 尾款见提单副本与出厂验货照片付清。
 
 ### Q16: Can you quote CIF to my nearest seaport? What must I handle locally?

@@ -21,7 +21,7 @@ Our mission is to make heavy machinery and warehouse equipment easier to buy, sh
 
 ### 1.2 Manufacturing and Supply Chain Model
 
-ATS operates as an export engineering and supply chain management specialist. Products are manufactured by our contracted manufacturing partners in China, and ATS INTERNATIONAL TRADING serves as the technical export and quality control partner. Our partners concentrate on precision mechanical fabrication and serial assembly, while our engineering desk owns component specification control, pre-shipment bench testing, export seaworthy packing and international customs documentation. This model gives buyers factory-level pricing with export documentation and quality control handled in-house.
+ATS is an export engineering and supply chain management specialist. Products are manufactured by our contracted manufacturing partners in China, and ATS INTERNATIONAL TRADING is the technical export and quality control partner. Our partners concentrate on precision mechanical fabrication and serial assembly, while our engineering desk owns component specification control, pre-shipment bench testing, export seaworthy packing and international customs documentation. This model gives buyers factory-level pricing with export documentation and quality control handled in-house.
 
 ---
 
@@ -29,7 +29,7 @@ ATS operates as an export engineering and supply chain management specialist. Pr
 
 ### 2.1 Contracted Manufacturing Network
 
-We work in long-term strategic alliances with contracted manufacturing plants in the core machinery clusters of Hubei and Jiangsu. Because we buy directly at manufacturing level, our quotations reflect real production cost rather than layers of trading margin. Buyers receive factory-gate economics with an export team accountable for documentation, packing and shipment.
+We work in long-term strategic alliances with contracted manufacturing plants in the core machinery clusters of Hubei and Jiangsu. Because we buy directly at manufacturing level, our quotations reflect real production cost rather than layers of trading margin. Buyers get factory-gate pricing, and an export team that stays accountable for documentation, packing and shipment.
 
 ### 2.2 Export-Grade Quality Control
 
