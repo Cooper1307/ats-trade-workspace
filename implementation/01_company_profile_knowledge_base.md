@@ -1,4 +1,4 @@
-# ATS International Trading — Company Profile & Business Capabilities
+# ATS INTERNATIONAL TRADING — Company Profile & Business Capabilities
 
 - Official Website: https://atstrading.cn/en
 - Entity name used on export documents, bank records and Alibaba verification: ATS INTERNATIONAL TRADING
@@ -15,13 +15,13 @@
 
 ### 1.1 Positioning and Global Network
 
-ATS International Trading is a professional industrial equipment and machinery export specialist based in Wuhan, Hubei Province, China. Our core team has been engaged in cross-border industrial export since 2013, giving us more than 10 years of practical industry experience. We serve plant operators, distributors, engineering contractors and warehouse logistics operators across more than 80 countries and regions, covering Southeast Asia, the Middle East, Europe, North America, South America, Africa, Oceania and Central Asia. On Alibaba we are certified as an EU Top-Seller, driven by continuous repeat orders from European industrial buyers.
+ATS INTERNATIONAL TRADING is a professional industrial equipment and machinery export specialist based in Wuhan, Hubei Province, China. Our core team has been engaged in cross-border industrial export since 2013, giving us more than 10 years of practical industry experience. We serve plant operators, distributors, engineering contractors and warehouse logistics operators across more than 80 countries and regions, covering Southeast Asia, the Middle East, Europe, North America, South America, Africa, Oceania and Central Asia. On Alibaba we are certified as an EU Top-Seller, driven by continuous repeat orders from European industrial buyers.
 
 Our mission is to make heavy machinery and warehouse equipment easier to buy, ship and service across borders, through export-grade quality compliance, verified manufacturing partnerships and transparent logistics execution.
 
 ### 1.2 Manufacturing and Supply Chain Model
 
-ATS operates as an export engineering and supply chain management specialist. Products are manufactured by our contracted manufacturing partners in China, and ATS International Trading serves as the technical export and quality control partner. Our partners concentrate on precision mechanical fabrication and serial assembly, while our engineering desk owns component specification control, pre-shipment bench testing, export seaworthy packing and international customs documentation. This model gives buyers factory-level pricing with export documentation and quality control handled in-house.
+ATS operates as an export engineering and supply chain management specialist. Products are manufactured by our contracted manufacturing partners in China, and ATS INTERNATIONAL TRADING serves as the technical export and quality control partner. Our partners concentrate on precision mechanical fabrication and serial assembly, while our engineering desk owns component specification control, pre-shipment bench testing, export seaworthy packing and international customs documentation. This model gives buyers factory-level pricing with export documentation and quality control handled in-house.
 
 ---
 

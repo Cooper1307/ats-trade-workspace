@@ -15,7 +15,7 @@
 
 ### Q01: Are you a trading company or a manufacturer? Can I visit your factory?
 - **意图标签**：公司性质 / 验厂疑虑 / 贸易商身份化解
-- **英文回答 (A)**: We are ATS International Trading, an export engineering operations firm based in Hubei, China. As a verified EU top-seller on Alibaba, we work directly with long-term contracted manufacturing partners across Hubei and Jiangsu. This setup gives you direct-from-line pricing combined with dedicated export quality control, export packing reinforcement, and full shipping paperwork. Factory audits and video calls with workshop engineers are welcomed upon order review.
+- **英文回答 (A)**: We are ATS INTERNATIONAL TRADING, an export engineering operations firm based in Hubei, China. As a verified EU top-seller on Alibaba, we work directly with long-term contracted manufacturing partners across Hubei and Jiangsu. This setup gives you direct-from-line pricing combined with dedicated export quality control, export packing reinforcement, and full shipping paperwork. Factory audits and video calls with workshop engineers are welcomed upon order review.
 - **中文含义**: 我们是艾特斯，位于湖北的外贸工程服务商。作为平台认证的欧洲头部卖家，我们直接对接湖北和江苏的长期合作制造主机厂。这种模式既能拿到出厂价，又有专人负责外贸验货、包装加固和全套出口单证。我们支持预先预约的验厂与车间视频连线。
 
 ### Q02: Why should I buy from ATS instead of sourcing directly from random factories?
@@ -28,7 +28,7 @@
 - **英文回答 (A)**: Yes, our electric stackers, pallet trucks, and lifting platforms conform to relevant European Machinery and Low Voltage Directives. Valid CE certificates and factory test declarations are supplied with shipment documentation. We do not use fake or generic badges—authentic verification documents are shared once specific model parameters are confirmed.
 - **中文含义**: 是的，我们的电动堆高车、搬运车和升降平台符合欧盟机械与低电压指令。出货时随箱附带正式 CE 证书和出厂测试单。我们不贴虚假证书，确认具体选型后可提供正规资质供您清关备案。
 
-### Q04: Where is ATS International Trading located, and how do we contact you directly?
+### Q04: Where is ATS INTERNATIONAL TRADING located, and how do we contact you directly?
 - **意图标签**：联系方式 / 属地查询
 - **英文回答 (A)**: Our export trading office is located in Wuhan, Hubei Province, China. Our technical sales director Cooper Chen handles all international buyer inquiries directly through the Alibaba platform chat window. We communicate and transact on the platform only, and we never request deposits or contracts outside it.
 - **中文含义**: 我们的出口业务设在湖北武汉。技术销售总监 Cooper Chen 直接负责海外买家对接，统一通过阿里平台在线会话受理。我们只在平台内沟通与交易，绝不要求站外付款或签约。
