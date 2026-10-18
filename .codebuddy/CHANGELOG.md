@@ -397,4 +397,44 @@
 - 新建产品文件夹 `CHILWEE 3-EVF-200A铅酸蓄电池_上架素材与方案/`（与 `1008塑料托盘上架素材与方案/` 同级）。
 - 落盘文件：`CHILWEE 3-EVF-200A_全套产品档案.md`（六章：身份合规 / 物理参数 / 组网工况 / 阶梯定价 / 物流危规 / 前台资产配置），文末附 AI 复核标注。
 - 复用校验：第四部分国别差异价（北美 `$278.35` / 欧洲 `$268.15`）已对齐 2026-09-28 新增 E1.1；第六部分多语言饱满填充已对齐 C8.5。
-- 标注缺口：差异价无来源记录（按 E1.1 溯源要求补记或标【待核实】）；18 语种标题表 / 8 FAQ / 6+6 主图等引用物未见独立文件，待确认或补生成。
+- 标注缺口：差异价无来源记录（按 E1.1 溯源要求补填或标【待核实】）；18 语种标题表 / 8 FAQ / 6+6 主图等引用物未见独立文件，待确认或补生成。
+
+## 2026-10-16 · 批量导入 7 个外部 skill 包（10:48）
+
+- **来源**：`C:\Users\Lenovo\Downloads\` 下 `match-my-writing-style / ats-alibaba-kb / ats-b2b-memory-1~4 / swiss-style-design` 共 7 个 zip。
+- **新增技能 3 个**：
+  - `skills/ats-b2b-memory/SKILL.md`（新建）——业务线底牌与在谈项目索引，路由到 `03_distilled/ATS业务交接档案/`；含业务线路由表、与 `cooper_ops_persona` / `ats-alibaba-kb` 的分工与优先级、6 条引用硬规则。
+  - `skills/ats-alibaba-kb/SKILL.md`（新建）——路由型技能，保留原 description 触发词、官方三大铁律、项目合规红线、统一商务口径；**不复制副本**，指向唯一真源 `implementation/`（已 diff 验证包内 7 个 references 与 `implementation/` 逐字节一致）。
+  - `skills/match-my-writing-style/SKILL.md` + `style_card.md`（新建）——原包设定风格卡存 Google Drive，改为本地卡片；卡片为**索引式**，指向 `b2b-email-composer` / `b2b-casual-mobile-texting` / `humanize` 等既有权威出处，不新造规则。
+- **新增数据目录**：`03_distilled/ATS业务交接档案/`——4 份会话交接档案逐字照录（零改写，仅重命名），字节数与原件一致（15954 / 27291 / 6185 / 26720）；配套 `00_索引_README.md` 含用途表、原包对应关系、🔒 敏感度分级、真源优先级、时效提醒。
+- **归档不覆盖**：`swiss-style-design.zip` 内为 2537 字节 v1，工作区已有 6624 字节 v2 且为其严格超集 → 归档至 `05_归档/skill导入_20261016/`，附取代关系核验表。
+- **新增索引**：`.codebuddy/skills/README.md`——全量 18 个技能的用途表、调用机制说明、本次导入记录、调用速查表、维护约定。
+- **入口指针**：`CODEBUDDY.md` 关键约定新增「技能总索引」与「业务数据入口」两条；`AGENTS.md` §二目录树补 `implementation/` 与 `.codebuddy/skills/` 两行及技能调用说明。
+- **发现待办**：`ai-studio-handoff` 与 `listing-ops-workflow` 缺 `description` frontmatter，自动触发不可靠（已记入 `skills/README.md` §六）。
+- **未动**：Downloads 内 7 个 zip 原样保留；临时解压目录已清理。
+
+## 2026-10-16 · 汇率口径定案 + 补装 fx-chinamoney 技能（11:35）
+
+- **用户定案（口述，硬约束）**：「**汇率以实时北京时间的中国货币网为准**」。
+- **发现**：`ats-trade-skills/fx-chinamoney/`（Gemini 导出包内，接口逆向验证于 2026-10-10）**从未装进主源** `.codebuddy/skills/`，一直不生效。
+- **补装**：`.codebuddy/skills/fx-chinamoney/` ← `SKILL.md` + `references/endpoint.md` + `scripts/fetch_ccpr.py` + `scripts/fx_proxy.py`；**剔除** `references/api_reference.md` 与 `assets/example_asset.txt`（均为 skill-creator 未填充的模板占位符）。
+- **技能改造**：`SKILL.md` 顶部新增「工作区汇率口径（用户 2026-10-16 定案，硬约束）」一节——唯一权威源、时点口径（每日约 09:15，周末取 `lastDate`）、引用强制注明数据日期与时刻、1%~1.5% 安全垫不变、中间价≠银行现汇价、取数动作。
+- **口径写入 6 处**：
+  - `.codebuddy/rules/cooper_ops_persona.md`：按 §5「不删旧条款」约定追加 **变更摘要 v1.1**，细化 §2.5 汇率条款（原文保留）。
+  - `.codebuddy/skills/web-verify/SKILL.md`：「本项目适配」新增汇率固定权威源，不走通用搜索。
+  - `.codebuddy/skills/ats-b2b-memory/SKILL.md` §5.2、`03_distilled/ATS业务交接档案/00_索引_README.md` §六：档案内 6.69/6.70/6.73 一律不得沿用，改走中国货币网。
+  - `03_distilled/14_阿里国际站_定价方法论.md`：正文 7.2 标注为撰写时点示例值，严禁套用，补取值口径。
+  - `.codebuddy/memory/MEMORY.md`：新增「★ 汇率唯一权威源」条目（明确取代 09-22 条的来源选择部分，其余结论继续有效）。
+  - `.codebuddy/skills/README.md`：技能索引 A 组 + 调用速查 + 补装记录。
+  - `.codebuddy/CODEBUDDY.md`：关键约定新增「★ 汇率唯一权威源」一条。
+- **实测**：2026-10-16 09:15 中国货币网中间价 USD/CNY **6.7220**、EUR/CNY 7.5228；`fetch_ccpr.py` 跑通，25 个货币对。
+- **待裁定**：`ats-trade-skills/` 内 `alibaba-compliance-guard`、`b2b-nre-pivot-and-pacing` 两个技能同样未装主源。
+- **环境告警**：作业期间 **C 盘（系统盘）空间耗尽（201GB 用满，可用 0MB）**，导致 `Edit` 工具的备份步骤一度报 `os error 112 (ERROR_DISK_FULL)`；磁盘腾出少量空间后恢复。详见当日记忆日志。
+
+## 2026-10-18 · 并行交接胶囊：轨二（FBYS-HA 上架收尾 + PA 路线图）
+
+- **背景**：悍象 PA600 主线今天闭环（终审评级 A，交付包 v13 约 4.27 MB），剩余为 Cooper 人工后台动作；用户要求开并行对话分摊工作量。
+- **产出**：`06_Prompt/交接胶囊_并行轨二_FBYS-HA上架与PA路线图_20261018.md`——三段式（承接上下文七节 / 可直接粘贴的首条任务指令 / 验收标准）+ 并行写权限矩阵。
+- **轨二任务**：任务 0 快赢 = PA600 上线后 A–E 路线图正式文档（内部正本，不进交付包 zip）；任务 1 主活 = FBYS-HA（ATS-ESTC500-HA）上架收尾，按 `.codebuddy/plans/fbys-ha-listing_bd9a7b9a(未完成).md` 六 todo 全量执行（轨道 A 方案 v1 / 清三档无依据价 / 6+8 图上传顺序 / HS 84289003 与 40% 税率联网复核 / 后台 15-25-35 与国别价格矩阵 / 门禁与免责声明）。
+- **防撞车机制**：轨二禁跑任何 git（提交由轨一统一）；禁碰悍象 PA 产物、`implementation/`、`07_工作台/`、`.codebuddy/`（仅允许改自己 plan 文件的 todo 状态行）；只新建文件，不删/移/改名既有文件。
+- **红线透传**：汇率唯一权威源（中国货币网中间价 + 数据日期时刻 + 1%~1.5% 安全垫）、零度忠实、结论一律 `[建议]`、敏感字段禁入、ATS 贸易商身份口径。
