@@ -1,0 +1,309 @@
+{
+  "snapshot_version": "20261018",
+  "snapshot_timestamp": "2026-10-19T10:45:53+08:00",
+  "data_cutoff_time": "2026-10-19",
+  "generation_note": "轨三阶段1（批次1批准日）生成的新快照。店铺指标区为 2026-09-25 快照继承值（后台新截图未到位，用户已贴/稍后补），listings 区为本轨实测文档状态。禁改 09-25 旧文件。汇率基准 USD/CNY 6.7220 @ 2026-10-16 09:15 CFETS。",
+  "store_info": {
+    "store_name": "ATS International Trading",
+    "account_id": "cn1576111446nyhz",
+    "connector_id": "8f2d29ed9bbc",
+    "data_advisory_date": "2026-09-23"
+  },
+  "store_metrics": {
+    "source": "shop_status_20260925.json (carried forward, 禁改)",
+    "data_as_of": "2026-09-25 19:50:00",
+    "star_rating": {
+      "current_display_star": 1,
+      "direct_enabled": false,
+      "predict_highest_track": "custom",
+      "tracks": {
+        "custom_track": {
+          "name": "商机赛道",
+          "score": 67,
+          "cate_lv2_beat_rate": 0.7328,
+          "predict_star": 1,
+          "opportunity_index": {
+            "current": 762,
+            "target_star_2": 763.6875,
+            "status": "near_target",
+            "gap": 1.6875
+          },
+          "insite_gmv_90d": {
+            "current": 33566.77,
+            "target_star_2": 155096.06,
+            "status": "gap",
+            "gap": 121529.29
+          },
+          "acp_gmv_90d": {
+            "current": 8824.48,
+            "target_star_2": 5467.7,
+            "status": "achieved"
+          }
+        },
+        "rts_track": {
+          "name": "交易赛道",
+          "score": 66,
+          "cate_lv2_beat_rate": 0.7328,
+          "predict_star": 1,
+          "opportunity_index": {
+            "current": 762,
+            "target_star_2": 759.58,
+            "status": "achieved"
+          },
+          "insite_gmv_60d": {
+            "current": 13695.25,
+            "target_star_2": 124942.43,
+            "status": "gap",
+            "gap": 111247.18
+          },
+          "acp_gmv_60d": {
+            "current": 320.0,
+            "target_star_2": 2814.8,
+            "status": "gap",
+            "gap": 2494.8
+          },
+          "repeat_purchase_rate_90d": {
+            "current": 0.3,
+            "target_star_2": 0.22,
+            "status": "achieved"
+          }
+        }
+      }
+    },
+    "top_exposure_products_20260923": [
+      {
+        "id": 1601781321962,
+        "name": "ATS 100/98/75 inch Redmi Max LCD TV Monitor",
+        "views": 208,
+        "clicks": 6,
+        "inquiries": 0,
+        "type": "non_core"
+      },
+      {
+        "id": 1601867605169,
+        "name": "Four Wheel Metal Frame Electric Self-unloading Hand Trolley",
+        "views": 91,
+        "clicks": 0,
+        "inquiries": 0,
+        "type": "core_machinery"
+      },
+      {
+        "id": 1601864151704,
+        "name": "Portable 500kg Hydraulic Hand Scissor Lift Trolley",
+        "views": 57,
+        "clicks": 2,
+        "inquiries": 1,
+        "type": "core_machinery_active"
+      },
+      {
+        "id": 1601843439637,
+        "name": "Electric Pallet Jack Handle for HE-LI CBD15/20J",
+        "views": 31,
+        "clicks": 0,
+        "inquiries": 0,
+        "type": "parts_accessory"
+      },
+      {
+        "id": 1601739881789,
+        "name": "1Ton Truck-Mounted Self-Loading Stacker 1.3m",
+        "views": 29,
+        "clicks": 0,
+        "inquiries": 0,
+        "type": "core_machinery"
+      }
+    ]
+  },
+  "recruitment_catalog": {
+    "source": "shop_status_20260925.json + 00_Inbox/仓储与物流_定向征品目录_20260925.md",
+    "data_as_of": "2026-09-25 20:00",
+    "staleness_warning": "目录主题创建区间仅至 2026-09-07；PA600 所用主题 21759845 不在该目录（应为 09-25 后新建）→ 主题号一切以后台实时复核为准",
+    "category_lv1": "物料搬运 (Material Handling)",
+    "category_lv1_id": 201725504,
+    "total_approved_topics": 1133,
+    "lifting_topics_count": 113,
+    "c1_portable_hoist_candidates": [
+      {
+        "topic_id": "18489250",
+        "name": "便携式电动钢丝绳电动葫芦",
+        "price_cap_usd": 110.43,
+        "moq": 1,
+        "leadtime_days": 8,
+        "country": "美国",
+        "rank": "primary",
+        "note": "C1首选；页价演算73.7~79.1低于门槛约30美元；后台待复核在架"
+      },
+      {
+        "topic_id": "18261805",
+        "name": "便携式电动葫芦",
+        "price_cap_usd": 110.43,
+        "moq": 1,
+        "leadtime_days": 10,
+        "country": null,
+        "rank": "secondary",
+        "note": "次选；后台待复核"
+      },
+      {
+        "topic_id": "17920437",
+        "name": "便携式钢丝绳遥控电动葫芦",
+        "price_cap_usd": 110.43,
+        "moq": 1,
+        "leadtime_days": 8,
+        "country": null,
+        "rank": "reference_only",
+        "note": "遥控主题，与C1标题零控制词纪律有张力，非主攻"
+      },
+      {
+        "topic_id": "18365417",
+        "name": "单轨式IP54防护便携式电动葫芦",
+        "price_cap_usd": 1107.0,
+        "moq": 1,
+        "leadtime_days": 8,
+        "country": "意大利",
+        "rank": "no_match",
+        "note": "IP54无依据且非单轨式，不匹配"
+      }
+    ]
+  },
+  "listings": [
+    {
+      "sku_key": "PA600-A",
+      "product": "悍象PA电动葫芦 PA600@12M",
+      "track": "方案A(终审)",
+      "status": "in_transit_backend_fixing",
+      "item_id": null,
+      "price_basis": "EXW US$88.15 (final)",
+      "price_verified": true,
+      "images": {
+        "main": 4,
+        "detail": 10,
+        "status": "final_pass"
+      },
+      "doc_path": "01_原始素材/产品发布素材/悍象/悍象PA_最终交付包_2026-10-18/",
+      "pending": [
+        "Q9线上状态",
+        "授权书归档",
+        "批3剩余",
+        "主图视频母版"
+      ],
+      "redline": "只读禁改"
+    },
+    {
+      "sku_key": "PA-7SKU-B1",
+      "product": "悍象PA系列7SKU",
+      "track": "B1",
+      "status": "plan_ready_not_listed",
+      "item_id": null,
+      "price_basis": "待核实(页价¥235~660)",
+      "price_verified": false,
+      "images": {
+        "main": 0,
+        "detail": 0,
+        "status": "PA600代表图"
+      },
+      "doc_path": "04_审核记录/悍象PA_系列7SKU发品方案_20261018.md",
+      "pending": [
+        "用户排布A/B1",
+        "跑车配置+控制方式维度并入(C2C3预研)"
+      ],
+      "redline": "只读禁改"
+    },
+    {
+      "sku_key": "PH500-C1",
+      "product": "悍象便携式牵引葫芦 500kg/8m/1500W/220V",
+      "track": "批次1(2026-10-19批准)",
+      "status": "docs_ready_not_submitted",
+      "item_id": null,
+      "ats_code_proposed": "ATS-PH500(待用户确认)",
+      "price_basis": "待核实(页价¥393~409, 演算FOB 73.7~79.1非报价)",
+      "price_verified": false,
+      "images": {
+        "main": 0,
+        "detail": 0,
+        "status": "5源图可救(2实拍+1白底候选+配件+对比海报), 改图未做"
+      },
+      "doc_path": "01_原始素材/产品发布素材/悍象/06_新品_便携式牵引葫芦/",
+      "skus": [
+        "三合一控制(页价¥409)",
+        "无线遥控控制(¥393)",
+        "线控控制(¥393)"
+      ],
+      "pending": [
+        "Q1实价",
+        "Q2出口包装插头",
+        "Q3 CE主体",
+        "Q11三合一构成",
+        "Q12绳链口径",
+        "Q13包装实测",
+        "Q14线控自重",
+        "Q15 60米口径",
+        "索价授权确认(李丹)",
+        "主题18489250/18261805后台复核"
+      ],
+      "topic_candidates": [
+        "18489250",
+        "18261805"
+      ],
+      "redline": "禁套21759845; CE禁关联; 标题零控制词"
+    },
+    {
+      "sku_key": "PA-TROLLEY-C2",
+      "product": "悍象1t带跑车款(PA200~PA1200×连体/分体)",
+      "track": "C2变体路线预研",
+      "status": "preresearch",
+      "item_id": null,
+      "price_basis": "待核实(页价¥570~1200)",
+      "price_verified": false,
+      "images": {
+        "main": 0,
+        "detail": 0,
+        "status": "19源图(3白底可救)"
+      },
+      "doc_path": "04_审核记录/悍象C2C3_变体路线预研_20261019.md",
+      "pending": [
+        "裁-1~5",
+        "Q1带跑车实价",
+        "Q4",
+        "Q6",
+        "Q8",
+        "Q9",
+        "Q10"
+      ],
+      "redline": "不占新链接位; 独立链仅备选(前提P1~P6)"
+    },
+    {
+      "sku_key": "PA-REMOTE-C3",
+      "product": "悍象无线遥控款(PA200~PA1200×12/20/30M)",
+      "track": "C3并回控制方式变体",
+      "status": "merged_not_separate",
+      "item_id": null,
+      "price_basis": "待核实(遥控器页价¥150/180作配件锚)",
+      "price_verified": false,
+      "images": {
+        "main": 0,
+        "detail": 0,
+        "status": "6源图(2可救)"
+      },
+      "doc_path": "04_审核记录/悍象C2C3_变体路线预研_20261019.md",
+      "pending": [
+        "Q5自重43kg占位",
+        "Q1遥控器实价",
+        "Q9挂靠链"
+      ],
+      "redline": "无线=选配; 标题/描述禁标配表述防SNAD"
+    },
+    {
+      "sku_key": "FBYS-HA",
+      "product": "翻板运输车电动 FBYS-HA",
+      "track": "轨二",
+      "status": "listed_by_user",
+      "item_id": null,
+      "price_basis": null,
+      "price_verified": null,
+      "images": null,
+      "doc_path": null,
+      "pending": [],
+      "redline": "全面禁碰"
+    }
+  ],
+  "ledger_path": "04_审核记录/上架台账_在架与在途商品_20261018.md"
+}
