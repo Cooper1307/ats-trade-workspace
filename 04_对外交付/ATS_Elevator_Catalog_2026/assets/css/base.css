@@ -1,0 +1,84 @@
+/* ============================================================
+   base.css — 设计变量、重置、页面骨架与顶部区域
+   职责：全局 token / reset / body / 顶栏 / 搜索 / 承诺条 / 头图 / 页脚 / 主布局
+   ============================================================ */
+
+:root{
+  --navy:#132442;
+  --navy2:#1d3358;
+  --orange:#ff6a00;
+  --orange-d:#e85f00;
+  --bg:#f4f5f7;
+  --card:#ffffff;
+  --ink:#1c2430;
+  --sub:#6b7686;
+  --line:#e6e9ef;
+  --green:#0e9f6e;
+  --radius:10px;
+  --shadow:0 1px 3px rgba(19,36,66,.07);
+  --shadow-hover:0 6px 16px rgba(19,36,66,.12);
+}
+
+*{margin:0;padding:0;box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{
+  font-family:"PingFang SC","Microsoft YaHei","Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+  background:var(--bg);color:var(--ink);font-size:14px;line-height:1.55;
+}
+img{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+ul,ol{list-style:none}
+
+/* 页面主容器 */
+.wrap{max-width:1120px;margin:0 auto;padding:0 12px}
+
+/* ---------- 顶部导航 ---------- */
+.topbar{background:linear-gradient(135deg,var(--navy) 0%,var(--navy2) 100%);color:#fff;position:sticky;top:0;z-index:50}
+.topbar-in{display:flex;align-items:center;gap:10px;padding:10px 14px;max-width:1120px;margin:0 auto}
+.brand{display:flex;align-items:center;gap:9px;min-width:0}
+.brand img{height:34px;width:auto;background:#fff;border-radius:5px;padding:2px}
+.brand .bt{line-height:1.15;min-width:0}
+.brand .bt b{font-size:15px;letter-spacing:.2px;display:block;white-space:nowrap}
+.brand .bt span{font-size:10.5px;color:#b9c6dd;display:block;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.top-actions{margin-left:auto;display:flex;align-items:center;gap:8px;flex-shrink:0}
+.langbtn{background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.25);color:#fff;font-size:12px;padding:5px 10px;border-radius:999px;cursor:pointer;white-space:nowrap}
+.langbtn:hover{background:rgba(255,255,255,.24)}
+.wa{background:#25d366;color:#fff;font-size:12px;padding:6px 11px;border-radius:999px;font-weight:600;white-space:nowrap}
+
+/* ---------- 搜索栏 ---------- */
+.searchrow{background:var(--navy);padding:0 14px 12px}
+.searchbox{max-width:1120px;margin:0 auto;display:flex;gap:8px}
+.searchbox input{flex:1;border:none;border-radius:8px;padding:9px 12px;font-size:13px;outline:none;background:#fff}
+.searchbox button{background:var(--orange);border:none;color:#fff;font-size:13px;font-weight:600;padding:0 18px;border-radius:8px;cursor:pointer}
+.searchbox button:hover{background:var(--orange-d)}
+
+/* ---------- 服务承诺条 ---------- */
+.badges{background:#fff;border-bottom:1px solid var(--line)}
+.badges-in{max-width:1120px;margin:0 auto;display:flex;overflow-x:auto;padding:9px 14px;gap:18px}
+.badge{display:flex;align-items:center;gap:6px;font-size:12px;color:var(--navy);white-space:nowrap;font-weight:600}
+.badge svg{width:15px;height:15px;stroke:var(--orange);fill:none;stroke-width:1.8;flex-shrink:0}
+
+/* ---------- 头图 ---------- */
+.hero{background:linear-gradient(120deg,#132442 0%,#1f3a63 60%,#274a7d 100%);color:#fff;padding:26px 0 24px;position:relative;overflow:hidden}
+.hero::after{content:"";position:absolute;right:-70px;top:-70px;width:260px;height:260px;border-radius:50%;background:radial-gradient(circle,rgba(255,106,0,.35),transparent 70%)}
+.hero-in{max-width:1120px;margin:0 auto;padding:0 14px;position:relative;z-index:1}
+.hero h1{font-size:23px;letter-spacing:.5px;margin-bottom:6px}
+.hero p{font-size:12.5px;color:#c4d2e8;max-width:760px}
+.hero .cta{margin-top:14px;display:flex;gap:10px;flex-wrap:wrap}
+.hero .cta a{background:var(--orange);color:#fff;font-size:13px;font-weight:600;padding:9px 16px;border-radius:8px}
+.hero .cta a.ghost{background:transparent;border:1px solid rgba(255,255,255,.4)}
+.hero .meta{margin-top:12px;font-size:11px;color:#9fb2cf}
+
+/* ---------- 主布局（分类树 + 内容区） ---------- */
+.main{display:flex;gap:14px;padding:16px 0 30px;align-items:flex-start}
+
+/* ---------- 页脚 ---------- */
+.foot{background:var(--navy);color:#9fb2cf;padding:18px 0;margin-top:22px;font-size:11.5px}
+.foot .wrap{display:flex;flex-wrap:wrap;gap:8px;justify-content:space-between}
+.foot b{color:#fff}
+
+/* ---------- 响应式（布局骨架部分） ---------- */
+@media (max-width:760px){
+  .brand .bt span{display:none}
+  .hero h1{font-size:19px}
+}

@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ATS 中文电子名片 · 瑞士风格</title>
+<style>
+  /* ─────────────────────────────────────────────────────────────
+     瑞士国际主义风格（Swiss Style）
+     12 栏网格 / 只用 400+700 两个字重 / 全部左对齐右不齐 /
+     黑 + 米白 + 单一强调红 #DA291C / 全部平涂 / 细线分区 / 01·02 编号
+     ───────────────────────────────────────────────────────────── */
+  :root{
+    --s:1;
+    --ink:#111111;
+    --paper:#F4F3EF;
+    --red:#DA291C;
+    --sub:#4A4741;
+    --hair:#D8D6D0;
+    --stage:#E4E2DC;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+
+  body{
+    background:var(--stage);color:var(--ink);
+    font-family:Inter,"Helvetica Neue",Helvetica,Arial,"Noto Sans SC","Microsoft YaHei",sans-serif;
+    display:flex;flex-direction:column;align-items:center;
+    padding:40px 24px 72px;font-weight:400;
+    -webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility;
+  }
+
+  /* 预览工具条：不进入导出画面 */
+  .tools{display:flex;align-items:center;gap:10px;margin-bottom:24px;font-size:11.5px;color:#3A3833}
+  .tools button{
+    font:inherit;background:var(--paper);border:1px solid rgba(0,0,0,.35);
+    border-radius:0;padding:4px 11px;cursor:pointer;color:var(--ink);
+  }
+  .tools button:hover{border-color:var(--ink)}
+  .tools button[aria-pressed="true"]{background:var(--ink);color:var(--paper);border-color:var(--ink)}
+
+  .caption{
+    width:640px;margin:0 0 8px;font-size:10px;line-height:1.5;color:#3A3833;
+    display:flex;justify-content:space-between;letter-spacing:.2px;
+  }
+  .caption b{font-weight:700}
+  .caption i{font-style:normal;color:#6E6A61}
+
+  /* ── 名片本体：12 栏 × 3 行 ─────────────────────────────────── */
+  .card{
+    position:relative;overflow:hidden;
+    width:640px;height:360px;zoom:var(--s);
+    background:var(--paper);
+    border:1px solid rgba(0,0,0,.85);border-radius:0;
+    padding:34px 44px;
+    display:grid;
+    grid-template-columns:repeat(12,1fr);
+    grid-template-rows:auto auto 1fr auto;   /* 品牌行 / 全宽细线 / 主体 / 页脚元信息 */
+    column-gap:16px;
+    print-color-adjust:exact;-webkit-print-color-adjust:exact;
+  }
+
+  /* 网格自检浮层（仅预览） */
+  .gridlines{
+    position:absolute;inset:0;padding:34px 44px;
+    display:grid;grid-template-columns:repeat(12,1fr);column-gap:16px;
+    pointer-events:none;opacity:0;transition:opacity .12s linear;
+  }
+  .gridlines.on{opacity:1}
+  .gridlines span{background:rgba(218,41,28,.10)}
+
+  /* 品牌行 */
+  .brand{grid-area:1/1/2/7;display:flex;align-items:center;gap:9px}
+  .brand .sq{width:8px;height:8px;background:var(--red);flex:none}
+  .brand .co{font-size:9.5px;font-weight:700;letter-spacing:1.7px;text-transform:uppercase}
+  .loc{grid-area:1/7/2/13;font-size:9.5px;color:var(--sub);letter-spacing:.6px}
+
+  .rule{grid-area:2/1/3/13;height:1px;background:rgba(0,0,0,.85);margin-top:11px}
+
+  /* 页脚：细线 + 小号地点／年份信息（瑞士风格的元信息点缀） */
+  .foot{
+    grid-area:4/1/5/13;margin-top:16px;padding-top:9px;
+    border-top:1px solid var(--hair);
+    display:flex;justify-content:space-between;align-items:baseline;
+    font-size:9.5px;color:var(--sub);letter-spacing:.6px;
+  }
+
+  /* 左主栏：跨第 1–8 栏，在第 3 行内垂直居中
+     用 flex 阻断子元素外边距塌陷，否则首元素的 margin-top 会跑到容器外面 */
+  .body{
+    grid-area:3/1/4/9;align-self:center;
+    display:flex;flex-direction:column;justify-content:center;
+  }
+
+  .name{font-size:44px;font-weight:700;letter-spacing:-1.2px;line-height:1;margin-top:20px}
+  .title{font-size:10.5px;letter-spacing:.5px;color:var(--sub);margin-top:10px}
+  .cn{font-size:12px;letter-spacing:.4px;margin-top:15px}
+
+  /* 01 编号 + 细线 + 中文标签 */
+  .cnum{
+    margin-top:19px;padding-top:9px;border-top:1px solid var(--hair);
+    display:flex;align-items:baseline;gap:8px;font-size:9.5px;
+  }
+  .cnum .no{font-weight:700;color:var(--red);letter-spacing:.5px}
+  .cnum .lb{color:var(--sub);letter-spacing:1.2px}
+
+  .contact{margin-top:11px;display:flex;flex-direction:column;gap:10px;font-size:12px;line-height:1.2}
+  .contact div{display:flex;gap:16px}
+  .contact .t{width:30px;flex:none;font-size:11px;color:var(--sub)}
+  .contact .t.hot{color:var(--red);font-weight:700}
+  .contact .v{letter-spacing:.1px}
+
+  /* 右栏：QR 跨第 9–12 栏，同样在第 3 行内垂直居中 */
+  .qrcol{
+    grid-area:3/9/4/13;align-self:center;
+    display:flex;flex-direction:column;justify-content:center;
+  }
+  .qrhead{display:flex;align-items:baseline;gap:8px;font-size:9.5px;margin-bottom:11px}
+  .qrhead .no{font-weight:700;color:var(--red);letter-spacing:.5px}
+  .qrhead .lb{letter-spacing:1.2px}
+  /* 171px = 第 9–12 栏的净宽（4×31.3 + 3×16），二维码吃满栏位，1x 下也保证可扫 */
+  .qr{position:relative;width:171px;height:171px}
+  .qr img{display:block;width:100%;height:100%}
+  /* 微信官方标识：品牌色保留（风格例外，承担识别与防伪） */
+  .wa{
+    position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);
+    width:34px;height:34px;background:#fff;
+    display:flex;align-items:center;justify-content:center;
+    box-shadow:0 0 0 3px #fff;
+  }
+  .wa img{width:26px;height:26px;object-fit:contain}
+  .qrcap{margin-top:11px;font-size:9.5px;color:var(--sub);letter-spacing:.5px}
+
+  @media print{
+    body{background:#fff;padding:0}
+    .tools,.caption,.gridlines{display:none}
+  }
+</style>
+</head>
+<body>
+
+<div class="tools">
+  <span>倍率</span>
+  <button data-s="1" aria-pressed="true">1x</button>
+  <button data-s="2" aria-pressed="false">2x</button>
+  <button data-s="3" aria-pressed="false">3x</button>
+  <button id="gridBtn" aria-pressed="false">显示网格</button>
+  <span>（网格浮层仅本地自检，不进入导出）</span>
+</div>
+
+<div class="caption">
+  <b>ATS 中文版 · 微信渠道</b>
+  <i>Swiss Style · 12 栏网格 · 姓名 / 头衔 / 公司名保持英文</i>
+</div>
+
+<div class="card">
+  <div class="gridlines" id="gridlines" aria-hidden="true">
+    <span></span><span></span><span></span><span></span><span></span><span></span>
+    <span></span><span></span><span></span><span></span><span></span><span></span>
+  </div>
+
+  <!-- 品牌行 -->
+  <div class="brand">
+    <span class="sq"></span>
+    <span class="co">ATS INTERNATIONAL TRADING</span>
+  </div>
+
+  <div class="rule"></div>
+
+  <!-- 左主栏 -->
+  <div class="body">
+    <div class="name">Cooper Chen</div>
+    <div class="title">Technical Sales Director</div>
+    <div class="cn">工业设备与配件 · 出口供应链</div>
+
+    <div class="cnum"><span class="no">01</span><span class="lb">联系方式</span></div>
+    <div class="contact">
+      <div><span class="t">邮箱</span><span class="v">cooper.c@atstrading.cn</span></div>
+      <div><span class="t hot">微信</span><span class="v">扫码添加（见右）</span></div>
+      <div><span class="t">网站</span><span class="v">www.atstrading.cn</span></div>
+    </div>
+  </div>
+
+  <!-- 右栏：微信二维码 -->
+  <div class="qrcol">
+    <div class="qrhead"><span class="no">02</span><span class="lb">微信</span></div>
+    <div class="qr">
+      <img src="qr_wechat.png" alt="微信二维码">
+      <span class="wa"><img src="mark_wechat.png" alt="WeChat"></span>
+    </div>
+    <div class="qrcap">扫码添加微信</div>
+  </div>
+
+  <!-- 页脚元信息 -->
+  <div class="foot">
+    <span>中国 · 武汉</span>
+  </div>
+</div>
+
+<script>
+  const btns = document.querySelectorAll('.tools button[data-s]');
+  function setScale(s){
+    btns.forEach(x => x.setAttribute('aria-pressed', String(x.dataset.s === s)));
+    document.documentElement.style.setProperty('--s', s);
+  }
+  btns.forEach(b => b.addEventListener('click', () => setScale(b.dataset.s)));
+
+  const gb = document.getElementById('gridBtn');
+  const gl = document.getElementById('gridlines');
+  gb.addEventListener('click', () => {
+    const on = gl.classList.toggle('on');
+    gb.setAttribute('aria-pressed', String(on));
+  });
+
+  const q = new URLSearchParams(location.search);
+  const s = q.get('s');
+  if (s && ['1','2','3'].includes(s)) setScale(s);
+  if (q.get('grid') === '1') { gl.classList.add('on'); gb.setAttribute('aria-pressed', 'true'); }
+</script>
+</body>
+</html>

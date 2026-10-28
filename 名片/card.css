@@ -1,0 +1,258 @@
+/* ─────────────────────────────────────────────────────────────
+   ATS 电子名片 · 共用样式
+   两套设计语言：
+     .card.en  英文三版（白底 + 浅灰信息栏 + 地球水印，品牌蓝 #132442）
+     .card.sw  中文微信版（瑞士国际主义风格：12 栏网格 + 米白 + 强调红 #DA291C）
+   品牌标识（官方 LOGO、微信/WhatsApp 绿）保留品牌原色，是配色体系的唯一例外
+   ───────────────────────────────────────────────────────────── */
+
+:root{
+  --s:1;                       /* 导出倍率，由页面按钮/URL 参数控制 */
+
+  /* 英文版 / 经典体系配色（统一为一个品牌蓝 + 一个中灰 + 一个淡灰） */
+  --brand:#132442;             /* 取自官方 LOGO 实测色 */
+  --ink:#16202B;               /* 姓名 */
+  --body:#2A3A4E;              /* 数值类正文 */
+  --lbl:#7E8B9A;               /* 次级说明 / 标签（唯一灰，不再分深浅两档） */
+  --hair:#E7EAEE;              /* 分隔线 */
+  --panel:#F5F7FA;             /* 右侧信息栏 */
+
+  /* 瑞士风格配色 */
+  --sw-ink:#111111;
+  --sw-paper:#F4F3EF;
+  --sw-red:#DA291C;
+  --sw-sub:#4A4741;
+  --sw-hair:#D8D6D0;
+
+  --stage:#ECEDEF;             /* 预览台面 */
+}
+
+*{box-sizing:border-box;margin:0;padding:0}
+
+body{
+  background:var(--stage);
+  font-family:Inter,-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,"Noto Sans SC","Microsoft YaHei",sans-serif;
+  color:#2B3037;
+  display:flex;flex-direction:column;align-items:center;
+  padding:36px 24px 64px;
+  -webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility;
+}
+
+/* ── 预览工具条（不进入导出画面） ─────────────────────────── */
+.tools{
+  display:flex;align-items:center;gap:9px;flex-wrap:wrap;justify-content:center;
+  margin-bottom:16px;padding:9px 16px;
+  background:#fff;border:1px solid #D9DEE4;border-radius:4px;
+  box-shadow:0 1px 3px rgba(19,36,66,.06);
+  font-size:12px;color:#3A4048;
+}
+.tools .k{font-weight:600;letter-spacing:.3px}
+.tools button{
+  font:inherit;font-weight:600;
+  color:#3A4048;background:#F6F8FA;border:1px solid #C9CDD3;
+  padding:5px 14px;border-radius:3px;cursor:pointer;
+}
+.tools button:hover{border-color:#8A9099;background:#fff}
+.tools button[aria-pressed="true"]{background:var(--brand);color:#fff;border-color:var(--brand)}
+.tools .hint{color:#6B7280;font-size:11.5px}
+
+/* 页面间切换：经典版一行 / 瑞士版一行 */
+.nav{display:flex;gap:8px;flex-wrap:wrap;justify-content:center;margin:14px 0 0;font-size:11.5px;max-width:660px}
+.nav + .nav{margin-top:8px}
+.nav .grp{
+  font-size:11px;color:#6B7280;letter-spacing:.5px;align-self:center;
+  margin-right:2px;
+}
+.nav a{
+  color:#4B5563;text-decoration:none;border:1px solid #C9CDD3;background:#fff;
+  padding:4px 11px;border-radius:3px;
+}
+.nav a:hover{border-color:#8A9099;color:#111}
+.nav a.on{background:#111;color:#fff;border-color:#111}
+
+.caption{
+  width:640px;margin:0 0 12px;font-size:11px;color:#6B7280;
+  display:flex;justify-content:space-between;align-items:baseline;letter-spacing:.3px;
+}
+.caption b{font-weight:600;color:#3A4048}
+.caption i{font-style:normal;color:#959EA8;font-size:10.5px}
+
+/* ── 名片公共 ────────────────────────────────────────────── */
+.card{
+  position:relative;overflow:hidden;
+  width:640px;height:360px;zoom:var(--s);
+  print-color-adjust:exact;-webkit-print-color-adjust:exact;
+}
+
+/* ═══ 英文版 ═══════════════════════════════════════════════ */
+/* 背景：同 LOGO 色系的极淡蓝白渐变（右下收敛到品牌蓝调），
+   避免出现纯白造成的单调感，也不走彩色渐变，保持克制 */
+.card.en{
+  background:
+    radial-gradient(120% 100% at 84% 8%, rgba(19,36,66,.055) 0%, rgba(19,36,66,0) 55%),
+    linear-gradient(158deg,#FFFFFF 0%, #FDFEFF 30%, #F4F7FC 72%, #EDF2F9 100%);
+  border:1px solid #E1E5E9;border-radius:3px;
+  box-shadow:0 1px 2px rgba(19,36,66,.05), 0 10px 26px rgba(19,36,66,.07);
+}
+.card.en::before{content:"";position:absolute;left:0;top:0;bottom:0;width:5px;background:var(--brand)}
+
+.card.en .panel{
+  position:absolute;right:0;top:0;bottom:0;width:204px;
+  background:var(--panel);border-left:1px solid var(--hair);
+  display:flex;flex-direction:column;align-items:center;justify-content:center;
+  gap:16px;padding:0 16px;
+}
+.card.en .main{
+  position:relative;z-index:2;
+  width:360px;margin-left:52px;height:100%;
+  display:flex;flex-direction:column;justify-content:center;
+}
+/* 地球水印（取自官方 LOGO）：主视觉元素之一，落在姓名与联络信息之间的留白带。
+   透明度由下方 CSS 变量控制（想再浓/淡只改 --mark-op） */
+.card.en{--mark-op:.16}
+.card.en .mark{
+  position:absolute;z-index:1;right:200px;top:164px;width:170px;
+  opacity:var(--mark-op);pointer-events:none;
+}
+
+.card.en .brand{display:flex;align-items:center;gap:16px}
+.card.en .brand img{display:block;height:30px;width:auto}
+.card.en .co{font-size:13px;font-weight:600;color:var(--brand);letter-spacing:.7px;line-height:1.2}
+.card.en .co-sub{margin-top:4px;font-size:10.5px;color:var(--lbl);letter-spacing:.3px}
+
+.card.en .rule{height:1px;background:var(--hair);margin:22px 0 0}
+
+.card.en .who{margin-top:20px}
+.card.en .nm{font-size:25px;font-weight:600;color:var(--ink);letter-spacing:.1px;line-height:1.15}
+.card.en .ti{margin-top:6px;font-size:11.5px;font-weight:600;color:var(--brand);letter-spacing:.7px}
+.card.en .tick{width:22px;height:2px;background:var(--brand);margin-top:12px}
+
+.card.en .reach{margin-top:20px;display:flex;flex-direction:column;gap:12px}
+.card.en .reach div{display:flex;align-items:baseline;gap:16px;font-size:12.5px;line-height:1}
+.card.en .reach .t{
+  width:64px;flex:none;text-align:right;
+  font-size:10px;font-weight:600;letter-spacing:.7px;color:var(--lbl);
+}
+.card.en .reach .v{color:var(--body);letter-spacing:.1px;white-space:nowrap}
+/* 中文标签（邮箱 / 微信 / 网站）只有两个字，标签列收窄，避免留出过大空隙 */
+.card.en .reach.cn .t{width:38px;font-size:11px;font-weight:400;letter-spacing:.5px}
+
+/* 左下角地名小字：地球图标（取自官方 LOGO）+ 地名，颜色统一为标签灰 */
+.card.en .loc{
+  position:absolute;z-index:2;left:52px;bottom:24px;
+  display:flex;align-items:center;gap:7px;
+  font-size:10px;color:var(--lbl);letter-spacing:.6px;
+}
+.card.en .loc img{height:11px;width:auto;opacity:.75}
+
+.card.en .qr{position:relative;width:172px;height:172px;flex:none}
+.card.en .qr img{display:block;width:100%;height:100%}
+.card.en .cap{font-size:9.5px;line-height:1.8;color:var(--lbl);text-align:center;letter-spacing:.3px}
+
+.card.en .vhead{
+  font-size:11px;font-weight:600;letter-spacing:1.6px;color:var(--brand);
+  text-align:center;line-height:1.6;
+}
+.card.en .vrule{width:26px;height:1px;background:#D5DBE2}
+.card.en .vbody{font-size:9.5px;line-height:1.9;color:var(--lbl);text-align:center;letter-spacing:.3px}
+
+/* 二维码中心的平台标识：白静区隔离模块，防止被当成不明二维码 */
+.wa{
+  position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);
+  width:32px;height:32px;background:#fff;border-radius:7px;
+  display:flex;align-items:center;justify-content:center;
+  box-shadow:0 0 0 3px #fff;
+}
+.wa svg{width:20px;height:20px;fill:#25D366;display:block}
+.wa img{width:26px;height:26px;display:block;object-fit:contain}
+.wa.wx{width:34px;height:34px}
+
+/* ═══ 瑞士风格（中文微信版） ══════════════════════════════ */
+.card.sw{
+  background:var(--sw-paper);
+  border:1px solid rgba(0,0,0,.85);border-radius:0;
+  padding:34px 44px;
+  display:grid;
+  grid-template-columns:repeat(12,1fr);
+  grid-template-rows:auto auto 1fr auto;   /* 品牌行 / 全宽细线 / 主体 / 页脚 */
+  column-gap:16px;
+  font-weight:400;color:var(--sw-ink);
+}
+.card.sw .gridlines{
+  position:absolute;inset:0;padding:34px 44px;
+  display:grid;grid-template-columns:repeat(12,1fr);column-gap:16px;
+  pointer-events:none;opacity:0;transition:opacity .12s linear;
+}
+.card.sw .gridlines.on{opacity:1}
+.card.sw .gridlines span{background:rgba(218,41,28,.10)}
+
+/* 地球元素（取自官方 LOGO）：落在品牌行右侧空着的第 9–12 栏，与网格对齐 */
+.card.sw .mark{
+  position:absolute;z-index:0;right:44px;top:24px;width:96px;
+  opacity:.20;pointer-events:none;
+}
+
+/* 品牌行：官方 LOGO + 竖线 + 公司名 */
+.card.sw .brand{grid-area:1/1/2/9;display:flex;align-items:center;gap:11px;position:relative;z-index:1}
+.card.sw .brand img{display:block;height:23px;width:auto}
+.card.sw .brand .vr{width:1px;height:17px;background:rgba(0,0,0,.35);flex:none}
+.card.sw .brand .co{font-size:9.5px;font-weight:700;letter-spacing:1.7px;text-transform:uppercase}
+
+.card.sw .rule{grid-area:2/1/3/13;height:1px;background:rgba(0,0,0,.85);margin-top:11px}
+
+/* 左主栏：跨第 1–8 栏，在第 3 行内垂直居中
+   用 flex 阻断子元素外边距塌陷，否则首元素 margin-top 会跑到容器外 */
+.card.sw .body{
+  grid-area:3/1/4/9;align-self:center;
+  display:flex;flex-direction:column;justify-content:center;
+}
+.card.sw .name{font-size:44px;font-weight:700;letter-spacing:-1.2px;line-height:1;margin-top:20px}
+.card.sw .title{font-size:10.5px;letter-spacing:.5px;color:var(--sw-sub);margin-top:10px}
+.card.sw .cn{font-size:12px;letter-spacing:.4px;margin-top:15px}
+
+.card.sw .cnum{
+  margin-top:19px;padding-top:9px;border-top:1px solid var(--sw-hair);
+  display:flex;align-items:baseline;gap:8px;font-size:9.5px;
+}
+.card.sw .cnum .no{font-weight:700;color:var(--sw-red);letter-spacing:.5px}
+.card.sw .cnum .lb{color:var(--sw-sub);letter-spacing:1.2px}
+
+.card.sw .contact{margin-top:11px;display:flex;flex-direction:column;gap:10px;font-size:12px;line-height:1.2}
+.card.sw .contact div{display:flex;gap:16px}
+.card.sw .contact .t{width:30px;flex:none;font-size:11px;color:var(--sw-sub)}
+/* 英文版标签更长（Email / WhatsApp / Contact），标签列加宽 */
+.card.sw .contact.en .t{width:60px;font-size:10px;letter-spacing:.8px}
+.card.sw .contact .t.hot{color:var(--sw-red);font-weight:700}
+.card.sw .contact .v{letter-spacing:.1px}
+
+/* A 版右栏（无二维码）：编号 + 黑线 + 说明 */
+.card.sw .vrule2{width:100%;height:1px;background:rgba(0,0,0,.85);margin:18px 0 14px}
+.card.sw .vbody2{font-size:9.5px;line-height:1.9;color:var(--sw-sub);letter-spacing:.3px}
+
+/* 右栏：跨第 9–12 栏，与左栏同样居中 */
+.card.sw .qrcol{
+  grid-area:3/9/4/13;align-self:center;
+  display:flex;flex-direction:column;justify-content:center;
+}
+.card.sw .qrhead{display:flex;align-items:baseline;gap:8px;font-size:9.5px;margin-bottom:11px}
+.card.sw .qrhead .no{font-weight:700;color:var(--sw-red);letter-spacing:.5px}
+.card.sw .qrhead .lb{letter-spacing:1.2px}
+/* 171px = 第 9–12 栏净宽（4×31.3 + 3×16），吃满栏位，1x 下也保证可扫 */
+.card.sw .qr{position:relative;width:171px;height:171px}
+.card.sw .qr img{display:block;width:100%;height:100%}
+/* 瑞士风格：平台标识底板改直角，与整套方角体系一致 */
+.card.sw .wa{border-radius:0;box-shadow:0 0 0 3px #fff}
+.card.sw .qrcap{margin-top:11px;font-size:9.5px;color:var(--sw-sub);letter-spacing:.5px}
+
+.card.sw .foot{
+  grid-area:4/1/5/13;margin-top:16px;padding-top:9px;
+  border-top:1px solid var(--sw-hair);
+  display:flex;justify-content:space-between;align-items:baseline;
+  font-size:9.5px;color:var(--sw-sub);letter-spacing:.6px;
+}
+
+@media print{
+  body{background:#fff;padding:0}
+  .tools,.nav,.caption,.gridlines{display:none}
+  .card.en{box-shadow:none}
+}

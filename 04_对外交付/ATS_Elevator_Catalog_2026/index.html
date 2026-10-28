@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>电梯维保服务与产品册 · ATS International Trading 2026</title>
+<link rel="stylesheet" href="assets/css/base.css">
+<link rel="stylesheet" href="assets/css/components.css">
+<link rel="stylesheet" href="assets/css/print.css">
+<script>
+/* index.html 默认初始化为中文，支持通过 ?lang=en 或 ?lang=es 动态指定 */
+try {
+  var p = new URLSearchParams(window.location.search);
+  var l = p.get('lang');
+  if (l) {
+    localStorage.setItem('elvcat_lang', l);
+  } else {
+    localStorage.setItem('elvcat_lang', 'zh');
+  }
+} catch (e) {}
+</script>
+</head>
+<body>
+
+<!-- ======= 顶部导航 ======= -->
+<header class="topbar">
+  <div class="topbar-in">
+    <div class="brand">
+      <img src="assets/logo.png" alt="ATS">
+      <div class="bt">
+        <b>ATS INTERNATIONAL TRADING</b>
+        <span data-i18n="brandSub">电梯维保服务与产品册 · 2026</span>
+      </div>
+    </div>
+    <div class="top-actions">
+      <button class="langbtn" id="langBtn">ES</button>
+      <a class="wa" href="https://wa.me/8615282651307" target="_blank">WhatsApp</a>
+    </div>
+  </div>
+</header>
+
+<!-- ======= 搜索栏 ======= -->
+<div class="searchrow">
+  <div class="searchbox">
+    <input id="searchInput" type="text" data-i18n-ph="searchPh" placeholder="搜索型号 / 产品名 / modelo…">
+    <button id="searchBtn" data-i18n="searchBtn">搜索</button>
+  </div>
+</div>
+
+<!-- ======= 服务承诺条 ======= -->
+<div class="badges">
+  <div class="badges-in" id="badgesRow"></div>
+</div>
+
+<!-- ======= 头图 ======= -->
+<section class="hero">
+  <div class="hero-in">
+    <h1 data-i18n="heroTitle">电梯维保服务与产品册</h1>
+    <p data-i18n="heroDesc">面向电梯维保公司、工程承包商与安装团队的一站式供应手册：控制板与控制器、扶梯易损件、曳引主机、变频驱动、按钮门机、起重安装设备，以及维保改造与全球寻源服务。工厂直采 · 阿里信保全额担保 · 空运快件 / 海运拼箱灵活交付。</p>
+    <div class="cta">
+      <a href="mailto:cooper.c@atstrading.cn" data-i18n="ctaQuote">立即询价</a>
+      <a class="ghost" href="https://wa.me/8615282651307" target="_blank" data-i18n="ctaWa">WhatsApp 联系 Cooper</a>
+    </div>
+    <div class="meta" data-i18n="heroMeta">制定日期：2026-10-22 · 核算基准汇率：1 USD = 6.71 CNY（含1.5%安全垫） · Wuhan HQ / Parma, Italy · 出口市场：拉美 / 欧洲 / 中东 · 货币：USD</div>
+  </div>
+</section>
+
+<!-- ======= 主体 ======= -->
+<main class="wrap">
+  <div class="main">
+    <!-- 左侧分类树（桌面端） -->
+    <aside class="cats" id="catsPanel"></aside>
+
+    <div class="content">
+      <!-- 分类 chips（移动端） -->
+      <div class="chips" id="chipsRow"></div>
+
+      <div class="sec-title">
+        <h2 id="secTitle">全部商品</h2>
+        <span id="secSub"></span>
+        <span class="cnt" id="secCnt"></span>
+      </div>
+      <div class="sec-intro" id="secIntro"></div>
+
+      <!-- 商品网格 -->
+      <div class="grid" id="grid"></div>
+      <div class="empty" id="empty" data-i18n="empty">没有找到相关产品，请换个关键词试试。</div>
+
+      <!-- 服务项目 -->
+      <div id="svcBlock" style="display:none">
+        <h2 data-i18n="svcSecTitle" style="font-size:17px;color:var(--navy);margin:16px 2px 10px">一站式维保与技术支持服务</h2>
+        <div class="svc-grid" id="svcGrid"></div>
+      </div>
+
+      <!-- 公司信息 -->
+      <section class="company">
+        <h2 data-i18n="coTitle">关于 ATS / Sobre ATS</h2>
+        <div class="co-cols">
+          <div class="co-block">
+            <h4 data-i18n="coEnt">公司与团队</h4>
+            <ul>
+              <li data-i18n="coEnt1">出口主体：武汉艾特斯进出口贸易有限公司（ATS INTERNATIONAL TRADING）</li>
+              <li data-i18n="coEnt2">总部：武汉光谷（东湖高新区）· 海外分支：意大利帕尔马</li>
+              <li data-i18n="coEnt3">业务覆盖：电梯/扶梯备件、曳引主机、变频驱动、门机按钮、起重安装设备</li>
+              <li data-i18n="coEnt4">合作工厂：苏州吴江 / 湖州南浔 / 温州瑞安 / 山东临沂 / 上海等产业带</li>
+            </ul>
+            <h4 class="mt" data-i18n="coPay">付款与保障</h4>
+            <ul>
+              <li data-i18n="coPay1">Alibaba Trade Assurance 阿里信保 100% 预付，订单全额担保</li>
+              <li data-i18n="coPay2">支持 T/T 电汇（付款前书面确认收款账户）</li>
+              <li data-i18n="coPay3">随货提供商业发票 / 装箱单 / 原产地证明等清关文件</li>
+            </ul>
+          </div>
+          <div class="co-block">
+            <h4 data-i18n="coLog">物流与交付</h4>
+            <ul>
+              <li data-i18n="coLog1">空运快件：单票毛重 < 50 KG，门到门 4-7 个工作日（规避正式报关与高额关税）</li>
+              <li data-i18n="coLog2">海运拼箱 LCL：熏蒸木箱 / IPPC-ISPM15 合规包装，30-45 天到哥伦比亚港口</li>
+              <li data-i18n="coLog3">贸易术语：FOB 中国口岸 / CIF 目的港 / DAP 到门（Incoterms 2020）</li>
+              <li data-i18n="coLog4">分批出运策略：按目的国清关规则规划包裹节奏，避免并票合并征税</li>
+            </ul>
+            <h4 class="mt" data-i18n="coContact">联系方式</h4>
+            <p>
+              <b>Cooper Chen</b> — Technical Sales Director<br>
+              Tel / WhatsApp：+86 152 8265 1307<br>
+              Email：cooper.c@atstrading.cn<br>
+              Web：www.atstrading.cn
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <!-- 免责声明 -->
+      <section class="disc">
+        <h3 data-i18n="discTitle">法律与技术免责声明 / Avisos Legales y Técnicos</h3>
+        <ol id="discList"></ol>
+        <div class="rate" id="rateNote"></div>
+      </section>
+    </div>
+  </div>
+</main>
+
+<!-- ======= 页脚 ======= -->
+<footer class="foot">
+  <div class="wrap">
+    <div><b>ATS INTERNATIONAL TRADING</b> · 武汉艾特斯进出口贸易有限公司</div>
+    <div data-i18n="footCopy">© 2026 ATS International Trading (制定日期: 2026-10-22 · 核算基准汇率: 6.71) · 本册内容如有调整恕不另行通知，以正式形式发票为准</div>
+  </div>
+</footer>
+
+<!-- ======= 商品详情弹层 ======= -->
+<div class="mask" id="mask">
+  <div class="modal">
+    <button class="mclose" id="mclose" data-i18n-aria="close" aria-label="关闭">×</button>
+    <div class="mgrid">
+      <div class="mimg" id="mimg"></div>
+      <div class="mbody">
+        <h3 id="mname"></h3>
+        <div class="mmodel" id="mmodel"></div>
+        <div class="mprice"><b id="mprice"></b><span id="mpriceNote"></span></div>
+        <table class="spec-t" id="mspec"></table>
+        <div class="mnote" id="mnote"></div>
+        <div class="mcta">
+          <a class="a1" href="https://wa.me/8615282651307" target="_blank" data-i18n="mWa">WhatsApp 询价</a>
+          <a class="a2" href="mailto:cooper.c@atstrading.cn" data-i18n="mMail">邮件询价</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- 模块加载顺序：数据 → 语言 → DOM → 状态 → 渲染 → 弹层 → 搜索 → 启动 -->
+<script src="assets/js/data.js"></script>
+<script src="assets/js/i18n.js"></script>
+<script src="assets/js/dom.js"></script>
+<script src="assets/js/store.js"></script>
+<script src="assets/js/render.js"></script>
+<script src="assets/js/modal.js"></script>
+<script src="assets/js/search.js"></script>
+<script src="assets/js/app.js"></script>
+</body>
+</html>

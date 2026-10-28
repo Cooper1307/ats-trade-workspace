@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Elevator Maintenance Services & Spare Parts Catalog · ATS International Trading 2026</title>
+<link rel="stylesheet" href="assets/css/base.css">
+<link rel="stylesheet" href="assets/css/components.css">
+<link rel="stylesheet" href="assets/css/print.css">
+<script>
+/* 确保本英文专用单页始终优先以英文环境初始化 */
+try { localStorage.setItem('elvcat_lang', 'en'); } catch (e) {}
+</script>
+</head>
+<body>
+
+<!-- ======= 顶部导航 ======= -->
+<header class="topbar">
+  <div class="topbar-in">
+    <div class="brand">
+      <img src="assets/logo.png" alt="ATS">
+      <div class="bt">
+        <b>ATS INTERNATIONAL TRADING</b>
+        <span data-i18n="brandSub">Elevator Maintenance Services & Spare Parts Catalog · 2026</span>
+      </div>
+    </div>
+    <div class="top-actions">
+      <button class="langbtn" id="langBtn" title="Switch language: English / Español / 中文">ES</button>
+      <a class="wa" href="https://wa.me/8615282651307" target="_blank">WhatsApp</a>
+    </div>
+  </div>
+</header>
+
+<!-- ======= 搜索栏 ======= -->
+<div class="searchrow">
+  <div class="searchbox">
+    <input id="searchInput" type="text" data-i18n-ph="searchPh" placeholder="Search model / product name / specifications…">
+    <button id="searchBtn" data-i18n="searchBtn">Search</button>
+  </div>
+</div>
+
+<!-- ======= 服务承诺条 ======= -->
+<div class="badges">
+  <div class="badges-in" id="badgesRow"></div>
+</div>
+
+<!-- ======= 头图 ======= -->
+<section class="hero">
+  <div class="hero-in">
+    <h1 data-i18n="heroTitle">Elevator Maintenance Services & Product Catalog</h1>
+    <p data-i18n="heroDesc">Comprehensive one-stop supply catalog for elevator maintenance contractors, engineering companies, and modernization specialists: control boards, escalator wear parts, traction machines, inverter drives, operating panels, shaft hoisting equipment, and turnkey modernization packages. Direct from factory · 100% Alibaba Trade Assurance · Air express and ocean LCL flexible freight.</p>
+    <div class="cta">
+      <a href="mailto:cooper.c@atstrading.cn" data-i18n="ctaQuote">Request a Quote</a>
+      <a class="ghost" href="https://wa.me/8615282651307" target="_blank" data-i18n="ctaWa">Chat on WhatsApp with Cooper</a>
+    </div>
+    <div class="meta" data-i18n="heroMeta">Wuhan HQ · Parma Branch (Italy) · Export Markets: LatAm / Europe / Middle East · Currency: USD</div>
+  </div>
+</section>
+
+<!-- ======= 主体 ======= -->
+<main class="wrap">
+  <div class="main">
+    <!-- 左侧分类树（桌面端） -->
+    <aside class="cats" id="catsPanel"></aside>
+
+    <div class="content">
+      <!-- 分类 chips（移动端） -->
+      <div class="chips" id="chipsRow"></div>
+
+      <div class="sec-title">
+        <h2 id="secTitle">All Products</h2>
+        <span id="secSub"></span>
+        <span class="cnt" id="secCnt"></span>
+      </div>
+      <div class="sec-intro" id="secIntro">ATS provides a comprehensive range of elevator and escalator maintenance components across their full lifecycle: from control boards and inverter drives to escalator mechanical wear parts, traction machines, hoisting tools, and full modernization solutions.</div>
+
+      <!-- 商品网格 -->
+      <div class="grid" id="grid"></div>
+      <div class="empty" id="empty" data-i18n="empty">No matching products found. Please try another keyword.</div>
+
+      <!-- 服务项目 -->
+      <div id="svcBlock" style="display:none">
+        <h2 data-i18n="svcSecTitle" style="font-size:17px;color:var(--navy);margin:16px 2px 10px">One-Stop Maintenance & Engineering Services</h2>
+        <div class="svc-grid" id="svcGrid"></div>
+      </div>
+
+      <!-- 公司信息 -->
+      <section class="company">
+        <h2 data-i18n="coTitle">About ATS International Trading</h2>
+        <div class="co-cols">
+          <div class="co-block">
+            <h4 data-i18n="coEnt">Company & Global Team</h4>
+            <ul>
+              <li data-i18n="coEnt1">Exporter Entity: ATS INTERNATIONAL TRADING (Wuhan Aitesi Import & Export Trading Co., Ltd.)</li>
+              <li data-i18n="coEnt2">Headquarters: Wuhan Optics Valley (Hubei, China) · Overseas Branch: Parma, Italy</li>
+              <li data-i18n="coEnt3">Business Scope: Elevator & escalator spare parts, traction machines, VFD inverters, operating panels, shaft rigging equipment</li>
+              <li data-i18n="coEnt4">Manufacturing Clusters: Wujiang (Suzhou) / Nanxun (Huzhou) / Ruian (Wenzhou) / Linyi / Shanghai clusters</li>
+            </ul>
+            <h4 class="mt" data-i18n="coPay">Payment & Guarantees</h4>
+            <ul>
+              <li data-i18n="coPay1">Alibaba Trade Assurance: 100% advance protection, platform-guaranteed security</li>
+              <li data-i18n="coPay2">T/T Wire Transfer supported (bank details formally confirmed in written PI)</li>
+              <li data-i18n="coPay3">Official export documents provided: Commercial Invoice, Packing List, Certificate of Origin (CO)</li>
+            </ul>
+          </div>
+          <div class="co-block">
+            <h4 data-i18n="coLog">Logistics & Delivery</h4>
+            <ul>
+              <li data-i18n="coLog1">Air Express: Gross weight strictly < 50 KG per parcel, door-to-door in 4-7 business days</li>
+              <li data-i18n="coLog2">Ocean LCL Freight: ISPM 15 fumigated wooden crates, 30-45 days to international destination ports</li>
+              <li data-i18n="coLog3">Incoterms 2020: FOB China Port / CIF Destination Port / DAP Door Delivery</li>
+              <li data-i18n="coLog4">Staged dispatch strategy: shipments planned per destination customs thresholds to avoid duty spikes</li>
+            </ul>
+            <h4 class="mt" data-i18n="coContact">Direct Contacts</h4>
+            <p>
+              <b>Cooper Chen</b> — Technical Sales<br>
+              Tel / WhatsApp: +86 152 8265 1307<br>
+              Email: cooper.c@atstrading.cn<br>
+              Web: www.atstrading.cn
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <!-- 免责声明 -->
+      <section class="disc">
+        <h3 data-i18n="discTitle">Legal & Technical Disclaimers</h3>
+        <ol id="discList"></ol>
+        <div class="rate" id="rateNote"></div>
+      </section>
+    </div>
+  </div>
+</main>
+
+<!-- ======= 页脚 ======= -->
+<footer class="foot">
+  <div class="wrap">
+    <div><b>ATS INTERNATIONAL TRADING</b> · Wuhan Aitesi Import & Export Trading Co., Ltd.</div>
+    <div data-i18n="footCopy">© 2026 ATS International Trading · Specifications and prices subject to change without prior notice; formal Proforma Invoice prevails</div>
+  </div>
+</footer>
+
+<!-- ======= 商品详情弹层 ======= -->
+<div class="mask" id="mask">
+  <div class="modal">
+    <button class="mclose" id="mclose" data-i18n-aria="close" aria-label="Close">×</button>
+    <div class="mgrid">
+      <div class="mimg" id="mimg"></div>
+      <div class="mbody">
+        <h3 id="mname"></h3>
+        <div class="mmodel" id="mmodel"></div>
+        <div class="mprice"><b id="mprice"></b><span id="mpriceNote"></span></div>
+        <table class="spec-t" id="mspec"></table>
+        <div class="mnote" id="mnote"></div>
+        <div class="mcta">
+          <a class="a1" href="https://wa.me/8615282651307" target="_blank" data-i18n="mWa">Inquire via WhatsApp</a>
+          <a class="a2" href="mailto:cooper.c@atstrading.cn" data-i18n="mMail">Inquire via Email</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- 模块加载顺序：数据 → 语言 → DOM → 状态 → 渲染 → 弹层 → 搜索 → 启动 -->
+<script src="assets/js/data.js"></script>
+<script src="assets/js/i18n.js"></script>
+<script src="assets/js/dom.js"></script>
+<script src="assets/js/store.js"></script>
+<script src="assets/js/render.js"></script>
+<script src="assets/js/modal.js"></script>
+<script src="assets/js/search.js"></script>
+<script src="assets/js/app.js"></script>
+</body>
+</html>

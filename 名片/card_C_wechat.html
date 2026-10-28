@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ATS 名片 C · 微信版（英文）</title>
+<link rel="stylesheet" href="card.css">
+</head>
+<body>
+
+<div class="tools">
+  <span class="k">导出清晰度</span>
+  <button data-s="1" aria-pressed="true">1x</button>
+  <button data-s="2" aria-pressed="false">2x</button>
+  <button data-s="3" aria-pressed="false">3x</button>
+  <span class="hint">① 点 2x / 3x → ② 框选卡片截图 → ③ 存为 PNG</span>
+</div>
+
+<nav class="nav">
+  <span class="grp">经典版</span>
+  <a href="card_A_platform_safe.html">A 平台合规</a>
+  <a href="card_B_whatsapp.html">B WhatsApp</a>
+  <a href="card_C_wechat.html" class="on">C 微信（英文）</a>
+  <a href="card_D_wechat_cn.html">D 中文微信</a>
+</nav>
+<nav class="nav">
+  <span class="grp">瑞士版</span>
+  <a href="card_sw_A_platform_safe.html">A 平台合规</a>
+  <a href="card_sw_B_whatsapp.html">B WhatsApp</a>
+  <a href="card_sw_C_wechat.html">C 微信（英文）</a>
+  <a href="card_sw_D_wechat_cn.html">D 中文微信</a>
+</nav>
+
+<div class="caption">
+  <b>方案 C · 微信版（英文）</b>
+  <i>微信渠道 / 国内客户 / 同行 → ATS_Card_C_WeChat.png</i>
+</div>
+
+<div class="card en">
+  <img class="mark" src="mark.png" alt="">
+
+  <div class="main">
+    <div class="brand">
+      <img src="logo.png" alt="ATS">
+      <div>
+        <div class="co">ATS INTERNATIONAL TRADING</div>
+        <div class="co-sub">Industrial Equipment &amp; Parts</div>
+      </div>
+    </div>
+
+    <div class="rule"></div>
+
+    <div class="who">
+      <div class="nm">Cooper Chen</div>
+      <div class="ti">Technical Sales Director</div>
+      <div class="tick"></div>
+    </div>
+
+    <div class="reach">
+      <div><span class="t">Email</span><span class="v">cooper.c@atstrading.cn</span></div>
+      <div><span class="t">WeChat</span><span class="v">Scan the QR code</span></div>
+      <div><span class="t">Web</span><span class="v">www.atstrading.cn</span></div>
+    </div>
+  </div>
+
+  <div class="panel">
+    <div class="qr">
+      <img src="qr_wechat.png" alt="WeChat QR">
+      <span class="wa wx" aria-label="WeChat"><img src="mark_wechat.png" alt=""></span>
+    </div>
+    <div class="cap">Scan to add<br>on WeChat</div>
+  </div>
+</div>
+
+<script>
+  const btns = document.querySelectorAll('.tools button[data-s]');
+  function setScale(s){
+    btns.forEach(x => x.setAttribute('aria-pressed', String(x.dataset.s === s)));
+    document.documentElement.style.setProperty('--s', s);
+  }
+  btns.forEach(b => b.addEventListener('click', () => setScale(b.dataset.s)));
+  const s = new URLSearchParams(location.search).get('s');
+  if (s && ['1','2','3'].includes(s)) setScale(s);
+</script>
+</body>
+</html>

@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1000" width="1000" height="1000">
+  <defs>
+    <style>
+      .brand { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif; font-weight: 800; fill: #004b91; font-size: 18px; letter-spacing: 1.2px; }
+      .title { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif; font-weight: 800; fill: #0f172a; font-size: 28px; }
+      .highlight { fill: #0284c7; font-weight: 800; }
+      .card-title { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif; font-weight: 700; fill: #1e293b; font-size: 17px; }
+      .card-desc { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif; font-weight: 500; fill: #64748b; font-size: 13px; }
+      .stat-num { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif; font-weight: 800; fill: #0284c7; font-size: 32px; }
+      .stat-label { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif; font-weight: 600; fill: #475569; font-size: 13px; }
+    </style>
+  </defs>
+
+  <!-- Pure White Background -->
+  <rect width="1000" height="1000" fill="#ffffff" />
+
+  <!-- Top Header Area -->
+  <rect x="40" y="35" width="920" height="95" rx="8" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.2" />
+  <rect x="40" y="35" width="8" height="95" rx="4" fill="#0284c7" />
+
+  <text x="65" y="68" class="brand">ATS LOGISTICS ADVANTAGE</text>
+  <text x="65" y="106" class="title">SPACE-SAVING NESTABLE DESIGN <tspan class="highlight">SAVE 65% FREIGHT</tspan></text>
+
+  <!-- Left Side Feature Cards -->
+  <!-- Card 1: Nesting Ratio -->
+  <g transform="translate(45, 160)">
+    <rect width="260" height="110" rx="8" fill="#f0f9ff" stroke="#bae6fd" stroke-width="1.2" />
+    <text x="20" y="35" class="card-title">Hollow Leg Nesting</text>
+    <text x="20" y="60" class="card-desc">Legs slide cleanly into top</text>
+    <text x="20" y="80" class="card-desc">cavities for compact stacking</text>
+    <text x="20" y="100" class="card-desc">Zero jamming, smooth extraction</text>
+  </g>
+
+  <!-- Card 2: Return Shipping -->
+  <g transform="translate(45, 290)">
+    <rect width="260" height="110" rx="8" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1.2" />
+    <text x="20" y="35" class="card-title">Reverse Freight Savings</text>
+    <text x="20" y="60" class="card-desc">Cuts empty pallet return volume</text>
+    <text x="20" y="80" class="card-desc">by up to 65% vs standard skids</text>
+    <text x="20" y="100" class="card-desc">Max container payload efficiency</text>
+  </g>
+
+  <!-- Center: Nested Stack Visual -->
+  <image href="IMAGE_DATA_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" x="220" y="380" width="560" height="373" />
+
+  <!-- Right Side Feature Cards -->
+  <!-- Card 3: 40HQ Capacity -->
+  <g transform="translate(695, 160)">
+    <rect width="260" height="110" rx="8" fill="#f0f9ff" stroke="#bae6fd" stroke-width="1.2" />
+    <text x="20" y="35" class="card-title">40HQ Loading Capacity</text>
+    <text x="20" y="65" class="stat-num">~1,500 <tspan font-size="16px">PCS</tspan></text>
+    <text x="20" y="95" class="card-desc">Maximizes container utilization</text>
+  </g>
+
+  <!-- Card 4: Lightweight Handling -->
+  <g transform="translate(695, 290)">
+    <rect width="260" height="110" rx="8" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1.2" />
+    <text x="20" y="35" class="card-title">Ultralight Self-Weight</text>
+    <text x="20" y="65" class="stat-num">~5.2 <tspan font-size="16px">KG</tspan></text>
+    <text x="20" y="95" class="card-desc">Easy 1-person manual handling</text>
+  </g>
+
+  <!-- Bottom Metric Banner -->
+  <rect x="40" y="880" width="920" height="85" rx="8" fill="#0f172a" />
+  
+  <g transform="translate(80, 930)">
+    <text x="0" y="0" font-family="sans-serif" font-weight="800" font-size="28" fill="#38bdf8">1000×800mm</text>
+    <text x="0" y="20" class="stat-label" fill="#94a3b8">Standard Pallet Size</text>
+  </g>
+  
+  <line x1="300" y1="895" x2="300" y2="950" stroke="#334155" stroke-width="1.5" />
+  
+  <g transform="translate(340, 930)">
+    <text x="0" y="0" font-family="sans-serif" font-weight="800" font-size="28" fill="#38bdf8">65% Less Space</text>
+    <text x="0" y="20" class="stat-label" fill="#94a3b8">Empty Storage Volume</text>
+  </g>
+
+  <line x1="570" y1="895" x2="570" y2="950" stroke="#334155" stroke-width="1.5" />
+
+  <g transform="translate(610, 930)">
+    <text x="0" y="0" font-family="sans-serif" font-weight="800" font-size="28" fill="#38bdf8">100% Recyclable</text>
+    <text x="0" y="20" class="stat-label" fill="#94a3b8">High-Impact HDPE Polymer</text>
+  </g>
+</svg>

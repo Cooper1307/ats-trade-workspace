@@ -1,0 +1,17 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 720
+PlayResY: 820
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: IT,Arial,28,&H00FFFFFF,&H000000FF,&H00000000,&H80000000,-1,0,0,0,100,100,0,0,1,2,1,2,30,30,55,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:13.50,IT,,0,0,0,,ATS-SC50 – mini frantoio mobile\Nper scarti di pietra\NValorizza gli scarti della tua lavorazione
+Dialogue: 0,0:00:13.50,0:00:26.00,IT,,0,0,0,,Bocca di carico rinforzata\Nper lunga durata\NTamburo separatore forato integrato
+Dialogue: 0,0:00:26.00,0:00:33.50,IT,,0,0,0,,Quadro elettrico con contattori\Ne morsettiere\NMotoriduttore e motore elettrico
+Dialogue: 0,0:00:33.50,0:00:38.50,IT,,0,0,0,,A richiesta, disponibili anche\Nmodelli di maggiori dimensioni

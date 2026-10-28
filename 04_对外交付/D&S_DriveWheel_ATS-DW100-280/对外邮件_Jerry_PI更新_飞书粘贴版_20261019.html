@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Jerry · PI DS01 — 发送包</title>
+<style>
+  :root{
+    --navy:#132442; --tint:#F7F9FC; --line:#D5DAE3;
+    --ink:#1a1a1a; --muted:#5c6470; --warn:#B4472A;
+  }
+  *{box-sizing:border-box;}
+  body{margin:0;padding:32px 20px 80px;background:#EEF2F8;
+    font-family:Arial,Helvetica,sans-serif;color:var(--ink);}
+  .wrap{max-width:720px;margin:0 auto;}
+  .page-head{display:flex;align-items:baseline;gap:12px;
+    border-bottom:2px solid var(--navy);padding-bottom:8px;margin-bottom:20px;}
+  .page-head h1{font-size:15px;font-weight:700;color:var(--navy);margin:0;letter-spacing:.02em;}
+  .page-head span{font-size:12px;color:var(--muted);}
+  .card{background:#fff;border:1px solid var(--line);border-radius:4px;
+    padding:22px 24px;margin-bottom:18px;}
+  .card-label{font-size:11px;font-weight:700;letter-spacing:.08em;
+    text-transform:uppercase;color:var(--muted);margin:0 0 12px;}
+  .subj{font-size:14px;font-weight:700;color:var(--navy);
+    background:var(--tint);border-left:3px solid var(--navy);
+    padding:10px 14px;margin:0;word-break:break-word;}
+  .msg{font-size:14px;line-height:1.72;}
+  .msg p{margin:0 0 16px;}
+  .msg h2{font-size:14px;font-weight:700;color:var(--navy);margin:22px 0 10px;}
+  .msg h2:first-child{margin-top:0;}
+  .msg strong{font-weight:700;}
+  .sig p{margin:0;line-height:1.6;}
+  .sig .name{font-weight:700;}
+  .sig .co{text-transform:uppercase;}
+  .bubble{font-size:14px;line-height:1.7;border-left:3px solid var(--line);padding-left:14px;}
+  .bubble p{margin:0 0 12px;}
+  .btn{display:inline-block;margin:4px 8px 4px 0;background:var(--navy);color:#fff;
+    border:none;font:700 12px Arial,Helvetica,sans-serif;padding:9px 18px;
+    border-radius:3px;cursor:pointer;letter-spacing:.02em;}
+  .btn.ghost{background:#fff;color:var(--navy);border:1px solid var(--navy);}
+  .btn:active{opacity:.82;}
+  ol.ops{margin:0;padding-left:20px;font-size:13px;line-height:1.9;}
+  ol.ops b{color:var(--navy);}
+  table.chk{width:100%;border-collapse:collapse;font-size:12.5px;}
+  table.chk td{border-bottom:1px solid var(--line);padding:7px 4px;vertical-align:top;}
+  table.chk td:first-child{width:22px;color:var(--navy);font-weight:700;}
+  .bad{color:var(--warn);font-weight:700;}
+  .hint{font-size:12px;color:var(--muted);line-height:1.75;margin:10px 0 0;}
+  .hint code{background:var(--tint);padding:1px 5px;border-radius:2px;}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <div class="page-head">
+    <h1>Jerry · PI DS01 发送包</h1>
+    <span>D&amp;S Car Wash &nbsp;|&nbsp; 2026-10-19 &nbsp;|&nbsp; 总额 USD 921.00</span>
+  </div>
+
+  <!-- 主题 -->
+  <div class="card">
+    <p class="card-label">01 · 主题（先复制这个填进 Subject）</p>
+    <p class="subj" id="subjBox">PI DS01 Drive Wheel (DWG 16WHL001) - order ready to pay</p>
+    <div style="margin-top:14px;">
+      <button class="btn" onclick="copyText('subjBox')">复制主题</button>
+    </div>
+  </div>
+
+  <!-- 邮件正文 -->
+  <div class="card">
+    <p class="card-label">02 · 邮件正文（已修正 $626.20 与逗号）</p>
+
+    <div class="msg" id="emailBody">
+      <p>Hi Jerry,</p>
+
+      <p>Two updates to the PI. Revised copy attached, and the Trade Assurance order is open — link at the end of this email.</p>
+
+      <h2>1) Door delivery is $294.80</h2>
+
+      <p>Based on 17.0 kg chargeable weight and current Q4 peak-season rates. The goods and tooling figure is unchanged at <strong>$626.20</strong> — the $294.80 is the new door-delivery line.</p>
+
+      <p>All-in door total is <strong>$921</strong>, or <strong>$626.20</strong> if you send a FedEx/UPS collect account and take freight on your side.</p>
+
+      <h2>2) Production pricing now has two steps</h2>
+
+      <p>Our earlier $34.85 level excluded the incoming inspection package. At 100 pcs we quote <strong>$36.98</strong>, which adds individual sleeving, batch MTR and ASTM A967 certificates.</p>
+
+      <p>At 300 pcs a year it returns to <strong>$34.85</strong>, and $100 of the tooling fee is credited back at that point. Details per drawing Note 1.</p>
+
+      <p>USD prices sit on the CFETS central parity with a ±2.0% corridor. This PI is firm through 03 Nov 2026; past that we would re-confirm before payment.</p>
+
+      <p>Prototype lead time stays 16-18 working days from deposit and technical freeze, plus 5-8 days in transit.</p>
+
+      <p>The order is set up at <strong>$921</strong>. If you would rather run the freight on your own FedEx/UPS account, send me the number and I will revise it to <strong>$626.20</strong> before you pay — same link either way.</p>
+
+      <p><strong>Trade Assurance order:</strong> &lt;paste the raw Alibaba URL here&gt;</p>
+
+      <div class="sig">
+        <p>Best regards,</p>
+        <p>&nbsp;</p>
+        <p class="name">Cooper Chen</p>
+        <p>Technical Sales Director</p>
+        <p class="co">ATS INTERNATIONAL TRADING</p>
+        <p>Web: www.atstrading.cn | WhatsApp/Mobile: +86 152 8265 1307</p>
+      </div>
+    </div>
+
+    <div style="margin-top:18px;">
+      <button class="btn" onclick="copyRich('emailBody')">复制邮件（保留加粗）</button>
+      <button class="btn ghost" onclick="copyText('emailBody')">复制纯文本</button>
+    </div>
+    <p class="hint">最后一行 <code>&lt;paste the raw Alibaba URL here&gt;</code> 需替换为真实链接的原始 URL——不要用「[order link]」这类锚文本，粘到飞书里容易变成死链接。</p>
+  </div>
+
+  <!-- 阿里气泡 -->
+  <div class="card">
+    <p class="card-label">03 · 阿里站内气泡（37 词 / 2 句 / 不写主题）</p>
+    <div class="bubble" id="bubbleBody">
+      <p>Hi Jerry, updated PI sits in your mailbox with the Trade Assurance link — <strong>$921</strong> all in, or <strong>$626.20</strong> if you send a FedEx/UPS collect account.</p>
+      <p>Order is live on Alibaba, so just tell me which route you want.</p>
+      <p style="margin-bottom:0;">Cooper</p>
+    </div>
+    <div style="margin-top:16px;">
+      <button class="btn" onclick="copyRich('bubbleBody')">复制气泡（保留加粗）</button>
+    </div>
+  </div>
+
+  <!-- 操作顺序 -->
+  <div class="card">
+    <p class="card-label">04 · 操作顺序</p>
+    <ol class="ops">
+      <li><b>阿里建信保订单</b> —— 总额 <b>921.00 USD</b>；明细 8 pcs × $42.65 / 模具 1 Set × $285 / 运费 1 Lot × $294.80；发货期 16-18 working days</li>
+      <li><b>拿链接</b> —— 复制原始 URL，填进邮件最后一行</li>
+      <li><b>建单条款</b> —— 下拉若无 DAP 就选 DDP，备注写：<code>DAP High Ridge, MO 63049 per Incoterms 2020. US import duties and taxes remain Buyer's responsibility; Seller covers freight and delivery only.</code></li>
+      <li><b>发邮件</b> —— 过下方检查清单</li>
+      <li><b>阿里站内推一条</b> —— 用第 03 块，提醒查收 + 收口到唯一决策点</li>
+      <li><b>等他选定路线</b> —— 若选 Collect，改单到 626.20 再推支付</li>
+    </ol>
+  </div>
+
+  <!-- 检查清单 -->
+  <div class="card">
+    <p class="card-label">05 · 发送前检查</p>
+    <table class="chk">
+      <tr><td>☐</td><td>主题已填：<b>PI DS01 Drive Wheel (DWG 16WHL001) - order ready to pay</b></td></tr>
+      <tr><td>☐</td><td>收件人：<b>jcanfield@dscarwash.com</b>（<span class="bad">不是 jcanfield</span>，须补全域名）</td></tr>
+      <tr><td>☐</td><td>首行 <b>Hi Jerry,</b> 在（复制时常被截掉）</td></tr>
+      <tr><td>☐</td><td><span class="bad">$626.2</span> → <b>$626.20</b></td></tr>
+      <tr><td>☐</td><td><span class="bad">$921; or</span> → <b>$921, or</b></td></tr>
+      <tr><td>☐</td><td><span class="bad">[order link]</span> → 真实 URL</td></tr>
+      <tr><td>☐</td><td>附件：<b>ATS_PI_20261019_DS01.pdf</b></td></tr>
+      <tr><td>☐</td><td>CC 与上一封一致（Max、Mirco 保持原样，不擅自增减）</td></tr>
+    </table>
+  </div>
+
+</div>
+
+<script>
+function copyRich(id){
+  var el=document.getElementById(id), html=el.innerHTML, text=el.innerText;
+  if(navigator.clipboard && window.ClipboardItem){
+    var item=new ClipboardItem({
+      'text/html':new Blob([html],{type:'text/html'}),
+      'text/plain':new Blob([text],{type:'text/plain'})
+    });
+    navigator.clipboard.write([item])
+      .then(function(){flash('已复制富文本，可直接粘进飞书');})
+      .catch(function(){legacyCopy(el,'复制失败，请手动全选复制');});
+  }else{ legacyCopy(el,'浏览器不支持富文本复制，请手动全选复制'); }
+}
+function copyText(id){ legacyCopy(document.getElementById(id),'已复制'); }
+function legacyCopy(el,msg){
+  var r=document.createRange(); r.selectNodeContents(el);
+  var s=window.getSelection(); s.removeAllRanges(); s.addRange(r);
+  try{ document.execCommand('copy'); flash(msg); }catch(e){ flash('请手动 Ctrl+C'); }
+  s.removeAllRanges();
+}
+function flash(m){
+  var d=document.createElement('div'); d.textContent=m;
+  d.style.cssText='position:fixed;left:50%;top:24px;transform:translateX(-50%);'+
+    'background:#132442;color:#fff;font:700 12px Arial,sans-serif;padding:10px 18px;'+
+    'border-radius:3px;z-index:99;';
+  document.body.appendChild(d); setTimeout(function(){d.remove();},1800);
+}
+</script>
+</body>
+</html>

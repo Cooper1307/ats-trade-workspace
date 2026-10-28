@@ -1,0 +1,149 @@
+﻿/* ============================================================
+   components.css — 可复用 UI 组件
+   职责：分类树 / chips / 区块标题 / 商品卡片 / 图片占位 / 服务卡 / 公司信息 / 免责区 / 详情弹层 / 空态
+   ============================================================ */
+
+/* ---------- 左侧分类树（桌面端） ---------- */
+.cats{width:172px;flex-shrink:0;background:var(--card);border-radius:var(--radius);overflow:hidden;position:sticky;top:118px;box-shadow:var(--shadow)}
+.cats .ct{font-size:12px;font-weight:700;color:var(--navy);padding:11px 12px 7px;letter-spacing:.5px}
+.cat{display:block;padding:10px 12px;font-size:13px;color:#33415c;border-left:3px solid transparent;cursor:pointer}
+.cat:hover{background:#f6f8fb}
+.cat.on{background:#fff3e8;border-left-color:var(--orange);color:var(--orange-d);font-weight:700}
+.cat small{display:block;font-size:10px;color:#98a3b5;font-weight:400}
+.cat.on small{color:#f0a468}
+
+/* ---------- 分类 chips（移动端） ---------- */
+.chips{display:none;gap:8px;overflow-x:auto;padding:2px 0 10px}
+.chip{flex-shrink:0;background:var(--card);border:1px solid var(--line);border-radius:999px;padding:7px 14px;font-size:12.5px;color:#33415c;cursor:pointer}
+.chip.on{background:var(--orange);border-color:var(--orange);color:#fff;font-weight:600}
+
+/* ---------- 区块标题 ---------- */
+.sec-title{display:flex;align-items:baseline;gap:10px;margin:4px 2px 8px}
+.sec-title h2{font-size:17px;color:var(--navy)}
+.sec-title span{font-size:11.5px;color:var(--sub)}
+.sec-title .cnt{margin-left:auto;font-size:11.5px;color:var(--sub)}
+.sec-intro{font-size:12.5px;color:#4a5568;line-height:1.65;background:#f8fafc;border-left:3.5px solid var(--orange);padding:9px 13px;border-radius:0 6px 6px 0;margin:0 2px 14px}
+
+/* ---------- 层次化大类与小类布局（纯文本工程版） ---------- */
+.content{flex:1;min-width:0}
+.grid{display:flex;flex-direction:column;gap:18px;min-width:0}
+
+/* 大类板块 */
+.cat-section{background:var(--card);border-radius:var(--radius);padding:20px;box-shadow:var(--shadow);border:1px solid #eef2f6}
+.cat-sec-header{margin-bottom:16px;padding-bottom:12px;border-bottom:1px solid var(--line)}
+.cat-sec-title-wrap{display:flex;align-items:baseline;flex-wrap:wrap;gap:8px}
+.cat-sec-title{font-size:18px;color:var(--navy);font-weight:700}
+.cat-sec-sub{font-size:12px;color:var(--sub)}
+.cat-sec-intro{font-size:12.5px;color:#4a5568;line-height:1.65;margin-top:8px;background:#f8fafc;border-left:3.5px solid var(--orange);padding:8px 12px;border-radius:0 6px 6px 0}
+
+/* 板块内分块标题（1.配套服务 / 2.产品小类） */
+.cat-sec-block{margin-top:16px}
+.cat-block-title{font-size:13.5px;color:var(--navy);font-weight:700;margin-bottom:10px;display:flex;align-items:center;gap:6px}
+.cat-block-title::before{content:"";display:inline-block;width:3.5px;height:14px;background:var(--orange);border-radius:2px}
+
+/* 配套工程与维保服务卡片 */
+.cat-svc-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.cat-svc-card{background:#f8fafc;border:1px solid #edf2f7;border-radius:8px;padding:12px 14px;display:flex;gap:12px;align-items:flex-start}
+.csvc-icon{width:36px;height:36px;border-radius:8px;background:#fff;border:1px solid #e2e8f0;display:flex;align-items:center;justify-content:center;flex-shrink:0}
+.csvc-icon svg{width:20px;height:20px;stroke:var(--orange-d);fill:none;stroke-width:1.6}
+.csvc-body{flex:1;min-width:0}
+.csvc-title{font-size:13px;color:var(--navy);font-weight:600;line-height:1.4}
+.csvc-sub{font-size:10.5px;color:#718096;font-style:italic;margin-top:1px}
+.csvc-desc{font-size:12px;color:#4a5568;line-height:1.55;margin-top:4px}
+
+/* 产品小类卡片 */
+.subcat-grid{display:flex;flex-direction:column;gap:12px}
+.subcat-card{background:#fff;border:1px solid #e2e8f0;border-radius:8px;padding:14px 16px;box-shadow:0 1px 2px rgba(0,0,0,.03)}
+.subcat-head{display:flex;align-items:flex-start;justify-content:space-between;gap:10px;margin-bottom:6px}
+.subcat-title-wrap{flex:1;min-width:0}
+.subcat-title{font-size:14px;color:var(--navy);font-weight:700;display:inline}
+.subcat-sub{font-size:11.5px;color:var(--sub);margin-left:8px}
+.subcat-pill{font-size:10px;color:#2b6cb0;background:#ebf8ff;border:1px solid #bee3f8;border-radius:999px;padding:2px 9px;white-space:nowrap;font-weight:600}
+.subcat-desc{font-size:12.5px;color:#4a5568;line-height:1.6;margin-bottom:10px}
+
+/* 代表型号展示盒 */
+.subcat-models-box{background:#f8fafc;border:1px solid #edf2f7;border-radius:6px;padding:10px 12px}
+.models-sec-label{font-size:11px;font-weight:700;color:#718096;text-transform:uppercase;letter-spacing:.5px;margin-bottom:8px}
+.models-list{display:flex;flex-direction:column;gap:7px}
+.model-item{display:flex;align-items:center;justify-content:space-between;gap:12px;background:#fff;border:1px solid #e2e8f0;border-radius:6px;padding:8px 12px;cursor:pointer;transition:border-color .15s,box-shadow .15s}
+.model-item:hover{border-color:var(--navy);box-shadow:0 2px 6px rgba(19,36,66,.08)}
+.mleft{flex:1;min-width:0;display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+.mcode{font-family:Consolas,Menlo,monospace;font-size:12px;font-weight:700;color:var(--navy);background:#edf2f7;padding:2px 7px;border-radius:4px;white-space:nowrap}
+.mtitle{font-size:12.5px;font-weight:600;color:#2d3748;line-height:1.35}
+.mtags{display:flex;gap:4px}
+.mright{display:flex;align-items:center;gap:14px;flex-shrink:0}
+.mprice-wrap{text-align:right}
+.mprice{font-size:15px;font-weight:800;color:var(--orange);line-height:1}
+.mprice.inq{font-size:12.5px;color:#b0762f;font-weight:700}
+.munit{display:block;font-size:10px;color:#a0aec0;margin-top:2px}
+.spec-btn{font-size:11px;color:var(--navy);background:#fff;border:1px solid var(--navy);border-radius:999px;padding:4px 12px;cursor:pointer;white-space:nowrap;font-weight:600}
+.model-item:hover .spec-btn{background:var(--navy);color:#fff}
+.model-empty-note{display:flex;align-items:center;justify-content:space-between;gap:10px;font-size:12px;color:#718096;padding:4px 2px}
+.m-inq-link{font-size:11px;color:var(--orange-d);font-weight:600;border:1px solid var(--orange);padding:2px 8px;border-radius:4px}
+
+/* 卡片角标 */
+.ptag{display:flex;gap:4px;align-items:center}
+.tg{font-size:9.5px;font-weight:700;padding:2px 6px;border-radius:4px;letter-spacing:.3px}
+.tg.stock{background:#e7f8f1;color:var(--green)}
+.tg.custom{background:#eef2fb;color:var(--navy2)}
+.tg.deliv{background:#fff0e3;color:var(--orange-d)}
+
+/* ---------- 公司信息 ---------- */
+.company{background:var(--card);border-radius:var(--radius);padding:20px;margin-top:16px;box-shadow:var(--shadow)}
+.company h2{font-size:17px;color:var(--navy);margin-bottom:12px}
+.co-cols{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.co-block h4{font-size:12.5px;color:var(--navy);margin-bottom:7px;letter-spacing:.4px}
+.co-block h4.mt{margin-top:12px}
+.co-block p,.co-block li{font-size:12.5px;color:#3c4a60;line-height:1.75}
+.co-block li::before{content:"·";color:var(--orange);font-weight:800;margin-right:6px}
+.co-block b{color:var(--navy)}
+
+/* ---------- 免责声明 ---------- */
+.disc{margin-top:16px;background:var(--card);border:1px dashed #d8dee9;border-radius:var(--radius);padding:16px 18px}
+.disc h3{font-size:13.5px;color:var(--navy);margin-bottom:8px}
+.disc ol{margin-left:18px}
+.disc li{font-size:11.5px;color:#66718a;line-height:1.75;margin-bottom:3px}
+.disc .rate{margin-top:9px;font-size:11px;color:#8a94a6;background:#f7f8fa;border-radius:6px;padding:8px 10px}
+
+/* ---------- 详情弹层（纯文本工况技术规格表） ---------- */
+.mask{position:fixed;inset:0;background:rgba(10,18,32,.55);z-index:100;display:none;align-items:center;justify-content:center;padding:16px}
+.mask.show{display:flex}
+.modal{background:var(--card);border-radius:12px;max-width:680px;width:100%;max-height:92vh;overflow:auto;position:relative;box-shadow:0 10px 30px rgba(0,0,0,.2)}
+.mclose{position:absolute;top:12px;right:14px;width:30px;height:30px;border:none;background:#f0f2f5;border-radius:50%;font-size:16px;color:#667;cursor:pointer;z-index:2}
+.mgrid{display:block}
+.mimg{display:none !important}
+.mbody{padding:24px 22px 20px}
+.mbody h3{font-size:18px;color:var(--navy);margin-bottom:4px;padding-right:32px;line-height:1.35}
+.mbody .mmodel{font-size:12px;color:#718096;font-family:Consolas,Menlo,monospace;margin-bottom:12px}
+.mprice{background:#fff8f1;border:1px solid #ffe1c2;border-radius:8px;padding:10px 14px;display:flex;align-items:baseline;gap:8px;margin-bottom:14px}
+.mprice b{color:var(--orange);font-size:22px;font-weight:800}
+.mprice span{font-size:11.5px;color:#b0762f}
+.spec-t{width:100%;border-collapse:collapse;margin-bottom:14px}
+.spec-t th,.spec-t td{border:1px solid var(--line);padding:7px 10px;font-size:12px;text-align:left;vertical-align:top}
+.spec-t th{background:#f6f8fb;color:var(--navy);font-weight:600;width:32%;white-space:nowrap}
+.mnote{font-size:11.5px;color:#66718a;background:#f7f8fa;border-radius:8px;padding:10px 12px;margin-bottom:16px;line-height:1.65}
+.mcta{display:flex;gap:10px;flex-wrap:wrap}
+.mcta a{font-size:12.5px;font-weight:600;padding:9px 18px;border-radius:8px;text-align:center}
+.mcta .a1{background:var(--orange);color:#fff}
+.mcta .a2{background:#fff;color:var(--navy);border:1px solid var(--navy)}
+
+/* ---------- 空态 ---------- */
+.empty{padding:44px 0;text-align:center;color:#98a3b5;font-size:13px;display:none}
+
+/* ---------- 响应式（组件部分） ---------- */
+@media (max-width:900px){
+  .cat-svc-grid{grid-template-columns:1fr}
+}
+@media (max-width:760px){
+  .cats{display:none}
+  .chips{display:flex}
+  .cat-svc-grid{grid-template-columns:1fr}
+  .co-cols{grid-template-columns:1fr}
+  .model-item{flex-direction:column;align-items:flex-start}
+  .mright{width:100%;justify-content:space-between;margin-top:6px;border-top:1px dashed #e2e8f0;padding-top:6px}
+}
+@media (max-width:400px){
+  .cat-section{padding:14px}
+  .subcat-card{padding:12px}
+  .mbody{padding:18px 14px}
+}

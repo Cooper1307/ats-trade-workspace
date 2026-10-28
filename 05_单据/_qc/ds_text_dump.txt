@@ -1,0 +1,185 @@
+==========================================================================================
+FILE: ATS_Formal_Quote_Drive_Wheel_DS.pdf   pages=1  size=612pt x 792pt
+-- page 0  content bottom 768.9pt / 792.0pt (97% fill)
+ATS INTERNATIONAL TRADING  |  Cooper Chen -- Technical Sales Director  |  +86 152 8265 1307  |  cooper.c@atstrading.cn
+Page 1
+ATS INTERNATIONAL TRADING
+Custom Engineering & Machinery Division
+Room 2, 9th Floor, Building 5, Block B, Residential and Commercial Project (Shimao Shili
+Xinghe), 27 Zuoling Avenue, Donghu New Technology Development Zone, Wuhan, Hubei,
+China
+Cooper Chen -- Technical Sales Director | Mobile / WhatsApp: +86 152 8265 1307 | Email:
+cooper.c@atstrading.cn | Web: www.atstrading.cn
+Quotation No. QT-ATS-20261019-DS01
+Date of Issue: 19 Oct 2026
+Currency: USD (US Dollar)
+FX Base: 1 USD = 6.7208 CNY (CFETS official central parity,
+19 Oct 2026 09:15, chinamoney.com.cn)
+Validity: 15 calendar days (expires 03 Nov 2026)
+Document Version: v1.0
+FORMAL QUOTATION
+Reference: Carriage Drive Wheel ATS-DW100-280 (DWG 16WHL001 Rev 001) · Custom Hot-Cast Polyether PU on 316/316L SS Core · FOB Shanghai / Ningbo, China
+TO / BUYER
+Gerald L. Canfield (CIO)
+D&S Car Wash Equipment Company
+4200 Brandi Lane, High Ridge, MO 63049, USA
+Phone: +1 636-253-1182
+CONDITIONS & DELIVERY
+Origin: China (Wuhan, China)
+Trade Term: FOB Shanghai / Ningbo, China (Incoterms 2020)
+Packing: Coupler stub masked through blast, prime and cast, shipped
+sleeved; each wheel packed individually (per drawing Note 9); standard
+export packing suitable for courier shipment
+Lead Time: 15-18 calendar days (Tier 1 prototype) / 20-25 calendar days
+(Tier 2 production)
+Payment: 100% T/T in advance or Alibaba Trade Assurance (credit card
+supported)
+ITEM DESCRIPTION
+Item: Custom 316/316L SS Core Hot-Cast Polyether PU Carriage Drive Wheel (hot-cast polyether urethane on machined 316/316L stainless steel core)
+Drawing Reference: ATS-DW100-280 (Ref: 16WHL001 Rev 001)
+Key Dimensions: OD Ø100 ±0.25 mm ground to Datum A (runout 0.15 mm max); 280 mm overall length; 180 mm coupler clamping stub; 70 ± 5 Shore A;
+approx. 4.1 lbs per wheel
+Volume Tier 1 -- Prototype Run (First Article)
+Quantity
+8 Pieces
+Unit Price (FOB Shanghai / Ningbo, China)
+$42.65 / pc
+Dedicated Precision Casting Mold -- 1 Set
+(dual-cavity, one-time tooling charge, not
+part of the FOB unit price)
+$285.00 -- 100% refundable upon cumulative production of 500 pcs
+Package Total (Tier 1: 8 pcs + tooling)
+$626.20
+Lead Time
+15-18 calendar days
+Remarks
+Includes first-article bond-test coupon per drawing Note 7 (same steel, surface preparation, adhesive and
+pour) with durometer reading and dimensional report.
+Volume Tier 2 -- Commercial Production Run
+Quantity
+100 Pieces (Batch)
+Unit Price (FOB Shanghai / Ningbo, China)
+$34.85 / pc
+Lead Time
+20-25 calendar days
+Remarks
+One bond-test coupon per batch, retained for 1 year (per drawing Note 7).
+* Technical Compliance: 100% compliant with the 11 Notes of DWG 16WHL001 Rev 001 (ATS-DW100-280). Polyester-based polyurethane strictly excluded (hydrolysis
+risk in pH 2-13 car-wash detergents and presoaks). Non-ferrous aluminum-oxide grit blast surface preparation with Chemlok 213/219 primer; ASTM A967 passivation
+guaranteed; bond failure to be cohesive within the urethane ('R' failure per ASTM D429 Method B or equivalent). PU compound grade and adhesive system will be
+confirmed in writing prior to production, per drawing Notes 2 and 11.
+DISCLAIMERS
+FREIGHT & DISPATCH: Freight is not included in the quoted prices (FOB Shanghai / Ningbo, China). Any express courier or air freight arranged at the Buyer's request is quoted dynamically
+on the gross and volumetric weight and the carrier rates prevailing at the date of issue; the final shipping cost is subject to actual weighing, cubing and space availability at booking.
+CUSTOMS & DUTIES: Customs classification, import duties, taxes and destination charges are the Buyer's sole responsibility and are not included in the quoted prices.
+DOCUMENT NATURE: This document is issued for commercial and customs reference purposes only. It is not a tax invoice and not a negotiable instrument.
+EXCHANGE RATE: Quoted USD prices are based on 1 USD = 6.7208 CNY (CFETS official central parity, 19 Oct 2026 09:15, chinamoney.com.cn). ATS reserves the right to review the
+quoted prices if the rate moves beyond +/- 2.0% before payment.
+AUTHORIZED BY ATS
+ATS INTERNATIONAL TRADING
+________________________________________
+Cooper Chen -- Technical Sales Director
+Date: 19 Oct 2026
+CONFIRMED BY BUYER
+D&S Car Wash Equipment Company
+Gerald L. Canfield -- CIO
+________________________________________
+Signature / Name / Date
+Issued for commercial and customs reference purposes; destination taxes and duties excluded.  |  Incoterms 2020  |  FOB Shanghai / Ningbo, China (Incoterms 2020)
+
+==========================================================================================
+FILE: ATS_PI_20261019_DS01.pdf   pages=1  size=612pt x 792pt
+-- page 0  content bottom 768.9pt / 792.0pt (97% fill)
+ATS INTERNATIONAL TRADING  |  Cooper Chen -- Technical Sales Director  |  +86 152 8265 1307  |  cooper.c@atstrading.cn
+Page 1
+ATS INTERNATIONAL TRADING
+Custom Engineering & Machinery Division
+Room 2, 9th Floor, Building 5, Block B, Residential and Commercial Project (Shimao Shili
+Xinghe), 27 Zuoling Avenue, Donghu New Technology Development Zone, Wuhan, Hubei,
+China
+Cooper Chen -- Technical Sales Director | Mobile / WhatsApp: +86 152 8265 1307 | Email:
+cooper.c@atstrading.cn | Web: www.atstrading.cn
+PI No. PI-ATS-20261019-DS01
+Date of Issue: 19 Oct 2026
+Currency: USD (US Dollar)
+FX Base: 1 USD = 6.7208 CNY (CFETS official central parity,
+19 Oct 2026 09:15, chinamoney.com.cn)
+Validity: 15 calendar days (expires 03 Nov 2026)
+Document Version: v1.0
+PROFORMA INVOICE
+Reference: Prototype Carriage Drive Wheel ATS-DW100-280 (DWG 16WHL001 Rev 001) · PI-ATS-20261019-DS01 · Prototype batch: 8 pcs + dedicated mold
+BILL TO / SHIP TO
+Gerald L. Canfield (CIO)
+D&S Car Wash Equipment Company
+4200 Brandi Lane, High Ridge, MO 63049, USA
+Tel: +1 636-253-1182 · Attn: Gerald L. Canfield
+CONDITIONS & DELIVERY
+Origin: China (Wuhan, China)
+Trade Term: FOB Shanghai / Ningbo, China (Incoterms 2020)
+Mode: Express courier delivery to High Ridge, MO 63049, USA -- to be
+arranged on Buyer's FedEx/UPS account, or quoted at cost and added
+upon order confirmation
+Packing: Per drawing Note 9 (coupler stub masked and sleeved; each
+wheel packed individually).
+Lead Time: 15-18 calendar days upon receipt of advance payment
+(prototype batch of 8 pcs, including first-article approval)
+Payment: 100% T/T in advance or Alibaba Trade Assurance (credit card
+supported)
+Tooling: the $285.00 mold fee is a one-time charge, 100% refundable
+upon cumulative production of 500 pcs
+No.
+Description / Specification
+Qty
+Unit Price (USD)
+Total (USD)
+1
+Dedicated Dual-Cavity Precision Casting Mold for ATS-DW100-280 --
+one-time tooling fee, 100% refundable upon cumulative production of 500
+pcs
+1 Set
+$285.00
+$285.00
+2
+Prototype Carriage Drive Wheel -- hot-cast polyether PU, 70 ± 5 Shore A, on
+machined 316/316L SS core, ASTM A967 passivated (Ref:
+ATS-DW100-280 / 16WHL001 Rev 001)
+8 Pcs
+$42.65
+$341.20
+TOTAL AMOUNT (USD)
+$626.20
+SAY: UNITED STATES DOLLARS SIX HUNDRED TWENTY-SIX AND 20/100 ONLY.
+* Note: Polyester-based polyurethane strictly excluded to prevent hydrolysis. All bonding executed per ASTM D429.
+PAYMENT / BENEFICIARY
+Beneficiary Name: ATS INTERNATIONAL TRADING    Account No. (USD): 127923485732000
+Bank: CHINA MERCHANTS BANK, HEAD OFFICE, SHENZHEN, P.R.CHINA
+Official secure payment link for the Alibaba Trade Assurance order is generated directly by ATS (cooper.c@atstrading.cn). Goods are dispatched upon confirmation of
+payment.
+REMARKS
+1. Currency: USD.
+2. First article: one bond-test coupon (same steel, surface preparation, adhesive and pour) with durometer reading and dimensional report supplied with the prototype batch,
+per drawing Note 7; one bond coupon per production batch, retained for 1 year.
+3. PU compound grade and adhesive system will be confirmed in writing prior to production, per drawing Notes 2 and 11.
+4. Packing: coupler stub masked and sleeved, each wheel packed individually, per drawing Note 9.
+5. Country of Origin: China. Goods will be dispatched upon confirmation of payment.
+6. This proforma invoice is valid for 15 calendar days (expires 03 Nov 2026); terms are subject to ATS INTERNATIONAL TRADING standard commercial conditions. Issued for
+commercial and customs reference purposes.
+DISCLAIMERS
+FREIGHT & DISPATCH: Freight is not included in the quoted prices (FOB Shanghai / Ningbo, China). Any express courier or air freight arranged at the Buyer's request is quoted dynamically
+on the gross and volumetric weight and the carrier rates prevailing at the date of issue; the final shipping cost is subject to actual weighing, cubing and space availability at booking.
+CUSTOMS & DUTIES: Customs classification, import duties, taxes and destination charges are the Buyer's sole responsibility and are not included in the quoted prices.
+DOCUMENT NATURE: This document is issued for commercial and customs reference purposes only. It is not a tax invoice and not a negotiable instrument.
+EXCHANGE RATE: Quoted USD prices are based on 1 USD = 6.7208 CNY (CFETS official central parity, 19 Oct 2026 09:15, chinamoney.com.cn). ATS reserves the right to review the
+quoted prices if the rate moves beyond +/- 2.0% before payment.
+CONFIRMED BY ATS
+ATS INTERNATIONAL TRADING
+________________________________________
+Cooper Chen -- Technical Sales Director
+Date: 19 Oct 2026
+CONFIRMED BY BUYER
+D&S Car Wash Equipment Company
+Gerald L. Canfield -- CIO
+________________________________________
+Signature / Name / Date
+Issued for commercial and customs reference purposes; destination taxes and duties excluded.  |  Incoterms 2020  |  FOB Shanghai / Ningbo, China (Incoterms 2020)
+

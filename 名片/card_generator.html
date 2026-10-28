@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ATS Business Card · 2D Flat</title>
+<style>
+  :root{
+    --s:1;
+    --brand:#132442;        /* 取自官方 LOGO 实测色 */
+    --brand-soft:#1F4E8C;
+    --ink:#16202B;
+    --body:#33465C;
+    --lbl:#8C99A8;
+    --hair:#E7EAEE;
+    --panel:#F5F7FA;
+    --paper:#EEF0F2;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+
+  body{
+    background:var(--paper);
+    font-family:Inter,-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,"Microsoft YaHei",sans-serif;
+    color:#2B3037;
+    display:flex;flex-direction:column;align-items:center;
+    padding:40px 24px 72px;
+    -webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility;
+  }
+
+  /* 预览工具条（不进入导出画面） */
+  .tools{display:flex;align-items:center;gap:10px;margin-bottom:26px;font-size:11.5px;color:#6B7280}
+  .tools span.k{letter-spacing:.4px}
+  .tools button{
+    font:inherit;color:#3A4048;background:#fff;border:1px solid #C9CDD3;
+    padding:4px 11px;border-radius:3px;cursor:pointer;
+  }
+  .tools button:hover{border-color:#8A9099}
+  .tools button[aria-pressed="true"]{background:var(--brand);color:#fff;border-color:var(--brand)}
+
+  .caption{
+    width:640px;margin:0 0 12px;font-size:11px;color:#6B7280;
+    display:flex;justify-content:space-between;align-items:baseline;letter-spacing:.3px;
+  }
+  .caption b{font-weight:600;color:#3A4048}
+  .caption i{font-style:normal;color:#959EA8;font-size:10.5px}
+  .block{margin-bottom:46px}
+
+  /* ── 名片 ──────────────────────────────────────────────────── */
+  .card{
+    position:relative;overflow:hidden;
+    width:640px;height:360px;zoom:var(--s);
+    background:#FFFFFF;
+    border:1px solid #E1E5E9;border-radius:3px;
+    box-shadow:0 1px 2px rgba(19,36,66,.05), 0 10px 26px rgba(19,36,66,.07);
+    print-color-adjust:exact;-webkit-print-color-adjust:exact;
+  }
+  /* 左边缘品牌竖条 */
+  .card::before{
+    content:"";position:absolute;left:0;top:0;bottom:0;width:5px;background:var(--brand);
+  }
+
+  /* 右侧信息栏 */
+  .panel{
+    position:absolute;right:0;top:0;bottom:0;width:204px;
+    background:var(--panel);border-left:1px solid var(--hair);
+    display:flex;flex-direction:column;align-items:center;justify-content:center;
+    gap:16px;padding:0 16px;
+  }
+
+  /* 主栏 */
+  .main{
+    position:relative;z-index:2;
+    width:360px;margin-left:52px;
+    height:100%;display:flex;flex-direction:column;justify-content:center;
+  }
+  /* 地球水印（取自官方 LOGO）：落在姓名与联络信息之间的右侧留白带，避开所有文字 */
+  .mark{
+    position:absolute;z-index:1;right:204px;top:170px;width:138px;
+    opacity:.06;pointer-events:none;
+  }
+
+  /* 品牌区 */
+  .brand{display:flex;align-items:center;gap:16px}
+  .brand img{display:block;height:30px;width:auto}
+  .co{font-size:13px;font-weight:600;color:var(--brand);letter-spacing:.7px;line-height:1.2}
+  .co-sub{margin-top:4px;font-size:10.5px;color:var(--lbl);letter-spacing:.3px}
+
+  .rule{height:1px;background:var(--hair);margin:22px 0 0}
+
+  /* 姓名 / 头衔 */
+  .who{margin-top:20px}
+  .nm{font-size:25px;font-weight:600;color:var(--ink);letter-spacing:.1px;line-height:1.15}
+  .ti{margin-top:6px;font-size:11.5px;font-weight:600;color:var(--brand-soft);letter-spacing:.7px}
+  .tick{width:22px;height:2px;background:var(--brand);margin-top:12px}
+
+  /* 联络：完整词标签右对齐 + 数值 */
+  .reach{margin-top:20px;display:flex;flex-direction:column;gap:12px}
+  .reach div{display:flex;align-items:baseline;gap:16px;font-size:12.5px;line-height:1}
+  .reach .t{
+    width:64px;flex:none;text-align:right;
+    font-size:10px;font-weight:600;letter-spacing:.7px;color:#7E8B9A;
+  }
+  .reach .v{color:var(--body);letter-spacing:.1px;white-space:nowrap}
+
+  /* 信息栏内容 */
+  .qr{position:relative;width:172px;height:172px;flex:none}
+  .qr img{display:block;width:100%;height:100%}
+  /* 二维码中心的 WhatsApp 标识：表明扫码去向，避免被当成不明二维码 */
+  .wa{
+    position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);
+    width:32px;height:32px;background:#fff;border-radius:7px;
+    display:flex;align-items:center;justify-content:center;
+    box-shadow:0 0 0 3px #fff;      /* 白静区，隔离二维码模块 */
+  }
+  .wa svg{width:20px;height:20px;fill:#25D366;display:block}
+  .wa img{width:26px;height:26px;display:block;object-fit:contain}
+  /* 微信标识笔画更细，底板与图标各放大一档 */
+  .wa.wx{width:34px;height:34px}
+  .cap{font-size:9.5px;line-height:1.8;color:var(--lbl);text-align:center;letter-spacing:.3px}
+  .vhead{
+    font-size:10px;font-weight:700;letter-spacing:1.5px;color:var(--brand);
+    text-align:center;line-height:1.6;
+  }
+  .vrule{width:26px;height:1px;background:#D5DBE2}
+  .vbody{font-size:9.5px;line-height:1.9;color:var(--lbl);text-align:center;letter-spacing:.3px}
+
+  @media print{
+    body{background:#fff;padding:0}
+    .tools,.caption{display:none}
+    .card{box-shadow:none}
+  }
+</style>
+</head>
+<body>
+
+<div class="tools">
+  <span class="k">导出倍率</span>
+  <button data-s="1" aria-pressed="true">1x</button>
+  <button data-s="2" aria-pressed="false">2x</button>
+  <button data-s="3" aria-pressed="false">3x</button>
+  <span class="k">切到 2x / 3x 后框选截图，导出即为高清像素</span>
+</div>
+
+<!-- ══════════ 方案 A：无电话 / 无外跳二维码 ══════════ -->
+<div class="block">
+  <div class="caption"><b>方案 A · 平台合规版</b><i>公域平台聊天 / 防站外联系方式拦截</i></div>
+  <div class="card">
+    <img class="mark" src="mark.png" alt="">
+    <div class="main">
+      <div class="brand">
+        <img src="logo.png" alt="ATS">
+        <div>
+          <div class="co">ATS INTERNATIONAL TRADING</div>
+          <div class="co-sub">Industrial Equipment &amp; Parts</div>
+        </div>
+      </div>
+
+      <div class="rule"></div>
+
+      <div class="who">
+        <div class="nm">Cooper Chen</div>
+        <div class="ti">Technical Sales Director</div>
+        <div class="tick"></div>
+      </div>
+
+      <div class="reach">
+        <div><span class="t">Email</span><span class="v">cooper.c [at] atstrading.cn</span></div>
+        <div><span class="t">Web</span><span class="v">www.atstrading.cn</span></div>
+        <div><span class="t">Contact</span><span class="v">Via platform messenger</span></div>
+      </div>
+    </div>
+
+    <div class="panel">
+      <div class="vhead">VERIFIED<br>SUPPLIER</div>
+      <div class="vrule"></div>
+      <div class="vbody">Official portal<br>contact window</div>
+    </div>
+  </div>
+</div>
+
+<!-- ══════════ 方案 C：微信版 ══════════ -->
+<div class="block">
+  <div class="caption"><b>方案 C · 微信版</b><i>国内客户 / 微信渠道 / 同行</i></div>
+  <div class="card">
+    <img class="mark" src="mark.png" alt="">
+    <div class="main">
+      <div class="brand">
+        <img src="logo.png" alt="ATS">
+        <div>
+          <div class="co">ATS INTERNATIONAL TRADING</div>
+          <div class="co-sub">Industrial Equipment &amp; Parts</div>
+        </div>
+      </div>
+
+      <div class="rule"></div>
+
+      <div class="who">
+        <div class="nm">Cooper Chen</div>
+        <div class="ti">Technical Sales Director</div>
+        <div class="tick"></div>
+      </div>
+
+      <div class="reach">
+        <div><span class="t">Email</span><span class="v">cooper.c@atstrading.cn</span></div>
+        <div><span class="t">WeChat</span><span class="v">Scan the QR code</span></div>
+        <div><span class="t">Web</span><span class="v">www.atstrading.cn</span></div>
+      </div>
+    </div>
+
+    <div class="panel">
+      <div class="qr">
+        <img src="qr_wechat.png" alt="WeChat QR">
+        <span class="wa wx" aria-label="WeChat"><img src="mark_wechat.png" alt=""></span>
+      </div>
+      <div class="cap">Scan to add<br>on WeChat</div>
+    </div>
+  </div>
+</div>
+
+<!-- ══════════ 方案 B：WhatsApp 版 ══════════ -->
+<div class="block">
+  <div class="caption"><b>方案 B · WhatsApp 版</b><i>WhatsApp / 邮件 / 海外客户主动索要</i></div>
+  <div class="card">
+    <img class="mark" src="mark.png" alt="">
+    <div class="main">
+      <div class="brand">
+        <img src="logo.png" alt="ATS">
+        <div>
+          <div class="co">ATS INTERNATIONAL TRADING</div>
+          <div class="co-sub">Industrial Equipment &amp; Parts</div>
+        </div>
+      </div>
+
+      <div class="rule"></div>
+
+      <div class="who">
+        <div class="nm">Cooper Chen</div>
+        <div class="ti">Technical Sales Director</div>
+        <div class="tick"></div>
+      </div>
+
+      <div class="reach">
+        <div><span class="t">Email</span><span class="v">cooper.c@atstrading.cn</span></div>
+        <div><span class="t">WhatsApp</span><span class="v">+86 152 8265 1307</span></div>
+        <div><span class="t">Web</span><span class="v">www.atstrading.cn</span></div>
+      </div>
+    </div>
+
+    <div class="panel">
+      <div class="qr">
+        <img src="qr_whatsapp.png" alt="WhatsApp QR">
+        <span class="wa" aria-label="WhatsApp">
+          <svg viewBox="0 0 24 24" role="img"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.872.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg>
+        </span>
+      </div>
+      <div class="cap">Scan to chat<br>on WhatsApp</div>
+    </div>
+  </div>
+</div>
+
+<script>
+  const bs = document.querySelectorAll('.tools button');
+  function setScale(s){
+    bs.forEach(x => x.setAttribute('aria-pressed', String(x.dataset.s === s)));
+    document.documentElement.style.setProperty('--s', s);
+  }
+  bs.forEach(b => b.addEventListener('click', () => setScale(b.dataset.s)));
+
+  /* 支持 ?s=2 / ?s=3 直接以指定倍率打开 */
+  const q = new URLSearchParams(location.search).get('s');
+  if (q && ['1','2','3'].includes(q)) setScale(q);
+</script>
+</body>
+</html>

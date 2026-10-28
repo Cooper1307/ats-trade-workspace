@@ -14,6 +14,7 @@ RENDER.todo=function(){
     +'<select class="select" style="width:auto" id="tdPrio"><option value="high">高</option><option value="mid" selected>中</option><option value="low">低</option></select>'
     +'<select class="select" style="width:auto" id="tdCust"><option value="">不关联客户</option>'+S.customers.map(c=>'<option value="'+c.id+'">'+esc(c.company)+'</option>').join('')+'</select>'
     +'<button class="btn primary" data-act="todo.add">添加</button>'
+    +'<button class="btn sm" data-act="todo.loadPack" title="按 2026-10-07 项目记忆汇总的 18 条待办，按标题去重合并，不覆盖已有项">载入 10/07 待办包</button>'
     +'</div></div>'
     +'<div class="card-bd" style="padding-top:10px">'
     +'<div class="chips mb12" id="todoChips"></div>'
