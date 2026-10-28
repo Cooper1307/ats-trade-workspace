@@ -27,17 +27,21 @@ If a supplier uses plain words instead of symbols, ask which measurement they me
 
 ## 3. Height symbols
 
-**h1 — retracted mast height.** The lowest overall machine height with the mast lowered. This is the figure that decides whether the machine can pass through your doorway or fit in your lift.
+**h1 — mast height, lowered.** The overall machine height with the mast fully down. This is the figure that decides whether the machine can pass through your doorway or fit in your lift.
 
-**h3 — lift height.** How high the fork face reaches. This is not the overall height with the load raised; for that see h4 and h7.
+**h3 — lift height.** How high the fork face reaches. This is not the overall height with the load raised; for that see h4.
 
-**h4 and h7 — height with mast or forks raised.** The clearance needed above the load. In a low ceiling warehouse this number decides whether the job is possible, and it is very often the number buyers forget to check.
+**h4 — mast height, extended.** The overall machine height with the mast fully raised, and the clearance needed above the load. In a low ceiling warehouse this number decides whether the job is possible, and it is very often the number buyers forget to check.
 
-**h6 — height with forks lowered.** Used to confirm the fork can reach the lowest rack beam level.
+**h13 — fork height, lowered.** The height of the fork blade above the floor with the mast down. Used to confirm the fork can enter the lowest pallet opening or rack beam level.
 
-**h2 — free lift.** Extra height available without increasing overall mast height, obtained by rising the load rather than extending the mast. Useful under low ceilings.
+**h2 — free lift.** Extra height available without increasing overall mast height, obtained by raising the load rather than extending the mast. Useful under low ceilings.
 
-**S — step height.** The maximum obstacle the machine can climb while laden. Relevant for thresholds, kerbs and loading ramps.
+**h6 — height of the overhead guard or cabin.** The height of the protective roof over the operator. Check it against your doorway, container door and racking clearances.
+
+**h7 — seat or stand height.** The operator platform height, measured to the seat reference point. It decides how easily operators mount and dismount over a full shift.
+
+**Gradeability.** The steepest slope the machine can climb while laden, normally stated as a percentage. Relevant for ramps, dock levellers and sloped yards.
 
 ---
 
@@ -49,7 +53,9 @@ If a supplier uses plain words instead of symbols, ask which measurement they me
 
 **Wc — inner turning radius.** The radius available on the inside of the turn, which determines whether the rear wheel can swing without hitting the rack.
 
-**a and b — wheelbase and track width.** Together they define the machine footprint and its stability.
+**y — wheelbase.** The horizontal distance between the front and rear axle centres. Together with track width it defines the machine footprint and its stability.
+
+**b10 and b11 — track width, front and rear.** Measured to the centre of the tyre for single wheels, or to the centre of the twin pair for dual wheels. In aisle calculations the standard also applies a separate maneuvering allowance, commonly 200 mm; that allowance is not a machine dimension and must not be read off a datasheet as one.
 
 ---
 
@@ -79,7 +85,7 @@ If a supplier uses plain words instead of symbols, ask which measurement they me
 
 1. **Comparing rated load without load centre distance.** The same headline figure means less load at a longer distance.
 2. **Comparing static load figures against a racking requirement.** A pallet tested for floor stacking is not a racking pallet; check for bottom runners.
-3. **Reading lift height as overall height.** Check h3 against h4 and h7 separately.
+3. **Reading lift height as overall height.** Check h3 against h4 separately; h3 is the fork face height, h4 is the full machine height with the mast raised.
 4. **Assuming an aisle figure measured with no pallet.** Ast assumes a standard pallet in the forks.
 5. **Trusting a capacity figure with no test basis.** A number without a test report is a claim, not a specification. Ask what the figure was measured under.
 

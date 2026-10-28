@@ -235,3 +235,38 @@
 3. 沟通技巧知识库：上传 `kb_xlsx/ATS_Sales_Tactics_20261015.xlsx`（12 条）与 `kb_xlsx/ATS_Private_QA_20261015.xlsx`（49 条）→ 关联应用**只勾私域可用**。
 4. 上传后逐份查看列表「知识数」列：若为 0 说明解析失败（例如纯图片 PDF），需换可提取文字的文件。
 5. 官方模板原件（Downloads 内两张）保持零改动，可随时重跑 `tools/fill_kb_xlsx.py` 重新生成工作副本；标题清单审计可用 `tools/audit_product_titles.py` 随时复跑。
+
+---
+
+## 十、交叉审计修订（第五轮，2026-10-16 用户转来外部审计 + 本地复核）
+
+> 触发：Cooper 转来一份对 `ats-alibaba-kb` 的外部交叉审计（4 项）。**逐项已本地复核，其中 VDI 2198 符号经联网权威源证实**（Linde / Briggs / Hyster 官方 VDI 2198 数据表 + VDI 2198 行项目中文对照）。
+> 修订对象：`implementation/` 正本 4 文件 + `kb_backup_for_feishu/源文件_可编辑/` 同步 + 衍生物（PDF/docx/xlsx）重生成 + `.codebuddy/skills/ats-alibaba-kb/SKILL.md` 口径同步。
+
+| # | 严重度 | 位置 | 原文 | 问题 | 已改为 |
+| :-- | :-- | :-- | :-- | :-- | :-- |
+| 1 | **P0 专业硬伤** | `04_product_parameters_kb.md` §3/§4 | `h6 — height with forks lowered`；`h4 and h7 — height with mast or forks raised`；`a and b — wheelbase and track width`；`obtained by rising the load` | VDI 2198 符号张冠李戴（欧洲工程师一眼识破） | `h4 — mast height, extended`；`h6 — height of the overhead guard or cabin`；`h7 — seat or stand height`；新增 `h13 — fork height, lowered`；`y — wheelbase` + `b10/b11 — track width`（并注明 a 为 200mm 机动余量，非机器尺寸）；`rising` → `raising` |
+| 2 | P1 风控把柄 | `kb_qa_dataset.json` + `01_company_profile` | `cause no damage to the machine geometry` / `guarantees contract-backed dispatch terms` / `lifetime remote troubleshooting` / `completely bypasses…` / `removes…entirely` | 触犯反过度承诺红线，货损或延误时成为索赔把柄 | `to protect the machine geometry during…` / `provides contract-backed…` / `long-term remote troubleshooting` / `avoids the standalone LCL freight charge` / `avoids these separate terminal charges` |
+| 3 | P1 渠道自锁 | `01_company_profile` 头部 | `we communicate and transact through the Alibaba platform only` | 把沟通渠道锁死站内，与实际需邮件/IM 传大体积实测视频与图纸冲突 | `we process all orders, contracts and payments strictly through the Alibaba platform (Trade Assurance), and we never request payments to unverified accounts` |
+| 4 | P2 品类缺失 | `02_product_catalog_kb.md` + 私域问答第 4 条 | 仅列仓储搬运车/升降台/货架/叉车配件 | 缺当前两大主力板块，AI 回复相关询盘无标准目录支撑 | 新增 **§2 Stone handling and processing machinery**（翻转/传送车、A 字架、展架、加工工装、安装车）与 **§3 Elevator and escalator spare parts**（梯级链、扶手带、滚轮、控制板、急修踏板、曳引件）；原 §2/§3/§4 顺延为 §4/§5/§6；私域问答「What new products…」改为三线并述 |
+
+### 本轮另发现的 2 项（原审计未列，已处理 / 待核）
+
+| 项 | 处置 |
+| :-- | :-- |
+| `S — step height` 不属 VDI 2198 行项目（标准中「爬坡能力 gradeability」为独立行项，无该字母符号） | 已改为 **`Gradeability`**（去掉错误符号断言，保留该参数的解释） |
+| `Wa — outer turning radius` / `Wc — inner turning radius` | **待核**：`Wa` 为 VDI 2198 转弯半径符号（已证）；`Wc` 未在权威数据表符号序列中出现，**暂保留原文并标记待核**，未擅自改动 |
+
+### 衍生物重生成
+
+| 文件 | 方式 | 结果 |
+| :-- | :-- | :-- |
+| `ATS_Company_Profile_EN.pdf` / `ATS_Product_Catalog_EN.pdf` / `ATS_Product_Parameters_EN.pdf` | pandoc → HTML → PyMuPDF 排版（原为 headless Chrome；**本机沙箱静默拦截浏览器进程**，改用等价排版兜底） | 4 / 5 / 4 页，内容含全部修订 |
+| `外传版本/*_外传版本.pdf`（3 份） | 由内部版复制（经比对，外传版与内部版内容逐字一致） | 已同步 |
+| `ATS_Company_Profile_EN.docx` | pandoc 重新导出 | 已同步 |
+| `kb_xlsx/ATS_Private_QA_20261015.xlsx` + `kb_backup_for_feishu/上传件/` + `外传版本/` | 重跑 `tools/fill_kb_xlsx.py`（模板即上一版生成件，首两行断言通过） | 49 行，3 处内容更新，零双引号、红线零命中 |
+| `.codebuddy/skills/ats-alibaba-kb/SKILL.md` | 同步 h4/h6/h7/h13 Gotcha、长期排障口径、平台口径、目录描述 | 版本 v1.1 → v1.2 |
+
+### 新增工具
+
+- `tools/md2pdf.py` + `tools/md2pdf.css`：markdown → PDF（知识库上传件）。浏览器路线在本机沙箱不可用，脚本内置 PyMuPDF 排版兜底；普通桌面环境仍推荐 pandoc + headless Chrome（命令见脚本 docstring）。

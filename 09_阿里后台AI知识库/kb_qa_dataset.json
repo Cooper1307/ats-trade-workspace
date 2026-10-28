@@ -24,11 +24,11 @@
   "sales_tactics": [
     {
       "index": "Freight costs are high.",
-      "content": "For heavy machinery and warehouse equipment, ocean LCL carries fixed terminal handling charges that are charged regardless of cargo volume. ATS offers a proven freight rescue solution: if your company purchases other goods in China, then for consolidated commercial orders above 800 USD we provide free domestic trucking delivery directly to your consolidation warehouse in Foshan, Shuitou, Yiwu or Ningbo. Consolidating ATS equipment into your existing container completely bypasses the high LCL freight."
+      "content": "For heavy machinery and warehouse equipment, ocean LCL carries fixed terminal handling charges that are charged regardless of cargo volume. ATS offers a proven freight rescue solution: if your company purchases other goods in China, then for consolidated commercial orders above 800 USD we provide free domestic trucking delivery directly to your consolidation warehouse in Foshan, Shuitou, Yiwu or Ningbo. Consolidating ATS equipment into your existing container avoids the standalone LCL freight charge."
     },
     {
       "index": "Why Alibaba? What are the benefits?",
-      "content": "Ordering through Alibaba Trade Assurance provides end-to-end capital protection. Your payment is held securely and released to ATS only after verified shipping documents and clean bills of lading are matched. It also guarantees contract-backed dispatch terms and official third-party dispute arbitration, so both sides are bound by the terms agreed on the platform."
+      "content": "Ordering through Alibaba Trade Assurance provides end-to-end capital protection. Your payment is held securely and released to ATS only after verified shipping documents and clean bills of lading are matched. It also provides contract-backed dispatch terms and official third-party dispute arbitration, so both sides are bound by the terms agreed on the platform."
     },
     {
       "index": "Product quality issues. Some defects found.",
@@ -86,7 +86,7 @@
     },
     {
       "index": "What new products have you launched recently?",
-      "content": "Our current range covers electric pallet trucks, stainless steel pallet trucks for food processing and chemical environments, stackers, scissor lift tables and forklift spare parts. We continuously develop configurations for specific working conditions. Send us your working condition and we will recommend the most suitable model."
+      "content": "We now supply three lines. Material handling: electric pallet trucks, stainless steel pallet trucks for food processing and chemical environments, stackers, scissor lift tables and forklift spare parts. Stone handling and processing: slab turning and transfer carts, heavy duty A frames for slab storage and transport, LED backlit display racks for translucent stone, and stone cutting and splitting tooling. Elevator and escalator spare parts: elevator control boards, escalator step chains, handrails, step rollers and traction machine components. Send us your working condition and we will recommend the most suitable model."
     },
     {
       "index": "Are you a factory or a trading company?",
@@ -206,7 +206,7 @@
     },
     {
       "index": "Why are the charges at the port of destination so high?",
-      "content": "Destination port charges such as terminal handling, security and documentation fees are set by the local shipping line terminal, not by the Chinese exporter, and for LCL ocean freight these fixed costs are proportionally heavy. Consolidating ATS goods into your existing container in China removes these separate charges entirely."
+      "content": "Destination port charges such as terminal handling, security and documentation fees are set by the local shipping line terminal, not by the Chinese exporter, and for LCL ocean freight these fixed costs are proportionally heavy. Consolidating ATS goods into your existing container in China avoids these separate terminal charges."
     },
     {
       "index": "How long does your delivery time usually take?",
@@ -258,7 +258,7 @@
     },
     {
       "index": "What is your warranty period?",
-      "content": "Machinery carries a 12-month warranty on primary mechanical and electrical assemblies including motor, hydraulic pump and controller. Export crates include a free wear and tear spare parts package, supported by lifetime remote troubleshooting by video and a European service and spare parts network."
+      "content": "Machinery carries a 12-month warranty on primary mechanical and electrical assemblies including motor, hydraulic pump and controller. Export crates include a free wear and tear spare parts package, supported by long-term remote troubleshooting by video and a European service and spare parts network."
     },
     {
       "index": "Why do I have to go to Alibaba? What are the benefits?",

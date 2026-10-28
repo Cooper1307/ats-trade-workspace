@@ -5,8 +5,8 @@
 - **更新时间**：2026-10-14 16:15 (北京时间)
 - **业务基线**：
   1. 身份：合作制造主机厂 (`contracted manufacturing partner`)，严禁吹自营；
-  2. 运费破局：订单 ≥ $800 且送佛山/水头/义乌/宁波拼柜仓，免费国内送仓；
-  3. 质保：塑料/耗材无质保；机械送易损配件包 + 12个月零件远程指导，杜绝口头包赔；
+  2. 运费破局：符合条件的拼柜商业订单可能提供国内送集运仓选项；门槛、仓库、免费范围和后续运费【待核实】，以当前报价为准；
+  3. 质保：具体产品的质保范围、期限、备件和远程支持【待核实】，以型号级书面条款为准；
   4. 多语种：意/西母语客套破冰，核心参数与报价一律英文。
 
 ---
@@ -25,8 +25,8 @@
 
 ### Q03: Do your machines comply with European standards (CE certification)?
 - **意图标签**：产品认证 / 欧美准入
-- **英文回答 (A)**: Yes, our electric stackers, pallet trucks, and lifting platforms conform to relevant European Machinery and Low Voltage Directives. Valid CE certificates and factory test declarations are supplied with shipment documentation. We do not use fake or generic badges—authentic verification documents are shared once specific model parameters are confirmed.
-- **中文含义**: 是的，我们的电动堆高车、搬运车和升降平台符合欧盟机械与低电压指令。出货时随箱附带正式 CE 证书和出厂测试单。我们不贴虚假证书，确认具体选型后可提供正规资质供您清关备案。
+- **英文回答 (A)**: The applicable European conformity route and documents depend on the selected model, configuration and destination country. Please send the model and destination so the applicable documents can be checked. No blanket CE or Low Voltage Directive statement should be made without model-specific evidence.
+- **中文含义**: 欧盟合规路径和文件取决于具体型号、配置及目的国。请先提供型号和目的国，以便核对适用文件；没有型号级证据，不得作统一 CE 或低电压指令声明。
 
 ### Q04: Where is ATS INTERNATIONAL TRADING located, and how do we contact you directly?
 - **意图标签**：联系方式 / 属地查询
@@ -35,8 +35,8 @@
 
 ### Q05: What is your Minimum Order Quantity (MOQ)? Do you accept sample orders?
 - **意图标签**：起订量 / 样品测试
-- **英文回答 (A)**: Standard MOQ is 1 unit for machines (stackers, lift tables, hoists) and 10 units for plastic pallets. Sample orders for quality testing and bench trials are welcomed. For samples, we can deliver either via ocean LCL or straight to your designated consolidation agent in China.
-- **中文含义**: 整机设备（堆高车、升降台、葫芦）起订量为 1 台，塑料托盘为 10 片。完全支持 1 台样机打样测试。样品既可走海运拼箱，也能直接发到您指定的在华拼柜货代仓库。
+- **英文回答 (A)**: Minimum order quantity and sample-order availability depend on the selected product and current supplier terms. Please send the model and quantity so we can confirm the applicable MOQ, sample terms and delivery arrangement.
+- **中文含义**: 起订量与样品单可行性取决于具体产品和当前供应条件。请提供型号与数量，以便确认适用 MOQ、样品条款及交付安排。
 
 ### Q06: What makes ATS an "EU top-seller" on the platform?
 - **意图标签**：履约信誉 / 欧洲复购
@@ -69,8 +69,8 @@
 
 ### Q11: How do I match the exact replacement for my hydraulic gear pump?
 - **意图标签**：齿轮泵 / 配件尺寸核验
-- **英文回答 (A)**: To guarantee 100% plug-and-play fit without leaks, share 4 photos or markings: 1) Spline teeth count and outer diameter; 2) Mounting flange 2-bolt or 4-bolt center distance; 3) Rotation direction (Clockwise CW vs Counter-Clockwise CCW looking at shaft); 4) Inlet and outlet thread pitch. Our technician will verify drawings before warehouse dispatch.
-- **中文含义**: 为确保 100% 安装无误不漏油，请提供 4 项信息：1) 花键齿数和轴外径；2) 安装法兰 2 孔或 4 孔中心距；3) 旋向（顺时针或逆时针）；4) 进出油口螺纹规格。发运前我们的技术员会核对工程图纸。
+- **英文回答 (A)**: To assess fitment and leakage risk, share 4 photos or markings: 1) spline teeth count and outer diameter; 2) mounting flange hole pattern and centre distance; 3) rotation direction when viewed from the shaft; 4) inlet and outlet thread specification. Final compatibility remains subject to drawing and model verification.
+- **中文含义**: 为评估适配性与漏油风险，请提供 4 项信息：1) 花键齿数和轴外径；2) 安装法兰孔型与中心距；3) 从轴端观察的旋向；4) 进出油口螺纹规格。最终兼容性仍须以图纸和型号核验为准。
 
 ### Q12: Do you supply maintenance-free batteries, and how are dangerous goods packed?
 - **意图标签**：工业蓄电池 / 危品合规
@@ -83,8 +83,8 @@
 
 ### Q13: How do you quote FOB prices, and can you offer discounts for bulk orders?
 - **意图标签**：阶梯报价 / 价格谈判
-- **英文回答 (A)**: Our FOB pricing follows a transparent tiered formula: Tier 1 (1–2 units) covers basic port handling; Tier 2 (3–9 units) discounts 5–8%; Tier 3 (10+ units / FCL container) discounts 10–15% directly reflecting factory production batch efficiency. Prices exclude hidden margins, so quotes reflect real manufacturing cost.
-- **中文含义**: 我们的 FOB 报价走公开透明的阶梯算式：1~2 台样品为基准价；3~9 台降价 5~8%；10 台以上整柜直降 10~15%，如实体现批量摊薄效益。报价挤干水分，实报实销。
+- **英文回答 (A)**: FOB pricing is confirmed by product model, configuration, quantity, current supplier terms and shipment plan. Volume pricing may be available for qualifying quantities, but the applicable tier and discount must be stated in the current quotation.
+- **中文含义**: FOB 价格根据产品型号、配置、数量、当前供应条件和运输方案确认。符合条件的数量可能适用批量价格，但具体阶梯和折扣必须写入当前正式报价。
 
 ### Q14: Shipping cost is too high! The freight quote is more expensive than the machine.
 - **意图标签**：运费破局 / 佛山水头义乌送仓 (落实拍板2)
@@ -129,8 +129,8 @@
 
 ### Q21: How do you supply replacement parts after the 1-year warranty expires?
 - **意图标签**：长期备件支持 / 配件直邮
-- **英文回答 (A)**: We maintain complete component schematics for every batch dispatched. After warranty expiration, we supply replacement boards, switches, hydraulic packs, and drive wheels at cost price. Small components are air-expressed via DHL/FedEx within 48 hours so your warehouse keeps running smoothly.
-- **中文含义**: 我们出运的每台设备都留有电气和机械图纸底档。出保后，我们按成本价长期供应控制器主板、开关、液压单元和驱动轮。小配件 48 小时内直接走 DHL/FedEx 国际快递直达您工厂，保障不停产。
+- **英文回答 (A)**: Replacement-part availability, pricing and dispatch timing after warranty depend on the model, part and current supply. We can review courier or consolidated shipping options case by case after confirming the part number.
+- **中文含义**: 保修期后的备件可得性、价格和发运时间取决于型号、配件及当前供应情况。确认零件号后，可逐案核对快递或拼柜运输方案。
 
 ### Q22: Are English manuals and wiring diagrams supplied with the machines?
 - **意图标签**：英文资料 / 电气原理图
@@ -139,8 +139,8 @@
 
 ### Q23: Does the machinery require complicated assembly when it arrives?
 - **意图标签**：开箱即用 / 安装难度
-- **英文回答 (A)**: No. Our electric pallet trucks and stackers ship 100% pre-assembled and bench-tested. You only need to uncrate the pallet, connect battery terminals, and inspect hydraulic fluid levels before operation. Zero complex mechanical assembly is required on your dock.
-- **中文含义**: 不需要。我们的电动搬运车和堆高车出厂前均经过整机组装和满载测试。拆卸外包装木箱后，接通电池开关、检查液压油位即可通电使用，无需您在车间做复杂的机械组装。
+- **英文回答 (A)**: Assembly requirements depend on the selected model and packing configuration. The applicable manual and pre-operation checklist should be followed after arrival; any required installation or commissioning steps must be confirmed before shipment.
+- **中文含义**: 是否需要安装取决于具体型号和包装配置。到货后应按适用说明书和开机检查清单操作，必要的安装或调试步骤需在发运前确认。
 
 ### Q24: Can ATS handle custom dimensions, paint colors, or private branding (OEM)?
 - **意图标签**：非标定制 / OEM 贴牌
@@ -180,3 +180,36 @@
 - **意图标签**：夜间挂机安抚 / 锁定现货心智
 - **AI 单气泡回复 (Ready-to-Send)**: got your note! it's late night here in China, will check stock and live freight for you first thing in the morning. have a good evening!
 - **中文含义**: 留言收到了！中国这边已是深夜，我一早先帮您把现货库存和运费核实好同步过来。祝您傍晚愉快！
+
+---
+
+## 切片六：重工设备与工业配件公式化问诊 (Spare Parts Diagnostic Matrix)
+
+> 对应知识库实体：`05_spare_parts_diagnostic_kb.md` & `06_spare_parts_inquiry_templates_kb.md`  
+> 核心机制：执行五维物理真值漏斗，摒弃机械寒暄，首轮锁定核心工程参数
+
+### Q31: Buyer sends vague spare parts inquiry (买家模糊询问配件/发局部残件图)
+- **意图标签**：配件首轮拦截 / 五维物理真值追问
+- **AI 单气泡回复 (Ready-to-Send)**: Hi! To locate the exact matching part and check live warehouse stock, please share: 1) Machine brand & model (or machine nameplate photo); 2) Part OEM number or label on the part; 3) Close-up photo of the mounting holes & wire plug. Once received, our technical team will check the drawing immediately!
+- **中文含义**: 您好！为了精准定位匹配备件并核实库存，请提供：1) 整机品牌型号（或铭牌照片）；2) 配件原厂零件号或本体标签；3) 安装孔距与接线插头特写。收到后我们技术团队立即核对工程图纸！
+
+### Q32: Buyer inquires about joystick / controller / electrical parts (电控与传感配件专项)
+- **意图标签**：电控深度诊断 / 尾缀与引脚核查
+- **AI 单气泡回复 (Ready-to-Send)**: Got it! As industrial controllers/joysticks have multiple sub-versions, please confirm: 1) The full stamped model code with suffix; 2) Direct photo of the wire plug pins; 3) Operating voltage (24V/48V/80V). Do you prefer a complete plug-and-play assembly or a pre-calibrated repair module?
+- **中文含义**: 收到！由于工业控制器/手柄存在多个细分版本，请核对：1) 带完整尾缀的刻印型号；2) 插头针脚正面照；3) 工作电压（24V/48V/80V）。您倾向于整套即插即用总成还是预调校维修模组？
+
+### Q33: Buyer has no caliper to measure mounting holes (买家无测量工具)
+- **意图标签**：降维测绘 / 视觉参照物比对
+- **AI 单气泡回复 (Ready-to-Send)**: No worries if you don't have a caliper right now! Please place a standard bank card or coin flat next to the mounting holes, and take a clear photo directly from above. Our engineers will scale the hole distances digitally.
+- **中文含义**: 现场没有卡尺也没关系！请找一张标准银行卡或硬币平放在安装孔旁边，垂直向下拍一张清晰照片，我们的工程师可以通过数字比例尺直接校正孔距。
+
+### Q34: Buyer asks to replace worn internal resistor/seal (客户想买廉价散件自修)
+- **意图标签**：客单价捍卫 / 整体工程模组包装 (commercial-framing)
+- **AI 单气泡回复 (Ready-to-Send)**: For field safety and zero machine downtime, we supply pre-calibrated core repair kits or complete assemblies rather than loose DIY components. This guarantees tested internal sealing and factory-calibrated neutral positions. Let me check the pre-calibrated module availability for you.
+- **中文含义**: 为了保障现场运行安全与避免停机，我们提供出厂预调校的核心维修包或整套总成，而非零散未校准的散件，确保出厂级密封与中位信号精度。我来帮您查询该预调校模组的库存。
+
+### Q35: Third-party replacement fitment guarantee (替代件兼容性质疑)
+- **意图标签**：免责对冲 / 去绝对化承诺 (fulfillment-risk-hedging)
+- **AI 单气泡回复 (Ready-to-Send)**: Our replacement units are engineered equivalents verified against OEM drawings. Please have your certified technician verify pinout polarity and voltage prior to energizing. Third-party brand references are for cross-compatibility identification only.
+- **中文含义**: 我们的替代配件是严格对标原厂图纸的验证兼容件。通电前请由专业技术人员核对引脚极性与电压。提及的第三方品牌仅用于规格对标与兼容性识别。
+

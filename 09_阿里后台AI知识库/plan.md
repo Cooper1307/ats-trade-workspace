@@ -35,7 +35,7 @@
                            ▼ │
 ┌──────────────────────────────────────────────────────────┐
 │               2. 本地工程 IDE (VS Code / Trae)           │
-│  - 存放单正本：implementation/plan.md                     │
+│  - 存放单正本：09_阿里后台AI知识库/plan.md               │
 │  - 运行 Python 防呆脚本（敏感词扫描、字符数实测、格式校验）    │
 │  - Git 仓库版本留痕 (repo-sync 规范)                      │
 └──────────────────────────┬───────────────────────────────┘
@@ -56,7 +56,7 @@
 ### 1. Google AI Studio ⟷ IDE 交互机制
 
 - **输入端**：在 Google AI Studio 中加载业务核心上下文与 `platform-specs`，批量生成 5 大切片的问答对语料；
-- **输出端**：AI Studio 产出的 Markdown 结构化文本拉回本地 IDE 存放于 `implementation/assets/` 目录；
+- **输出端**：AI Studio 产出的 Markdown 结构化文本拉回本地 IDE 存放于 `09_阿里后台AI知识库/` 目录；
 - **人工干预 1**：Cooper 在本地 IDE 审校，清除所有 AI 口癖（`delve`, `testament`, `crucial`, `vibrant`）及未获书面授权的绝对化数字。
 
 ### 2. IDE ⟷ Max 评审机制
@@ -168,7 +168,7 @@
 
 | 阶段代码 | 阶段任务 | 执行动作与输出产物 | 责任人 | 截止时间 (北京时间) |
 | :---: | :--- | :--- | :---: | :---: |
-| **M1** | 方案正本落盘 | 在本地 IDE 建立 `implementation/plan.md`，执行 Git 提交留痕 | Cooper | **10-14 16:30** |
+| **M1** | 方案正本落盘 | 在本地 IDE 建立 `09_阿里后台AI知识库/plan.md`，执行 Git 提交留痕 | Cooper | **10-14 16:30** |
 | **M2** | 语料资产结构化 | 使用 Google AI Studio 基于本方案生成 30 组标准问答对，本地完成 UTF-8 校验 | Cooper | **10-14 18:30** |
 | **M3** | Max 方案终审会 | 提交 4 项定调截点与免责条款，获取 Max 签字/确认批复 | Cooper ⟷ Max | **10-14 20:30** |
 | **M4** | 语料终稿清洗 | 根据 Max 批复意见修正语料，生成后台录入专用表格/文本包 | Cooper | **10-14 22:30** |
@@ -207,7 +207,7 @@ cd "D:\MyData\projects\01-活跃项目\07_外贸业务"
 
 # 检查当前状态并创建/覆盖 plan.md
 git status
-git add implementation/plan.md
+git add 09_阿里后台AI知识库/plan.md
 git commit -m "docs: 升级阿里国际站知识库实施方案 plan.md 至 v1.1 全量定稿版"
 ```
 
@@ -216,7 +216,7 @@ git commit -m "docs: 升级阿里国际站知识库实施方案 plan.md 至 v1.1
 在向后台录入任何知识库文本前，必须在 IDE 运行扫描，确认零敏感信息泄漏：
 
 ```powershell
-# 检查是否误入私人手机号（仅允许 Cooper 对外号 15282651307，严禁 15927204010 等私人号入库）
+# 检查是否误入私人手机号（仅允许 Cooper 对外号 152****1307，严禁 159****4010 等私人号入库）
 git grep --cached -I -n -E "1[3-9][0-9]{9}"
 
 # 检查是否存在违规自称自有工厂的表述
@@ -253,3 +253,16 @@ git grep --cached -I -n -E "our own factory|assembly line|manufacturing base"
   2. 切片 4 原「极简功能 Emoji：至多保留 1 个 👍」条款改为**全面禁用 emoji**，短气泡改用标点断句；
   3. 补记真实后台机制：知识库为**文档型 RAG**（上传 PDF / Word / Markdown / Excel 解析，非逐条 Q&A 表单），分商品信息 / 公司信息 / 沟通技巧三大库，每库可分别设置私域可用与公域可用；
   4. 补记官方模板铁律三条：内容零英文双引号、禁写死产品单价与 MOQ、正文 100% 优先全英文。
+- **v1.3 (2026-10-27)**：扩充工业配件精准问诊体系（切片六并入）。
+  1. 引入五维物理真值漏斗（D1宿主整机/D2配件标识/D3机械接口/D4电气介质/D5失效策略）；
+  2. 落地 `05_spare_parts_diagnostic_kb.md` 与 `06_spare_parts_inquiry_templates_kb.md`；
+  3. 扩充 Q31~Q35 配件诊断、引脚核验、无卡尺视觉测绘与客单价捍卫问答对；
+  4. 严守全量脱敏红线（0 个人 PII，统一 ATS 实体）。
+- **v1.4 (2026-10-27)**：知识库全场景矩阵全面扩充（07~10 落地）。
+  1. 落地 `07_freight_and_consolidation_kb.md`（海运拼箱破局与国内四大集运仓免运费送仓政策）；
+  2. 落地 `08_compliance_and_certifications_kb.md`（CE机械指令、海关HS编码目录、品控全检与原产地证）；
+  3. 落地 `09_after_sales_warranty_and_maintenance_kb.md`（整机12个月保修、随机易损备件包、远程排障与免责边界）；
+  4. 落地 `10_customization_and_oem_engineering_kb.md`（非标尺寸/动力定制、品牌贴牌OEM、CAD签字打样闭环与MOQ梯队）；
+  5. 形成覆盖买家全生命周期的 10 大生产级 RAG 知识库正本矩阵。
+
+

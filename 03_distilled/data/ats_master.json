@@ -26,8 +26,8 @@
       "AI 基于错误前提的结论单独标注 correction"
     ],
     "distilled_at": "2026-09-03",
-    "last_updated": "2026-10-07T22:02:08",
-    "last_change": "products[] 重写为拆单品 SKU（2026-10-07）：三德图册 173 家族/条目 → 357 独立 SKU（一物一码）；原三德号存 factory_model_internal（仅内部），对外用 ATS 号；新编待确认，待词根复核。；v3：超长码缩写 + 子SKU按父码末段去重规则补全中/英/意规格名（358 条）。；修正 ATS-ESTC500-HA 重复（保留 2026-10-02 工厂实证版，移除图册版）。；v4：修正数字后缀误判（-1.5 -> Size 1.5），225 条重算。"
+    "last_updated": "2026-10-19T20:20:00",
+    "last_change": "【2026-10-19 并入】suppliers[] 新增上海博盛聚氨酯制品有限公司（PEPSEN）供应商底牌档；active_deals[] 新增美国 D&S 驱动轮（ATS-DW100-280）议价成交档：打样 ¥270 / 批量 ¥240 / 模具 ¥1,800，报价单 BS-H-2609-000001（有效期至 2026-11-18），交期作废待重报，批量结构性倒挂待解；来源 00_Inbox/20261019_D&S驱动轮价格谈判录音Part01~04 与 01_原始素材/D&S驱动轮_16WHL001图纸与模型/议价证据_20261019/；🔒 内部底牌严禁外引。；products[] 重写为拆单品 SKU（2026-10-07）：三德图册 173 家族/条目 → 357 独立 SKU（一物一码）；原三德号存 factory_model_internal（仅内部），对外用 ATS 号；新编待确认，待词根复核。；v3：超长码缩写 + 子SKU按父码末段去重规则补全中/英/意规格名（358 条）。；修正 ATS-ESTC500-HA 重复（保留 2026-10-02 工厂实证版，移除图册版）。；v4：修正数字后缀误判（-1.5 -> Size 1.5），225 条重算。"
   },
   "company": {
     "name_zh": "武汉艾特斯进出口贸易有限公司",
@@ -21810,6 +21810,235 @@
     ],
     "lesson": "机身主色以实物/产品册取色为准（v1 误写红色）；参数以产品册高清渲染为准（低清OCR曾误读载荷）"
   },
+  "suppliers": [
+    {
+      "id": "SUP-BOSHENG-01",
+      "name": "上海博盛聚氨酯制品有限公司",
+      "brand": "PEPSEN",
+      "category": "聚氨酯（PU）浇注包胶 + 数控金属加工",
+      "contact": {
+        "name": "胡睿强",
+        "title": "销售工程师（兼销售）",
+        "mobile": "18616366794",
+        "email": "1264182577@qq.com",
+        "email_verify": "✅ 2026-10-19 用户终审核实为 1264182577@qq.com（早前一处误记为 12641882577@qq.com，已按用户口径更正；核验来源为报价单 BS-H-2609-000001 原件）"
+      },
+      "address": "上海市嘉定区华亭镇高石公路2439号7栋（5-7）",
+      "phone": "(+86) 021 39900370",
+      "website": "www.pepsen.cn",
+      "capability_selfreported": {
+        "headcount": "120+",
+        "annual_output": "近 1 亿元（聚氨酯定制行业）",
+        "note": "厂方电话自述，无第三方核验；写入对客材料前须附可核验直链（官网/工商/平台店铺）"
+      },
+      "process": "金属件数控加工（棒料，不开模）+ 聚氨酯液体浇注高温硫化成型；模具仅作用于 PU 层（一出二双腔，专属模具）",
+      "quote_sheet": {
+        "no": "BS-H-2609-000001",
+        "date": "2026-10-19",
+        "valid_until": "2026-11-18",
+        "terms": "含税 13%、含国内段运费与包装；付款方式为测试项目预付全款；交期载明 开模 7 工作日 / 8 件打样 5 工作日 / 100 件 15 工作日（该交期已被厂方判定有误、待重报）",
+        "revision": "⚠️ 原件仍为 340/300/2000；成交价 270/240/1800 仅由 2026-10-19 13:29 微信文字确认，尚未重出修订版报价单"
+      },
+      "agreed_pricing_20261019": {
+        "prototype_8pcs_cny_pc": 270,
+        "batch_100pcs_cny_pc": 240,
+        "tooling_cny_set": 1800,
+        "negotiated_by": "Max（电话，对厂自称「谭」）",
+        "evidence": "00_Inbox/20261019_D&S驱动轮价格谈判录音Part01~04 + 01_原始素材/D&S驱动轮_16WHL001图纸与模型/议价证据_20261019/",
+        "open": [
+          "工厂拒绝模具费按批次抵扣（专属模具，不摊入产品利润）",
+          "模具费 ¥1,800 一次性先付，ATS 侧无质量与账期抓手",
+          "批量 ¥240 对 ATS 仍结构性倒挂，见 active_deals[]",
+          "该厂同时在接另 2 家同类询价（客户正在比价）",
+          "工厂已察觉 ATS 先报后寻源（「厂家还没给你报价，你就敢给客户报」）"
+        ]
+      },
+      "hard_points": [
+        "模具费不抵扣、不退款，专属模具",
+        "客户比价窗口开启，报价有效期至 2026-11-18"
+      ],
+      "sensitivity": "🔒 内部底牌：出厂价与联系人原值严禁出现在任何对外单据、PI、邮件、报价单"
+    },
+    {
+      "id": "SUP-DEPRUI-01",
+      "name": "深圳德普瑞工控",
+      "category": "工业电控操纵杆 / 叉车手柄（5kΩ 电位器）",
+      "contact": {
+        "name": "朱总",
+        "mobile": ["159-7687-3918", "176-2030-1939"],
+        "wechat_group": "已与 Cooper + Max（谭总）建群（2026-10-25）"
+      },
+      "address": "深圳宝安（仓库提货）",
+      "capability_selfreported": {
+        "note": "原话「周一上班给您查」；库存数量、引脚定义、出厂价均未书面确认",
+        "verify": "[待核验] 须库房开箱实测 5kΩ 阻值与接插件针序"
+      },
+      "hard_points": [
+        "未回价前不得对客承诺交期与现货",
+        "对厂严禁透露买家急修、老外肉身在华、阿根廷国别（供应链隔离铁律）"
+      ],
+      "sensitivity": "🔒 联系人原值与厂价严禁外发"
+    },
+    {
+      "id": "SUP-CGEC-01",
+      "name": "上海陈工电控（CGEC）",
+      "category": "工业操纵杆 HJ60 / HJ80 系列",
+      "contact": {
+        "name": "周永娟（周经理）",
+        "mobile": "173-1731-8265",
+        "tel": "021-39967275"
+      },
+      "address": "上海市嘉定区",
+      "capability_selfreported": {
+        "note": "HJ60/HJ80 系列可作为 SC90JAM-ZU 对标件；可顺丰空运次晨达",
+        "verify": "[待核验] 未询价；安装法兰与接插件实物兼容性未确认"
+      },
+      "hard_points": ["备选源，仅在前述主选不可用时启动"],
+      "sensitivity": "🔒 联系人原值严禁外发"
+    }
+  ],
+  "active_deals": [
+    {
+      "id": "DEAL-DS-DW100",
+      "status": "议价已成交，待付首款与新交期",
+      "customer": "D&S Car Wash Supply Co.（美国密苏里 High Ridge，52 年商用洗车设备厂商）",
+      "customer_contact": "Jerry Canfield <jcanfield@dscarwash.com>（CIO/前 COO）",
+      "product": "洗车机天车驱动轮（聚氨酯包胶 + 316/316L 不锈钢轴芯）",
+      "internal_model": "ATS-DW100-280",
+      "customer_drawing": "16WHL001 Rev 001（客户图号；对外已脱敏为 ATS-DW100-280，2026-10-16 五点脱敏 + 抬头替换）",
+      "ecn": "261001",
+      "rfq_channel": "阿里国际站 RFQ + 直达邮件（CC techsupport），已提交",
+      "customer_side_quotes": {
+        "prototype_8pcs": { "usd_pc": 42.65, "incoterm": "FOB", "note": "模具费另计 $285，口头说明单独另算" },
+        "batch_100pcs": { "usd_pc": 34.85, "incoterm": "FOB", "status": "⚠️ 结构性倒挂：按 CFETS 6.7208 ≈ ¥234.2，低于厂端 ¥240" },
+        "tooling": { "usd": 285.0, "clause": "⚠️ 口头提及「满 500 件退还」未落文；须改为冲抵货款或明确不退，否则 ATS 净持模具成本 ¥1,800" }
+      },
+      "supplier_side": { "supplier_id": "SUP-BOSHENG-01", "prototype_8pcs_cny_pc": 270, "batch_100pcs_cny_pc": 240, "tooling_cny_set": 1800 },
+      "fx_basis": { "source": "中国货币网 chinamoney.com.cn（CFETS 中间价）", "date": "2026-10-19", "usd_cny": 6.7208, "rule": "引用须注明日期并留 1%~1.5% 安全垫" },
+      "margin_calc_20261019": {
+        "prototype_order": { "revenue_cny": 4208.57, "cost_cny": 3960.0, "net_cny": 248.57 },
+        "batch_order_100pcs": { "revenue_cny": 23421.99, "cost_cny": 24000.0, "net_cny": -578.01 },
+        "first_order_total": { "net_cny": -329.44, "excludes": "未计出口段费用（FOB 港杂/报关/装箱/商检/银行费/汇兑损益）" },
+        "batch_breakeven_factory_cny_pc": 234.2,
+        "note": "打样单含模具净回 ¥115（收 $285≈¥1,915 − 付 ¥1,800）"
+      },
+      "strategic_options": [
+        "厂端再砍至 ¥220–230（Max 目标 ¥220）",
+        "对客批量提价至 $36.98–37.85（Max 已定策略；须评估已发书面报价的信誉成本，并以「金属高精度数控 + 专用模具周期致成本上浮」为技术依据）",
+        "取得 13% 专票做出口退税：进项约 ¥27.6/件可抵，批量净成本降至约 ¥212，¥240 倒挂消失（待财务确认）",
+        "打样与批量分阶段下单：本期只锁 8 件打样"
+      ],
+      "open_risks": [
+        "🔴 交期作废未书面更新：报价单载 7/5/15 工作日，厂方电话自认漏计金属件加工并称会变长，13:29 微信仅确认价格 → 付款前必须取书面新交期（含开模是否含 CNC）",
+        "🔴 买方主体待核：报价单询价单位「武汉艾特斯科技有限公司」vs 电话自述「武汉艾特斯贸易有限公司」→ 须核营业执照全称、有无进出口经营权、能否开 13% 专票",
+        "付款条件为预付全款、质量零抓手 → 建议首件检验合格付尾款或 30/70",
+        "报价单型号「φ100*φ25*100（280）」第三维 100 含义待澄清；PU 仅写「汽车生产线专用高耐磨聚氨酯」未给牌号 → 建议锁定 70A±5 牌号 + 材料数据单 + ASTM D429 撕裂报告",
+        "打样 8 件须附图纸 11 条 Notes 对照表 + Al₂O₃ 喷砂 Ra 3–6µm + Chemlok 213/219 底涂记录 + 橡胶本体撕裂 coupon，作为付款与转批量门槛",
+        "报价有效期 2026-11-18：客户批量决定若拖过该日须请厂方重新确认",
+        "全程不向客户披露上海博盛名称（贸易商通道，与图纸脱敏策略一致）；截图含厂方手机号/邮箱，对外引用前脱敏"
+      ],
+      "lessons_applied": "RFQ 阶段以 AI 市调直报、未先锁供应商底价，导致报价低于成本约 50%；教训=报价来源必须可追溯、选行业要量入为出（Max 2026-10-19 复盘）",
+      "archive_ref": "03_distilled/ATS业务交接档案/05_业务交接_20261019_美国DS驱动轮议价成交与供应商归档.md",
+      "evidence_ref": [
+        "00_Inbox/20261019_D&S驱动轮价格谈判录音Part01_照录与复核.md",
+        "00_Inbox/20261019_D&S驱动轮价格谈判录音Part02_照录与复核.md",
+        "00_Inbox/20261019_D&S驱动轮价格谈判录音Part03_照录与复核.md",
+        "00_Inbox/20261019_D&S驱动轮价格谈判录音Part04_照录与复核.md"
+      ],
+      "evidence_images_ref": "01_原始素材/D&S驱动轮_16WHL001图纸与模型/议价证据_20261019/（报价单页1／页2 含条款签章 + 微信价格确认 270-240-1800 + 微信确认与业绩资料 + 微信报价单接收与通话；报价单 PDF 原件仍在微信会话、未落地工作区）",
+      "supplier_evidence_ref": "01_原始素材/D&S驱动轮_16WHL001图纸与模型/汽车行业业绩.pdf（🔒 含商密标与奇瑞/江淮/云度客户名，严禁外传）；上海博盛企业介绍.pdf（204MB）",
+      "sensitivity": "🔒 内部底牌：客户身份、供应商底价、成本结构严禁对外披露"
+    },
+    {
+      "id": "DEAL-AR-DIEGO-JOYSTICK",
+      "status": "报价收网中（2026-10-26 08:30 北京时间节点）；$450 是否已被接受待确认",
+      "customer": "阿根廷火地岛省买家（阿里后台主动开启隐私保护，前台公司名与电话均隐匿；自述重工/电子批发 + 本地机电维保，阿里年采购 $100k~$500k）",
+      "customer_contact": "Diego Bargas｜WeChat wxid_ztp2maeiki9422（主渠道为阿里站内 + 微信）",
+      "product": "Caldaro SC90 系列重型叉车/堆高车操纵杆替代件（5kΩ）",
+      "internal_model": "ATS-JOY-SC90（拟用代号，未对外确认）",
+      "customer_machine_plate": "Caldaro SC90JAM-ZU（买家实拍铭牌，高置信度）",
+      "quantity": "未定（急修单，先 1 件验证）",
+      "listing_anchor_usd": {
+        "1pc": 597.99,
+        "ge5pcs": 596.15,
+        "source": "阿里询盘页截图 Weixin Image_20261026094703_38.png（Cooper 2026-10-26 09:47）",
+        "note": "同类重型工业电控操纵杆挂牌价，为本单价格天花板参照；据此判定 $450 报低"
+      },
+      "customer_side_quotes": {
+        "option_a_usd": 528.35,
+        "option_b_usd": 568.15,
+        "historical_anchor_usd": 450.0,
+        "status": "Option A 待发（现行拟报）；Option B 备选；$450 未发出已作废",
+        "positioning": "对标 $597.99 锚价，话术定位为 Max 授权的国内交货特别折扣",
+        "incoterm": "国内交货（顺丰特快直发东莞寮步 BB Group 货代仓）",
+        "payment": ["PayPal", "经买家货代付人民币"],
+        "cent_pool_check": ".35 / .15 均在 E1.2/E1.8 美分池内，未触 .00 / .50 / .99",
+        "note": "含配件与国内直发；外箱唛头 JUAN/FEDE；买家拒酒店货到付款"
+      },
+      "cost_estimate_cny": {
+        "factory_approx": 450,
+        "status": "[待核验] 德普瑞朱总未回书面价",
+        "margin_note": "按 $528.35 折收入约 ¥3540、净利 >¥3000（约 700%，内部估算，未计出口段费用，严禁外引）"
+      },
+      "target_price_analysis": {
+        "rule": "报价前必做（用户 2026-10-26 硬要求：必须先分析清对方目标价再报价）",
+        "status": "未完成",
+        "done": [
+          "平台锚价 597.99 / 596.15（高置信度，截图）",
+          "欧洲原厂件当地价 1200-1800、交期 3-6 个月（推断·未核实）",
+          "平台年采购额 100k-500k 与支付能力（现金/卡通道可用）"
+        ],
+        "missing": [
+          "买家每日停机损失金额",
+          "阿根廷当地国产 5kΩ 手柄零售带"
+        ],
+        "conclusion": "两维缺失前不建议把 $528.35 锁定为最终价"
+      },
+      "suppliers_shortlist": [
+        { "supplier_id": "SUP-DEPRUI-01", "role": "主选（本地自提）" },
+        { "supplier_id": "SUP-CGEC-01", "role": "备选（顺丰次晨达）" },
+        { "name": "深圳小龙", "tel": "0755-29671606", "role": "备选（仅总机无联系人，SMC 线索）" }
+      ],
+      "comm_architecture": {
+        "group_3p": "Cooper + Max + 买家：仅技术核对、针脚定义、正式报价、发票、收款发货",
+        "private": "Cooper + 买家：仅客情与生活，价格条款禁在私聊谈，一律回群留痕",
+        "mobile_format": "全小写、0 emoji、0 感叹号、无冒号/括号/斜杠、单气泡 ≤1 行 <30 词"
+      },
+      "wording_redline": "未开箱实测前禁说 nueva / 100% 全新，统一 pieza de reemplazo directo（直接替换件）",
+      "supplier_side": {
+        "supplier": "德普瑞库房（现货；名称与调货价属内部底牌，严禁对客披露）",
+        "price_cny": null,
+        "note": "[待核验] 引脚定义与 5kΩ 阻值须 2026-10-26 08:30 开箱实测；厂价未锁前不得承诺交期"
+      },
+      "fx_basis": {
+        "source": "中国货币网 chinamoney.com.cn（CFETS 中间价）",
+        "date": "报价日复核",
+        "usd_cny": null,
+        "note": "精算参考 6.7 / 6.6 保守基准（E1.2/E1.8）；正式引用须注明日期时刻并留 1%~1.5% 安全垫"
+      },
+      "pricing_rule": "E1.2/E1.8 尾数池 {.15,.18,.25,.28,.35,.42,.48,.65,.72,.85,.95}；避开整数与 .00；毛利目标 100%~200%",
+      "inferred_layer": {
+        "rule": "全部为我方 OSINT 推断，[推断·未核实]；严禁写入 PI/CI/合同/报价单的抬头、签署区、联系人栏；需要这些字段时必须由买家本人给出或引用平台档案",
+        "entity": "FAC Celulares（门店 Avenida San Martín 815, V9420 Río Grande, Tierra del Fuego）",
+        "principal": "Diego Alonso Bargas（DNI 24.564.xxx）",
+        "email": "diego.bargas@proveedores.tecpetrol.com",
+        "forwarder": "AFL Logística Internacional / LHS Worldwide S.A.",
+        "cn_warehouse": "东莞寮步浮竹山佛岭路 31 号厂区 1 栋 101（BB Group）",
+        "persona": "微信头像为萨尔塔大教堂《奇迹之主与奇迹圣母》→ 推断 Salteño 根、重 La palabra、极度风险规避；仅用于判断沟通节奏，绝不在对话中提及"
+      },
+      "open_risks": [
+        "🟡 买家所在地矛盾：交办稿一处记乌斯怀亚、一处记里奥格兰德（同属火地岛省，非同一城市）",
+        "🟡 公司法定名称（Razón Social）与 CUIT 未取得，拟以「做 PI 需要抬头」索取",
+        "🟡 唛头 JUAN/FEDE 是否需附编号、是否需中性包装待确认",
+        "🟡 上游厂价与现货数量未锁，$450 净利为内部估算而非核算值",
+        "🟡 宗教/族裔类背调只作内部性格判断，任何对外文本不得出现"
+      ],
+      "lessons_applied": "先调买家档案再定语域（memory/feedback_buyer_profile_first_dressing.md）：对方本身卖手机配件、懂电位器与阻值，故「阻值曲线匹配 + 针脚线序对照 + 出厂防烧板测试」话术有效；换成对纯外行讲同样内容即失效",
+      "archive_ref": "03_distilled/ATS业务交接档案/06_业务交接_20261025_阿根廷Diego手柄与五线业务快照.md",
+      "memory_ref": "memory/project_deal10_argentina_diego.md",
+      "sensitivity": "🔒 含买家身份推断、清关代号、集运仓联系人与厂价，严禁对外披露"
+    }
+  ],
   "pricing_methodology": {
     "source": "01_原始素材/运营资料/阿里国际站_CBD15C定价方法论_20260904.md（用户提供，照录）",
     "sop_ref": "03_distilled/14_阿里国际站_定价方法论.md",

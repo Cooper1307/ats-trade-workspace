@@ -5,9 +5,9 @@
 - Registered Company Name (Chinese): 武汉艾特斯进出口贸易有限公司
 - Registered Address: Room 2, 9th Floor, Building 5, Block B, Residential and Commercial Project (Shimao Shili Xinghe), 27 Zuoling Avenue, Donghu New Technology Development Zone, Wuhan, Hubei, China
 - Alibaba Platform Status: Verified EU Top-Seller
-- Quality Management: ISO 9001 quality management system as stated on our official website, with pre-shipment testing capability for the machines we export; the certificate can be shared on request
+- Quality Management: ISO 9001 quality management system is stated on our official website. Certificate evidence, issuing entity, validity and model applicability require confirmation before being presented as a product or company certification.
 - Export Enquiry: please contact us through the Alibaba platform chat window or the inquiry form on this store. Our export sales team replies during China business hours 09:00 to 18:00 (UTC+8)
-- Trading Channel: we communicate and transact through the Alibaba platform only, and we never request deposits, payments or contracts outside the platform
+- Trading Channel: we process all orders, contracts and payments strictly through the Alibaba platform (Trade Assurance), and we never request payments to unverified accounts
 
 ---
 
@@ -15,13 +15,13 @@
 
 ### 1.1 Positioning and Global Network
 
-ATS INTERNATIONAL TRADING is a professional industrial equipment and machinery export specialist based in Wuhan, Hubei Province, China. Our core team has been engaged in cross-border industrial export since 2013, giving us more than 10 years of practical industry experience. We serve plant operators, distributors, engineering contractors and warehouse logistics operators across more than 80 countries and regions, covering Southeast Asia, the Middle East, Europe, North America, South America, Africa, Oceania and Central Asia. On Alibaba we are certified as an EU Top-Seller, driven by continuous repeat orders from European industrial buyers.
+ATS INTERNATIONAL TRADING is a professional industrial equipment and machinery export specialist based in Wuhan, Hubei Province, China. Our core team is described in the current company records as having engaged in cross-border industrial export since 2013, representing more than 10 years of team experience. The current company materials state service coverage across more than 80 countries and regions. The Alibaba EU Top-Seller status is recorded in the current platform materials; the applicable badge, scope and validity should be checked in the live store before being presented as a current certification.
 
 Our mission is to make heavy machinery and warehouse equipment easier to buy, ship and service across borders, through export-grade quality compliance, verified manufacturing partnerships and transparent logistics execution.
 
 ### 1.2 Manufacturing and Supply Chain Model
 
-ATS is an export engineering and supply chain management specialist. Products are manufactured by our contracted manufacturing partners in China, and ATS INTERNATIONAL TRADING is the technical export and quality control partner. Our partners concentrate on precision mechanical fabrication and serial assembly, while our engineering desk owns component specification control, pre-shipment bench testing, export seaworthy packing and international customs documentation. This model gives buyers factory-level pricing with export documentation and quality control handled in-house.
+ATS is an export engineering and supply chain management specialist. Products are manufactured by our contracted manufacturing partners in China, and ATS INTERNATIONAL TRADING is the technical export and quality control partner. Our contracted manufacturing partners handle production. ATS coordinates technical export communication, documentation and, where agreed for the order, pre-shipment checks and export packing. Exact quality-control scope, pricing basis and documentation responsibility are subject to the confirmed product and contract terms.
 
 ---
 
@@ -29,11 +29,11 @@ ATS is an export engineering and supply chain management specialist. Products ar
 
 ### 2.1 Contracted Manufacturing Network
 
-We work in long-term strategic alliances with contracted manufacturing plants in the core machinery clusters of Hubei and Jiangsu. Because we buy directly at manufacturing level, our quotations reflect real production cost rather than layers of trading margin. Buyers get factory-gate pricing, and an export team that stays accountable for documentation, packing and shipment.
+We work in long-term strategic alliances with contracted manufacturing plants in the core machinery clusters of Hubei and Jiangsu. Quotations are prepared against the selected product, configuration, quantity, logistics terms and current supplier information. Pricing basis and the scope of ATS coordination are confirmed in the quotation and contract.
 
 ### 2.2 Export-Grade Quality Control
 
-Every machine passes a standardised multi-point checklist before crating:
+Where pre-shipment inspection is included in the confirmed order, the applicable checklist is agreed by model and configuration. A general example may include:
 
 - Mechanical structural and weld seam integrity inspection, hydraulic pressure holding test under rated capacity
 - Electrical harness insulation, emergency cut-off response and controller diagnostic readout
@@ -46,19 +46,19 @@ Heavy machines and hydraulic components are packed for long ocean transit:
 
 - Fully enclosed plywood crates, fumigation treated where required, with reinforced base skids for heavy forklift handling
 - Interior vapour barrier foil, heavy-duty desiccant and anti-corrosion protection on precision steel surfaces
-- Machine-specific packing design so that loading, lashing and discharge cause no damage to the machine geometry
+- Machine-specific packing design to protect the machine geometry during loading, lashing and discharge
 
 ### 2.4 Container Consolidation and Freight Rescue
 
-For overseas buyers ordering single heavy machines, direct LCL ocean freight carries fixed terminal handling charges that can outweigh the freight cost of one machine. Our solution is container consolidation: for consolidated commercial orders above 800 USD we provide free domestic trucking delivery directly to your consolidation warehouse in Foshan, Shuitou, Yiwu or Ningbo, so our machines travel inside your existing container with zero additional ocean freight penalty. Alternatively, CIF delivery to your nearest main seaport lets you clear customs locally and avoid expensive door-to-door courier surcharges.
+For overseas buyers ordering single heavy machines, direct LCL ocean freight carries fixed terminal handling charges that can outweigh the freight cost of one machine. Our solution is container consolidation: A domestic delivery-to-consolidation-warehouse option may be available for eligible consolidated commercial orders. The threshold, eligible warehouses, scope of free delivery and any onward freight charges are 【待核实】 and must be confirmed in the current quotation. Alternatively, CIF delivery to your nearest main seaport lets you clear customs locally and avoid expensive door-to-door courier surcharges.
 
 ### 2.5 Compliance Documentation and Clearance Support
 
-We supply a complete export document set: commercial invoice, packing list and customs documentation, plus HS classification support and certificates of origin issued for the destination country. For EU-bound shipments, model-specific conformity documentation can be provided once the model and destination country are confirmed. As the importer of record, the buyer remains responsible for local duty and value added tax assessment and verification.
+The normally required document set may include a commercial invoice, packing list and customs documents. HS classification support, certificates of origin and model-specific conformity documents are subject to the product, destination, issuing authority and confirmed order terms; availability and scope are 【待核实】 until checked for the specific shipment. As the importer of record, the buyer remains responsible for local duty and value added tax assessment and verification.
 
 ### 2.6 EU-Ready Engineering
 
-Equipment for European destinations is configured for European industrial grids: 380V three-phase at 50Hz as standard, 220V single-phase available on selected light-duty models, and 440V three-phase on request. We also use European standard plug and cable, metric fastening hardware, and pallet handling geometry compatible with the standard EUR pallet of 1200 by 800 mm. This removes the need for costly modification after delivery.
+Equipment for European destinations is configured for European industrial grids: 380V three-phase at 50Hz as standard, 220V single-phase available on selected light-duty models, and 440V three-phase on request. We also use European standard plug and cable, metric fastening hardware, and pallet handling geometry compatible with the standard EUR pallet of 1200 by 800 mm. Any need for post-delivery modification depends on the confirmed voltage, plug, dimensions and destination requirements and must be checked before order confirmation.
 
 ---
 
@@ -84,7 +84,7 @@ Subject to verified engineering feasibility:
 
 ## 4. Commercial and Service Baseline
 
-- Warranty: machinery carries 12 months of warranty on core mechanical and electrical components including motor, hydraulic pump and controller. A complimentary wear and tear spare parts kit is packed inside every export crate, supported by lifetime remote troubleshooting by video. Injection-moulded plastic pallets and crates are consumables and do not carry post-use replacement warranty.
+- Warranty: any machinery warranty period, covered components, exclusions, starting point and remedy are subject to the model-specific written quotation or contract. A spare-parts package or remote troubleshooting support is available only when stated in the confirmed order terms. Plastic pallets and crates should be treated as consumables unless a written product warranty states otherwise.
 - Spare parts after warranty: replacement boards, switches, hydraulic packs and drive wheels are supplied at competitive post-warranty prices, and small components can be air-expressed by courier with the lead time confirmed case by case.
 - Quotation validity: formal proforma quotations are valid for 14 days. Raw material rates or exchange rate movement beyond plus or minus 2.5 per cent are re-validated before the deposit invoice is issued.
 - Lead time definition: lead time refers only to factory assembly, quality control and delivery into the Chinese departure port warehouse. Stock models and standard spare parts take 7 to 8 working days; custom machinery takes 15 to 25 working days. Ocean transit is not included.
