@@ -32,12 +32,25 @@
 **/*.xlsx
 **/*.pdf
 
+# ---------- 例外：05_单据 为对外单证正本，必须版本化 ----------
+# 2026-10-25 用户裁定：PI / 正式报价单 / 形式发票 的 PDF 与 XLSX 母版须进 Git
+!05_单据/**/*.pdf
+!05_单据/**/*.xlsx
+
 # ---------- 系统 / 临时文件 ----------
 ~$*
 Thumbs.db
 .DS_Store
 ehthumbs.db
 Desktop.ini
+
+# ---------- 网盘 / 浏览器 / 日志残留（2026-10-25 补） ----------
+*.baiduyun.uploading.cfg
+*.download
+*.crdownload
+*.log
+**/_tmp_*.ps1
+tools/_archive/
 
 # ---------- 临时脚本（本次重排产生） ----------
 _reorg_temp.py
@@ -103,3 +116,45 @@ star_rating_raw.json
 **/credentials*.json
 **/secrets*.json
 08_生图工作流/*local*.json
+
+# ---------- Accio 运行时缓存（插件主机写入，不属配置） ----------
+.accio/plugin-state/
+
+# ---------- 命令审计日志（可能含敏感命令内容，只留本地） ----------
+.codebuddy/audit/
+
+# ---------- 兼容性目录联接（指向 09_阿里后台AI知识库） ----------
+/implementation
+
+# ---------- 00_Inbox 原始导出 / 网页另存快照 / 提取临时目录 ----------
+# 2026-10-28 用户裁定：00_Inbox 只入库文本笔记，原始导出与快照留本地同步盘
+00_Inbox/GoogleAIStudio_20261007/
+00_Inbox/**/*_files/
+00_Inbox/_zipcheck/
+00_Inbox/_extracted/
+00_Inbox/_crop2/
+00_Inbox/_pa600_check/
+00_Inbox/frames_check/
+00_Inbox/工业产品图册数据提取指令
+00_Inbox/未整理/工业产品图册数据提取指令
+**/*.opus
+
+# ---------- 外部技能镜像（导出包；主源唯一真源 .codebuddy/skills） ----------
+ats-trade-skills/
+ats-skills-t1/
+ats-skills-t2/
+ats-skills-t3/
+
+# ---------- 临时产物 / 依赖二进制（不入库，走本地同步盘） ----------
+temp/
+media-output/
+tools/libredwg/
+ai-memory.log.*
+
+# ---------- Office 旧格式二进制 ----------
+**/*.xls
+
+# ---------- 超 10MB 单文件（GitHub 红线，只留本地） ----------
+05_单据/_qc/DS_20261019/compare_FM04_vs_DS.pdf
+05_单据/产品册/陈工科技/产品手册(中文版)-2026-5.pdf
+
