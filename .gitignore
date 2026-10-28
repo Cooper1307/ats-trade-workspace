@@ -150,6 +150,7 @@ ats-skills-t3/
 temp/
 media-output/
 tools/libredwg/
+_tmp/
 ai-memory.log.*
 
 # ---------- Office 旧格式二进制 ----------
