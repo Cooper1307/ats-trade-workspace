@@ -1,0 +1,72 @@
+﻿
+========================================================================
+ATS DiskCare  |  mode=Analyze  |  2026-10-26 14:44:14
+========================================================================
+Host      : LAPTOP-PESLKVVB  user=Lenovo  admin=False
+OS        : Microsoft Windows 11 Pro (build 10.0.22631)  RAM=13.7 GB
+PowerShell: 5.1.22621.4391
+Browsers  : Edge, Firefox, Chrome
+
+Drives:
+
+Drive Total    Used     Free    Free%
+----- -----    ----     ----    -----
+C     200.1 GB 195.3 GB 4.8 GB  2.4% 
+D     274.6 GB 239.4 GB 35.2 GB 12.8%
+
+
+
+
+========================================================================
+Biggest folders under C:\ (robocopy byte count, junctions skipped)
+========================================================================
+  measured $RECYCLE.BIN                                                        0 B
+  measured $WINDOWS.~BT                                                        0 B
+  measured Autodesk                                                            0 B
+  measured cachedata                                                           0 B
+  measured Documents and Settings                                              0 B
+  measured foxitjj                                                             0 B
+  measured iFlyIME                                                             0 B
+  measured inetpub                                                             0 B
+  measured Lenovo                                                              0 B
+  measured MyData                                                              0 B
+  measured PerfLogs                                                            0 B
+  measured Program Files                                                       0 B
+  measured Program Files (x86)                                                 0 B
+  measured ProgramData                                                         0 B
+  measured Recovery                                                            0 B
+  measured Redis                                                               0 B
+  measured System Volume Information                                           0 B
+  measured Temp                                                                0 B
+  measured tmp                                                                 0 B
+  measured Users                                                               0 B
+  measured WCH.CN                                                              0 B
+  measured Windows                                                             0 B
+  measured XboxGames                                                           0 B
+  measured xrcdata                                                             0 B
+
+Size    Path                        
+----    ----                        
+0.00 GB C:\Redis                    
+0.00 GB C:\System Volume Information
+0.00 GB C:\Temp                     
+0.00 GB C:\Program Files (x86)      
+0.00 GB C:\ProgramData              
+0.00 GB C:\Recovery                 
+0.00 GB C:\Windows                  
+0.00 GB C:\XboxGames                
+0.00 GB C:\xrcdata                  
+0.00 GB C:\tmp                      
+0.00 GB C:\Users                    
+0.00 GB C:\WCH.CN                   
+0.00 GB C:\cachedata                
+0.00 GB C:\Documents and Settings   
+0.00 GB C:\foxitjj                  
+0.00 GB C:\$RECYCLE.BIN             
+0.00 GB C:\$WINDOWS.~BT             
+0.00 GB C:\Autodesk                 
+0.00 GB C:\MyData                   
+0.00 GB C:\PerfLogs                 
+
+
+

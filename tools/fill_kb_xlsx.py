@@ -134,7 +134,8 @@ def main():
     sheet = get("--sheet", None)
     key = get("--key", None)
     out = get("--out", None)
-    data = get("--data", "implementation/kb_qa_dataset.json")
+    default_data = "09_阿里后台AI知识库/kb_qa_dataset.json" if os.path.exists("09_阿里后台AI知识库/kb_qa_dataset.json") else "implementation/kb_qa_dataset.json"
+    data = get("--data", default_data)
     start_row = int(get("--start-row", "3"))
 
     if not (sheet and key and out):

@@ -19,7 +19,7 @@
 - 转写→蒸馏分工：AI Studio 只转写（P1 prompt），蒸馏/入库/JSON 归 CodeBuddy（P2）；蒸馏只留事实，冲突并列「⚠ 冲突」，错误前提入「🔧 纠偏」，敏感标「🔒」。
 
 ## 工程约定
-- rules：`project_rules.md`（保真红线/F1-F4 忠实分级/商务英文/审校11条/质量门禁/反幻觉三查）、`trade-doc_rules.md`（R1-R15）；agent：trade-reviewer。框架版未确认内容用 `{{占位符}}` 禁代填；投喂外部平台前剔除 LOCAL 层。
+- rules：`project_rules.md`（保真红线/F1-F4 忠实分级/商务英文/审校11条/质量门禁/反幻觉三查）、`trade-doc_rules.md`（R1-R15）、`cooper_ops_persona.md`（**v2.1 终审，2026-10-26**：原件照录 + 置信度三级标注 / 底牌未锁不报价 / 防超期承诺 / 行程摸排锁客 / 供应链隔离 / 轨道 B Step 0 档案先行 / E1.2·E1.8 尾数池）；agent：trade-reviewer。框架版未确认内容用 `{{占位符}}` 禁代填；投喂外部平台前剔除 LOCAL 层。
 - skills：engineering-ops / humanize / prompt-sharpener / web-verify；`.codebuddy/CODEBUDDY.md`=自动加载入口。待建：trade-drafter、trade-term-keeper、biz-english-sop、corpus-builder、glossary.md。
 
 ## 工具链与环境坑（Windows/PowerShell）
@@ -38,7 +38,10 @@
 - 上架素材命名（09-19 确立）：`ats-<slug>-<描述>-<两位序号>.<原扩展名>`，全小写 ASCII+连字符。slug 表：pallet-shuttle-racking / heavy-duty-pallet-rack / heavy-duty-agv / cdd10r / cdd15n / cdd15rn-electric-stacker / bdd-electric-stacker / mobile-electric-hoist / hydraulic-scissor-stacker / 2ton-stationary-scissor-lift-table / 500kg-tilting-slab-table-cart / mecanum-wheel / forklift-drive-shaft / self-loading-truck / fork-hook-attachment(=SKU ATS-FFH1000 双叉套吊钩) / rubber-wheel。09-21 复核图片清晰化目录 466 文件 100% 规范（对照表在 `01_原始素材/产品发布素材/改名对照表_图片清晰化_20260919/`）。
 - 产品归属纠偏（09-19 MD5）：universial propeller=**叉车传动轴**；麦克纳姆轮夹 Weixin 513–529=传动轴重复图；CDD10R/260918-180051=AGV 场景图；氢燃料夹=绿色 telehandler 展会图。全目录重复 65 组 137 文件约 112MB（未删）。
 - 定价边界：14 号方法论系 AI 推算仅粗估不得定稿；顺序=先工厂实价再套系数公式；大件运杂费实付 ¥200–400；上架前必做竞品前 10 比价。BDD 口径：汇率 6.7、系数 1.2–1.3（按量递减）、单配置单链接×16 条。CBD15C 价格冲突未决（等厂家实价）。
+- **国别定价军规（10-09 入库，用户既有规则）**：目标国挂牌=基准价×系数：美/加/澳/新 +16%、英/德/法/意 +11%、阿联酋/沙特/新加坡 +8%，其他=基准。凡发品/报价/规格书涉及多国，定价区块必须同时输出国别矩阵；挂牌前做当地竞品前 10 比价。首例 ATS-AF2000 v6.2（镀锌 $1,428→$1,657/$1,585/$1,542）。
+- **定价默认动作（10-09 用户军规：凡发品/规格书/报价类交付，价格区不许留空等提醒）**：①无工厂实价→主动问价；有实价→立即按 Cooper 公式（汇率实时联网核验+1.5% 安全垫，系数 1.26–1.30/1.18–1.20/1.10–1.15）产出阶梯矩阵并落盘，实价入库后不得沿用反推值；②对外物料价格须过三道防火墙（锚点词/运费动态声明/FOB 引导）。首例：ATS-AF2000 v6.2（Sabrina 实价喷漆 ¥5,500 / 镀锌 ¥7,000，汇率 6.7367@2026-10-09）。
 - **汇率口径（09-22 核查，记录 `04_审核记录/联网核查记录_20260922.md`）**：USD/CNY 实测 **6.7102**（open.er-api，UTC 00:02 更新；欧洲央行 6.6954；中间价 6.7487、在岸 6.6955）→ 与 BDD 口径 6.7 吻合。**免费公开接口均为日更，没有分钟级实时行情**；对外报价/PI 汇率以**中行现汇价**或公司核算口径为准，且须注明汇率基准日。工作台 `SEED.fxFallback` 已刷新为 09-22 值并标注"非实时"（旧值 7.12 偏差 −5.8%，TRY/INR/PHP 等偏差 −16%~−34%，用旧值报价会吞毛利）。
+- **★ 汇率唯一权威源（10-16 用户定案，**取代上条仅"来源选择"部分**，上条的"日更、无分钟级行情""须注明基准日""安全垫"结论继续有效）**：汇率**以实时北京时间的中国货币网（`chinamoney.com.cn`，人民银行授权 CFETS 发布的人民币汇率中间价）为准**；**不再**以 open.er-api / frankfurter / jsDelivr / 搜索引擎摘要等第三方源作为报价依据。取数：`GET https://www.chinamoney.com.cn/r/cms/www/chinamoney/data/fx/ccpr.json`，或跑 `skills/fx-chinamoney/scripts/fetch_ccpr.py`（已验证）。中间价每日约 **09:15** 发布一次，周末/节假日取 `data.lastDate` 为数据日期；引用**必须同时写明数据日期与时刻**（例：`USD/CNY 6.7220 @ 2026-10-16 09:15 中国货币网`），禁止只写数字；成本核算仍留 **1%~1.5%** 安全垫；中间价 ≠ 银行结汇价，对外正式报价如公司另有核定汇率以公司口径为准但须注明基准日。首日实测 2026-10-16 USD/CNY 中间价 **6.7220**（技能 `skills/fx-chinamoney`）。
 - **阿里国际站官方规则库（语雀）已全量落盘（09-22）**：源 `alibabaproduct.yuque.com/hf48q2/tomcfg`（公开库）→ `00_Inbox/yuque_国际站商品空间/`（99 篇 md + 1043 图，约 1.06GB，图片已本地化）；更新：`yuque-dl "<url>" -d "<dir>" --incremental`。2 篇需登录未抓（Excel发品使用教程、商品卖点上线）。
 - 阿里硬门槛：主图 1:1（>640×640、≤1000×1000、≤5M、jpg/png）比例不合规即出局；详情图宽 ≥1200 只收 jpg/png。商品分组=自定义货架（三级、一级≤20、总数≤200）。卖点新规（09-16）：`Title: Content` 格式、大写开头、建议正好 5 条、≤2000 字符；**禁 `Φ` `%` `&` `/` `"` `•` 及手写序号**（`%`→Percent、`&`→and、`/`→to/or）；5 维度=核心亮点/重要功能/材质规格尺寸/场景体验/配件支持。多证书：最大风险「品证不符」，绑 1 张激活质量分；ISO9001 属体系证书发品处无法勾。定招「支持英国」由运费模板覆盖国家决定，全球统一美金价一律不勾。参数表对外遵 VDI 2198（`Φ` 可用），**阿里后台字段禁 `Φ`**。
 - **多语言标题三条约定（09-22 与外站 AI 锁定，存档 `06_Prompt/标题多语言设置笔记_20260922.md`）**：①多语言标题按阿里后台弹窗从上到下顺序**线性输出**（方便从上往下复制粘贴；弹窗真实顺序 `[待核]`——外站 AI 两份清单不一致：18 语种版英语打头 vs 17 语种版德语打头无英语，疑英语=主语言单独填，序号"19"系渲染错乱）；②标题一律**不加 "ATS"**；③字符**≤128**。下次发品须截后台弹窗图核实顺序。

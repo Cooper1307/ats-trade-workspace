@@ -1,0 +1,351 @@
+{
+  "schema_version": 1,
+  "_comment": "安全命令白名单正本。修改请优先用 scctl.py（会自动备份+校验 JSON）。redlines 为不可被白名单覆盖的硬红线层；rules 为 allow 层。",
+  "policy": {
+    "enabled": true,
+    "default_decision": "ask",
+    "on_config_error": "ask",
+    "meta_char_prefix_disabled": true,
+    "log_dir": ".codebuddy/audit",
+    "log_retention_months": 6,
+    "preview_chars": 400
+  },
+  "redlines": [
+    {
+      "id": "RD-001",
+      "pattern": "\\bgit\\s+add\\b.*?(?:^|\\s)(?:-A|--all)(?:\\s|$)",
+      "why": "禁 git add -A 盲提交（AGENTS.md 红线 6：必须先看清单再指定路径暂存）",
+      "enabled": true
+    },
+    {
+      "id": "RD-002",
+      "pattern": "\\bgit\\s+push\\b.*?(?:--force(?:-with-lease|-if-includes)?|-f)(?:\\s|$)",
+      "why": "永不 force push（AGENTS.md 红线 6）",
+      "enabled": true
+    },
+    {
+      "id": "RD-003",
+      "pattern": "\\bgit\\s+reset\\b.*?--hard\\b",
+      "why": "git reset --hard 会丢弃未提交改动，无回收站可救",
+      "enabled": true
+    },
+    {
+      "id": "RD-004",
+      "pattern": "\\bshutil\\.rmtree\\b|\\brmtree\\s*\\(",
+      "why": "本机 shim 下 shutil.rmtree 会失败并可能绕过回收站（AGENTS.md 红线 7：改用 os.remove/os.rmdir）",
+      "enabled": true
+    },
+    {
+      "id": "RD-005",
+      "pattern": "\\brm\\s+(?:-[a-zA-Z]*[rf][a-zA-Z]*\\s+){1,3}(?:/|/\\*|~|\\$HOME)(?:\\s|$)",
+      "why": "递归强制删除根目录/家目录，不可恢复",
+      "enabled": true
+    },
+    {
+      "id": "RD-006",
+      "pattern": "(?:^|[;&|]\\s*)(?:format|diskpart|mkfs|dd\\s+if=)",
+      "why": "磁盘格式化/分区工具，越权且不可逆",
+      "enabled": true
+    },
+    {
+      "id": "RD-007",
+      "pattern": "\\b(?:curl|wget)\\b[^;|&]*\\|\\s*(?:sudo\\s+)?(?:sh|bash|zsh|python3?|iex)\\b",
+      "why": "远程脚本管道直执，等于把执行权交给网络（供应链投毒常见手法）",
+      "enabled": true
+    },
+    {
+      "id": "RD-008",
+      "pattern": "\\b(?:iex|invoke-expression)\\b.*(?:irm|iwr|invoke-restmethod|invoke-webrequest|downloadstring)",
+      "why": "PowerShell 下载即执行的内存马模式",
+      "enabled": true
+    },
+    {
+      "id": "RD-009",
+      "pattern": "(?:^|[;&|]\\s*)(?:shutdown|reboot|halt)(?:\\s|$)",
+      "why": "关机/重启会中断长任务与未保存数据",
+      "enabled": true
+    },
+    {
+      "id": "RD-010",
+      "pattern": "\\bgit\\s+(?:filter-branch|filter-repo)\\b",
+      "why": "重写 Git 历史，需人工评估并先备份；误用将污染远端",
+      "enabled": true
+    },
+    {
+      "id": "RD-011",
+      "pattern": "\\bgit\\s+clean\\b.*-[a-zA-Z]*[fd]",
+      "why": "git clean -fd 会永久删除未跟踪文件（含刚生成的交付物）",
+      "enabled": true
+    },
+    {
+      "id": "RD-012",
+      "pattern": "--no-verify\\b",
+      "why": "跳过提交钩子等于绕过本工作区的检查闸门",
+      "enabled": true
+    },
+    {
+      "id": "RD-013",
+      "pattern": "-(?:enc|encodedcommand)\\b",
+      "why": "PowerShell 编码命令用于规避可读审计，拒绝执行",
+      "enabled": true
+    }
+  ],
+  "rules": [
+    {
+      "id": "W-001",
+      "match": "exact",
+      "cmd": "git status --porcelain",
+      "note": "状态盘点，只读",
+      "added": "2026-10-24",
+      "enabled": true
+    },
+    {
+      "id": "W-002",
+      "match": "exact",
+      "cmd": "git -c core.quotepath=false status --porcelain",
+      "note": "中文文件名状态盘点，只读",
+      "added": "2026-10-24",
+      "enabled": true
+    },
+    {
+      "id": "W-003",
+      "match": "exact",
+      "cmd": "git --no-pager status",
+      "note": "只读",
+      "added": "2026-10-24",
+      "enabled": true
+    },
+    {
+      "id": "W-004",
+      "match": "exact",
+      "cmd": "git diff --stat",
+      "note": "只读",
+      "added": "2026-10-24",
+      "enabled": true
+    },
+    {
+      "id": "W-005",
+      "match": "exact",
+      "cmd": "git diff --cached --stat",
+      "note": "只读",
+      "added": "2026-10-24",
+      "enabled": true
+    },
+    {
+      "id": "W-006",
+      "match": "exact",
+      "cmd": "git log -1",
+      "note": "只读",
+      "added": "2026-10-24",
+      "enabled": true
+    },
+    {
+      "id": "W-007",
+      "match": "exact",
+      "cmd": "git rev-parse --abbrev-ref HEAD",
+      "note": "只读，查当前分支",
+      "added": "2026-10-24",
+      "enabled": true
+    },
+    {
+      "id": "W-008",
+      "match": "exact",
+      "cmd": "pwd",
+      "note": "只读",
+      "added": "2026-10-24",
+      "enabled": true
+    },
+    {
+      "id": "W-009",
+      "match": "exact",
+      "cmd": "python --version",
+      "note": "只读",
+      "added": "2026-10-24",
+      "enabled": true
+    },
+    {
+      "id": "W-010",
+      "match": "exact",
+      "cmd": "node --version",
+      "note": "只读",
+      "added": "2026-10-24",
+      "enabled": true
+    },
+    {
+      "id": "W-011",
+      "match": "prefix",
+      "cmd": "git status *",
+      "note": "状态查询，只读；含元字符时前缀熔断",
+      "added": "2026-10-24",
+      "enabled": true
+    },
+    {
+      "id": "W-012",
+      "match": "prefix",
+      "cmd": "git -c core.quotepath=false status *",
+      "note": "中文文件名状态查询，只读",
+      "added": "2026-10-24",
+      "enabled": true
+    },
+    {
+      "id": "W-013",
+      "match": "prefix",
+      "cmd": "git --no-pager log *",
+      "note": "历史查询，只读",
+      "added": "2026-10-24",
+      "enabled": true
+    },
+    {
+      "id": "W-014",
+      "match": "prefix",
+      "cmd": "git log --oneline *",
+      "note": "历史查询，只读",
+      "added": "2026-10-24",
+      "enabled": true
+    },
+    {
+      "id": "W-015",
+      "match": "prefix",
+      "cmd": "git diff *",
+      "note": "差异查询，只读",
+      "added": "2026-10-24",
+      "enabled": true
+    },
+    {
+      "id": "W-016",
+      "match": "prefix",
+      "cmd": "git show *",
+      "note": "对象查看，只读",
+      "added": "2026-10-24",
+      "enabled": true
+    },
+    {
+      "id": "W-017",
+      "match": "prefix",
+      "cmd": "git ls-files *",
+      "note": "文件清单，只读",
+      "added": "2026-10-24",
+      "enabled": true
+    },
+    {
+      "id": "W-018",
+      "match": "prefix",
+      "cmd": "git blame *",
+      "note": "追责查询，只读",
+      "added": "2026-10-24",
+      "enabled": true
+    },
+    {
+      "id": "W-019",
+      "match": "prefix",
+      "cmd": "node tools/wb_audit.js *",
+      "note": "工作台静态审校（只读，退出码表达结果）",
+      "added": "2026-10-24",
+      "enabled": true
+    },
+    {
+      "id": "W-020",
+      "match": "prefix",
+      "cmd": "python -X utf8 tools/audit_ds_docs.py *",
+      "note": "D&S 单证回归审核（写一份报告 md，不改交付件）",
+      "added": "2026-10-24",
+      "enabled": true
+    },
+    {
+      "id": "W-021",
+      "match": "prefix",
+      "cmd": "python -X utf8 tools/audit_product_titles.py *",
+      "note": "标题合规审计（只读+报告）",
+      "added": "2026-10-24",
+      "enabled": true
+    },
+    {
+      "id": "W-022",
+      "match": "prefix",
+      "cmd": "python -X utf8 tools/audit_zhongling_invoice.py *",
+      "note": "中领发票审核（只读+报告）",
+      "added": "2026-10-24",
+      "enabled": true
+    },
+    {
+      "id": "W-023",
+      "match": "prefix",
+      "cmd": "python -X utf8 tools/dwg_dxf_audit.py *",
+      "note": "CAD 文字提取自审（只读+报告）",
+      "added": "2026-10-24",
+      "enabled": true
+    },
+    {
+      "id": "W-024",
+      "match": "prefix",
+      "cmd": "python -X utf8 tools/refs_scan.py *",
+      "note": "引用存在性体检（只读+报告）",
+      "added": "2026-10-24",
+      "enabled": true
+    },
+    {
+      "id": "W-025",
+      "match": "prefix",
+      "cmd": "python -X utf8 tools/struct_audit.py *",
+      "note": "结构审计（只读+报告）",
+      "added": "2026-10-24",
+      "enabled": true
+    },
+    {
+      "id": "W-026",
+      "match": "prefix",
+      "cmd": "python -X utf8 tools/qc_side_by_side.py *",
+      "note": "渲染比对 QC（产物落 _qc 目录，不动交付件）",
+      "added": "2026-10-24",
+      "enabled": true
+    },
+    {
+      "id": "W-027",
+      "match": "prefix",
+      "cmd": "python -X utf8 .codebuddy/skills/safe-command-guard/scripts/scctl.py *",
+      "note": "白名单自身的管理 CLI（check/explain/list/log/selftest）",
+      "added": "2026-10-24",
+      "enabled": true
+    },
+    {
+      "id": "W-028",
+      "match": "prefix",
+      "cmd": "ffprobe *",
+      "note": "媒体探测，只读",
+      "added": "2026-10-24",
+      "enabled": true
+    },
+    {
+      "id": "W-029",
+      "match": "prefix",
+      "cmd": "exiftool *",
+      "note": "元数据读取（默认只读；-overwrite_original 属写操作，未登记为精确规则）",
+      "added": "2026-10-24",
+      "enabled": true
+    },
+    {
+      "id": "W-030",
+      "match": "prefix",
+      "cmd": "jq *",
+      "note": "JSON 查询，只读",
+      "added": "2026-10-24",
+      "enabled": true
+    },
+    {
+      "id": "W-031",
+      "match": "prefix",
+      "cmd": "magick identify *",
+      "note": "图像属性查询，只读",
+      "added": "2026-10-24",
+      "enabled": true
+    },
+    {
+      "id": "W-032",
+      "match": "prefix",
+      "cmd": "python -X utf8 tools/audit_ds_docs.py --dump *",
+      "note": "同上，显式固定 --dump 调试口径",
+      "added": "2026-10-24",
+      "enabled": true
+    }
+  ]
+}

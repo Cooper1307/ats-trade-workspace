@@ -1,0 +1,20 @@
+{
+  "clean_time": "2026-10-18 13:01:49",
+  "drive": "D",
+  "moved_to_trash": [
+    {
+      "category": "cache_dir",
+      "path": "D:\\MyData\\WPS云盘\\1528353279\\WPS云盘\\wps云同步笔记\\2026年4月12日\\大三下\\计算机辅助翻译\\week4\\.venv\\Lib\\site-packages\\pip\\_vendor\\tomli\\__pycache__",
+      "is_dir": true,
+      "size": 0
+    }
+  ],
+  "failed": [
+    {
+      "path": "D:\\MyData\\WPS云盘\\1528353279\\WPS云盘\\wps云同步笔记\\001.【英语】\\000.usbcopyer\\2-501-郑小燕-usb-copyer\\大二英语听力3\\OLD听力3\\全新版大学英语 视听说教程3 Unit 4 PPT课件\\全新版大学英语视听说教程3 PPT Unit4\\Part 5 Presentation\\Thumbs.db",
+      "error": "[WinError 5] Access is denied.: ['D:\\\\MyData\\\\WPS云盘\\\\1528353279\\\\WPS云盘\\\\wps云同步笔记\\\\001.【英语】\\\\000.usbcopyer\\\\2-501-郑小燕-usb"
+    }
+  ],
+  "recycle_bin_emptied_bytes": 0,
+  "note": "已送入回收站的文件尚未真正释放空间；运行 `empty-recycle` 或清空回收站后才会释放。"
+}

@@ -1,0 +1,52 @@
+# CODEBUDDY.md（项目记忆 · 自动加载）
+
+> 本文件供 CodeBuddy 自动加载，作为项目级记忆入口。详细规范见 `.codebuddy/memory/MEMORY.md` 与各 `rules/` 文件。
+> 来源：依据 CodeBuddy 官方 `.codebuddy` 目录结构最佳实践补建（原工作区缺少此自动加载入口）。
+
+## 项目概览
+
+- **主体**：武汉艾特斯进出口贸易有限公司（ATS INTERNATIONAL TRADING）
+- **业务**：工业设备与工程机械出海供应链（电动叉车整机 + 900+ SKU 易损配件）
+- **市场**：欧洲、中东、北非
+- **主要平台**：阿里国际站（Alibaba.com）——上架/定价/标题卖点规则以该平台为准（详见 `03_distilled/10_*`、`14_*`）
+- **工作区**：`D:\MyData\projects\01-活跃项目\07_外贸业务`
+
+## 关键约定（速查）
+
+- **保真红线 / 审核分级 / 商务英文标准**：`rules/project_rules.md`
+- **单证专项 R1–R15**：`rules/trade-doc_rules.md`
+- **Cooper 操盘手人设与交付协议 v2.1（MUST）**：`rules/cooper_ops_persona.md`——涉及上架方案/改图指令/买家回访 CRM/报价定价/对外话术时先读；轨道 A（发品全量文档）与轨道 B（回访 4 段结构）严禁串轨；只增不减、版本递增、免责声明兜底；**v2.1 增补**：置信度三级标注（高·已核实／中·行业基准／低·待核验，追至文末《交办件存证》）、底牌未锁绝不报价、防超期承诺与弹性交期、供应链与买家绝对隔离、买家档案先行看人下菜（轨道 B Step 0）、E1.2/E1.8 尾数池
+- **审核 agent**：`agents/trade-reviewer.md`（字段 / 英文质量 / 反幻觉三维度）
+- **工程防坑**：`skills/engineering-ops/`
+- **联网核查**：`skills/web-verify/`；**需求澄清**：`skills/prompt-sharpener/`
+- **★ 汇率唯一权威源（2026-10-16 用户定案）**：`skills/fx-chinamoney/`——汇率**以实时北京时间的中国货币网（`chinamoney.com.cn`，人民银行授权 CFETS 人民币汇率中间价）为准**；取数 `scripts/fetch_ccpr.py`，引用须注明数据日期与时刻，核算留 1%~1.5% 安全垫。**禁止**用 open.er-api / frankfurter / 搜索引擎摘要等第三方源报价
+- **改图指令封装**：`skills/image-edit-brief/`（主图/详情图中文改图需求 → 英文 image editing prompt + 中文对照表）
+- **视觉风格规范（瑞士风格 Swiss Style）**：`skills/swiss-style-design/`（12 栏网格 / 只用 400+700 两字重 / 全左对齐 / 黑+米白+单一强调红 `#DA291C` / 平涂细线；品牌标识颜色为唯一例外）。配套电子名片套件在 `名片/`：**经典四版** `card_A_platform_safe / card_B_whatsapp / card_C_wechat / card_D_wechat_cn` + **瑞士四版** `card_sw_A/B/C/D_*`（一版一页，共用 `card.css`），二维码生成 `make_qr.py` 与解码自检 `check_qr.py`
+- **★ 利益承诺拦截闸门（常驻，2026-10-26）**：`.codebuddy/skills/commitment-guard/SKILL.md`——涉及钱/货/税/期/责/权的对客表述先过闸，不得替公司让利、不得替用户承诺；五条硬禁 + `【承诺核对】`块 + 发前六问；常驻条款在 `rules/project_rules.md`（LOCAL 完整版 + UNIVERSAL 精简版）
+- **技能总索引（新增技能必登记）**：`.codebuddy/skills/README.md`——全量技能、触发场景与调用速查
+- **业务数据入口（2026-10-16 导入）**：
+  - `skills/ats-b2b-memory/` → 在谈项目底牌与状态索引，路由到 `03_distilled/ATS业务交接档案/`（四份会话交接档案，含工厂底价/货代协议/报价台账；🔒 敏感，对外严禁引用）
+  - `skills/ats-alibaba-kb/` → 阿里生意助手知识库语料与统一商务口径（交期 7-8/15-25 工作日、付款 30/70、质保 12 个月、≥$800 免运费送仓）；**正本在 `implementation/`**，技能只做路由
+  - `skills/match-my-writing-style/` → 写作风格路由（邮件/移动端/中文分渠道），个人风格卡在 `style_card.md`
+- **蒸馏真源**：`03_distilled/`（`data/ats_master.json` 机器可读主数据）
+- **记忆系统**：`.codebuddy/memory/`（MEMORY.md 长期 + 每日日志）
+
+## 数据落盘（用户硬性要求）
+
+- 全部数据尽量留 D 盘：OneDrive Personal=`D:\MyData\OneDrive`；工作区=`D:\MyData\projects\...`；OneDrive Business1=`D:\MyData\OneDriveBusiness1`；坚果云登录时同步目录指 D 盘。
+
+## 常用命令
+
+- **工具选型铁律：优先用通用 CLI 工具，不写一次性脚本**（可复用 / 可批处理 / 不重复造轮子）。详见 `skills/engineering-ops/SKILL.md` §工具选型。
+- 图片批量转 1:1：`tools/img_1x1.ps1 -In "目录" -Size 1000 -Bg 0xFFFFFF`（封装 ffmpeg，输出到独立目录，**原图不覆盖**）。
+- 常用 CLI：图片 `ffmpeg` / `magick`；元数据 `exiftool`；PDF 取字 `fitz`(PyMuPDF)；文档转换 `pandoc`；JSON `jq`。
+- 装 CLI 工具（非管理员）：`winget install --id <id> --scope user --accept-source-agreements --accept-package-agreements --disable-interactivity`（装完需刷新 PATH）。
+- 安装 Python 包用 `python -m pip`。
+- 删除文件用 `os.remove`+`os.rmdir`，**勿用 `shutil.rmtree`**（CodeBuddy shim 转回收站会失败）。
+
+## 协作红线（给 AI）
+
+- 外贸单证**零度忠实**：不擅自改写原文/数据；核查与审核结论一律 `[建议]`，终裁权在用户。
+- 时效敏感事务以 `03_distilled/02_客户档案.md` 中的截单/船期为准，用户提及优先处理。
+
+> 工程细节见 `implementation.md` / `todo.md` / `CHANGELOG.md`；长期记忆见 `.codebuddy/memory/MEMORY.md`。

@@ -1,0 +1,192 @@
+﻿{
+    "timestamp":  "2026-10-26T18:07:36",
+    "mode":  "Clean",
+    "machine":  "LAPTOP-PESLKVVB",
+    "user":  "Lenovo",
+    "isAdmin":  false,
+    "os":  "Microsoft Windows 11 Pro 10.0.22631",
+    "freeBeforeGB":  1.6,
+    "freeAfterGB":  1.66,
+    "deltaGB":  0.06,
+    "totalReclaimableBytes":  82280343,
+    "recycleBinIncluded":  false,
+    "categories":  [
+                       {
+                           "name":  "user-temp",
+                           "label":  "User temp files",
+                           "sizeBytes":  4588734,
+                           "files":  218,
+                           "freedBytes":  504954,
+                           "items":  3,
+                           "errors":  30,
+                           "targets":  [
+                                           "C:\\Users\\Lenovo\\AppData\\Local\\Temp",
+                                           "C:\\Users\\Lenovo\\AppData\\Local\\Temp"
+                                       ]
+                       },
+                       {
+                           "name":  "windows-temp",
+                           "label":  "Windows temp files",
+                           "sizeBytes":  0,
+                           "files":  0,
+                           "freedBytes":  0,
+                           "items":  0,
+                           "errors":  0,
+                           "targets":  [
+                                           "C:\\Windows\\Temp"
+                                       ]
+                       },
+                       {
+                           "name":  "browser-cache",
+                           "label":  "Browser caches (Edge/Chrome/Firefox/Brave)",
+                           "sizeBytes":  66446285,
+                           "files":  999,
+                           "freedBytes":  66337728,
+                           "items":  4,
+                           "errors":  2,
+                           "targets":  [
+                                           "C:\\Users\\Lenovo\\AppData\\Local\\Microsoft\\Edge\\User Data\\Default\\Cache",
+                                           "C:\\Users\\Lenovo\\AppData\\Local\\Microsoft\\Edge\\User Data\\Profile 1\\Cache",
+                                           "C:\\Users\\Lenovo\\AppData\\Local\\Microsoft\\Edge\\User Data\\Default\\Code Cache",
+                                           "C:\\Users\\Lenovo\\AppData\\Local\\Microsoft\\Edge\\User Data\\Profile 1\\Code Cache",
+                                           "C:\\Users\\Lenovo\\AppData\\Local\\Microsoft\\Edge\\User Data\\Default\\GPUCache",
+                                           "C:\\Users\\Lenovo\\AppData\\Local\\Microsoft\\Edge\\User Data\\Profile 1\\GPUCache",
+                                           "C:\\Users\\Lenovo\\AppData\\Local\\Microsoft\\Edge\\User Data\\Default\\Service Worker\\CacheStorage",
+                                           "C:\\Users\\Lenovo\\AppData\\Local\\Microsoft\\Edge\\User Data\\Profile 1\\Service Worker\\CacheStorage",
+                                           "C:\\Users\\Lenovo\\AppData\\Local\\Google\\Chrome\\User Data\\Default\\Cache",
+                                           "C:\\Users\\Lenovo\\AppData\\Local\\Google\\Chrome\\User Data\\Profile 1\\Cache",
+                                           "C:\\Users\\Lenovo\\AppData\\Local\\Google\\Chrome\\User Data\\Profile 3\\Cache",
+                                           "C:\\Users\\Lenovo\\AppData\\Local\\Google\\Chrome\\User Data\\Profile 4\\Cache",
+                                           "C:\\Users\\Lenovo\\AppData\\Local\\Google\\Chrome\\User Data\\Default\\Code Cache",
+                                           "C:\\Users\\Lenovo\\AppData\\Local\\Google\\Chrome\\User Data\\Profile 1\\Code Cache",
+                                           "C:\\Users\\Lenovo\\AppData\\Local\\Google\\Chrome\\User Data\\Profile 3\\Code Cache",
+                                           "C:\\Users\\Lenovo\\AppData\\Local\\Google\\Chrome\\User Data\\Profile 4\\Code Cache",
+                                           "C:\\Users\\Lenovo\\AppData\\Local\\Google\\Chrome\\User Data\\System Profile\\Code Cache",
+                                           "C:\\Users\\Lenovo\\AppData\\Local\\Google\\Chrome\\User Data\\Default\\GPUCache",
+                                           "C:\\Users\\Lenovo\\AppData\\Local\\Google\\Chrome\\User Data\\Profile 1\\GPUCache",
+                                           "C:\\Users\\Lenovo\\AppData\\Local\\Google\\Chrome\\User Data\\Profile 3\\GPUCache",
+                                           "C:\\Users\\Lenovo\\AppData\\Local\\Google\\Chrome\\User Data\\Profile 4\\GPUCache",
+                                           "C:\\Users\\Lenovo\\AppData\\Local\\Google\\Chrome\\User Data\\Profile 1\\Service Worker\\CacheStorage",
+                                           "C:\\Users\\Lenovo\\AppData\\Local\\Google\\Chrome\\User Data\\Profile 4\\Service Worker\\CacheStorage"
+                                       ]
+                       },
+                       {
+                           "name":  "ide-cache",
+                           "label":  "Editor / CLI caches (VS Code)",
+                           "sizeBytes":  0,
+                           "files":  0,
+                           "freedBytes":  0,
+                           "items":  0,
+                           "errors":  0,
+                           "targets":  [
+                                           "C:\\Users\\Lenovo\\AppData\\Roaming\\Code\\Cache",
+                                           "C:\\Users\\Lenovo\\AppData\\Roaming\\Code\\CachedData",
+                                           "C:\\Users\\Lenovo\\AppData\\Roaming\\Code\\GPUCache",
+                                           "C:\\Users\\Lenovo\\AppData\\Roaming\\Code\\logs"
+                                       ]
+                       },
+                       {
+                           "name":  "thumbnail-cache",
+                           "label":  "Explorer thumbnail cache",
+                           "sizeBytes":  9452472,
+                           "files":  30,
+                           "freedBytes":  0,
+                           "items":  30,
+                           "errors":  0,
+                           "targets":  [
+                                           "C:\\Users\\Lenovo\\AppData\\Local\\Microsoft\\Windows\\Explorer\\thumbcache_1280.db",
+                                           "C:\\Users\\Lenovo\\AppData\\Local\\Microsoft\\Windows\\Explorer\\thumbcache_16.db",
+                                           "C:\\Users\\Lenovo\\AppData\\Local\\Microsoft\\Windows\\Explorer\\thumbcache_1920.db",
+                                           "C:\\Users\\Lenovo\\AppData\\Local\\Microsoft\\Windows\\Explorer\\thumbcache_256.db",
+                                           "C:\\Users\\Lenovo\\AppData\\Local\\Microsoft\\Windows\\Explorer\\thumbcache_2560.db",
+                                           "C:\\Users\\Lenovo\\AppData\\Local\\Microsoft\\Windows\\Explorer\\thumbcache_32.db",
+                                           "C:\\Users\\Lenovo\\AppData\\Local\\Microsoft\\Windows\\Explorer\\thumbcache_48.db",
+                                           "C:\\Users\\Lenovo\\AppData\\Local\\Microsoft\\Windows\\Explorer\\thumbcache_768.db",
+                                           "C:\\Users\\Lenovo\\AppData\\Local\\Microsoft\\Windows\\Explorer\\thumbcache_96.db",
+                                           "C:\\Users\\Lenovo\\AppData\\Local\\Microsoft\\Windows\\Explorer\\thumbcache_custom_stream.db",
+                                           "C:\\Users\\Lenovo\\AppData\\Local\\Microsoft\\Windows\\Explorer\\thumbcache_exif.db",
+                                           "C:\\Users\\Lenovo\\AppData\\Local\\Microsoft\\Windows\\Explorer\\thumbcache_idx.db",
+                                           "C:\\Users\\Lenovo\\AppData\\Local\\Microsoft\\Windows\\Explorer\\thumbcache_sr.db",
+                                           "C:\\Users\\Lenovo\\AppData\\Local\\Microsoft\\Windows\\Explorer\\thumbcache_wide.db",
+                                           "C:\\Users\\Lenovo\\AppData\\Local\\Microsoft\\Windows\\Explorer\\thumbcache_wide_alternate.db",
+                                           "C:\\Users\\Lenovo\\AppData\\Local\\Microsoft\\Windows\\Explorer\\iconcache_1280.db",
+                                           "C:\\Users\\Lenovo\\AppData\\Local\\Microsoft\\Windows\\Explorer\\iconcache_16.db",
+                                           "C:\\Users\\Lenovo\\AppData\\Local\\Microsoft\\Windows\\Explorer\\iconcache_1920.db",
+                                           "C:\\Users\\Lenovo\\AppData\\Local\\Microsoft\\Windows\\Explorer\\iconcache_256.db",
+                                           "C:\\Users\\Lenovo\\AppData\\Local\\Microsoft\\Windows\\Explorer\\iconcache_2560.db",
+                                           "C:\\Users\\Lenovo\\AppData\\Local\\Microsoft\\Windows\\Explorer\\iconcache_32.db",
+                                           "C:\\Users\\Lenovo\\AppData\\Local\\Microsoft\\Windows\\Explorer\\iconcache_48.db",
+                                           "C:\\Users\\Lenovo\\AppData\\Local\\Microsoft\\Windows\\Explorer\\iconcache_768.db",
+                                           "C:\\Users\\Lenovo\\AppData\\Local\\Microsoft\\Windows\\Explorer\\iconcache_96.db",
+                                           "C:\\Users\\Lenovo\\AppData\\Local\\Microsoft\\Windows\\Explorer\\iconcache_custom_stream.db",
+                                           "C:\\Users\\Lenovo\\AppData\\Local\\Microsoft\\Windows\\Explorer\\iconcache_exif.db",
+                                           "C:\\Users\\Lenovo\\AppData\\Local\\Microsoft\\Windows\\Explorer\\iconcache_idx.db",
+                                           "C:\\Users\\Lenovo\\AppData\\Local\\Microsoft\\Windows\\Explorer\\iconcache_sr.db",
+                                           "C:\\Users\\Lenovo\\AppData\\Local\\Microsoft\\Windows\\Explorer\\iconcache_wide.db",
+                                           "C:\\Users\\Lenovo\\AppData\\Local\\Microsoft\\Windows\\Explorer\\iconcache_wide_alternate.db"
+                                       ]
+                       },
+                       {
+                           "name":  "crash-dumps",
+                           "label":  "Crash dumps and minidumps",
+                           "sizeBytes":  0,
+                           "files":  0,
+                           "freedBytes":  0,
+                           "items":  0,
+                           "errors":  0,
+                           "targets":  [
+                                           "C:\\Users\\Lenovo\\AppData\\Local\\CrashDumps"
+                                       ]
+                       },
+                       {
+                           "name":  "error-reporting",
+                           "label":  "Windows Error Reporting queue",
+                           "sizeBytes":  0,
+                           "files":  0,
+                           "freedBytes":  0,
+                           "items":  0,
+                           "errors":  0,
+                           "targets":  [
+                                           "C:\\ProgramData\\Microsoft\\Windows\\WER\\ReportQueue",
+                                           "C:\\ProgramData\\Microsoft\\Windows\\WER\\ReportArchive"
+                                       ]
+                       },
+                       {
+                           "name":  "windows-update-cache",
+                           "label":  "Windows Update download cache",
+                           "sizeBytes":  198542,
+                           "files":  3,
+                           "freedBytes":  0,
+                           "items":  0,
+                           "errors":  13,
+                           "targets":  [
+                                           "C:\\Windows\\SoftwareDistribution\\Download"
+                                       ]
+                       },
+                       {
+                           "name":  "delivery-optimization",
+                           "label":  "Delivery Optimization cache",
+                           "sizeBytes":  0,
+                           "files":  0,
+                           "freedBytes":  0,
+                           "items":  0,
+                           "errors":  0,
+                           "targets":  [
+
+                                       ]
+                       },
+                       {
+                           "name":  "windows-logs",
+                           "label":  "CBS / DISM service logs",
+                           "sizeBytes":  1594310,
+                           "files":  2,
+                           "freedBytes":  0,
+                           "items":  0,
+                           "errors":  2,
+                           "targets":  [
+                                           "C:\\Windows\\Logs\\CBS",
+                                           "C:\\Windows\\Logs\\DISM"
+                                       ]
+                       }
+                   ]
+}

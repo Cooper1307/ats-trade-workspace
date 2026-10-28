@@ -1,0 +1,16 @@
+﻿{
+    "timestamp":  "2026-10-26T18:06:53",
+    "mode":  "Scan",
+    "machine":  "LAPTOP-PESLKVVB",
+    "user":  "Lenovo",
+    "isAdmin":  false,
+    "os":  "Microsoft Windows 11 Pro 10.0.22631",
+    "freeBeforeGB":  1.6,
+    "freeAfterGB":  1.6,
+    "deltaGB":  0,
+    "totalReclaimableBytes":  null,
+    "recycleBinIncluded":  false,
+    "categories":  [
+
+                   ]
+}

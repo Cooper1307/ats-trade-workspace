@@ -1,0 +1,163 @@
+{
+  "version": "1.0",
+  "updated": "2026-10-26",
+  "note": "level 1 = safe default, level 2 = opt-in only. Never add personal folders here.",
+  "categories": [
+    {
+      "name": "user-temp",
+      "label": "User temp files",
+      "level": 1,
+      "requiresAdmin": false,
+      "keepRecentHours": 24,
+      "paths": [
+        "%TEMP%",
+        "%LOCALAPPDATA%\\Temp"
+      ],
+      "files": []
+    },
+    {
+      "name": "windows-temp",
+      "label": "Windows temp files",
+      "level": 1,
+      "requiresAdmin": true,
+      "keepRecentHours": 24,
+      "paths": [
+        "C:\\Windows\\Temp"
+      ],
+      "files": []
+    },
+    {
+      "name": "browser-cache",
+      "label": "Browser caches (Edge/Chrome/Firefox/Brave)",
+      "level": 1,
+      "requiresAdmin": false,
+      "keepRecentHours": 0,
+      "paths": [
+        "%LOCALAPPDATA%\\Microsoft\\Edge\\User Data\\*\\Cache",
+        "%LOCALAPPDATA%\\Microsoft\\Edge\\User Data\\*\\Code Cache",
+        "%LOCALAPPDATA%\\Microsoft\\Edge\\User Data\\*\\GPUCache",
+        "%LOCALAPPDATA%\\Microsoft\\Edge\\User Data\\*\\Service Worker\\CacheStorage",
+        "%LOCALAPPDATA%\\Google\\Chrome\\User Data\\*\\Cache",
+        "%LOCALAPPDATA%\\Google\\Chrome\\User Data\\*\\Code Cache",
+        "%LOCALAPPDATA%\\Google\\Chrome\\User Data\\*\\GPUCache",
+        "%LOCALAPPDATA%\\Google\\Chrome\\User Data\\*\\Service Worker\\CacheStorage",
+        "%LOCALAPPDATA%\\BraveSoftware\\Brave-Browser\\User Data\\*\\Cache",
+        "%LOCALAPPDATA%\\BraveSoftware\\Brave-Browser\\User Data\\*\\Code Cache",
+        "%APPDATA%\\Mozilla\\Firefox\\Profiles\\*\\cache2"
+      ],
+      "files": []
+    },
+    {
+      "name": "ide-cache",
+      "label": "Editor / CLI caches (VS Code)",
+      "level": 1,
+      "requiresAdmin": false,
+      "keepRecentHours": 0,
+      "paths": [
+        "%APPDATA%\\Code\\Cache",
+        "%APPDATA%\\Code\\CachedData",
+        "%APPDATA%\\Code\\GPUCache",
+        "%APPDATA%\\Code\\logs"
+      ],
+      "files": []
+    },
+    {
+      "name": "thumbnail-cache",
+      "label": "Explorer thumbnail cache",
+      "level": 1,
+      "requiresAdmin": false,
+      "keepRecentHours": 0,
+      "paths": [],
+      "files": [
+        "%LOCALAPPDATA%\\Microsoft\\Windows\\Explorer\\thumbcache_*.db",
+        "%LOCALAPPDATA%\\Microsoft\\Windows\\Explorer\\iconcache_*.db"
+      ]
+    },
+    {
+      "name": "crash-dumps",
+      "label": "Crash dumps and minidumps",
+      "level": 1,
+      "requiresAdmin": false,
+      "keepRecentHours": 0,
+      "paths": [
+        "%LOCALAPPDATA%\\CrashDumps"
+      ],
+      "files": [
+        "C:\\Windows\\MEMORY.DMP",
+        "C:\\Windows\\Minidump\\*.dmp"
+      ]
+    },
+    {
+      "name": "error-reporting",
+      "label": "Windows Error Reporting queue",
+      "level": 1,
+      "requiresAdmin": false,
+      "keepRecentHours": 0,
+      "paths": [
+        "%PROGRAMDATA%\\Microsoft\\Windows\\WER\\ReportQueue",
+        "%PROGRAMDATA%\\Microsoft\\Windows\\WER\\ReportArchive",
+        "%LOCALAPPDATA%\\Microsoft\\Windows\\WER"
+      ],
+      "files": []
+    },
+    {
+      "name": "windows-update-cache",
+      "label": "Windows Update download cache",
+      "level": 1,
+      "requiresAdmin": true,
+      "keepRecentHours": 0,
+      "paths": [
+        "C:\\Windows\\SoftwareDistribution\\Download"
+      ],
+      "files": []
+    },
+    {
+      "name": "delivery-optimization",
+      "label": "Delivery Optimization cache",
+      "level": 1,
+      "requiresAdmin": false,
+      "keepRecentHours": 0,
+      "paths": [
+        "%PROGRAMDATA%\\Microsoft\\Windows\\DeliveryOptimization\\Cache",
+        "C:\\Windows\\ServiceProfiles\\NetworkService\\AppData\\Local\\Microsoft\\Windows\\DeliveryOptimization\\Cache"
+      ],
+      "files": []
+    },
+    {
+      "name": "windows-logs",
+      "label": "CBS / DISM service logs",
+      "level": 1,
+      "requiresAdmin": true,
+      "keepRecentHours": 0,
+      "paths": [
+        "C:\\Windows\\Logs\\CBS",
+        "C:\\Windows\\Logs\\DISM"
+      ],
+      "files": []
+    },
+    {
+      "name": "prefetch",
+      "label": "Prefetch traces",
+      "level": 2,
+      "requiresAdmin": true,
+      "keepRecentHours": 0,
+      "paths": [
+        "C:\\Windows\\Prefetch"
+      ],
+      "files": []
+    },
+    {
+      "name": "package-cache",
+      "label": "npm / pip / yarn download caches",
+      "level": 2,
+      "requiresAdmin": false,
+      "keepRecentHours": 0,
+      "paths": [
+        "%LOCALAPPDATA%\\npm-cache",
+        "%LOCALAPPDATA%\\pip\\Cache",
+        "%LOCALAPPDATA%\\Yarn\\Cache"
+      ],
+      "files": []
+    }
+  ]
+}

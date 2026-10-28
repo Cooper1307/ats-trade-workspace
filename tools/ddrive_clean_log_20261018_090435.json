@@ -1,0 +1,108 @@
+{
+  "clean_time": "2026-10-18 09:04:35",
+  "drive": "D",
+  "moved_to_trash": [
+    {
+      "category": "safe_file",
+      "path": "D:\\MyData\\WPS云盘\\1528353279\\WPS云盘\\wps云同步笔记\\001.【英语】\\000.usbcopyer\\2-501-郑小燕-usb-copyer\\大二英语听力3\\OLD听力3\\全新版大学英语 视听说教程3 Unit 4 PPT课件\\全新版大学英语视听说教程3 PPT Unit4\\Thumbs.db",
+      "is_dir": false,
+      "size": 100352
+    },
+    {
+      "category": "safe_file",
+      "path": "D:\\MyData\\WPS云盘\\1528353279\\WPS云盘\\wps云同步笔记\\001.【英语】\\000.usbcopyer\\2-501-郑小燕-usb-copyer\\大二英语听力3\\OLD听力3\\全新版大学英语 视听说教程3 Unit 4 PPT课件\\全新版大学英语视听说教程3 PPT Unit4\\Part 1 Listening\\Thumbs.db",
+      "is_dir": false,
+      "size": 13824
+    },
+    {
+      "category": "safe_file",
+      "path": "D:\\MyData\\WPS云盘\\1528353279\\WPS云盘\\wps云同步笔记\\001.【英语】\\000.usbcopyer\\2-501-郑小燕-usb-copyer\\大二英语听力3\\OLD听力3\\全新版大学英语 视听说教程3 Unit 4 PPT课件\\全新版大学英语视听说教程3 PPT Unit4\\Part 3 Speaking\\Thumbs.db",
+      "is_dir": false,
+      "size": 68608
+    },
+    {
+      "category": "safe_file",
+      "path": "D:\\MyData\\WPS云盘\\1528353279\\WPS云盘\\wps云同步笔记\\001.【英语】\\000.usbcopyer\\2-501-郑小燕-usb-copyer\\大二英语听力3\\OLD听力3\\全新版大学英语 视听说教程3 Unit 4 PPT课件\\全新版大学英语视听说教程3 PPT Unit4\\Part 4 TEDTalks\\Thumbs.db",
+      "is_dir": false,
+      "size": 20480
+    },
+    {
+      "category": "safe_file",
+      "path": "D:\\MyData\\WPS云盘\\1528353279\\WPS云盘\\wps云同步笔记\\001.【英语】\\000.usbcopyer\\2-501-郑小燕-usb-copyer\\大二英语听力3\\OLD听力3\\全新版大学英语 视听说教程3 Unit 4 PPT课件\\全新版大学英语视听说教程3 PPT Unit4\\Part 5 Presentation\\Thumbs.db",
+      "is_dir": false,
+      "size": 13312
+    }
+  ],
+  "failed": [
+    {
+      "path": "D:\\MyData\\projects\\02-开发AI\\xuexiaokecheng\\daxueshengchuangyejichu\\智慧树作业信息\\第五次作业信息和原件\\原资源及其pdf化后原件-为AI清洗前的文件\\~$个教学实践环节---创业计划路演评分表（新）.doc",
+      "error": "[WinError 2] The system cannot find the file specified.: ['D:\\\\MyData\\\\projects\\\\02-开发AI\\\\xuexiaokecheng\\\\daxueshengchua"
+    },
+    {
+      "path": "D:\\MyData\\projects\\02-开发AI\\xuexiaokecheng\\gaojiyingyu\\materials\\textbook\\~$英语阅读教程_上.docx",
+      "error": "[WinError 2] The system cannot find the file specified.: ['D:\\\\MyData\\\\projects\\\\02-开发AI\\\\xuexiaokecheng\\\\gaojiyingyu\\\\m"
+    },
+    {
+      "path": "D:\\MyData\\projects\\02-开发AI\\xuexiaokecheng\\语言实践备份\\yuyanshijian\\燕云十六声项目区\\~$计划书（报纸项目｜燕云十六声）project_plan_local_2025-10-13.docx",
+      "error": "[WinError 2] The system cannot find the file specified.: ['D:\\\\MyData\\\\projects\\\\02-开发AI\\\\xuexiaokecheng\\\\语言实践备份\\\\yuyans"
+    },
+    {
+      "path": "D:\\MyData\\projects\\05-历史归档\\归档\\人工智能AI\\邱锡鹏\\~$神经网络与深度学习-3小时.pptx",
+      "error": "[WinError 2] The system cannot find the file specified.: ['D:\\\\MyData\\\\projects\\\\05-历史归档\\\\归档\\\\人工智能AI\\\\邱锡鹏\\\\~$神经网络与深度学习-3"
+    },
+    {
+      "path": "D:\\MyData\\projects\\05-历史归档\\第三次小组作业\\智慧树信息\\~$个教学实践环节（校园销售体验）分享评分表24.4.8.doc",
+      "error": "[WinError 2] The system cannot find the file specified.: ['D:\\\\MyData\\\\projects\\\\05-历史归档\\\\第三次小组作业\\\\智慧树信息\\\\~$个教学实践环节（校园销售"
+    },
+    {
+      "path": "D:\\MyData\\projects\\05-历史归档\\第三次小组作业\\智慧树信息\\~$小组3-双创.pptx",
+      "error": "[WinError 2] The system cannot find the file specified.: ['D:\\\\MyData\\\\projects\\\\05-历史归档\\\\第三次小组作业\\\\智慧树信息\\\\~$小组3-双创.pptx'"
+    },
+    {
+      "path": "D:\\MyData\\projects\\05-历史归档\\第三次小组作业\\智慧树信息\\~$小组4-勇敢纽纽小组摆摊.pptx",
+      "error": "[WinError 2] The system cannot find the file specified.: ['D:\\\\MyData\\\\projects\\\\05-历史归档\\\\第三次小组作业\\\\智慧树信息\\\\~$小组4-勇敢纽纽小组摆摊"
+    },
+    {
+      "path": "D:\\MyData\\WPS云盘\\1528353279\\WPS云盘\\~$文稿(16).docx",
+      "error": "[WinError 2] The system cannot find the file specified.: ['D:\\\\MyData\\\\WPS云盘\\\\1528353279\\\\WPS云盘\\\\~$文稿(16).docx']"
+    },
+    {
+      "path": "D:\\MyData\\WPS云盘\\1528353279\\WPS云盘\\wps云同步笔记\\001.【英语】\\000.usbcopyer\\2-501-郑小燕-usb-copyer\\大二英语听力3\\OLD听力3\\全新版大学英语 视听说教程3 Unit 4 PPT课件\\全新版大学英语视听说教程3 PPT Unit4\\Part 2 Extended Listening\\Thumbs.db",
+      "error": "[WinError 2] The system cannot find the file specified.: ['D:\\\\MyData\\\\WPS云盘\\\\1528353279\\\\WPS云盘\\\\wps云同步笔记\\\\001.【英语】\\\\000"
+    },
+    {
+      "path": "D:\\MyData\\WPS云盘\\1528353279\\WPS云盘\\wps云同步笔记\\001.【英语】\\001.学校课程\\2024英语专业课程大纲装订成册版\\~$算机辅助翻译.docx",
+      "error": "[WinError 2] The system cannot find the file specified.: ['D:\\\\MyData\\\\WPS云盘\\\\1528353279\\\\WPS云盘\\\\wps云同步笔记\\\\001.【英语】\\\\001"
+    },
+    {
+      "path": "D:\\MyData\\WPS云盘\\1528353279\\WPS云盘\\wps云同步笔记\\001.【英语】\\001.学校课程\\2024英语专业课程大纲装订成册版\\~$美文学（1）.docx",
+      "error": "[WinError 2] The system cannot find the file specified.: ['D:\\\\MyData\\\\WPS云盘\\\\1528353279\\\\WPS云盘\\\\wps云同步笔记\\\\001.【英语】\\\\001"
+    },
+    {
+      "path": "D:\\MyData\\WPS云盘\\1528353279\\WPS云盘\\wps云同步笔记\\001.【英语】\\001.学校课程\\2024英语专业课程大纲装订成册版\\~$英语阅读（1）.docx",
+      "error": "[WinError 2] The system cannot find the file specified.: ['D:\\\\MyData\\\\WPS云盘\\\\1528353279\\\\WPS云盘\\\\wps云同步笔记\\\\001.【英语】\\\\001"
+    },
+    {
+      "path": "D:\\MyData\\WPS云盘\\1528353279\\WPS云盘\\wps云同步笔记\\001.【英语】\\001.学校课程\\2024英语专业课程大纲装订成册版\\~$语言学导论.doc",
+      "error": "[WinError 2] The system cannot find the file specified.: ['D:\\\\MyData\\\\WPS云盘\\\\1528353279\\\\WPS云盘\\\\wps云同步笔记\\\\001.【英语】\\\\001"
+    },
+    {
+      "path": "D:\\MyData\\WPS云盘\\1528353279\\WPS云盘\\wps云同步笔记\\003.【信息整合】\\prompt\\~$和计算机部分-指令库等-新版-2024年11月18日.docx",
+      "error": "[WinError 2] The system cannot find the file specified.: ['D:\\\\MyData\\\\WPS云盘\\\\1528353279\\\\WPS云盘\\\\wps云同步笔记\\\\003.【信息整合】\\\\p"
+    },
+    {
+      "path": "D:\\MyData\\WPS云盘\\1528353279\\WPS云盘\\wps云同步笔记\\2026年4月12日\\大三下\\专业实习\\~$学院校内实习（训）报告-f23061234-陈露.docx",
+      "error": "[WinError 2] The system cannot find the file specified.: ['D:\\\\MyData\\\\WPS云盘\\\\1528353279\\\\WPS云盘\\\\wps云同步笔记\\\\2026年4月12日\\\\大"
+    },
+    {
+      "path": "D:\\MyData\\WPS云盘\\1528353279\\WPS云盘\\wps云同步笔记\\2026年4月12日\\大三下\\外刊选读\\~$pes of News Ar.docx",
+      "error": "[WinError 2] The system cannot find the file specified.: ['D:\\\\MyData\\\\WPS云盘\\\\1528353279\\\\WPS云盘\\\\wps云同步笔记\\\\2026年4月12日\\\\大"
+    },
+    {
+      "path": "D:\\MyData\\WPS云盘\\1528353279\\WPS云盘\\wps云同步笔记\\2026年4月12日\\大三下\\计算机辅助翻译\\week2assignment\\~$ADOSLecture 2 作业_SamplePhotoprinter - 副本.doc",
+      "error": "[WinError 2] The system cannot find the file specified.: ['D:\\\\MyData\\\\WPS云盘\\\\1528353279\\\\WPS云盘\\\\wps云同步笔记\\\\2026年4月12日\\\\大"
+    }
+  ],
+  "recycle_bin_emptied_bytes": 0,
+  "note": "已送入回收站的文件尚未真正释放空间；运行 `empty-recycle` 或清空回收站后才会释放。"
+}

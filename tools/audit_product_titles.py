@@ -205,8 +205,10 @@ def write_reports(out, header, findings, brands_hit, compat_count, cats, dups, c
 def main():
     a = sys.argv[1:]
     get = lambda k, d: a[a.index(k) + 1] if k in a else d  # noqa: E731
-    src = get("--src", "implementation/kb_product_titles_raw_20261015.md")
-    out = get("--out", "implementation/kb_titles_audit_20261015")
+    default_src = "09_阿里后台AI知识库/kb_product_titles_raw_20261015.md" if os.path.exists("09_阿里后台AI知识库/kb_product_titles_raw_20261015.md") else "implementation/kb_product_titles_raw_20261015.md"
+    default_out = "09_阿里后台AI知识库/kb_titles_audit_20261015" if os.path.exists("09_阿里后台AI知识库") else "implementation/kb_titles_audit_20261015"
+    src = get("--src", default_src)
+    out = get("--out", default_out)
 
     titles, header = load_titles(src)
     findings, brands_hit, compat_count, cats, dups, clean_by_cat = audit(titles)

@@ -1,0 +1,17 @@
+# ai-memory repository scope for ATS trade workspace.
+# Keep this file free of tokens, API keys, and private credentials.
+workspace = "ats-trade"
+project = "ats-trade-workspace"
+
+[briefing]
+inject_on_session_start = "true"
+max_chars = 3000
+
+[profile]
+# Keep business and client memory out of the cross-project profile.
+contribute = false
+consume = false
+
+[capture]
+# Do not capture source originals or the explicit private-material area.
+ignore_paths = ["_私密_勿入库/**", "01_原始素材/**"]

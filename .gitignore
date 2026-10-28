@@ -122,6 +122,7 @@ star_rating_raw.json
 
 # ---------- 命令审计日志（可能含敏感命令内容，只留本地） ----------
 .codebuddy/audit/
+.accio/audit/
 
 # ---------- 兼容性目录联接（指向 09_阿里后台AI知识库） ----------
 /implementation
