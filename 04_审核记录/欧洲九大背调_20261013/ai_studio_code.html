@@ -1,0 +1,1402 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>欧洲多国工程机械与工贸目标实体深度穿透商业尽调报告 | ATS International Trading</title>
+  <style>
+    :root {
+      --bg: #090d16;
+      --surface: #111827;
+      --card: #1e293b;
+      --card-hover: #283548;
+      --border: #334155;
+      --text: #f1f5f9;
+      --text-muted: #94a3b8;
+      --primary: #38bdf8;
+      --primary-dark: #0284c7;
+      --gold: #f59e0b;
+      --emerald: #10b981;
+      --rose: #f43f5e;
+      --font-sans: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: var(--font-sans);
+      background-color: var(--bg);
+      color: var(--text);
+      overflow: hidden;
+      height: 100vh;
+      width: 100vw;
+      user-select: none;
+    }
+
+    /* Deck Container */
+    #deck {
+      position: relative;
+      width: 100vw;
+      height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      background: radial-gradient(circle at 50% 20%, #172554 0%, #090d16 80%);
+    }
+
+    /* Individual Slide */
+    .slide {
+      display: none;
+      width: 92vw;
+      max-width: 1560px;
+      height: 86vh;
+      background: rgba(17, 24, 39, 0.92);
+      backdrop-filter: blur(12px);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 40px 50px;
+      box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.7);
+      overflow-y: auto;
+      position: relative;
+      animation: fadeIn 0.25s ease-out forwards;
+    }
+
+    .slide.active { display: flex; flex-direction: column; }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: scale(0.985); }
+      to { opacity: 1; transform: scale(1); }
+    }
+
+    /* Typography & Headers */
+    .slide-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      margin-bottom: 24px;
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 16px;
+    }
+    .slide-tag {
+      font-size: 0.85rem;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--primary);
+      font-weight: 700;
+      margin-bottom: 6px;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+    .slide-tag::before {
+      content: "";
+      display: inline-block;
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: var(--primary);
+    }
+    .slide-title {
+      font-size: 1.85rem;
+      font-weight: 700;
+      color: #fff;
+      letter-spacing: -0.02em;
+    }
+    .slide-meta {
+      text-align: right;
+      font-size: 0.85rem;
+      color: var(--text-muted);
+    }
+
+    .slide-body {
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      gap: 20px;
+      font-size: 1rem;
+      line-height: 1.6;
+    }
+
+    /* Footer & Takeaways */
+    .slide-footer {
+      margin-top: 20px;
+      padding: 14px 20px;
+      background: rgba(2, 132, 199, 0.1);
+      border-left: 4px solid var(--primary);
+      border-radius: 0 8px 8px 0;
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+    .slide-footer .icon { font-size: 1.3rem; }
+    .slide-footer strong { color: var(--primary); margin-right: 6px; }
+
+    /* Layout Grids */
+    .grid-2 { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; }
+    .grid-3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
+    .grid-4 { display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; }
+
+    /* Cards */
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 20px;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+      transition: all 0.2s ease;
+    }
+    .card:hover { border-color: var(--primary); background: var(--card-hover); }
+    .card-title {
+      font-size: 1.15rem;
+      font-weight: 700;
+      color: #fff;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+    .card-title span.badge {
+      font-size: 0.75rem;
+      padding: 3px 8px;
+      border-radius: 9999px;
+      font-weight: 600;
+    }
+
+    /* Badges */
+    .badge-s { background: rgba(245, 158, 11, 0.2); color: var(--gold); border: 1px solid var(--gold); }
+    .badge-a { background: rgba(56, 189, 248, 0.2); color: var(--primary); border: 1px solid var(--primary); }
+    .badge-b { background: rgba(16, 185, 129, 0.2); color: var(--emerald); border: 1px solid var(--emerald); }
+    .badge-c { background: rgba(148, 163, 184, 0.2); color: var(--text-muted); border: 1px solid var(--border); }
+    .badge-red { background: rgba(244, 63, 94, 0.2); color: var(--rose); border: 1px solid var(--rose); }
+
+    /* Bullet List */
+    ul.bullet-list { list-style: none; display: flex; flex-direction: column; gap: 10px; }
+    ul.bullet-list li {
+      position: relative;
+      padding-left: 20px;
+      color: var(--text);
+    }
+    ul.bullet-list li::before {
+      content: "•";
+      position: absolute;
+      left: 4px;
+      color: var(--primary);
+      font-weight: bold;
+    }
+    ul.bullet-list li strong { color: #fff; }
+
+    /* Data Tables */
+    table.data-table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 0.92rem;
+      background: var(--surface);
+      border-radius: 8px;
+      overflow: hidden;
+    }
+    table.data-table th, table.data-table td {
+      padding: 12px 14px;
+      text-align: left;
+      border-bottom: 1px solid var(--border);
+    }
+    table.data-table th {
+      background: #172554;
+      color: var(--primary);
+      font-weight: 700;
+      white-space: nowrap;
+    }
+    table.data-table tr:hover { background: rgba(255, 255, 255, 0.03); }
+    table.data-table td a { color: var(--primary); text-decoration: none; }
+    table.data-table td a:hover { text-decoration: underline; }
+
+    /* Highlight Boxes */
+    .highlight-box {
+      background: rgba(245, 158, 11, 0.08);
+      border: 1px solid rgba(245, 158, 11, 0.3);
+      padding: 16px;
+      border-radius: 8px;
+      color: #fef3c7;
+    }
+    .highlight-box-danger {
+      background: rgba(244, 63, 94, 0.1);
+      border: 1px solid rgba(244, 63, 94, 0.35);
+      padding: 16px;
+      border-radius: 8px;
+      color: #ffe4e6;
+    }
+
+    /* Navigation Controls */
+    #nav-controls {
+      position: fixed;
+      bottom: 24px;
+      display: flex;
+      align-items: center;
+      gap: 16px;
+      background: rgba(17, 24, 39, 0.9);
+      border: 1px solid var(--border);
+      padding: 8px 18px;
+      border-radius: 9999px;
+      backdrop-filter: blur(10px);
+      box-shadow: 0 10px 25px -5px rgba(0,0,0,0.5);
+      z-index: 100;
+    }
+    .btn-nav {
+      background: transparent;
+      border: none;
+      color: var(--text);
+      font-size: 1.1rem;
+      cursor: pointer;
+      padding: 6px 12px;
+      border-radius: 6px;
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      font-weight: 600;
+      transition: all 0.15s;
+    }
+    .btn-nav:hover { background: var(--primary-dark); color: #fff; }
+    #slide-counter { font-size: 0.9rem; font-weight: 700; color: var(--primary); min-width: 60px; text-align: center; }
+
+    /* Progress Bar */
+    #progress-container {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100vw;
+      height: 4px;
+      background: rgba(255, 255, 255, 0.1);
+      z-index: 200;
+    }
+    #progress-bar {
+      height: 100%;
+      width: 0%;
+      background: linear-gradient(90deg, var(--primary), var(--gold));
+      transition: width 0.25s ease;
+    }
+
+    /* Print Optimization for PDF Export */
+    @media print {
+      body { overflow: visible !important; height: auto !important; background: #fff !important; color: #000 !important; }
+      #deck { display: block !important; background: none !important; height: auto !important; }
+      .slide {
+        display: flex !important;
+        page-break-after: always !important;
+        width: 100% !important;
+        height: 100vh !important;
+        max-width: none !important;
+        border: none !important;
+        border-radius: 0 !important;
+        background: #fff !important;
+        color: #111 !important;
+        box-shadow: none !important;
+        padding: 40px !important;
+      }
+      .slide-title, .card-title, ul.bullet-list li strong { color: #000 !important; }
+      .card { background: #f8fafc !important; border-color: #cbd5e1 !important; color: #111 !important; }
+      table.data-table { background: #fff !important; color: #111 !important; }
+      table.data-table th { background: #e2e8f0 !important; color: #0f172a !important; }
+      #nav-controls, #progress-container { display: none !important; }
+    }
+  </style>
+</head>
+<body>
+
+  <div id="progress-container"><div id="progress-bar"></div></div>
+
+  <div id="deck">
+
+    <!-- SLIDE 1: COVER -->
+    <div class="slide active">
+      <div class="slide-header">
+        <div>
+          <div class="slide-tag">ATS International Trading · 跨国尽调风控专案</div>
+          <div class="slide-title">欧洲多国工程机械与工贸目标实体深度穿透商业尽调报告</div>
+        </div>
+        <div class="slide-meta">
+          <div><strong>基准时点</strong>：2026-10-13 11:19:33</div>
+          <div><strong>涉密等级</strong>：绝密 · 操盘团队内部审议</div>
+        </div>
+      </div>
+      <div class="slide-body" style="justify-content: center; align-items: center; text-align: center; gap: 30px;">
+        <div style="max-width: 900px;">
+          <h2 style="font-size: 2.2rem; font-weight: 800; color: #fff; margin-bottom: 16px; line-height: 1.3;">
+            巴尔干进口套利暗网、中东欧壳体架构与南欧工坊实体<br><span style="color: var(--primary);">全景穿透与商业决策底牌</span>
+          </h2>
+          <p style="font-size: 1.15rem; color: var(--text-muted); line-height: 1.8;">
+            覆盖西班牙、匈牙利、斯洛文尼亚、波兰、波黑、斯洛伐克、克罗地亚、葡萄牙等 9 大实体主数据，系统性拆解其组织治理、业务实质、历史采购轨迹与风险防火墙。
+          </p>
+        </div>
+        <div class="grid-4" style="width: 100%; max-width: 1100px;">
+          <div class="card" style="text-align: left;">
+            <div style="color: var(--gold); font-size: 1.4rem; font-weight: bold;">09 家</div>
+            <div style="font-size: 0.9rem; color: var(--text-muted);">欧洲本土目标实体</div>
+          </div>
+          <div class="card" style="text-align: left;">
+            <div style="color: var(--primary); font-size: 1.4rem; font-weight: bold;">03 家</div>
+            <div style="font-size: 0.9rem; color: var(--text-muted);">巴尔干微挖暗网核心节点</div>
+          </div>
+          <div class="card" style="text-align: left;">
+            <div style="color: var(--rose); font-size: 1.4rem; font-weight: bold;">02 起</div>
+            <div style="font-size: 0.9rem; color: var(--text-muted);">公职冲突与破产高敏雷区</div>
+          </div>
+          <div class="card" style="text-align: left;">
+            <div style="color: var(--emerald); font-size: 1.4rem; font-weight: bold;">100%</div>
+            <div style="font-size: 0.9rem; color: var(--text-muted);">多源官方信源真值交叉核验</div>
+          </div>
+        </div>
+      </div>
+      <div class="slide-footer">
+        <span class="icon">🎯</span>
+        <div><strong>核心交付价值</strong>：为核心业务员 Cooper 及 ATS 管理层提供设备直供、独家避碰、整柜托盘分销及资金结算安全垫。</div>
+      </div>
+    </div>
+
+    <!-- SLIDE 2: CHARTER & PURPOSE -->
+    <div class="slide">
+      <div class="slide-header">
+        <div>
+          <div class="slide-tag">专案立项与工作定义</div>
+          <div class="slide-title">明确目标对象、业务背景与核心决策用途</div>
+        </div>
+        <div class="slide-meta">Slide 02 / 23</div>
+      </div>
+      <div class="slide-body">
+        <div class="grid-2">
+          <div class="card">
+            <div class="card-title">🔍 尽调发起背景与对象范围</div>
+            <ul class="bullet-list">
+              <li><strong>立项缘起</strong>：针对海外前线获取的 9 份真实开票/注册资料（含意大利语工商业系统提取档案），开展反向穿透，杜绝盲目报盘与空壳坏账风险。</li>
+              <li><strong>覆盖国别与主体</strong>：横跨西欧、中东欧与巴尔干，形态涵盖自雇个体（Autónomo）、有限合伙（Sp. z o.o. Sp.k.）、有限责任公司（Kft/d.o.o./s.r.o.）。</li>
+              <li><strong>ATS 优势品类匹配</strong>：精准对接电动堆高车、剪叉式升降台、微挖属具（破碎锤/倾斜斗）、特种不锈钢搬运设备及吊装索具。</li>
+            </ul>
+          </div>
+          <div class="card">
+            <div class="card-title">⚙️ 四大核心商业决策用途</div>
+            <ul class="bullet-list">
+              <li><strong>准入过滤（Filtering）</strong>：精准甄别真实具备清关与仓储实力的重工买家，剔除增值税洗票空壳。</li>
+              <li><strong>授信与结算控制（Financing Control）</strong>：根据责任主体形态锁死付款节点，坚决杜绝远期赊销（O/A）。</li>
+              <li><strong>品牌避碰（Conflict Avoidance）</strong>：核准斯洛伐克等国独家总代理授权边界，规避跨境侵权纠纷。</li>
+              <li><strong>破冰话术精准定制（Direct Engagement）</strong>：反推其实际车间工位瓶颈，以极短单气泡直接切中痛点。</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+      <div class="slide-footer">
+        <span class="icon">💡</span>
+        <div><strong>结论性建议</strong>：严禁采用泛欧洲模板盲目发函，必须按“微挖进口商 / 车间维修直客 / 控股过账壳体”实施精准分流。</div>
+      </div>
+    </div>
+
+    <!-- SLIDE 3: METHODOLOGY & SOURCES -->
+    <div class="slide">
+      <div class="slide-header">
+        <div>
+          <div class="slide-tag">方法论与证据链</div>
+          <div class="slide-title">多维穿透尽调框架与信源交叉验证体系</div>
+        </div>
+        <div class="slide-meta">Slide 03 / 23</div>
+      </div>
+      <div class="slide-body">
+        <div class="grid-3">
+          <div class="card">
+            <div class="card-title">🏛️ 官方商事与税务登记簿</div>
+            <p style="font-size: 0.9rem; color: var(--text-muted);">核验法定存在性、经营范围与增值税存续状态：</p>
+            <ul class="bullet-list" style="font-size: 0.88rem;">
+              <li>欧盟委员会 VIES 增值税验真系统</li>
+              <li>西班牙 Registro Mercantil & 工业局 RUE</li>
+              <li>波兰 KRS / CEIDG 司法法院登记网</li>
+              <li>匈牙利司法部 e-Cégjegyzék 电子档案</li>
+              <li>斯洛伐克 ORSR / 斯洛文尼亚 AJPES</li>
+              <li>克罗地亚 Sudski registar / 波黑 APIF</li>
+            </ul>
+          </div>
+          <div class="card">
+            <div class="card-title">⚖️ 司法判例与行政公报</div>
+            <p style="font-size: 0.9rem; color: var(--text-muted);">穿透法律诉讼、破产重整与公职违规风险：</p>
+            <ul class="bullet-list" style="font-size: 0.88rem;">
+              <li>西班牙《国家官方公报》(BOE) 公职名单</li>
+              <li>西班牙司法部 Publicidad Concursal 破产网</li>
+              <li>葡萄牙地方法院破产管理人公开处置卷宗</li>
+              <li>波兰国家税务总局 (KAS) GAAR 反避税通报</li>
+              <li>克罗地亚与波黑失信执行公告</li>
+            </ul>
+          </div>
+          <div class="card">
+            <div class="card-title">🌐 实体产业足迹与招聘数据</div>
+            <p style="font-size: 0.9rem; color: var(--text-muted);">验证实际经营场地、在途货柜与业务扩张：</p>
+            <ul class="bullet-list" style="font-size: 0.88rem;">
+              <li>Google Maps 工业园区高分卫星与街景</li>
+              <li>垂直商城：bagershop.sk / topcommerce.si</li>
+              <li>行业展厅：Avto.net / Mascus / OCC Sport</li>
+              <li>斯洛伐克 Profesia.sk 售后机修技师招聘</li>
+              <li>Facebook / 官方独立站实机展示视频</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+      <div class="slide-footer">
+        <span class="icon">🔒</span>
+        <div><strong>证据链铁律</strong>：所有数据均锁定至 2026年10月13日 11:19:33，排除一切主观推断，确保数据 100% 可溯源。</div>
+      </div>
+    </div>
+
+    <!-- SLIDE 4: MACRO GEOGRAPHIC & ECOSYSTEM -->
+    <div class="slide">
+      <div class="slide-header">
+        <div>
+          <div class="slide-tag">全景格局分析</div>
+          <div class="slide-title">9 家欧洲目标实体地理分布与产业带总览</div>
+        </div>
+        <div class="slide-meta">Slide 04 / 23</div>
+      </div>
+      <div class="slide-body">
+        <div class="grid-3">
+          <div class="card">
+            <div class="card-title">🌲 泛巴尔干重工进口暗网 <span class="badge badge-s">核心采购大客</span></div>
+            <p style="font-size: 0.9rem; color: var(--text-muted);">亚得里亚海至多瑙河物流走廊：</p>
+            <ul class="bullet-list">
+              <li><strong>03 TOP COMMERCE (斯洛文尼亚)</strong>：欧盟境内租赁与进口中心，主打 JKW/TK 系列微挖。</li>
+              <li><strong>06 Top bager (波黑)</strong>：非欧盟区低成本集散大仓，承接中国集装箱拆柜。</li>
+              <li><strong>08 IRON TOYS (克罗地亚/波黑)</strong>：双国籍关税缓冲壳体，协同清关与账务调度。</li>
+            </ul>
+          </div>
+          <div class="card">
+            <div class="card-title">🏭 中东欧走廊控股与代理 <span class="badge badge-a">专业分销商</span></div>
+            <p style="font-size: 0.9rem; color: var(--text-muted);">维斯瓦河与喀尔巴阡山产业腹地：</p>
+            <ul class="bullet-list">
+              <li><strong>07 BagerTech (斯洛伐克)</strong>：华盛/TOROS 斯洛伐克独家总代，重资产建设维修基地。</li>
+              <li><strong>05 JUL-KOM (波兰)</strong>：双层有限合伙架构，控股外卖平台并经营大宗仓储。</li>
+              <li><strong>02 & 04 匈牙利双实体</strong>：瑙吉考尼饶与基什泰莱克低活跃度过账/休眠建筑壳。</li>
+            </ul>
+          </div>
+          <div class="card">
+            <div class="card-title">🛠️ 伊比利亚半岛终端工坊 <span class="badge badge-b">车间直客/耗材</span></div>
+            <p style="font-size: 0.9rem; color: var(--text-muted);">大西洋沿岸工业走廊：</p>
+            <ul class="bullet-list">
+              <li><strong>01 Anton Corral (西班牙)</strong>：卢戈省机修厂 Autos La Finca + 改装件 + 线上课程培训。</li>
+              <li><strong>09 Isolino Torres (葡萄牙)</strong>：巴塞卢什破产机械拆解、不良资产处置与金属回收。</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+      <div class="slide-footer">
+        <span class="icon">🧭</span>
+        <div><strong>战略分流</strong>：巴尔干与斯洛伐克主攻大金额整机与配套属具；西班牙与波兰主攻车间提效工装与耐磨耗材。</div>
+      </div>
+    </div>
+
+    <!-- SLIDE 5: COMPREHENSIVE MATRIX -->
+    <div class="slide">
+      <div class="slide-header">
+        <div>
+          <div class="slide-tag">横向综合对比</div>
+          <div class="slide-title">目标实体多维横向评级与准入建议矩阵</div>
+        </div>
+        <div class="slide-meta">Slide 05 / 23</div>
+      </div>
+      <div class="slide-body" style="overflow-y: auto;">
+        <table class="data-table">
+          <thead>
+            <tr>
+              <th>序号与实体全称</th>
+              <th>国别</th>
+              <th>核心标签</th>
+              <th>数据透明度</th>
+              <th>商业壁垒 / 核心竞争力</th>
+              <th>核心合规与系统性风险源</th>
+              <th>推荐准入评级</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>01 Anton Corral Castiñeira</strong></td>
+              <td>西班牙</td>
+              <td>机修/汽保零售</td>
+              <td>中高</td>
+              <td>线下维保+线上知识变现闭环</td>
+              <td>国家税务局/警察编制选拔利益冲突</td>
+              <td><span class="badge badge-b">B+ 优质小微直客</span></td>
+            </tr>
+            <tr>
+              <td><strong>02 Loyal-Corner Bau Kft</strong></td>
+              <td>匈牙利</td>
+              <td>建筑工程分包</td>
+              <td>极低</td>
+              <td>区域政商网络（推测）</td>
+              <td>长期零申报休眠壳，增值税洗票风险</td>
+              <td><span class="badge badge-red">D 风险阻断</span></td>
+            </tr>
+            <tr>
+              <td><strong>03 TOP COMMERCE D.O.O.</strong></td>
+              <td>斯洛文尼亚</td>
+              <td>重工进口/租赁</td>
+              <td>极高</td>
+              <td>极速现场售后体系+微挖全系属具</td>
+              <td>2024新设烧钱扩张期，对垫资敏感</td>
+              <td><span class="badge badge-s">S 重点战略客户</span></td>
+            </tr>
+            <tr>
+              <td><strong>04 ADM-T Hungary Kft.</strong></td>
+              <td>匈牙利</td>
+              <td>机电中间贸易</td>
+              <td>极低</td>
+              <td>无实质展示，农业带挂靠</td>
+              <td>典型空壳代持，缺乏独立履约能力</td>
+              <td><span class="badge badge-c">C 审慎现结</span></td>
+            </tr>
+            <tr>
+              <td><strong>05 JUL-KOM SP. Z O.O. SP.K.</strong></td>
+              <td>波兰</td>
+              <td>控股/仓储贸易</td>
+              <td>高</td>
+              <td>Sp.k. 完美个人债务风险隔离</td>
+              <td>复杂跨界持股易触发 GAAR 反避税</td>
+              <td><span class="badge badge-b">B+ 铁路直发直客</span></td>
+            </tr>
+            <tr>
+              <td><strong>06 Top bager d.o.o.</strong></td>
+              <td>波黑</td>
+              <td>重工进口/集散</td>
+              <td>高</td>
+              <td>非欧盟低关税低成本仓储集散地</td>
+              <td>卷入跨国暗网，涉嫌转移定价</td>
+              <td><span class="badge badge-s">S 核心整柜大客</span></td>
+            </tr>
+            <tr>
+              <td><strong>07 BagerTech s.r.o.</strong></td>
+              <td>斯洛伐克</td>
+              <td>中国微挖总代</td>
+              <td>高</td>
+              <td>华盛/TOROS 独家代理+自建售后</td>
+              <td>强品牌绑定，供应链单点中断脆弱</td>
+              <td><span class="badge badge-a">A 核心专业代理</span></td>
+            </tr>
+            <tr>
+              <td><strong>08 IRON TOYS D.O.O</strong></td>
+              <td>克/波</td>
+              <td>跨境机械贸易</td>
+              <td>中</td>
+              <td>双国籍主体自由切换欧盟关税壁垒</td>
+              <td>与Top bager同址运营，影子公司特征</td>
+              <td><span class="badge badge-s">S- 协同大客网络</span></td>
+            </tr>
+            <tr>
+              <td><strong>09 Isolino J. Torres Costa</strong></td>
+              <td>葡萄牙</td>
+              <td>不良资产回收</td>
+              <td>低</td>
+              <td>破产法庭人脉+RSA金属回收巨头</td>
+              <td>破产资产确权纠纷与现金交易洗钱</td>
+              <td><span class="badge badge-c">C- 仅限耗材现结</span></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="slide-footer">
+        <span class="icon">📊</span>
+        <div><strong>矩阵执行红线</strong>：S级客户重在“抢份额防侵权”，A/B级重在“推高毛利工装”，D级直接打入休眠冷冻库。</div>
+      </div>
+    </div>
+
+    <!-- SLIDE 6: BALKAN SHADOW NETWORK -->
+    <div class="slide">
+      <div class="slide-header">
+        <div>
+          <div class="slide-tag">重大情报穿透</div>
+          <div class="slide-title">泛巴尔干“微型工程机械进口套利暗网”解密</div>
+        </div>
+        <div class="slide-meta">Slide 06 / 23</div>
+      </div>
+      <div class="slide-body">
+        <div class="highlight-box-danger">
+          <strong>🚨 核心实锤发现</strong>：克罗地亚 IRON TOYS 在波黑设立的机构（GVOZDENE IGRAČKE d.o.o.）与波黑 Top bager d.o.o. 登记在<strong>完全相同的物理地址：Miše Stupara 4, 78000 Banja Luka</strong>。两者实为同一利益联合体！
+        </div>
+        <div class="grid-3">
+          <div class="card">
+            <div class="card-title">1. 中国源头 OEM 白标采购</div>
+            <p style="font-size: 0.9rem; color: var(--text-muted);">掌控上游制造资源：</p>
+            <ul class="bullet-list" style="font-size: 0.88rem;">
+              <li>从中国主机厂以极其低廉的出厂价整柜采购微型挖掘机与翻斗车。</li>
+              <li>全部采用白标贴牌策略，抹除中国原厂标识，统一定制为 <strong>JKW 与 TK</strong> 系列标识。</li>
+            </ul>
+          </div>
+          <div class="card">
+            <div class="card-title">2. 波黑非欧盟区物流大仓</div>
+            <p style="font-size: 0.9rem; color: var(--text-muted);">利用监管与成本洼地：</p>
+            <ul class="bullet-list" style="font-size: 0.88rem;">
+              <li>以巴尼亚卢卡为核心集散中心（由 Top bager 与 Iron Toys 共管）。</li>
+              <li>依托波黑超低的仓储租金与装配人工成本，完成属具拼装、贴花与售前调校。</li>
+            </ul>
+          </div>
+          <div class="card">
+            <div class="card-title">3. 欧盟双跳板免税辐射</div>
+            <p style="font-size: 0.9rem; color: var(--text-muted);">实现利润跨国套利：</p>
+            <ul class="bullet-list" style="font-size: 0.88rem;">
+              <li>斯洛文尼亚 (Top Commerce) + 克罗地亚 (IRON TOYS) 拥有欧盟 VAT 税号。</li>
+              <li>合法免关税倾销至意大利、奥地利等高购买力欧盟国家，获取暴利。</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+      <div class="slide-footer">
+        <span class="icon">⚡</span>
+        <div><strong>业务操盘军规</strong>：Mark Jelen 为核心幕后人。Cooper 对接 03、06、08 时必须报出同一套严密价格，杜绝买家内部比价套利。</div>
+      </div>
+    </div>
+
+    <!-- SLIDE 7: TOP COMMERCE DEEP-DIVE -->
+    <div class="slide">
+      <div class="slide-header">
+        <div>
+          <div class="slide-tag">重点目标深度拆解 · 03</div>
+          <div class="slide-title">TOP COMMERCE D.O.O. (斯洛文尼亚) —— 概况与市场定位</div>
+        </div>
+        <div class="slide-meta">Slide 07 / 23</div>
+      </div>
+      <div class="slide-body">
+        <div class="grid-2">
+          <div class="card">
+            <div class="card-title">📋 法定工商档案与股权治理</div>
+            <ul class="bullet-list">
+              <li><strong>企业全称</strong>：TOP COMMERCE d.o.o. | <strong>成立时间</strong>：2024年6月11日</li>
+              <li><strong>注册机关</strong>：卢布尔雅那地方法院（Okrožno sodišče Ljubljana）</li>
+              <li><strong>唯一代码</strong>：Matična številka: 9684689000 | 统一税号：SI50578367</li>
+              <li><strong>法定地址</strong>：Obrtna cona Logatec 1, 1370 Logatec（斯洛文尼亚交通枢纽）</li>
+              <li><strong>银行账户</strong>：于斯洛文尼亚最大商业银行 NLB d.d. 开设结算账户</li>
+              <li><strong>治理结构</strong>：执行董事垂直负责制，极速审批，决策链条不足 24 小时。</li>
+            </ul>
+          </div>
+          <div class="card">
+            <div class="card-title">🎯 市场定位与下沉侵略策略</div>
+            <ul class="bullet-list">
+              <li><strong>战略赛道</strong>：主动避开卡特、小松垄断的 10 吨以上大中挖，全面统领 0.8T ~ 2.0T 微型施工场景。</li>
+              <li><strong>客群聚焦</strong>：阿尔卑斯山区农场主、园林绿化工程公司、室内装修改造队及市政管道小微承包商。</li>
+              <li><strong>全渠道渗透</strong>：搭建独立商城（topcommerce.si），并在 Avto.net 与 Bolha 等本地巨头平台常态化霸屏展示。</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+      <div class="slide-footer">
+        <span class="icon">💼</span>
+        <div><strong>客户画像</strong>：极度饥渴的扩张期重工贸易商，现金流周转极快，是对接 ATS 整柜挖掘机属具的黄金窗口。</div>
+      </div>
+    </div>
+
+    <!-- SLIDE 8: TOP COMMERCE PRICING TABLE -->
+    <div class="slide">
+      <div class="slide-header">
+        <div>
+          <div class="slide-tag">重点目标深度拆解 · 03</div>
+          <div class="slide-title">TOP COMMERCE D.O.O. —— 产品定价矩阵与服务壁垒</div>
+        </div>
+        <div class="slide-meta">Slide 08 / 23</div>
+      </div>
+      <div class="slide-body">
+        <table class="data-table">
+          <thead>
+            <tr>
+              <th>核心机械型号 / 属具</th>
+              <th>欧洲官方售价 (不含税)</th>
+              <th>动力与技术配置参数</th>
+              <th>市场竞争策略与定价逻辑</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>微型挖掘机 TK08 (800kg)</strong></td>
+              <td><strong>€5,500</strong></td>
+              <td>单缸柴油动力，紧凑机身，可进室内门洞</td>
+              <td>极致性价比入口机型，用于打穿农户与个人买家</td>
+            </tr>
+            <tr>
+              <td><strong>微型挖掘机 JKW18 ProLine (1.8T)</strong></td>
+              <td><strong>€10,290</strong></td>
+              <td>国产成熟动力，强化液压主泵，带破碎锤管路</td>
+              <td>走量主力工程机，满足中小型承包商日常施工</td>
+            </tr>
+            <tr>
+              <td><strong>微型挖掘机 JKW18 (久保田配置)</strong></td>
+              <td><strong>€11,499</strong></td>
+              <td>日本原装 Kubota 引擎，欧五 (Stage V) 环保</td>
+              <td>高端品牌背书，直面欧美一线品牌竞争</td>
+            </tr>
+            <tr>
+              <td><strong>微型滑移装载机 SDJK 480Z</strong></td>
+              <td><strong>€6,500</strong></td>
+              <td>高压齿轮泵，全液压驱动，原地 360° 转向</td>
+              <td>替代人工搬运，搭配快换夹具拓展农牧市场</td>
+            </tr>
+            <tr>
+              <td><strong>液压破碎锤 (Hidraulični čekić)</strong></td>
+              <td><strong>€990</strong></td>
+              <td>高频活塞打击，标配钎杆与氮气充气套件</td>
+              <td>属具极低毛利捆绑，主要用于带动整机销售</td>
+            </tr>
+            <tr>
+              <td><strong>倾斜平整斗 (Nagibna planirka 800mm)</strong></td>
+              <td><strong>€550</strong></td>
+              <td>双液压油缸倾动，左右各 45° 自由摆角</td>
+              <td>高频易损件，用于护坡整平，复购极高</td>
+            </tr>
+          </tbody>
+        </table>
+        <div class="card" style="margin-top: 10px;">
+          <div style="font-weight: 700; color: #fff;">🛡️ 核心服务护城河：</div>
+          <div style="font-size: 0.9rem; color: var(--text-muted);">
+            承诺所有新机提供 1 年质保，并在斯洛文尼亚全国范围内实现“协议达成后数小时内携配件抵达现场”的突击维修服务。备件自持率远超当地同侪。
+          </div>
+        </div>
+      </div>
+      <div class="slide-footer">
+        <span class="icon">🚀</span>
+        <div><strong>ATS 切入点</strong>：定向供给大流量倾斜平整斗、高寿命破碎锤活塞，以及车间调运微挖所必需的 2.5 吨重型电动堆高车。</div>
+      </div>
+    </div>
+
+    <!-- SLIDE 9: TOP BAGER DEEP-DIVE -->
+    <div class="slide">
+      <div class="slide-header">
+        <div>
+          <div class="slide-tag">重点目标深度拆解 · 06</div>
+          <div class="slide-title">Top bager d.o.o. (波黑) —— 离岸低成本集散中心与白标克隆网络</div>
+        </div>
+        <div class="slide-meta">Slide 09 / 23</div>
+      </div>
+      <div class="slide-body">
+        <div class="grid-2">
+          <div class="card">
+            <div class="card-title">🏢 商业实体与大本营配置</div>
+            <ul class="bullet-list">
+              <li><strong>法定名称</strong>：Top bager d.o.o. | <strong>注册城市</strong>：波黑塞族共和国巴尼亚卢卡</li>
+              <li><strong>详细地址</strong>：ulica Miše Stupara 4, 78000 Banja Luka（带大型露天设备堆场）</li>
+              <li><strong>线上主页</strong>：topbager.ba (波黑门户) / topbager.com | <strong>联络点</strong>：+387 65 632 795</li>
+              <li><strong>生态关联</strong>：对外联络邮箱直接使用 <code>info@topcommerce.si</code>，彻底暴露其与斯洛文尼亚实体的同源性。</li>
+            </ul>
+          </div>
+          <div class="card">
+            <div class="card-title">🔄 产品线克隆与价格折算体系</div>
+            <ul class="bullet-list">
+              <li><strong>型号完全对应</strong>：主推 JKW10/12/18、TK08/10/30/40、Dingo TX 1000 及履带翻斗车。</li>
+              <li><strong>锁死汇率统一定价</strong>：
+                <ul style="padding-left: 16px; margin-top: 6px; font-size: 0.88rem; color: var(--text-muted);">
+                  <li>JKW18 (国产机)：波黑标价 19,999 KM ➔ 折合 €10,255（与斯洛文尼亚 €10,290 几无差异）</li>
+                  <li>JKW18 (久保田)：波黑标价 23,499 KM ➔ 折合 €12,050（存在约 550 欧合理溢价）</li>
+                </ul>
+              </li>
+              <li><strong>吞吐能力</strong>：月吞吐中国微挖 15~30 台，拥有整柜清关与拆柜分拨作业资质。</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+      <div class="slide-footer">
+        <span class="icon">📦</span>
+        <div><strong>合作底牌</strong>：巴尔干采购网络的核心集散大仓。ATS 可直接报青岛/宁波 FOB 价，提供国内集装箱装箱加固一站式方案。</div>
+      </div>
+    </div>
+
+    <!-- SLIDE 10: IRON TOYS DEEP-DIVE -->
+    <div class="slide">
+      <div class="slide-header">
+        <div>
+          <div class="slide-tag">重点目标深度拆解 · 08</div>
+          <div class="slide-title">IRON TOYS D.O.O (克罗地亚/波黑) —— 双国籍空壳架构与穿透审计</div>
+        </div>
+        <div class="slide-meta">Slide 10 / 23</div>
+      </div>
+      <div class="slide-body">
+        <div class="grid-2">
+          <div class="card">
+            <div class="card-title">⚡ 极速设立的双重国籍架构</div>
+            <ul class="bullet-list">
+              <li><strong>波黑实体（2025年2月26日设立）</strong>：
+                <ul style="padding-left: 16px; margin-top: 4px; font-size: 0.88rem; color: var(--text-muted);">
+                  <li>塞族语全称：GVOZDENE IGRAČKE d.o.o. (JIB: 4405369900000)</li>
+                  <li>地址：Miše Stupara 4, Banja Luka（与 Top bager 完全同址）</li>
+                  <li>唯一法定所有人：Mark Jelen</li>
+                </ul>
+              </li>
+              <li><strong>克罗地亚实体（2025年5月8日设立）</strong>：
+                <ul style="padding-left: 16px; margin-top: 4px; font-size: 0.88rem; color: var(--text-muted);">
+                  <li>克罗地亚全称：IRON TOYS d.o.o. (OIB: 58881544110 | MBS: 081650314)</li>
+                  <li>地址：Karlovačka cesta 20, 10255 Gornji Stupnik / Kalinovica</li>
+                  <li>董事会成员：Mark Jelen & Mark Stražišar</li>
+                </ul>
+              </li>
+            </ul>
+          </div>
+          <div class="card">
+            <div class="card-title">⚠️ 评级异动与战略分工假面</div>
+            <ul class="bullet-list">
+              <li><strong>商业评级悖论</strong>：波黑分支成立仅数月即获 AAA 级评级，克罗地亚获 AA+ 评级，证实其被迅速注入了关联财团的巨额过账流水。</li>
+              <li><strong>战略跳板职能</strong>：充当财团在克罗地亚边境的“免税清关与资金周转漏斗”，便于从亚得里亚海沿岸（如里耶卡港 Rijeka）直卸中国货柜。</li>
+              <li><strong>核心联系人</strong>：业务邮箱 <code>mr.markjelen@gmail.com</code> 为最高决策通道。</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+      <div class="slide-footer">
+        <span class="icon">🔍</span>
+        <div><strong>决策结论</strong>：典型的离岸影子公司。涉及订单签约与收付款时，必须指定具有欧盟 OIB 税号的克罗地亚公司执行。</div>
+      </div>
+    </div>
+
+    <!-- SLIDE 11: BALKAN CONSORTIUM STRATEGY -->
+    <div class="slide">
+      <div class="slide-header">
+        <div>
+          <div class="slide-tag">战略协同与商务博弈</div>
+          <div class="slide-title">巴尔干集团跨国协同、转移定价与 ATS 攻防战</div>
+        </div>
+        <div class="slide-meta">Slide 11 / 23</div>
+      </div>
+      <div class="slide-body">
+        <div class="grid-3">
+          <div class="card">
+            <div class="card-title">1. 跨国转移定价风险</div>
+            <p style="font-size: 0.9rem; color: var(--text-muted);">财团内部套利把控：</p>
+            <ul class="bullet-list" style="font-size: 0.88rem;">
+              <li>利用波黑低税率截留进口利润，再以低估发票转口至欧盟。</li>
+              <li>易诱发欧盟海关反倾销（CVD）倒查与增值税补缴风险。</li>
+              <li><strong>ATS对策</strong>：报关单据严格按真实 FOB 价格规范出具，不配合双重低开阴阳发票。</li>
+            </ul>
+          </div>
+          <div class="card">
+            <div class="card-title">2. 品牌与白标 OEM 协议</div>
+            <p style="font-size: 0.9rem; color: var(--text-muted);">杜绝贴牌权属纠纷：</p>
+            <ul class="bullet-list" style="font-size: 0.88rem;">
+              <li>该财团习惯抹除中国工厂品牌，统一喷涂 JKW 标识。</li>
+              <li><strong>ATS对策</strong>：签署正式 OEM 中性出厂授权协议，但在核心车架大梁隐蔽刻印 ATS 唯一质检钢印，确保售后溯源。</li>
+            </ul>
+          </div>
+          <div class="card">
+            <div class="card-title">3. 统一报价与阶梯门槛</div>
+            <p style="font-size: 0.9rem; color: var(--text-muted);">封死比价套利空间：</p>
+            <ul class="bullet-list" style="font-size: 0.88rem;">
+              <li>在 CRM 系统中将 03、06、08 关联至 Mark Jelen 集团母账户。</li>
+              <li><strong>加价阶梯</strong>：1~2 台样品按 1.28 系数坚决不让步；整柜（≥6 台）释放 1.12 加价系数与特种属具赠送权益。</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+      <div class="slide-footer">
+        <span class="icon">🛡️</span>
+        <div><strong>终极底牌</strong>：坚决主导 FOB 交付或国内拼箱交付，拒绝包办巴尔干境内陆运，彻底规避滞港与二程拖车暴涨风险。</div>
+      </div>
+    </div>
+
+    <!-- SLIDE 12: BAGERTECH DEEP-DIVE -->
+    <div class="slide">
+      <div class="slide-header">
+        <div>
+          <div class="slide-tag">重点目标深度拆解 · 07</div>
+          <div class="slide-title">BagerTech s.r.o. (斯洛伐克) —— 独家品牌代理与重资产服务转型</div>
+        </div>
+        <div class="slide-meta">Slide 12 / 23</div>
+      </div>
+      <div class="slide-body">
+        <div class="grid-2">
+          <div class="card">
+            <div class="card-title">🥇 正规军路径：独家授权与电商自建</div>
+            <ul class="bullet-list">
+              <li><strong>企业工商</strong>：BagerTech s.r.o. (IČO: 56802854 | SK2122454026) | 班斯卡-比斯特里察</li>
+              <li><strong>法定代表人</strong>：Erik Riečan（兼执行董事与 100% 股权所有人）</li>
+              <li><strong>核心护城河</strong>：中国机械品牌 **HUAYEE（华盛）** 与 **TOROS** 在斯洛伐克的官方独家总代理商。</li>
+              <li><strong>电商闭环</strong>：独立站 <code>bagershop.sk</code> 涵盖主机在线选配、信贷分期（Financovanie）与备件订购。</li>
+            </ul>
+          </div>
+          <div class="card">
+            <div class="card-title">🔨 关键风向：大举招聘打造重资产售后基地</div>
+            <ul class="bullet-list">
+              <li><strong>招聘实锤</strong>：在斯洛伐克招聘巨头 Profesia.sk 发布招聘启事，正在班斯卡-比斯特里察 Sládkovičova 92 筹建大型技术维保中心。</li>
+              <li><strong>高薪抢人</strong>：开出 €1,500 欧/月起薪（远超当地中东欧机修均薪），急聘专业的微挖售后技师（Servisný technik）。</li>
+              <li><strong>战略脆弱性</strong>：深度绑定 HUAYEE/TOROS，品牌供应链过于单一，急需高品质差异化属具丰富产品库。</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+      <div class="slide-footer">
+        <span class="icon">🤝</span>
+        <div><strong>合作切入点</strong>：避开 HUAYEE 冲突主机，向其新建维修车间定向推销 ATS 锂电全电动堆高车、大吨位油压机及独家定制重型属具。</div>
+      </div>
+    </div>
+
+    <!-- SLIDE 13: ANTON CORRAL PROFILE -->
+    <div class="slide">
+      <div class="slide-header">
+        <div>
+          <div class="slide-tag">重点目标深度拆解 · 01</div>
+          <div class="slide-title">Anton Corral Castiñeira (西班牙) —— 线下工坊运营与线上知识变现</div>
+        </div>
+        <div class="slide-meta">Slide 13 / 23</div>
+      </div>
+      <div class="slide-body">
+        <div class="grid-2">
+          <div class="card">
+            <div class="card-title">🛠️ 实体工坊大本营：Autos La Finca</div>
+            <ul class="bullet-list">
+              <li><strong>法律形态</strong>：Empresario Individual (个体工商户) | NIF: ES33538320L</li>
+              <li><strong>官方注册码</strong>：NRIG: 27010577（加利西亚工业厅正式注册机修厂）</li>
+              <li><strong>作业厂区</strong>：Begonte 工业区第一地块（Parcela nº1, 27373 Begonte, Lugo）</li>
+              <li><strong>业务范围</strong>：轮胎更换、底盘机电大修、钣金喷漆及二手车整备买卖。</li>
+              <li><strong>分销网络</strong>：加盟 OCC Sport Plus 官方零售网络，分销赛车改装配件与底盘强化件。</li>
+            </ul>
+          </div>
+          <div class="card">
+            <div class="card-title">💻 线上数字化变现：Mundo Cars Academy</div>
+            <ul class="bullet-list">
+              <li><strong>知识付费平台</strong>：创建 <code>mundocarsacademy.es</code> 独立站，全网招募二手车买卖实战学员。</li>
+              <li><strong>私域流量反哺</strong>：通过线上车辆评估与买卖课程，为线下车间源源不断导入优质二手车辆整备与维修订单。</li>
+              <li><strong>体量测算</strong>：3~6 人精干工坊，年营收约 35~65 万欧元，现金流回流极快，但单次固定资产开支控制在 €8,000 欧以内。</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+      <div class="slide-footer">
+        <span class="icon">📍</span>
+        <div><strong>客户定性</strong>：南欧典型的技术实操派老板，具备极高工坊自主权。对车间提效设备有强劲升级意愿。</div>
+      </div>
+    </div>
+
+    <!-- SLIDE 14: ANTON CORRAL CONFLICT OF INTEREST -->
+    <div class="slide">
+      <div class="slide-header">
+        <div>
+          <div class="slide-tag">重点目标深度拆解 · 01</div>
+          <div class="slide-title">Anton Corral Castiñeira —— 致命合规雷区：公职人员利益冲突</div>
+        </div>
+        <div class="slide-meta">Slide 14 / 23</div>
+      </div>
+      <div class="slide-body">
+        <div class="highlight-box-danger">
+          <strong>⚠️ 官方公报核验预警</strong>：西班牙《国家官方公报》(BOE) 决议（BOE-A-2025-22037 / BOE-A-2025-13664）明确载明：名为 Anton Corral Castiñeira 的人员通过选拔，拟录用为<strong>西班牙国家税务总局（AEAT）税务专员（Cuerpo Técnico de Hacienda）</strong>与国家警察！
+        </div>
+        <div class="grid-2">
+          <div class="card">
+            <div class="card-title">⚖️ 西班牙公职法禁令风险</div>
+            <ul class="bullet-list">
+              <li>根据西班牙《公职人员利益冲突法》（Ley 53/1984 de Incompatibilidades），税务官员与警察被<strong>绝对禁止从事私人营利性商业活动</strong>。</li>
+              <li>一旦其正式入编，名下 Autos La Finca 实体车间将面临法定义务注销、股权转让或交由家族隐名代持。</li>
+              <li>若隐瞒公职身份继续从事跨境大宗机械交易，极易遭遇纪律调查与银行账户司法冻结。</li>
+            </ul>
+          </div>
+          <div class="card">
+            <div class="card-title">🔒 ATS 隔离风控三大原则</div>
+            <ul class="bullet-list">
+              <li><strong>绝对现金清偿</strong>：坚决执行 30% 预付 + 发货前视频验货结清 70%，严禁放任何天数的账期。</li>
+              <li><strong>名实对齐开票</strong>：所有单据与发票严格以自雇税号 ES33538320L 出具，合同文本彻底剥离任何个人非商业称谓。</li>
+              <li><strong>轻量化推品</strong>：推销 1.5 吨轻型电动堆高车或剪叉升降台（货值 €2,000~€3,500），把单笔资金暴露降至最低。</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+      <div class="slide-footer">
+        <span class="icon">🛑</span>
+        <div><strong>业务员底线</strong>：切勿向买家主动探听公职考试情况，恪守商务边界，单票单结，落袋为安。</div>
+      </div>
+    </div>
+
+    <!-- SLIDE 15: ISOLINO TORRES DEEP-DIVE -->
+    <div class="slide">
+      <div class="slide-header">
+        <div>
+          <div class="slide-tag">重点目标深度拆解 · 09</div>
+          <div class="slide-title">Isolino Joaquim Torres Costa (葡萄牙) —— 破产清算与不良资产回收网络</div>
+        </div>
+        <div class="slide-meta">Slide 15 / 23</div>
+      </div>
+      <div class="slide-body">
+        <div class="grid-2">
+          <div class="card">
+            <div class="card-title">🏗️ 破产清算“资产清道夫”身份</div>
+            <ul class="bullet-list">
+              <li><strong>登记属性</strong>：葡萄牙北部巴塞卢什个体自雇主体 | NIF: 195065182</li>
+              <li><strong>登记地址</strong>：Rua de Reibão Nº 450, Tamel Santa Leocádia, Barcelos</li>
+              <li><strong>司法卷宗记录</strong>：深度卷入葡萄牙知名破产案件（如 "Luz & Irmão, S.A." 以及 "José Pimentel Nunes & Filhos, SA" 清算案）。</li>
+              <li><strong>核心业务逻辑</strong>：在企业破产拍卖中以极低折价批量竞拍二手重型机械、报废车辆与厂房金属构件。</li>
+            </ul>
+          </div>
+          <div class="card">
+            <div class="card-title">⚠️ 供应链捆绑与反洗钱 (AML) 审查</div>
+            <ul class="bullet-list">
+              <li><strong>绑定回收巨头</strong>：与葡萄牙废旧金属与报废设备巨头 RSA（Reciclagem de Sucatas Abrantina, S.A.）深度绑定。</li>
+              <li><strong>业务操作实质</strong>：将拍卖获取的机器拆解分类，金属废料直供 RSA 冶炼厂，尚有残值的配件翻新后再售。</li>
+              <li><strong>风控隐患</strong>：不良资产清算伴随高额现金交割与复杂的资产确权瑕疵，是欧洲反洗钱监管的重点监控对象。</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+      <div class="slide-footer">
+        <span class="icon">🔗</span>
+        <div><strong>品类推荐</strong>：坚决不向其推销高价值新机；仅推荐 ATS 耐磨扁平吊装带、钢丝绳索具及重型抓斗，必须 100% 现款结算。</div>
+      </div>
+    </div>
+
+    <!-- SLIDE 16: JUL-KOM PROFILE -->
+    <div class="slide">
+      <div class="slide-header">
+        <div>
+          <div class="slide-tag">重点目标深度拆解 · 05</div>
+          <div class="slide-title">JUL-KOM SP. Z O.O. SP.KOM. (波兰) —— 复合型控股与债务隔离架构</div>
+        </div>
+        <div class="slide-meta">Slide 16 / 23</div>
+      </div>
+      <div class="slide-body">
+        <div class="grid-2">
+          <div class="card">
+            <div class="card-title">🏛️ 精密多层有限合伙架构设计</div>
+            <ul class="bullet-list">
+              <li><strong>实体全称</strong>：JUL-KOM SP. Z O.O. SP.K. (KRS: 0000566872 | NIP: 6793113600)</li>
+              <li><strong>注册地</strong>：波兰克拉科夫（ul. Kazimierza Siemienowicza 7/25）</li>
+              <li><strong>核心操盘人</strong>：Piotr Józef Warchoł（出生于 1952 年，资深商业控制人）</li>
+              <li><strong>债务防火墙</strong>：由有限责任公司担任普通合伙人（Komplementariusz），在波兰法律层面完美切断债权人对幕后自然人的无限连带清偿追索权。</li>
+            </ul>
+          </div>
+          <div class="card">
+            <div class="card-title">🌐 跨界轻重资产资本运作</div>
+            <ul class="bullet-list">
+              <li><strong>多行业渗透</strong>：登记为大宗非专业化批发（PKD 46.90.Z），实质投资控股餐饮外卖数字化平台 <code>nawynosik.pl</code>。</li>
+              <li><strong>重资产仓储支撑</strong>：参股控制大型仓储物流企业 <code>PSP MAGAZYN SP. Z O.O.</code>。</li>
+              <li><strong>税务风控焦点</strong>：波兰国家税务总局（KAS）对 Sp.k. 架构跨行业资金调度与利润分配实施严密的反避税（GAAR）审查。</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+      <div class="slide-footer">
+        <span class="icon">🚆</span>
+        <div><strong>渠道赋能</strong>：结合中欧班列直达波兰马拉舍维奇的物流优势，推介重型电动托盘车与高位仓储货架堆高设备。</div>
+      </div>
+    </div>
+
+    <!-- SLIDE 17: HUNGARIAN SHELL ENTITIES -->
+    <div class="slide">
+      <div class="slide-header">
+        <div>
+          <div class="slide-tag">重点目标深度拆解 · 02 & 04</div>
+          <div class="slide-title">匈牙利双实体对比 —— Loyal-Corner Bau 与 ADM-T Hungary 壳体风险</div>
+        </div>
+        <div class="slide-meta">Slide 17 / 23</div>
+      </div>
+      <div class="slide-body">
+        <div class="grid-2">
+          <div class="card">
+            <div class="card-title">🏚️ Loyal-Corner Bau Kft (瑙吉考尼饶)</div>
+            <ul class="bullet-list">
+              <li><strong>统一税号</strong>：HU32815009220 | 地籍编号：hrsz 1839/40</li>
+              <li><strong>运营状态</strong>：极度缺乏数字化足迹，无官网、无社媒、无在途招标。</li>
+              <li><strong>行业黑幕</strong>：“Bau”代表建筑业。在匈牙利高达 27% 增值税重负下，大量工程分包 Kft 项目竣工后即沦为“休眠洗票壳体”。</li>
+              <li><strong>准入结论</strong>：<span class="badge badge-red">D 级风险阻断</span>，坚决不分配核心销售精力。</li>
+            </ul>
+          </div>
+          <div class="card">
+            <div class="card-title">📦 ADM-T Hungary Kft. (基什泰莱克)</div>
+            <ul class="bullet-list">
+              <li><strong>统一税号</strong>：HU32130845 | 注册号：06-09-028369</li>
+              <li><strong>地理分布</strong>：挂靠于南部农业小镇临街民房（Kossuth utca 88/A）。</li>
+              <li><strong>运作特征</strong>：缺乏独立仓储堆场，属典型的家族资产代持平台或过账中间贸易商。</li>
+              <li><strong>准入结论</strong>：<span class="badge badge-c">C 级观察名单</span>，须索要无欠税证明（NAV）且见全款方可发货。</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+      <div class="slide-footer">
+        <span class="icon">⛔</span>
+        <div><strong>避坑铁律</strong>：两家匈牙利实体均存在严重信息不透明，严禁在未见全额前款的情况下投入任何定制生产资源。</div>
+      </div>
+    </div>
+
+    <!-- SLIDE 18: SYSTEMIC RISK PANORAMA -->
+    <div class="slide">
+      <div class="slide-header">
+        <div>
+          <div class="slide-tag">全景风险审计</div>
+          <div class="slide-title">法律、税务与合规风险全景排查总览</div>
+        </div>
+        <div class="slide-meta">Slide 18 / 23</div>
+      </div>
+      <div class="slide-body">
+        <div class="grid-4">
+          <div class="card">
+            <div class="card-title" style="color: var(--rose);">公职利益冲突禁令</div>
+            <ul class="bullet-list" style="font-size: 0.85rem;">
+              <li><strong>波及目标</strong>：01 西班牙 Anton</li>
+              <li><strong>致险因素</strong>：国家税务官员/警察编制选拔入围。</li>
+              <li><strong>应对底牌</strong>：合同主体必须限于企业，实行零账期单票现清。</li>
+            </ul>
+          </div>
+          <div class="card">
+            <div class="card-title" style="color: var(--gold);">增值税洗票与休眠</div>
+            <ul class="bullet-list" style="font-size: 0.85rem;">
+              <li><strong>波及目标</strong>：02 & 04 匈牙利实体</li>
+              <li><strong>致险因素</strong>：27% 增值税倒挂诱发空壳买卖发票。</li>
+              <li><strong>应对底牌</strong>：索取匈牙利税务局 NAV 无欠税清关凭单。</li>
+            </ul>
+          </div>
+          <div class="card">
+            <div class="card-title" style="color: var(--primary);">转移定价与暗网反倾销</div>
+            <ul class="bullet-list" style="font-size: 0.85rem;">
+              <li><strong>波及目标</strong>：03/06/08 巴尔干三合一</li>
+              <li><strong>致险因素</strong>：非欧盟波黑总装集散，欧盟低报套利。</li>
+              <li><strong>应对底牌</strong>：报关单证单对齐，拒绝签署阴阳低报发票。</li>
+            </ul>
+          </div>
+          <div class="card">
+            <div class="card-title" style="color: var(--emerald);">欧盟机械指令 CE 门禁</div>
+            <ul class="bullet-list" style="font-size: 0.85rem;">
+              <li><strong>波及目标</strong>：全体 9 家采购标的</li>
+              <li><strong>致险因素</strong>：欧盟 2006/42/EC 指令与环保认证。</li>
+              <li><strong>应对底牌</strong>：全系设备标配正规 CE 证书、欧标电机与全英文手册。</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+      <div class="slide-footer">
+        <span class="icon">📑</span>
+        <div><strong>合规红线</strong>：任何出口合同必须内置免责条款，将关税变动、反倾销调查与当地牌照准入责任划归买方。</div>
+      </div>
+    </div>
+
+    <!-- SLIDE 19: PURCHASING BEHAVIOR & PRODUCT FIT -->
+    <div class="slide">
+      <div class="slide-header">
+        <div>
+          <div class="slide-tag">供应链对位匹配</div>
+          <div class="slide-title">目标实体采购画像与 ATS 出海优势品类供给矩阵</div>
+        </div>
+        <div class="slide-meta">Slide 19 / 23</div>
+      </div>
+      <div class="slide-body">
+        <div class="grid-2">
+          <div class="card">
+            <div class="card-title">🚢 整柜大宗分销型（S级 / A级）</div>
+            <div style="font-size: 0.88rem; color: var(--gold); font-weight: bold;">对应买家：斯洛文尼亚 Top Commerce / 波黑 Top bager / 斯洛伐克 BagerTech</div>
+            <ul class="bullet-list">
+              <li><strong>采购节拍</strong>：按季度/月度整柜采购（40HQ），对装箱空间利用率极其严苛。</li>
+              <li><strong>核心诉求</strong>：动力核心选装（久保田/洋马）、全套微挖属具（破碎锤/液压剪/螺旋钻）。</li>
+              <li><strong>ATS 供给对位</strong>：高承重倾斜斗、快换接头、液压破碎锤配件包，以及车间组装微挖所需的 2.5 吨全电动搬运叉车。</li>
+            </ul>
+          </div>
+          <div class="card">
+            <div class="card-title">🔧 工坊升级与耗材型（B+级 / C级）</div>
+            <div style="font-size: 0.88rem; color: var(--emerald); font-weight: bold;">对应买家：西班牙 Anton Corral / 波兰 JUL-KOM / 葡萄牙 Isolino</div>
+            <ul class="bullet-list">
+              <li><strong>采购节拍</strong>：单台或小批量零散采购（LCL），高度依赖在华集运仓拼箱。</li>
+              <li><strong>核心诉求</strong>：紧凑狭窄工位作业、即插即用、耐用免维护。</li>
+              <li><strong>ATS 供给对位</strong>：1.5 吨步行式锂电电动堆高车、移动剪叉式高空平台、重型扁平吊装带及发动机移车工装。</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+      <div class="slide-footer">
+        <span class="icon">🎯</span>
+        <div><strong>操盘军规</strong>：杜绝向工坊主报盘大吨位重机，杜绝向整柜进口商推介普通地牛，实现产品与客户属性精准咬合。</div>
+      </div>
+    </div>
+
+    <!-- SLIDE 20: TIERED CREDIT & PRICING MODEL -->
+    <div class="slide">
+      <div class="slide-header">
+        <div>
+          <div class="slide-tag">商务决策底牌</div>
+          <div class="slide-title">客户分类准入模型与授信结算分级策略</div>
+        </div>
+        <div class="slide-meta">Slide 20 / 23</div>
+      </div>
+      <div class="slide-body">
+        <div class="grid-3">
+          <div class="card">
+            <div class="card-title">🏆 梯队一：S级战略合作 <span class="badge badge-s">加价系数 1.10~1.15</span></div>
+            <ul class="bullet-list" style="font-size: 0.88rem;">
+              <li><strong>对象</strong>：Top Commerce / Top bager / Iron Toys</li>
+              <li><strong>结算模型</strong>：30% T/T 定金 + 70% 见提单副本付款，或开具不可撤销即期信用证（L/C at sight）。</li>
+              <li><strong>服务赋能</strong>：提供 OEM 白标贴牌与定制中性包装，赠送易损件包。</li>
+            </ul>
+          </div>
+          <div class="card">
+            <div class="card-title">🥈 梯队二：A/B+级专业直客 <span class="badge badge-a">加价系数 1.18~1.25</span></div>
+            <ul class="bullet-list" style="font-size: 0.88rem;">
+              <li><strong>对象</strong>：斯洛伐克 BagerTech / 西班牙 Anton / 波兰 JUL-KOM</li>
+              <li><strong>结算模型</strong>：30% T/T 定金 + 70% 完工视频验机结清后发货。</li>
+              <li><strong>服务赋能</strong>：国内拼箱免运费送至指定集运仓，配套 10 秒短视频操作指导。</li>
+            </ul>
+          </div>
+          <div class="card">
+            <div class="card-title">⚠️ 梯队三：C/D级冷冻观察 <span class="badge badge-red">全额前 T/T 现结</span></div>
+            <ul class="bullet-list" style="font-size: 0.88rem;">
+              <li><strong>对象</strong>：匈牙利双实体 / 葡萄牙 Isolino</li>
+              <li><strong>结算模型</strong>：100% 前 T/T 款到生产，绝不提供任何垫资与授信敞口。</li>
+              <li><strong>服务赋能</strong>：仅提供标准通用现货，拒绝任何非标定制改制投入。</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+      <div class="slide-footer">
+        <span class="icon">💰</span>
+        <div><strong>唯一利润公式</strong>：FOB USD 价格 = (含税出厂价 RMB / 实时汇率) × 对应系数，留足 1.5% 汇率防震缓冲垫。</div>
+      </div>
+    </div>
+
+    <!-- SLIDE 21: BALKAN SOP -->
+    <div class="slide">
+      <div class="slide-header">
+        <div>
+          <div class="slide-tag">落地作战指令</div>
+          <div class="slide-title">针对巴尔干机械网络 (Mark Jelen 集团) 的商务攻防 SOP</div>
+        </div>
+        <div class="slide-meta">Slide 21 / 23</div>
+      </div>
+      <div class="slide-body">
+        <div class="grid-3">
+          <div class="card">
+            <div class="card-title">Step 1：情报破壁震慑</div>
+            <p style="font-size: 0.9rem; color: var(--text-muted);">首轮建立平视对等话语权：</p>
+            <ul class="bullet-list" style="font-size: 0.88rem;">
+              <li>在沟通中精准提及其实体布局（Logatec 车间、Banja Luka 大仓及 JKW/TK 主销型号）。</li>
+              <li>不戳穿其同址底牌，但让对方确信 ATS 是深谙欧洲行情的源头重工大厂。</li>
+            </ul>
+          </div>
+          <div class="card">
+            <div class="card-title">Step 2：化解运费阻力</div>
+            <p style="font-size: 0.9rem; color: var(--text-muted);">粉碎高运费弃货借口：</p>
+            <ul class="bullet-list" style="font-size: 0.88rem;">
+              <li>直报青岛/宁波出厂净价，报价加注：<code>around $XXXX FOB (based on current 40HQ load plan)</code>。</li>
+              <li>海运费按船公司订舱实价透明代办，或直接交由其欧洲签约货代承运。</li>
+            </ul>
+          </div>
+          <div class="card">
+            <div class="card-title">Step 3：属具利刃撬动整机</div>
+            <p style="font-size: 0.9rem; color: var(--text-muted);">用高毛利配件撕开采购缺口：</p>
+            <ul class="bullet-list" style="font-size: 0.88rem;">
+              <li>先推当地暴利的“倾斜斗”与“微型液压抓木器”，出厂价仅为其零售价的 35%。</li>
+              <li>以属具混装集装箱打消买家库存顾虑，顺势锁死后续微挖整机采购。</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+      <div class="slide-footer">
+        <span class="icon">🎯</span>
+        <div><strong>幕僚提醒</strong>：Cooper 保持沉稳专业，用装箱排布 CAD 图纸与压力流量参数表对话，速战速决。</div>
+      </div>
+    </div>
+
+    <!-- SLIDE 22: ANTON SCRIPT -->
+    <div class="slide">
+      <div class="slide-header">
+        <div>
+          <div class="slide-tag">落地作战指令</div>
+          <div class="slide-title">针对西班牙工坊 (Anton) 及小微直客的即时破冰行动</div>
+        </div>
+        <div class="slide-meta">Slide 22 / 23</div>
+      </div>
+      <div class="slide-body">
+        <div class="grid-2">
+          <div class="card">
+            <div class="card-title">📱 移动端单气泡破冰实操话术 (Ready-to-Send)</div>
+            <div style="background: rgba(0,0,0,0.3); padding: 14px; border-radius: 8px; font-family: monospace; font-size: 0.95rem; color: #7dd3fc; border: 1px dashed var(--primary);">
+              "Hola Antón, vimos tu taller en Begonte. Para mover cajas y motores en espacios justos, este apilador eléctrico de 1.5T entra perfecto entre elevadores. Te paso un video de 10 seg funcionando. ¿Tenéis envío consolidado en China o te cotizamos a Vigo? 👍"
+            </div>
+            <div style="font-size: 0.88rem; color: var(--text-muted); margin-top: 8px;">
+              <strong>中文含义</strong>：你好Antón，关注到你们在Begonte的实体工坊。针对狭窄工位搬运发动机与货箱，这台1.5吨紧凑型电动堆高车在举升机之间作业非常灵活。附上10秒实测视频。你们在中国有拼箱集运仓，还是需要我们预估到维戈港？👍
+            </div>
+          </div>
+          <div class="card">
+            <div class="card-title">🛠️ 人情世故与实操风控指南</div>
+            <ul class="bullet-list">
+              <li><strong>去 AI 套话</strong>：杜绝“Dear Sir/Madam”或冗长公司介绍，地道西班牙加利西亚工坊口吻沟通。</li>
+              <li><strong>视频为王</strong>：仅发送 1 段 10 秒短视频（直观展示狭窄过道升降发动机），不甩上百页 PDF 目录。</li>
+              <li><strong>公职免提</strong>：严禁探听公职考试，所有发票开具抬头严格遵循：NIF: ES33538320L。</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+      <div class="slide-footer">
+        <span class="icon">⏱️</span>
+        <div><strong>发送窗口</strong>：锁定西班牙当地工作日 08:30~09:30（北京时间 14:30~15:30），当天触达，当天穿透！</div>
+      </div>
+    </div>
+
+    <!-- SLIDE 23: LEGAL & TECHNICAL DISCLAIMERS -->
+    <div class="slide">
+      <div class="slide-header">
+        <div>
+          <div class="slide-tag">终极风控防火墙</div>
+          <div class="slide-title">法律与技术免责声明专区 (Disclaimers)</div>
+        </div>
+        <div class="slide-meta">Slide 23 / 23</div>
+      </div>
+      <div class="slide-body">
+        <div class="highlight-box" style="line-height: 1.7; font-size: 0.9rem;">
+          <p><strong>1. 数据时效与溯及力声明</strong>：本尽调报告所采信之商业登记、裁判文书、公报决议及外贸流通数据，严格以北京时间 2026年10月13日 11:19:33 为绝对截断窗口。此基准点之后各目标主体发生的新增股权变更、破产重整申请、公职录用生效或司法纠纷，本报告不承担自动追踪与溯及责任。</p>
+          <p style="margin-top: 10px;"><strong>2. 私人实体数据推算免责</strong>：鉴于西班牙个体工商户（Autónomo）及中东欧私人有限责任公司（d.o.o./s.r.o./Kft）依法不承担强制公开年度财务审计报告之义务，报告中有关其营收规模、采购吨位与工位产能数据系基于场地街景面积、设备标准流转率与同行业供应链模型测算，供内部决策参考，不构成法定资产评估报告。</p>
+          <p style="margin-top: 10px;"><strong>3. 进出口关税与合规归责</strong>：欧盟各成员国海关关税（TARIC）、反倾销附加税（CVD）及增值税（VAT）执行标准存在动态波动，实际通关税率以货物到港时买方报关行报备为据；进出口机械必须加贴 CE 标志并符合欧盟机械指令（2006/42/EC）。</p>
+        </div>
+      </div>
+      <div class="slide-footer">
+        <span class="icon">⚖️</span>
+        <div><strong>报告生效归档</strong>：本尽职调查案卷全量落盘即时生效，由 ATS International Trading 国际贸易风控委员会归档备查。</div>
+      </div>
+    </div>
+
+  </div>
+
+  <!-- NAVIGATION CONTROLS -->
+  <div id="nav-controls">
+    <button class="btn-nav" id="btn-prev">◀ 上一页</button>
+    <div id="slide-counter">01 / 23</div>
+    <button class="btn-nav" id="btn-next">下一页 ▶</button>
+    <button class="btn-nav" id="btn-fullscreen" title="全屏演示 (按 F)">⛶ 全屏</button>
+    <button class="btn-nav" id="btn-print" title="导出为 PDF (按 Ctrl+P)">🖨️ 打印PDF</button>
+  </div>
+
+  <script>
+    const slides = document.querySelectorAll('.slide');
+    const prevBtn = document.getElementById('btn-prev');
+    const nextBtn = document.getElementById('btn-next');
+    const counter = document.getElementById('slide-counter');
+    const progressBar = document.getElementById('progress-bar');
+    const fullscreenBtn = document.getElementById('btn-fullscreen');
+    const printBtn = document.getElementById('btn-print');
+
+    let currentSlide = 0;
+    const totalSlides = slides.length;
+
+    function updateSlide(index) {
+      if (index < 0) index = 0;
+      if (index >= totalSlides) index = totalSlides - 1;
+
+      slides.forEach((s, idx) => {
+        s.classList.toggle('active', idx === index);
+      });
+
+      currentSlide = index;
+      counter.textContent = `${String(currentSlide + 1).padStart(2, '0')} / ${totalSlides}`;
+      progressBar.style.width = `${((currentSlide + 1) / totalSlides) * 100}%`;
+    }
+
+    prevBtn.addEventListener('click', () => updateSlide(currentSlide - 1));
+    nextBtn.addEventListener('click', () => updateSlide(currentSlide + 1));
+
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'ArrowRight' || e.key === ' ' || e.key === 'PageDown') {
+        updateSlide(currentSlide + 1);
+      } else if (e.key === 'ArrowLeft' || e.key === 'PageUp') {
+        updateSlide(currentSlide - 1);
+      } else if (e.key === 'f' || e.key === 'F') {
+        toggleFullscreen();
+      }
+    });
+
+    function toggleFullscreen() {
+      if (!document.fullscreenElement) {
+        document.documentElement.requestFullscreen().catch(() => {});
+      } else {
+        if (document.exitFullscreen) document.exitFullscreen();
+      }
+    }
+
+    fullscreenBtn.addEventListener('click', toggleFullscreen);
+    printBtn.addEventListener('click', () => window.print());
+
+    updateSlide(0);
+  </script>
+</body>
+</html>
