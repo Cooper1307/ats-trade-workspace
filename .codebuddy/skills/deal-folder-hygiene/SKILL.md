@@ -1,7 +1,7 @@
 ---
 name: deal-folder-hygiene
 description: >-
-  单据目录「一屏化」整理规范。每个 Deal 目录只留现行件（约 15 件），根目录放一份 00_索引_README.md 当唯一真源地图，
+  单据目录「一屏化」整理规范。每个 Deal 目录只留现行件（约 15 件），根目录放一份 00_索引.md 当唯一真源地图，
   被取代的稿子移入 _历史/（只移不删、原名不动，配逐条归因 README），一次性产物进 _历史/_临时/。
   提供开单骨架脚本 scripts/scaffold_deal_folder.py（建索引 + _历史 目录 + 模板），以及门禁侧的两条自检（根目录白名单、PDF 落后于 HTML 源）。
   触发词：文件太多太乱、整理目录、减少核验成本、归档旧稿、开新单、找文件、哪份是现行版、目录规范化。
@@ -23,7 +23,7 @@ description: >-
 
 ```text
 <Deal 目录>/
-├─ 00_索引_README.md              # 唯一真源地图（必建，见 §2）
+├─ 00_索引.md              # 唯一真源地图（必建，见 §2）
 ├─ <现行件 ~15 件>                 # 外发件 + 内部现行件，文件名不动
 ├─ _package_for_<客户>/            # 交付包源目录（如有）
 └─ _历史/
@@ -50,7 +50,7 @@ description: >-
 
 ---
 
-## 2. `00_索引_README.md` 必写四段
+## 2. `00_索引.md` 必写四段
 
 | 段 | 内容 | 写法要求 |
 | :--- | :--- | :--- |
@@ -103,14 +103,14 @@ python .codebuddy\skills\deal-folder-hygiene\scripts\scaffold_deal_folder.py --d
 python .codebuddy\skills\deal-folder-hygiene\scripts\scaffold_deal_folder.py --deal-dir "11_单据\ATS_NewDeal_20261101" --code NEW01 --customer "Carlos" --amount "1,240.50" --order "#319535443001025958"
 ```
 
-生成物：`00_索引_README.md`（四段模板已填）、`_历史/README.md`、`_历史/旧稿/`、`_历史/_临时/`。
+生成物：`00_索引.md`（四段模板已填）、`_历史/README.md`、`_历史/旧稿/`、`_历史/_临时/`。
 
 ---
 
 ## 6. 验收（4 条）
 
 - [ ] 根目录 ≤ 20 个文件，且每个都能在索引里找到一句话说明
-- [ ] `00_索引_README.md` 四段齐全，"唯一真源"写死订单号与金额
+- [ ] `00_索引.md` 四段齐全，"唯一真源"写死订单号与金额
 - [ ] `_历史/README.md` 里每个文件都有归因，且 `_历史/` 内件数与迁移清册相符
 - [ ] 门禁跑一次：FAIL 0；根目录白名单 PASS；PDF/HTML 版本关系有明确结论
 

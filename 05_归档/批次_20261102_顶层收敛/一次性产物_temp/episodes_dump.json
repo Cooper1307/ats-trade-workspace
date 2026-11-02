@@ -1,0 +1,3765 @@
+{
+  "1": [
+    {
+      "line": 7,
+      "cn_line": 6,
+      "speaker": "Evelyn",
+      "cn": "伊芙琳：先生，你是想找女人吧？您有车吗？我们去车里行吗？",
+      "en": "Evelyn: Sir, you're looking for a woman, right? Do you have a car? Can we go to your car?"
+    },
+    {
+      "line": 9,
+      "cn_line": 8,
+      "speaker": "Evelyn (VO)",
+      "cn": "伊芙琳（VO）：遇到法尔科内的时候，我是别人见不得人的情妇，而他，是权势滔天的意大利黑手党教父。",
+      "en": "Evelyn (VO): When I met Falcone, I was a mistress. The kind no one could be seen with. He was the godfather of the Italian Mafia. A man with power over everything."
+    },
+    {
+      "line": 15,
+      "cn_line": 14,
+      "speaker": "Thug (VO)",
+      "cn": "混混（VO）：法尔科内！你把黑吃黑这套玩到我头上了？老子等了你这么多天，你总算落单了！你不是厉害吗？老子今天废了你，看你拿什么狂！",
+      "en": "Thug (VO): Falcone! You're pulling that double-cross on me? I waited days for this. You're finally alone! Thought you were tough? I'll finish you tonight. Let's see what you're so proud of then."
+    },
+    {
+      "line": 23,
+      "cn_line": 22,
+      "speaker": "Fat Man (sobbing)",
+      "cn": "胖子（带着哭腔）：……求求您，饶了我。是我狗仗人势，我以后再也不敢了！",
+      "en": "Fat Man (sobbing): Please... spare me. I was throwing your name around. I'll never do it again."
+    },
+    {
+      "line": 31,
+      "cn_line": 30,
+      "speaker": "",
+      "cn": "法尔科内（身后，声音很轻）：你看到什么了？",
+      "en": "Falcone (behind her, very softly): What did you see?"
+    },
+    {
+      "line": 34,
+      "cn_line": 33,
+      "speaker": "Evelyn",
+      "cn": "伊芙琳：我、我什么都没有看到……",
+      "en": "Evelyn: I... I didn't see anything..."
+    },
+    {
+      "line": 38,
+      "cn_line": 37,
+      "speaker": "Evelyn (voice shaking)",
+      "cn": "伊芙琳（声音发颤）：大哥…你是想找小姐吧？您有车吗？去车里行吗？外面…外面太冷了。",
+      "en": "Evelyn (voice shaking): Mister... you're looking for a girl, right? Do you have a car? Can we go to your car? It's... it's too cold out here."
+    },
+    {
+      "line": 41,
+      "cn_line": 40,
+      "speaker": "Evelyn (sobbing)",
+      "cn": "伊芙琳（带着哭腔）：我不会报警的。",
+      "en": "Evelyn (sobbing): I won't call the police."
+    },
+    {
+      "line": 54,
+      "cn_line": 53,
+      "speaker": "Evelyn (sweetly)",
+      "cn": "伊芙琳（娇声）：殿下，回来怎么不通知我？让我伺候你。",
+      "en": "Evelyn (sweetly): Your Highness, why didn't you tell me you were back? Let me take care of you."
+    },
+    {
+      "line": 57,
+      "cn_line": 56,
+      "speaker": "Leo",
+      "cn": "里奥：别发骚。",
+      "en": "Leo: Don't be so easy."
+    },
+    {
+      "line": 60,
+      "cn_line": 59,
+      "speaker": "Matteo (still reporting)",
+      "cn": "马泰奥（继续汇报）：殿下，法尔科内已经盯上圣卡洛港。我们的人跟他交了两次手，都没占到便宜。",
+      "en": "Matteo (still reporting): Your Highness. Falcone has his eye on the Port of San Carlo. We've clashed with his men twice. We came out no better either time."
+    },
+    {
+      "line": 65,
+      "cn_line": 64,
+      "speaker": "Evelyn",
+      "cn": "伊芙琳：我只是好奇，什么人这么大胆子，敢跟殿下抢东西。",
+      "en": "Evelyn: I'm just curious. Who has the nerve to take from Your Highness?"
+    },
+    {
+      "line": 67,
+      "cn_line": 66,
+      "speaker": "Leo",
+      "cn": "里奥：法尔科内大名鼎鼎的意大利黑手党教父。世界上一半的地下势力，都是他的。",
+      "en": "Leo: Falcone. The famous godfather of the Italian Mafia. Half the underworld answers to him."
+    },
+    {
+      "line": 70,
+      "cn_line": 69,
+      "speaker": "Leo",
+      "cn": "里奥：只要他拿下圣卡洛港，以后整个地下世界，就只剩他一个王。",
+      "en": "Leo: Once he takes the Port of San Carlo. He'll be the only king left in the underworld."
+    },
+    {
+      "line": 73,
+      "cn_line": 72,
+      "speaker": "Evelyn",
+      "cn": "伊芙琳：别人怎么称王，我不管。在我这里，殿下就是全世界最厉害的男人。",
+      "en": "Evelyn: I don't care who else calls himself king. To me, you're the greatest man alive."
+    },
+    {
+      "line": 77,
+      "cn_line": 76,
+      "speaker": "Leo (looking at Matteo)",
+      "cn": "里奥（看向马泰奥）：还有别的事？",
+      "en": "Leo (looking at Matteo): Anything else?"
+    },
+    {
+      "line": 80,
+      "cn_line": 79,
+      "speaker": "Matteo",
+      "cn": "马泰奥：殿下，薇拉…她不按吩咐吃避孕药。管家发现好几次她偷偷把药吐掉，不放心就报到我这里了",
+      "en": "Matteo: Your Highness, Vera... she won't take her pills as told. The butler caught her spitting them out. More than once. He reported it to me."
+    },
+    {
+      "line": 84,
+      "cn_line": 83,
+      "speaker": "Leo",
+      "cn": "里奥：不吃药，就摘子宫，让她自己选。",
+      "en": "Leo: No pills, then take out her womb. Let her choose."
+    }
+  ],
+  "2": [
+    {
+      "line": 91,
+      "cn_line": 90,
+      "speaker": "Leo",
+      "cn": "里奥：怎么，害怕了？",
+      "en": "Leo: What, scared?"
+    },
+    {
+      "line": 95,
+      "cn_line": 94,
+      "speaker": "Leo",
+      "cn": "里奥：放心，只要你听话，我可舍不得这么对你。",
+      "en": "Leo: Relax. As long as you behave, I could never do that to you."
+    },
+    {
+      "line": 98,
+      "cn_line": 97,
+      "speaker": "Evelyn",
+      "cn": "伊芙琳：殿下，我会好好听话的",
+      "en": "Evelyn: Your Highness, I'll behave. I'll do as I'm told."
+    },
+    {
+      "line": 101,
+      "cn_line": 100,
+      "speaker": "Leo",
+      "cn": "里奥：我明天派人来接你去吃饭，准备一下。",
+      "en": "Leo: I'll send a car for you tomorrow. Dinner. Get ready."
+    },
+    {
+      "line": 106,
+      "cn_line": 105,
+      "speaker": "Butler",
+      "cn": "管家：伊芙琳小姐，您这一身都乱了，脚踝还在流血。先去清洗一下，换身衣服吧。",
+      "en": "Butler: Miss Evelyn, you're a mess. Your ankle's bleeding. Go clean up. Change your clothes."
+    },
+    {
+      "line": 109,
+      "cn_line": 108,
+      "speaker": "Evelyn",
+      "cn": "伊芙琳：殿下今晚是从哪里过来的？",
+      "en": "Evelyn: Where did His Highness come from tonight?"
+    },
+    {
+      "line": 111,
+      "cn_line": 110,
+      "speaker": "Butler",
+      "cn": "管家：从薇拉小姐那边。",
+      "en": "Butler: From Miss Vera's place."
+    },
+    {
+      "line": 113,
+      "cn_line": 112,
+      "speaker": "Butler",
+      "cn": "管家：殿下最近很宠薇拉，只是这几天，她闹得有些过，殿下烦了。",
+      "en": "Butler: His Highness has been favoring Vera lately. But she's been pushing too hard these past few days. He's tired of it."
+    },
+    {
+      "line": 116,
+      "cn_line": 115,
+      "speaker": "Evelyn",
+      "cn": "伊芙琳：我知道了。",
+      "en": "Evelyn: I see."
+    },
+    {
+      "line": 119,
+      "cn_line": 118,
+      "speaker": "Evelyn",
+      "cn": "伊芙琳：帮我准备一下明天的衣服吧。",
+      "en": "Evelyn: Lay out something for me for tomorrow."
+    },
+    {
+      "line": 126,
+      "cn_line": 125,
+      "speaker": "Evelyn",
+      "cn": "伊芙琳：殿下，我去个洗手间",
+      "en": "Evelyn: Your Highness, I need the restroom."
+    },
+    {
+      "line": 133,
+      "cn_line": 132,
+      "speaker": "Sonny",
+      "cn": "桑尼：哟呵，这会所还有这么靓的女人？我怎么没见过。经理找死，还敢跟我藏货。",
+      "en": "Sonny: Whoa. A woman this fine, in this club? How have I never seen you? The manager's dead meat. Hiding stock from me."
+    },
+    {
+      "line": 136,
+      "cn_line": 135,
+      "speaker": "Sonny",
+      "cn": "桑尼：真他妈翘，又紧又圆，肯定很爽。",
+      "en": "Sonny: Damn, that ass. Tight and round. Must feel amazing."
+    },
+    {
+      "line": 139,
+      "cn_line": 138,
+      "speaker": "Thug (low)",
+      "cn": "混混手下（低声）：大哥，咱这两天先别惹事了。这小姐，不像会所里的人。",
+      "en": "Thug (low): Boss, let's not start trouble these next few days. That girl doesn't look like she works here."
+    },
+    {
+      "line": 144,
+      "cn_line": 143,
+      "speaker": "Sonny (screaming)",
+      "cn": "桑尼（惨叫）：啊——！",
+      "en": "Sonny (screaming): Aaah!"
+    },
+    {
+      "line": 150,
+      "cn_line": 149,
+      "speaker": "Sonny (face twisted in pain)",
+      "cn": "桑尼（疼得面目狰狞）：贱女人！给脸不要脸！给老子抓住她！",
+      "en": "Sonny (face twisted in pain): You bitch! I try to be nice, and you spit in my face! Get her!"
+    },
+    {
+      "line": 156,
+      "cn_line": 155,
+      "speaker": "Matteo",
+      "cn": "马泰奥：殿下，法尔科内有一批货要出，现在太多人盯着他，我担心会影响到我们的货",
+      "en": "Matteo: Your Highness, Falcone is moving a shipment. Too many eyes are on him right now. It could put our cargo at risk."
+    },
+    {
+      "line": 162,
+      "cn_line": 161,
+      "speaker": "Matteo",
+      "cn": "马泰奥：桑尼，你走错门了吧？",
+      "en": "Matteo: Sonny. You've got the wrong room."
+    },
+    {
+      "line": 164,
+      "cn_line": 163,
+      "speaker": "Sonny (savage)",
+      "cn": "桑尼（凶狠）：有个小贱人挠了老子，跑进了这扇门。",
+      "en": "Sonny (savage): Some little bitch clawed me. She ran in here."
+    },
+    {
+      "line": 168,
+      "cn_line": 167,
+      "speaker": "Matteo",
+      "cn": "马泰奥：你什么意思？",
+      "en": "Matteo: What do you mean?"
+    },
+    {
+      "line": 170,
+      "cn_line": 169,
+      "speaker": "Sonny (brazen)",
+      "cn": "桑尼（混不吝）：怎么，你是她的男人？我要人，你不给？",
+      "en": "Sonny (brazen): What, you her man? I want her. You going to say no?"
+    },
+    {
+      "line": 174,
+      "cn_line": 173,
+      "speaker": "Leo (cold)",
+      "cn": "里奥（声音冰冷）：放肆。",
+      "en": "Leo (cold): You forget yourself."
+    },
+    {
+      "line": 177,
+      "cn_line": 176,
+      "speaker": "Matteo",
+      "cn": "马泰奥：你知道她是谁的人吗？你算个什么东西？还敢上门抢？",
+      "en": "Matteo: Do you know whose woman she is? What are you, anyway? You've got the nerve to come take her?"
+    },
+    {
+      "line": 181,
+      "cn_line": 180,
+      "speaker": "Matteo (eyes on Sonny)",
+      "cn": "马泰奥（盯着桑尼）：桑尼，你要是还想要这条命，我劝你，别往跟前凑。",
+      "en": "Matteo (eyes on Sonny): Sonny. If you want to keep breathing, back off."
+    },
+    {
+      "line": 187,
+      "cn_line": 186,
+      "speaker": "Sonny",
+      "cn": "桑尼：教父…法尔科内的女人？！……是，是，我立刻就走。",
+      "en": "Sonny: The Godfather... Falcone's woman? Yes. Yes, I'm leaving right now."
+    },
+    {
+      "line": 192,
+      "cn_line": 191,
+      "speaker": "Leo",
+      "cn": "里奥：刚才那个电话，是谁打的？",
+      "en": "Leo: Who called you just now?"
+    },
+    {
+      "line": 194,
+      "cn_line": 193,
+      "speaker": "Matteo (frowning)",
+      "cn": "马泰奥（皱眉）：听声音，好像是法尔科内亲自打的。可奇怪得很，他一向瞧不上这些老鼠，从来不会亲自出面。",
+      "en": "Matteo (frowning): The voice sounded like Falcone himself. Strange, though. He looks down on rats like them. He never steps out personally."
+    },
+    {
+      "line": 199,
+      "cn_line": 198,
+      "speaker": "Evelyn",
+      "cn": "伊芙琳：殿、殿下，我没……",
+      "en": "Evelyn: Your... Your Highness, I didn't..."
+    },
+    {
+      "line": 202,
+      "cn_line": 201,
+      "speaker": "Leo",
+      "cn": "里奥：伊芙琳，你跟着我多久了？",
+      "en": "Leo: Evelyn. How long have you been with me?"
+    },
+    {
+      "line": 204,
+      "cn_line": 203,
+      "speaker": "Evelyn",
+      "cn": "伊芙琳：两年零一个月，殿下。",
+      "en": "Evelyn: Two years and one month, Your Highness."
+    },
+    {
+      "line": 206,
+      "cn_line": 205,
+      "speaker": "Leo",
+      "cn": "里奥：你知道，你为什么是留在我身边最久的女人吗？",
+      "en": "Leo: Do you know why you lasted longest?"
+    },
+    {
+      "line": 209,
+      "cn_line": 208,
+      "speaker": "Leo",
+      "cn": "里奥：因为你永远能摆清自己的位置，知道什么能做，什么不能做。",
+      "en": "Leo: Because you always know your place. What you can do, and what you can't."
+    },
+    {
+      "line": 213,
+      "cn_line": 212,
+      "speaker": "Leo",
+      "cn": "里奥：告诉我，法尔科内为什么护你？为什么他说，你是他的女人？你跟他，以前在一起过？",
+      "en": "Leo: Tell me. Why does Falcone protect you? Why does he call you his woman? Were you with him before?"
+    },
+    {
+      "line": 216,
+      "cn_line": 215,
+      "speaker": "Leo",
+      "cn": "里奥：还是，你背着我，跟他在一起？",
+      "en": "Leo: Or are you with him behind my back?"
+    }
+  ],
+  "3": [
+    {
+      "line": 222,
+      "cn_line": 221,
+      "speaker": "Evelyn",
+      "cn": "伊芙琳：没有……我从来没有见过他……真的没有……",
+      "en": "Evelyn: No... I've never met him... I swear..."
+    },
+    {
+      "line": 225,
+      "cn_line": 224,
+      "speaker": "Leo",
+      "cn": "里奥：没见过，他会为你打这通电话？",
+      "en": "Leo: You never met him, and he makes that call for you?"
+    },
+    {
+      "line": 233,
+      "cn_line": 232,
+      "speaker": "Leo (looking down at her)",
+      "cn": "里奥（居高临下）：伊芙琳，你最好没有骗我。你和法尔科内之间发生过什么，我会查清楚。",
+      "en": "Leo (looking down at her): You'd better not be lying to me. I'll find out what happened between you and Falcone."
+    },
+    {
+      "line": 236,
+      "cn_line": 235,
+      "speaker": "Leo",
+      "cn": "里奥：敢骗我，今天这些，只是开始。",
+      "en": "Leo: Lie to me, and tonight was just the beginning."
+    },
+    {
+      "line": 238,
+      "cn_line": 235,
+      "speaker": "Matteo (low)",
+      "cn": "里奥：敢骗我，今天这些，只是开始。",
+      "en": "Matteo (low): Your Highness, Miss Evelyn... she wouldn't dare lie."
+    },
+    {
+      "line": 241,
+      "cn_line": 240,
+      "speaker": "Leo",
+      "cn": "里奥：穿好衣服。",
+      "en": "Leo: Get dressed."
+    },
+    {
+      "line": 246,
+      "cn_line": 245,
+      "speaker": "Leo (without turning)",
+      "cn": "里奥（头也不回）：盯紧圣卡洛港。法尔科内出货我不管，他要是敢动我的，他也别想痛快。",
+      "en": "Leo (without turning): Watch the Port of San Carlo. Falcone can move his own goods. But if he touches mine, I'll make him pay."
+    },
+    {
+      "line": 248,
+      "cn_line": 247,
+      "speaker": "Matteo",
+      "cn": "马泰奥：是。",
+      "en": "Matteo: Yes."
+    },
+    {
+      "line": 255,
+      "cn_line": 254,
+      "speaker": "Matteo",
+      "cn": "马泰奥：殿下，是法尔科内。",
+      "en": "Matteo: Your Highness. It's Falcone."
+    },
+    {
+      "line": 265,
+      "cn_line": 264,
+      "speaker": "Enzo (low)",
+      "cn": "恩佐（低声）：那是王室的里奥殿下，我们要过去吗？",
+      "en": "Enzo (low): That's His Highness Leo, of the royal house. Should we go over?"
+    }
+  ],
+  "4": [
+    {
+      "line": 278,
+      "cn_line": 277,
+      "speaker": "Falcone",
+      "cn": "法尔科内：恩佐",
+      "en": "Falcone: Enzo."
+    },
+    {
+      "line": 281,
+      "cn_line": 280,
+      "speaker": "Enzo",
+      "cn": "恩佐：教父",
+      "en": "Enzo: Godfather."
+    },
+    {
+      "line": 283,
+      "cn_line": 282,
+      "speaker": "Falcone",
+      "cn": "法尔科内：明天，把伊芙琳带过来。",
+      "en": "Falcone: Bring Evelyn to me tomorrow."
+    },
+    {
+      "line": 288,
+      "cn_line": 287,
+      "speaker": "Enzo",
+      "cn": "恩佐：伊芙琳小姐，教父在等您，有事情想问清楚。您……赏个脸？",
+      "en": "Enzo: Miss Evelyn. The Godfather is waiting. He has questions. Would you do him the honor?"
+    },
+    {
+      "line": 291,
+      "cn_line": 290,
+      "speaker": "Evelyn",
+      "cn": "伊芙琳：我不认识法尔科内。",
+      "en": "Evelyn: I don't know Falcone."
+    },
+    {
+      "line": 294,
+      "cn_line": 293,
+      "speaker": "Enzo",
+      "cn": "恩佐：教父有请，您不去，怕是不行。（顿了顿）还没有人，敢驳教父的面子。",
+      "en": "Enzo: The Godfather invites you. You can't refuse. (a pause) No one turns him down."
+    },
+    {
+      "line": 303,
+      "cn_line": 302,
+      "speaker": "Evelyn (VO)",
+      "cn": "伊芙琳（OS）：如果刚才我没跟恩佐过来，这些人，也不会放过我。",
+      "en": "Evelyn (VO): If I hadn't come with Enzo, they'd have taken me."
+    },
+    {
+      "line": 309,
+      "cn_line": 308,
+      "speaker": "Evelyn (VO)",
+      "cn": "伊芙琳（os）：他把我带到这里，到底想做什么？",
+      "en": "Evelyn (VO): Why did he bring me here? What does he want?"
+    },
+    {
+      "line": 312,
+      "cn_line": 311,
+      "speaker": "Falcone",
+      "cn": "法尔科内：伊芙琳小姐。观赏我这么久，对你看到的，是满意，还是失望？",
+      "en": "Falcone: Miss Evelyn. You've had a good look. Satisfied, or disappointed?"
+    },
+    {
+      "line": 316,
+      "cn_line": 315,
+      "speaker": "",
+      "cn": "法尔科内（在她身后，不紧不慢）：我记得，有谁对我说过，让我跟她，去车里做。",
+      "en": "Falcone (behind her, unhurried): I remember someone asking me into her car."
+    },
+    {
+      "line": 321,
+      "cn_line": 320,
+      "speaker": "Evelyn (VO)",
+      "cn": "伊芙琳（OS）：他记得…这件事要是传到里奥耳朵里，我活不成。",
+      "en": "Evelyn (VO): He remembers... If this reaches Leo, I'm dead."
+    },
+    {
+      "line": 324,
+      "cn_line": 323,
+      "speaker": "Evelyn",
+      "cn": "伊芙琳：我没有得罪你。",
+      "en": "Evelyn: I haven't wronged you."
+    },
+    {
+      "line": 327,
+      "cn_line": 326,
+      "speaker": "Falcone",
+      "cn": "法尔科内：过来。",
+      "en": "Falcone: Come here."
+    },
+    {
+      "line": 332,
+      "cn_line": 331,
+      "speaker": "Falcone",
+      "cn": "法尔科内：怕水吗？",
+      "en": "Falcone: Afraid of water?"
+    },
+    {
+      "line": 334,
+      "cn_line": 333,
+      "speaker": "Evelyn (nodding)",
+      "cn": "伊芙琳（点头）：……有点。",
+      "en": "Evelyn (nodding): ...A little."
+    },
+    {
+      "line": 345,
+      "cn_line": 344,
+      "speaker": "Falcone",
+      "cn": "法尔科内：你欠我的这一次，打算什么时候还？",
+      "en": "Falcone: You owe me one. When do you plan to pay it back?"
+    },
+    {
+      "line": 348,
+      "cn_line": 347,
+      "speaker": "Evelyn",
+      "cn": "伊芙琳：你当时没干，过时不候。",
+      "en": "Evelyn: You didn't take it then. The offer's expired."
+    },
+    {
+      "line": 351,
+      "cn_line": 350,
+      "speaker": "Falcone",
+      "cn": "法尔科内：你是里奥的女人。那晚，是他让你靠近我的？目的是什么？",
+      "en": "Falcone: You're Leo's woman. That night, did he send you to me? What for?"
+    },
+    {
+      "line": 354,
+      "cn_line": 353,
+      "speaker": "Evelyn (shaking her head)",
+      "cn": "伊芙琳（摇头）：不是，只是意外。",
+      "en": "Evelyn (shaking her head): No. It was an accident."
+    },
+    {
+      "line": 356,
+      "cn_line": 355,
+      "speaker": "Falcone (sneering)",
+      "cn": "法尔科内（冷笑）：这么美好又巧合的意外？",
+      "en": "Falcone (sneering): Such a sweet, convenient accident?"
+    },
+    {
+      "line": 359,
+      "cn_line": 358,
+      "speaker": "Evelyn",
+      "cn": "伊芙琳：我只是他的女人之一，他的生意，我连多问一句的资格都没有。你觉得，他会让我替他做这种事？",
+      "en": "Evelyn: I'm one of his women. I'm not allowed to ask about his business. You think he'd send me to do that?"
+    },
+    {
+      "line": 366,
+      "cn_line": 365,
+      "speaker": "Henchman",
+      "cn": "手下：不好了！场子……",
+      "en": "Henchman: Something's wrong! The club..."
+    },
+    {
+      "line": 369,
+      "cn_line": 368,
+      "speaker": "",
+      "cn": "法尔科内（头也没回，冷声）：滚。",
+      "en": "Falcone (without turning, cold): Get out."
+    },
+    {
+      "line": 374,
+      "cn_line": 373,
+      "speaker": "Falcone (at her ear)",
+      "cn": "法尔科内（在她耳后）：别闹，对你没好处。",
+      "en": "Falcone (at her ear): Don't fight me. It won't end well for you."
+    },
+    {
+      "line": 378,
+      "cn_line": 377,
+      "speaker": "Falcone",
+      "cn": "法尔科内：熟悉吗？",
+      "en": "Falcone: Familiar?"
+    },
+    {
+      "line": 383,
+      "cn_line": 382,
+      "speaker": "Falcone",
+      "cn": "法尔科内：伊芙琳，有没有人说过，你的唇很软，口感很好。",
+      "en": "Falcone: Evelyn. Has anyone told you your lips are soft? That you taste good?"
+    },
+    {
+      "line": 386,
+      "cn_line": 385,
+      "speaker": "Evelyn",
+      "cn": "伊芙琳：法尔科内，你担心的事情，我已经告诉你了",
+      "en": "Evelyn: Falcone. I already told you what you wanted to know."
+    },
+    {
+      "line": 389,
+      "cn_line": 388,
+      "speaker": "Evelyn",
+      "cn": "伊芙琳：现在，放开我。",
+      "en": "Evelyn: Now let me go."
+    }
+  ],
+  "5": [
+    {
+      "line": 399,
+      "cn_line": 398,
+      "speaker": "Driver (awkward)",
+      "cn": "司机（尴尬）：伊芙琳小姐，您别难过。薇拉小姐现在再得宠，也只是一时的。殿下最暗中的还是您，不然也不会让我专程等您。",
+      "en": "Driver (awkward): Miss Evelyn, don't be upset. Miss Vera may be his favorite now, but that won't last. You're still the one he values most. Why else would he send me to wait for you?"
+    },
+    {
+      "line": 402,
+      "cn_line": 401,
+      "speaker": "Evelyn",
+      "cn": "伊芙琳：什么？",
+      "en": "Evelyn: What?"
+    },
+    {
+      "line": 404,
+      "cn_line": 403,
+      "speaker": "Driver",
+      "cn": "司机：您这样……不是薇拉小姐欺负您了吗？刚才殿下陪她出来，没过多久，您就湿成这样下来了……",
+      "en": "Driver: Like this... didn't Miss Vera do this to you? His Highness came out with her. Then you came down soaked..."
+    },
+    {
+      "line": 407,
+      "cn_line": 406,
+      "speaker": "Evelyn",
+      "cn": "伊芙琳：殿下……刚才从这里出来？",
+      "en": "Evelyn: His Highness... came out of here just now?"
+    },
+    {
+      "line": 410,
+      "cn_line": 409,
+      "speaker": "Driver",
+      "cn": "司机：嗯，他刚出来，您就出来了。殿下的车还没走呢。",
+      "en": "Driver: Yes. He came out right before you. His car is still here."
+    },
+    {
+      "line": 415,
+      "cn_line": 414,
+      "speaker": "Evelyn (VO)",
+      "cn": "伊芙琳（OS）：殿下这个时候出现在这里，是知道了什么，还是巧合？",
+      "en": "Evelyn (VO): Why is he here, right now? Does he know something, or is it a coincidence?"
+    },
+    {
+      "line": 418,
+      "cn_line": 417,
+      "speaker": "Matteo",
+      "cn": "马泰奥：伊芙琳小姐，让司机送您回去吧。殿下他现在……",
+      "en": "Matteo: Miss Evelyn, let the driver take you home. His Highness, he's..."
+    },
+    {
+      "line": 422,
+      "cn_line": 421,
+      "speaker": "Evelyn",
+      "cn": "伊芙琳：马泰奥，殿下今天来这里，是有什么事吗？",
+      "en": "Evelyn: Matteo. Is there a reason His Highness came here today?"
+    },
+    {
+      "line": 424,
+      "cn_line": 423,
+      "speaker": "Matteo",
+      "cn": "马泰奥：薇拉小姐吵着要来商场买东西，殿下陪她来的。",
+      "en": "Matteo: Miss Vera wanted to shop. His Highness came with her."
+    },
+    {
+      "line": 427,
+      "cn_line": 426,
+      "speaker": "Evelyn",
+      "cn": "伊芙琳：刚才在楼上出了点意外，我现在这个样子不方便见殿下，我先回去了。",
+      "en": "Evelyn: There was an accident upstairs. I'm in no state to see him like this. I'll go home."
+    },
+    {
+      "line": 435,
+      "cn_line": 434,
+      "speaker": "Matteo",
+      "cn": "马泰奥：殿下，伊芙琳小姐下来了，浑身都湿了。不过看上去，应该没发生什么。",
+      "en": "Matteo: Your Highness, Miss Evelyn came down soaked. But it doesn't look like anything happened."
+    },
+    {
+      "line": 438,
+      "cn_line": 437,
+      "speaker": "Leo",
+      "cn": "里奥：应该？",
+      "en": "Leo: Doesn't look like?"
+    },
+    {
+      "line": 440,
+      "cn_line": 439,
+      "speaker": "Matteo",
+      "cn": "马泰奥：顶层全都是法尔科内的人，具体发生了什么，不好查。",
+      "en": "Matteo: The top floor is all Falcone's people. What happened up there isn't easy to find out."
+    },
+    {
+      "line": 446,
+      "cn_line": 445,
+      "speaker": "Leo",
+      "cn": "里奥：派人把薇拉送回去。",
+      "en": "Leo: Send Vera home."
+    },
+    {
+      "line": 449,
+      "cn_line": 448,
+      "speaker": "Matteo",
+      "cn": "马泰奥：殿下要去哪？",
+      "en": "Matteo: Where are you going, Your Highness?"
+    },
+    {
+      "line": 453,
+      "cn_line": 452,
+      "speaker": "Matteo",
+      "cn": "马泰奥：知道了。",
+      "en": "Matteo: Understood."
+    },
+    {
+      "line": 461,
+      "cn_line": 460,
+      "speaker": "Matteo (continuing)",
+      "cn": "马泰奥（接着回）：码头那边都盯着，货还没动。",
+      "en": "Matteo (continuing): We have eyes on the docks. The cargo hasn't moved."
+    },
+    {
+      "line": 463,
+      "cn_line": 462,
+      "speaker": "Leo (chin on her hair)",
+      "cn": "里奥（下巴抵着她的发顶）：那就看，这批货最后落在谁手里。（低笑一声）有意思。",
+      "en": "Leo (chin on her hair): Then let's see whose hands it ends up in. (a low laugh) Interesting."
+    },
+    {
+      "line": 466,
+      "cn_line": 465,
+      "speaker": "Leo (jerks his chin at Matteo)",
+      "cn": "里奥（朝马泰奥抬了抬下巴）：盯紧点。这批货一天不出手，法尔科内就一天睡不安稳。货什么时候动，我要第一时间知道。",
+      "en": "Leo (jerks his chin at Matteo): Keep watching. Every day that cargo sits, Falcone doesn't sleep. The moment it moves, I want to know."
+    },
+    {
+      "line": 468,
+      "cn_line": 467,
+      "speaker": "Matteo",
+      "cn": "马泰奥：是。",
+      "en": "Matteo: Yes."
+    },
+    {
+      "line": 473,
+      "cn_line": 472,
+      "speaker": "Evelyn",
+      "cn": "伊芙琳：殿下，好痛。",
+      "en": "Evelyn: Your Highness, that hurts."
+    },
+    {
+      "line": 476,
+      "cn_line": 475,
+      "speaker": "Leo",
+      "cn": "里奥：这么干？是我不好，最近冷落你了。",
+      "en": "Leo: This dry? My fault. I've neglected you lately."
+    },
+    {
+      "line": 481,
+      "cn_line": 480,
+      "speaker": "Evelyn",
+      "cn": "伊芙琳：怎么了，殿下？是我没洗干净吗？",
+      "en": "Evelyn: What is it, Your Highness? Did I not wash properly?"
+    },
+    {
+      "line": 484,
+      "cn_line": 483,
+      "speaker": "Leo",
+      "cn": "里奥：伊芙琳，你听话些。我打你、骂你，也舍不得不要你。你明白吗？",
+      "en": "Leo: Evelyn, be good. I can hit you, I can curse you. But I'd never throw you away. Understand?"
+    }
+  ],
+  "6": [
+    {
+      "line": 496,
+      "cn_line": 495,
+      "speaker": "Falcone (laughing)",
+      "cn": "法尔科内（笑）：为了给伊芙琳小姐还债的机会，我特意换了一辆大容量的车。（拍了拍身旁的座椅）上来试试，舒不舒服？",
+      "en": "Falcone (laughing): I swapped to a roomier car. All so Miss Evelyn could pay me back. (pats the seat) Get in. See if it's comfortable."
+    },
+    {
+      "line": 498,
+      "cn_line": 497,
+      "speaker": "Evelyn (cold)",
+      "cn": "伊芙琳（冷冷地）：你想要玩，什么女人睡不到？为什么偏偏是我？明知道我有男人，你也不膈应？",
+      "en": "Evelyn (cold): You want to play. Is there a woman you can't have? Why me? You know I have a man. Doesn't that bother you?"
+    },
+    {
+      "line": 500,
+      "cn_line": 499,
+      "speaker": "Falcone",
+      "cn": "法尔科内：你对自己的评价，还真狠。（晃了晃手指）对我来说，玩谁不重要。我只是不喜欢欠别人，也不喜欢别人欠我。",
+      "en": "Falcone: You're harsh on yourself. (wags a finger) Who I play with doesn't matter. I just don't like owing people. Or being owed."
+    },
+    {
+      "line": 503,
+      "cn_line": 502,
+      "speaker": "Falcone",
+      "cn": "法尔科内：拿出你的看家本领。怎么折腾，都不会有事。",
+      "en": "Falcone: Show me what you've got. However you play it, you won't get hurt."
+    },
+    {
+      "line": 506,
+      "cn_line": 505,
+      "speaker": "",
+      "cn": "法尔科内（在她身后，不紧不慢）：三步之后，你可以试试看。",
+      "en": "Falcone (behind her, unhurried): Three steps. Then see what happens."
+    },
+    {
+      "line": 509,
+      "cn_line": 508,
+      "speaker": "Falcone",
+      "cn": "法尔科内：十秒钟。考虑要不要上来。",
+      "en": "Falcone: Ten seconds. Decide if you're getting in."
+    },
+    {
+      "line": 512,
+      "cn_line": 511,
+      "speaker": "Evelyn",
+      "cn": "伊芙琳：车不满意。换一辆，再来找我。",
+      "en": "Evelyn: Not impressed. Get a better car, then come find me."
+    },
+    {
+      "line": 524,
+      "cn_line": 523,
+      "speaker": "",
+      "cn": "法尔科内（耳后，带笑）：里奥知道，你在我怀里，湿得这么快吗？",
+      "en": "Falcone (at her ear, amused): Does Leo know how fast you get wet in my arms?"
+    },
+    {
+      "line": 529,
+      "cn_line": 528,
+      "speaker": "Falcone",
+      "cn": "法尔科内：伊芙琳小姐，会的真多。",
+      "en": "Falcone: Miss Evelyn. You know so many tricks."
+    },
+    {
+      "line": 532,
+      "cn_line": 531,
+      "speaker": "Falcone",
+      "cn": "法尔科内：敏感的身体，总是很诱人。",
+      "en": "Falcone: A body this responsive is always tempting."
+    },
+    {
+      "line": 535,
+      "cn_line": 534,
+      "speaker": "Falcone",
+      "cn": "法尔科内：伊芙琳， 我是第几个，让你快乐的男人？",
+      "en": "Falcone: Evelyn. How many men have made you happy before me?"
+    },
+    {
+      "line": 537,
+      "cn_line": 536,
+      "speaker": "Evelyn (meeting his eyes)",
+      "cn": "伊芙琳（迎着他的目光）：数不清。",
+      "en": "Evelyn (meeting his eyes): Too many to count."
+    },
+    {
+      "line": 540,
+      "cn_line": 539,
+      "speaker": "Falcone",
+      "cn": "法尔科内：那就一个一个数。",
+      "en": "Falcone: Then count them. One by one."
+    },
+    {
+      "line": 542,
+      "cn_line": 541,
+      "speaker": "Evelyn",
+      "cn": "伊芙琳：……第五个。",
+      "en": "Evelyn: ...The fifth."
+    },
+    {
+      "line": 547,
+      "cn_line": 546,
+      "speaker": "Falcone",
+      "cn": "法尔科内：很甜。",
+      "en": "Falcone: Sweet."
+    },
+    {
+      "line": 550,
+      "cn_line": 549,
+      "speaker": "Evelyn",
+      "cn": "伊芙琳：算一次吗？",
+      "en": "Evelyn: Does that count as one?"
+    },
+    {
+      "line": 553,
+      "cn_line": 552,
+      "speaker": "Falcone",
+      "cn": "法尔科内：半次。",
+      "en": "Falcone: Half of one."
+    },
+    {
+      "line": 556,
+      "cn_line": 555,
+      "speaker": "Falcone",
+      "cn": "法尔科内：伊芙琳小姐爽了，就不管我了？（挑眉）天下哪有这种便宜。",
+      "en": "Falcone: Miss Evelyn gets hers and forgets me? (raises an eyebrow) Nothing in this world is that cheap."
+    },
+    {
+      "line": 565,
+      "cn_line": 564,
+      "speaker": "Driver (startled)",
+      "cn": "司机（愣住）：小姐？您……您去哪儿了？",
+      "en": "Driver (startled): Miss? Where... where did you go?"
+    },
+    {
+      "line": 567,
+      "cn_line": 566,
+      "speaker": "Evelyn (offhand)",
+      "cn": "伊芙琳（随口）：碰到一只宠物，逗了一会儿。",
+      "en": "Evelyn (offhand): Ran into a pet. Played with it a while."
+    },
+    {
+      "line": 570,
+      "cn_line": 569,
+      "speaker": "Driver",
+      "cn": "司机：殿下催我们回去了。",
+      "en": "Driver: His Highness wants us back."
+    }
+  ],
+  "7": [
+    {
+      "line": 580,
+      "cn_line": 579,
+      "speaker": "Leo",
+      "cn": "里奥：怎么不说话？",
+      "en": "Leo: Why so quiet?"
+    },
+    {
+      "line": 585,
+      "cn_line": 584,
+      "speaker": "Matteo (bursting in)",
+      "cn": "马泰奥（冲进来）：殿下！消息确定了！黑手党那边…",
+      "en": "Matteo (bursting in): Your Highness! It's confirmed! The Mafia, they're..."
+    },
+    {
+      "line": 591,
+      "cn_line": 590,
+      "speaker": "Leo (without turning)",
+      "cn": "里奥（头也不回）：什么事？",
+      "en": "Leo (without turning): What is it?"
+    },
+    {
+      "line": 593,
+      "cn_line": 592,
+      "speaker": "Matteo (not daring to look back)",
+      "cn": "马泰奥（不敢回头）：眼线递回消息，黑手党教父法尔科内今晚十一点，在港区出一批军火，至少三十箱。",
+      "en": "Matteo (not daring to look back): Word from our eyes. The Mafia Godfather, Falcone, moves arms at eleven tonight. The port district. Thirty crates at least."
+    },
+    {
+      "line": 596,
+      "cn_line": 595,
+      "speaker": "Evelyn (blurts out)",
+      "cn": "伊芙琳（脱口而出）：军火？",
+      "en": "Evelyn (blurts out): Arms?"
+    },
+    {
+      "line": 599,
+      "cn_line": 598,
+      "speaker": "Leo",
+      "cn": "里奥：怎么，好奇？",
+      "en": "Leo: What, curious?"
+    },
+    {
+      "line": 602,
+      "cn_line": 601,
+      "speaker": "Evelyn (VO)",
+      "cn": "伊芙琳（os）：之前消息说，他只跟要死人的事打交道。",
+      "en": "Evelyn (VO): They said he only deals in things that get people killed."
+    },
+    {
+      "line": 605,
+      "cn_line": 604,
+      "speaker": "Matteo",
+      "cn": "马泰奥：这回的消息捂得极紧，联邦一直在等您的信儿。沾上黑手党的都是大买卖，联邦想请您出面，一起拿下。",
+      "en": "Matteo: This one's locked down tight. The Feds have been waiting on you. Anything touching the Mafia is big money. They want you to help take it down."
+    },
+    {
+      "line": 607,
+      "cn_line": 606,
+      "speaker": "Leo",
+      "cn": "里奥：消息确实吗？",
+      "en": "Leo: Is it solid?"
+    },
+    {
+      "line": 609,
+      "cn_line": 608,
+      "speaker": "Matteo",
+      "cn": "马泰奥：确实。这批货，我们的人也盯了很久，黑手党要是再不出手，就砸在手里了。卢卡·法尔科内做军火以来，没赔过。他不会在这个时候砸自己的招牌。",
+      "en": "Matteo: Solid. Our people have watched this cargo a long time. If the Mafia sits on it much longer, it rots. Luca Falcone has never lost money on arms. He won't wreck his name now."
+    },
+    {
+      "line": 612,
+      "cn_line": 611,
+      "speaker": "Leo",
+      "cn": "里奥：去安排，所有人待命。",
+      "en": "Leo: Set it up. Everyone stands by."
+    },
+    {
+      "line": 614,
+      "cn_line": 613,
+      "speaker": "Matteo",
+      "cn": "马泰奥：是",
+      "en": "Matteo: Yes."
+    },
+    {
+      "line": 616,
+      "cn_line": 615,
+      "speaker": "Leo",
+      "cn": "里奥：伊芙琳，你跟我一起去",
+      "en": "Leo: Evelyn. You're coming with me."
+    },
+    {
+      "line": 622,
+      "cn_line": 621,
+      "speaker": "Matteo (low)",
+      "cn": "马泰奥（低声）：法尔科内极其狡猾。我们的人跟他杠了几十次，一点把柄都抓不到，每次，都只差一点。",
+      "en": "Matteo (low): Falcone is slippery. We've gone at him dozens of times. Never a thing to hold against him. Always one step short."
+    },
+    {
+      "line": 630,
+      "cn_line": 629,
+      "speaker": "Federal Marshal",
+      "cn": "联邦长官：法尔科内到了。殿下，下令动手吧。",
+      "en": "Federal Marshal: Falcone's here. Give the word, Your Highness."
+    },
+    {
+      "line": 633,
+      "cn_line": 632,
+      "speaker": "Leo",
+      "cn": "里奥：你看，像有诈吗？",
+      "en": "Leo: Does this smell like a trap to you?"
+    },
+    {
+      "line": 635,
+      "cn_line": 634,
+      "speaker": "Federal Marshal (blinking)",
+      "cn": "联邦长官（一愣）：不可能吧。他人都亲自来了，还有这功夫挖坑吗？",
+      "en": "Federal Marshal (blinking): Can't be. He came himself. Why dig a pit and stand in it?"
+    },
+    {
+      "line": 638,
+      "cn_line": 637,
+      "speaker": "Leo",
+      "cn": "里奥：法尔科内除了做军火，还有个最大的爱好。你知道是什么吗？",
+      "en": "Leo: Besides arms, Falcone has one great hobby. Know what it is?"
+    },
+    {
+      "line": 641,
+      "cn_line": 640,
+      "speaker": "Leo",
+      "cn": "里奥：耍你们玩。",
+      "en": "Leo: Toying with you."
+    },
+    {
+      "line": 647,
+      "cn_line": 646,
+      "speaker": "",
+      "cn": "里奥（盯着那片灯影，声音很轻）：动手。",
+      "en": "Leo (eyes on the light, very softly): Move."
+    },
+    {
+      "line": 652,
+      "cn_line": 651,
+      "speaker": "Mafia Gunman (shouting)",
+      "cn": "黑手党（大喊）：是联邦的人！",
+      "en": "Mafia Gunman (shouting): The Feds!"
+    },
+    {
+      "line": 656,
+      "cn_line": 655,
+      "speaker": "Falcone",
+      "cn": "法尔科内：殿下，你这是干什么？",
+      "en": "Falcone: Your Highness. What is this?"
+    },
+    {
+      "line": 659,
+      "cn_line": 658,
+      "speaker": "Leo",
+      "cn": "里奥：教父这盘棋，下得尽兴吗？",
+      "en": "Leo: Enjoying your game, Godfather?"
+    },
+    {
+      "line": 661,
+      "cn_line": 660,
+      "speaker": "Falcone (hands spread)",
+      "cn": "法尔科内（摊手）：听不懂。倒是殿下你，跟我过不去。",
+      "en": "Falcone (hands spread): I don't follow. You're the one coming after me, Your Highness."
+    },
+    {
+      "line": 663,
+      "cn_line": 662,
+      "speaker": "Leo",
+      "cn": "里奥：教父肯本本分分做生意，我犯不着跟你过不去。",
+      "en": "Leo: If you did honest business, I'd have no quarrel with you."
+    },
+    {
+      "line": 666,
+      "cn_line": 665,
+      "speaker": "Falcone",
+      "cn": "法尔科内：联邦，我看不上。但殿下的面子，不能不给，请。",
+      "en": "Falcone: The Feds mean nothing to me. But I won't refuse you, Your Highness. Go ahead."
+    },
+    {
+      "line": 669,
+      "cn_line": 668,
+      "speaker": "Falcone",
+      "cn": "法尔科内：且慢。",
+      "en": "Falcone: Wait."
+    },
+    {
+      "line": 672,
+      "cn_line": 671,
+      "speaker": "Leo (watching him)",
+      "cn": "里奥（看着他）：教父这是什么意思？",
+      "en": "Leo (watching him): What does this mean, Godfather?"
+    },
+    {
+      "line": 674,
+      "cn_line": 673,
+      "speaker": "Falcone",
+      "cn": "法尔科内：别急。这批货要是没问题，殿下打算怎么补偿我？总不能因为殿下是王室，就随便搅我的场子。",
+      "en": "Falcone: Easy. If the cargo's clean, how do you plan to make it up to me? You can't wreck my business. Not just because you're royalty."
+    },
+    {
+      "line": 676,
+      "cn_line": 675,
+      "speaker": "Leo",
+      "cn": "里奥：你想要如何？",
+      "en": "Leo: What do you want?"
+    },
+    {
+      "line": 679,
+      "cn_line": 678,
+      "speaker": "Falcone",
+      "cn": "法尔科内：把你的女人，给我。",
+      "en": "Falcone: Give me your woman."
+    }
+  ],
+  "8": [
+    {
+      "line": 688,
+      "cn_line": 687,
+      "speaker": "Falcone",
+      "cn": "法尔科内：这笔买卖，殿下舍得做吗？",
+      "en": "Falcone: Would you make that trade, Your Highness?"
+    },
+    {
+      "line": 691,
+      "cn_line": 690,
+      "speaker": "Matteo (angry)",
+      "cn": "马泰奥（怒斥）：把殿下的女人送出去？你这是在羞辱我们殿下！",
+      "en": "Matteo (angry): Hand over his woman? You're insulting His Highness."
+    },
+    {
+      "line": 696,
+      "cn_line": 695,
+      "speaker": "Leo",
+      "cn": "里奥：这笔买卖，我是不是亏了？",
+      "en": "Leo: Am I getting the worse end of this?"
+    },
+    {
+      "line": 698,
+      "cn_line": 697,
+      "speaker": "Falcone",
+      "cn": "法尔科内：做生意嘛。尤其是你我这样的人，输赢的风险，当然更大。",
+      "en": "Falcone: It's business. For men like us, the stakes are always higher."
+    },
+    {
+      "line": 701,
+      "cn_line": 700,
+      "speaker": "Falcone",
+      "cn": "法尔科内：长官和殿下一口咬定我走私，要查我的货，我自然配合，请。",
+      "en": "Falcone: You and the Marshal are convinced I'm smuggling. Want to search my cargo? I'll cooperate. Go ahead."
+    },
+    {
+      "line": 706,
+      "cn_line": 705,
+      "speaker": "Leo",
+      "cn": "里奥：好计谋，为了引我，肯下这么大血本。",
+      "en": "Leo: Clever. You'd pay this much just to draw me out."
+    },
+    {
+      "line": 708,
+      "cn_line": 707,
+      "speaker": "Falcone (a soft laugh)",
+      "cn": "法尔科内（轻笑）：小打小闹罢了。殿下不也在试探我吗？要真想扳倒我，就凭这些人，怎么够用？",
+      "en": "Falcone (a soft laugh): Small stakes. Weren't you testing me too? To bring me down, this many men aren't enough."
+    },
+    {
+      "line": 711,
+      "cn_line": 710,
+      "speaker": "Leo",
+      "cn": "里奥：我们想到一起去了。",
+      "en": "Leo: We think alike."
+    },
+    {
+      "line": 714,
+      "cn_line": 713,
+      "speaker": "Leo",
+      "cn": "里奥：连挑女人的眼光，都一模一样。",
+      "en": "Leo: Even our taste in women is the same."
+    },
+    {
+      "line": 717,
+      "cn_line": 716,
+      "speaker": "Leo",
+      "cn": "里奥：要我查吗？教父看上你了。这里要是没问题，你就得去陪他一晚。",
+      "en": "Leo: Should I check? The Godfather wants you. If this cargo's clean, you spend a night with him."
+    },
+    {
+      "line": 721,
+      "cn_line": 720,
+      "speaker": "Evelyn",
+      "cn": "伊芙琳：不要，我是殿下的女人",
+      "en": "Evelyn: No. I'm your woman, Your Highness."
+    },
+    {
+      "line": 724,
+      "cn_line": 723,
+      "speaker": "Leo",
+      "cn": "里奥：抱歉，我的女人不肯，我也不能强迫她。今晚，就当我们是来观赏江景的。",
+      "en": "Leo: Sorry. She refuses, and I won't force her. Tonight, we came for the view."
+    },
+    {
+      "line": 729,
+      "cn_line": 728,
+      "speaker": "Falcone",
+      "cn": "法尔科内：有意思",
+      "en": "Falcone: Interesting."
+    }
+  ],
+  "9": [
+    {
+      "line": 734,
+      "cn_line": 733,
+      "speaker": "Matteo",
+      "cn": "马泰奥：殿下，明天晚上的宴会，法尔科内也会到场",
+      "en": "Matteo: Your Highness. Falcone will be at tomorrow's banquet."
+    },
+    {
+      "line": 737,
+      "cn_line": 736,
+      "speaker": "Leo",
+      "cn": "里奥：你明天晚上跟我一起。",
+      "en": "Leo: You're with me tomorrow night."
+    },
+    {
+      "line": 745,
+      "cn_line": 744,
+      "speaker": "Butler",
+      "cn": "管家：小姐，殿下在宴会厅门口等您。",
+      "en": "Butler: Miss. His Highness is waiting at the ballroom door."
+    },
+    {
+      "line": 748,
+      "cn_line": 747,
+      "speaker": "Evelyn",
+      "cn": "伊芙琳：这个……是不是太露了点？",
+      "en": "Evelyn: Is this... a little too revealing?"
+    },
+    {
+      "line": 750,
+      "cn_line": 749,
+      "speaker": "Butler (bowing)",
+      "cn": "管家（躬身）：这是殿下的意思。",
+      "en": "Butler (bowing): His Highness asked for it."
+    },
+    {
+      "line": 758,
+      "cn_line": 757,
+      "speaker": "Leo (breath at her ear)",
+      "cn": "里奥（气息落在她耳侧）：我就喜欢你这又纯又骚的样子（顿了顿，声音更低）更喜欢你在我身下浪叫。",
+      "en": "Leo (breath at her ear): I love how you look innocent and filthy at once. (a pause, lower) I love it more when you moan under me."
+    },
+    {
+      "line": 765,
+      "cn_line": 764,
+      "speaker": "Guest (raising his glass)",
+      "cn": "宾客（举杯）：殿下",
+      "en": "Guest (raising his glass): Your Highness."
+    },
+    {
+      "line": 771,
+      "cn_line": 770,
+      "speaker": "Matteo",
+      "cn": "马泰奥：殿下，法尔科内的货已经出了。",
+      "en": "Matteo: Your Highness. Falcone's cargo has already moved."
+    },
+    {
+      "line": 773,
+      "cn_line": 772,
+      "speaker": "Leo",
+      "cn": "里奥：什么时候？",
+      "en": "Leo: When?"
+    },
+    {
+      "line": 775,
+      "cn_line": 774,
+      "speaker": "Matteo",
+      "cn": "马泰奥：今天下午。昨晚仓库里放的就是军火。当时他是硬着头皮跟您呛，您要是开了箱，他就栽了。",
+      "en": "Matteo: This afternoon. Those crates last night were the arms. He was bluffing. If you'd opened one, he was finished."
+    },
+    {
+      "line": 779,
+      "cn_line": 778,
+      "speaker": "Leo",
+      "cn": "里奥：都准备好了吗？",
+      "en": "Leo: Is everything ready?"
+    },
+    {
+      "line": 781,
+      "cn_line": 780,
+      "speaker": "Matteo",
+      "cn": "马泰奥：没大问题，只要能拴住他就行。",
+      "en": "Matteo: Nothing serious. We just have to keep him leashed."
+    },
+    {
+      "line": 787,
+      "cn_line": 786,
+      "speaker": "Leo",
+      "cn": "里奥：在这儿等我，很快回来。",
+      "en": "Leo: Wait here. I'll be back."
+    },
+    {
+      "line": 798,
+      "cn_line": 797,
+      "speaker": "Manager",
+      "cn": "经理：抱歉，刚才是电路烧毁，已经抢修完毕，绝不会再发生，请大家继续！",
+      "en": "Manager: Apologies. A circuit burned out. It's repaired. It won't happen again. Please, enjoy."
+    },
+    {
+      "line": 804,
+      "cn_line": 803,
+      "speaker": "",
+      "cn": "法尔科内（耳边，低笑）：窗帘外面有很多人。",
+      "en": "Falcone (at her ear, low laugh): There are a lot of people past that curtain."
+    },
+    {
+      "line": 810,
+      "cn_line": 809,
+      "speaker": "Evelyn (soft voiced)",
+      "cn": "伊芙琳（声音绵软）：你……给我抹了什么？",
+      "en": "Evelyn (soft voiced): What... what did you put on me?"
+    },
+    {
+      "line": 813,
+      "cn_line": 812,
+      "speaker": "Falcone (whispering)",
+      "cn": "法尔科内（耳语）：伊芙琳，你知道今晚，你有多香，多诱惑吗？",
+      "en": "Falcone (whispering): Evelyn. Do you know how good you smell tonight? How tempting?"
+    },
+    {
+      "line": 817,
+      "cn_line": 816,
+      "speaker": "",
+      "cn": "法尔科内（咬着她的耳垂，声音又轻又慢）：你猜，我放了什么进去？",
+      "en": "Falcone (biting her earlobe, slow and soft): Guess what I put inside you."
+    }
+  ],
+  "10": [
+    {
+      "line": 824,
+      "cn_line": 823,
+      "speaker": "Falcone",
+      "cn": "法尔科内：是我的扳指。",
+      "en": "Falcone: My thumb ring."
+    },
+    {
+      "line": 828,
+      "cn_line": 827,
+      "speaker": "Evelyn (VO)",
+      "cn": "伊芙琳（os）：道上人人都认得教父这枚扳指……现在，它埋在我身体里最私密的地方。要是让里奥知道…",
+      "en": "Evelyn (VO): Everyone on the street knows that ring. Now it's inside me, in the one place I can't show. If Leo finds out..."
+    },
+    {
+      "line": 830,
+      "cn_line": 829,
+      "speaker": "Evelyn (hushed)",
+      "cn": "伊芙琳（压着嗓子）：你到底要做什么？",
+      "en": "Evelyn (hushed): What do you actually want?"
+    },
+    {
+      "line": 834,
+      "cn_line": 833,
+      "speaker": "Falcone",
+      "cn": "法尔科内：别白费力气。只有我能取出来，用让你很舒服的方式。不必手术，也不会有人知晓。",
+      "en": "Falcone: Don't waste your strength. Only I can take it out. In a way you'll enjoy. No surgery. No one will know."
+    },
+    {
+      "line": 838,
+      "cn_line": 837,
+      "speaker": "Falcone (eyes on her)",
+      "cn": "法尔科内（盯着她）：伊芙琳。这一巴掌打下来，你想过后果吗？",
+      "en": "Falcone (eyes on her): Evelyn. That slap. Did you think about what comes after?"
+    },
+    {
+      "line": 841,
+      "cn_line": 840,
+      "speaker": "Evelyn",
+      "cn": "伊芙琳：你卑鄙！",
+      "en": "Evelyn: You're despicable!"
+    },
+    {
+      "line": 844,
+      "cn_line": 843,
+      "speaker": "Falcone (a hum)",
+      "cn": "法尔科内（嗯了一声）：还有吗？",
+      "en": "Falcone (a hum): Anything else?"
+    },
+    {
+      "line": 846,
+      "cn_line": 845,
+      "speaker": "Evelyn",
+      "cn": "伊芙琳：你无耻！",
+      "en": "Evelyn: You're shameless!"
+    },
+    {
+      "line": 848,
+      "cn_line": 847,
+      "speaker": "Falcone",
+      "cn": "法尔科内：我知道。说点我不知道的。",
+      "en": "Falcone: I know. Tell me something I don't."
+    },
+    {
+      "line": 850,
+      "cn_line": 849,
+      "speaker": "Evelyn (through her teeth)",
+      "cn": "伊芙琳（咬牙）：…你很丑。",
+      "en": "Evelyn (through her teeth): ...You're ugly."
+    },
+    {
+      "line": 853,
+      "cn_line": 852,
+      "speaker": "Falcone",
+      "cn": "法尔科内：这倒是，第一次听。",
+      "en": "Falcone: That one's new."
+    },
+    {
+      "line": 858,
+      "cn_line": 857,
+      "speaker": "Falcone",
+      "cn": "法尔科内：宴会结束来我住处，我的车在后门等。我的耐心不多，洗完澡半个小时。你人不到，这枚扳指，我亲自找里奥去要。",
+      "en": "Falcone: Come to my house after the banquet. My car waits at the back door. I'm short on patience. Half an hour, after your bath. If you're not there, I'll ask Leo for the ring myself."
+    },
+    {
+      "line": 862,
+      "cn_line": 861,
+      "speaker": "Falcone",
+      "cn": "法尔科内：月亮很美。有你的夜晚，一定更美。",
+      "en": "Falcone: The moon is beautiful. A night with you will be more so."
+    }
+  ],
+  "11": [
+    {
+      "line": 871,
+      "cn_line": 870,
+      "speaker": "Guest",
+      "cn": "宾客：还以为您先走了，好一会儿没瞧见您人。",
+      "en": "Guest: Thought you'd left. Haven't seen you for a while."
+    },
+    {
+      "line": 873,
+      "cn_line": 872,
+      "speaker": "",
+      "cn": "法尔科内（晃着酒杯，笑）：逗一只急了的小野狗，忘了时间。",
+      "en": "Falcone (swirling his glass, laughing): Teasing a little wild dog. It got riled up. Lost track of time."
+    },
+    {
+      "line": 877,
+      "cn_line": 876,
+      "speaker": "Evelyn (wary)",
+      "cn": "伊芙琳（警惕）：谁？",
+      "en": "Evelyn (wary): Who's there?"
+    },
+    {
+      "line": 879,
+      "cn_line": 878,
+      "speaker": "Hostess (through the door)",
+      "cn": "礼仪小姐（隔着门）：您好，我是宴会的礼仪。法尔科内先生让我给您带句话。",
+      "en": "Hostess (through the door): Hello. I'm with the banquet staff. Mr. Falcone asked me to bring you a message."
+    },
+    {
+      "line": 881,
+      "cn_line": 880,
+      "speaker": "Evelyn",
+      "cn": "伊芙琳：什么话？",
+      "en": "Evelyn: What message?"
+    },
+    {
+      "line": 883,
+      "cn_line": 882,
+      "speaker": "Hostess",
+      "cn": "礼仪小姐：他说让您老实点，不要尝试办不到的事，自讨苦吃。一旦折腾进医院，丑闻会闹得很大。",
+      "en": "Hostess: He says stay in line. Don't try what you can't do. Once you land in a hospital, the scandal gets loud."
+    },
+    {
+      "line": 886,
+      "cn_line": 885,
+      "speaker": "Evelyn (VO)",
+      "cn": "伊芙琳（os）：他连我下一步要做什么，都算得毫无偏差。",
+      "en": "Evelyn (VO): He's already worked out my next move. Down to the inch."
+    },
+    {
+      "line": 893,
+      "cn_line": 892,
+      "speaker": "Driver",
+      "cn": "司机：伊芙琳小姐？先生让我在这儿等您。",
+      "en": "Driver: Miss Evelyn? Mr. Falcone told me to wait here."
+    },
+    {
+      "line": 898,
+      "cn_line": 897,
+      "speaker": "Evelyn",
+      "cn": "伊芙琳：他…脾气大吗？",
+      "en": "Evelyn: Is he... short tempered?"
+    },
+    {
+      "line": 900,
+      "cn_line": 899,
+      "speaker": "Driver (stops short)",
+      "cn": "司机（脚步一顿）：他不怎么发脾气。他都是动真格的。",
+      "en": "Driver (stops short): He doesn't lose his temper much. He just doesn't bluff."
+    },
+    {
+      "line": 904,
+      "cn_line": 903,
+      "speaker": "Evelyn (cries out)",
+      "cn": "伊芙琳（吓得叫出声）：啊",
+      "en": "Evelyn (cries out): Ah!"
+    },
+    {
+      "line": 908,
+      "cn_line": 907,
+      "speaker": "Evelyn (low)",
+      "cn": "伊芙琳（低声）：……是真牙。",
+      "en": "Evelyn (low): ...Real teeth."
+    },
+    {
+      "line": 914,
+      "cn_line": 913,
+      "speaker": "Falcone",
+      "cn": "法尔科内：等急了吗？",
+      "en": "Falcone: Were you waiting long?"
+    },
+    {
+      "line": 917,
+      "cn_line": 916,
+      "speaker": "Evelyn",
+      "cn": "伊芙琳：没急",
+      "en": "Evelyn: No."
+    },
+    {
+      "line": 920,
+      "cn_line": 919,
+      "speaker": "Falcone (very low)",
+      "cn": "法尔科内（声音压得很低）：那……它急吗？",
+      "en": "Falcone (very low): Then... is it in a hurry?"
+    }
+  ],
+  "12": [
+    {
+      "line": 926,
+      "cn_line": 925,
+      "speaker": "Falcone (a soft laugh)",
+      "cn": "法尔科内（轻笑）：好了，我不问了。你不想说就不说。",
+      "en": "Falcone (a soft laugh): All right. I'll stop asking. Say nothing if you'd rather not."
+    },
+    {
+      "line": 928,
+      "cn_line": 927,
+      "speaker": "Evelyn (softly)",
+      "cn": "伊芙琳（轻声）：你快点取出来，行吗？我要赶紧回去。",
+      "en": "Evelyn (softly): Just take it out. Please. I need to get back."
+    },
+    {
+      "line": 930,
+      "cn_line": 929,
+      "speaker": "Falcone (a soft oh)",
+      "cn": "法尔科内（哦了一声）：回哪里？",
+      "en": "Falcone (a soft oh): Back where?"
+    },
+    {
+      "line": 932,
+      "cn_line": 931,
+      "speaker": "Evelyn",
+      "cn": "伊芙琳：回到殿下身边。",
+      "en": "Evelyn: Back to His Highness."
+    },
+    {
+      "line": 935,
+      "cn_line": 934,
+      "speaker": "Falcone",
+      "cn": "法尔科内：我用码头，和里奥换了你。他应该懂规矩，今晚，他就没想过让你回去。我押上这么大代价，不好好享用，岂不是亏了？",
+      "en": "Falcone: I traded the docks to Leo for you. He knows the rules. Tonight, he never planned on you coming home. I paid this much. Wouldn't I be a fool not to enjoy it?"
+    },
+    {
+      "line": 937,
+      "cn_line": 936,
+      "speaker": "Evelyn (shocked)",
+      "cn": "伊芙琳（震惊）：什么？",
+      "en": "Evelyn (shocked): What?"
+    },
+    {
+      "line": 940,
+      "cn_line": 939,
+      "speaker": "Evelyn (VO)",
+      "cn": "伊芙琳（os）：殿下把我……给了教父？他怎么可能……",
+      "en": "Evelyn (VO): His Highness gave me... to the Godfather? How could he..."
+    },
+    {
+      "line": 942,
+      "cn_line": 941,
+      "speaker": "Falcone",
+      "cn": "法尔科内：你踏上我车的那一刻，里奥的人突袭了码头。没有你拴着我，他怎么可能得手？你只是他的女人，不是他的老婆。腻了可以丢。可码头，他拿不到，不甘心。",
+      "en": "Falcone: The moment you got in my car, Leo's men hit the docks. With you holding me down, how could he win? You're his woman, not his wife. He can throw you away when he's bored. But the docks, he couldn't let go."
+    },
+    {
+      "line": 944,
+      "cn_line": 943,
+      "speaker": "Evelyn (shaking her head)",
+      "cn": "伊芙琳（摇头）：不可能，法尔科内，你是骗子！你挑拨离间！",
+      "en": "Evelyn (shaking her head): No. Falcone, you're lying! You're trying to turn me against him!"
+    },
+    {
+      "line": 948,
+      "cn_line": 947,
+      "speaker": "Falcone",
+      "cn": "法尔科内：怎么，委屈了？",
+      "en": "Falcone: What, feeling wronged?"
+    },
+    {
+      "line": 951,
+      "cn_line": 950,
+      "speaker": "Falcone",
+      "cn": "法尔科内：码头一年的盈利，你知道有多少吗？别说一个你，一百个你，都不值。",
+      "en": "Falcone: Do you know what the docks earn in a year? Not one of you. A hundred of you aren't worth it."
+    },
+    {
+      "line": 955,
+      "cn_line": 954,
+      "speaker": "Falcone",
+      "cn": "法尔科内：只有我，会在你身上砸这么多钱。",
+      "en": "Falcone: Only I would spend that much on you."
+    },
+    {
+      "line": 962,
+      "cn_line": 961,
+      "speaker": "Falcone",
+      "cn": "法尔科内：我有三不碰。第一，不碰有夫之妇。第二，不碰不情不愿。第三，不碰对手的女人。",
+      "en": "Falcone: Three things I don't touch. Married women. Unwilling women. My rival's women."
+    },
+    {
+      "line": 965,
+      "cn_line": 964,
+      "speaker": "Falcone",
+      "cn": "法尔科内：但不管你是哪一种，今天，我都要你。",
+      "en": "Falcone: Whichever you are, tonight I'm having you."
+    },
+    {
+      "line": 968,
+      "cn_line": 967,
+      "speaker": "Falcone",
+      "cn": "法尔科内：你最好让我爱上和你偷欢的滋味。万一哪天里奥不要你了，你可以来找我。",
+      "en": "Falcone: You'd better make me love sneaking around with you. If Leo ever throws you out, you can come to me."
+    },
+    {
+      "line": 972,
+      "cn_line": 971,
+      "speaker": "Falcone",
+      "cn": "法尔科内：伊芙琳。对你看到的，还满意吗？",
+      "en": "Falcone: Evelyn. Satisfied with what you see?"
+    },
+    {
+      "line": 976,
+      "cn_line": 975,
+      "speaker": "Falcone",
+      "cn": "法尔科内：伊芙琳，你的这副身子，供男人淫乱的乐趣真多",
+      "en": "Falcone: Evelyn. This body of yours. So many ways to please a man."
+    },
+    {
+      "line": 979,
+      "cn_line": 978,
+      "speaker": "Falcone",
+      "cn": "法尔科内：想要我把扳指取出来吗？",
+      "en": "Falcone: Want me to take the ring out?"
+    },
+    {
+      "line": 982,
+      "cn_line": 981,
+      "speaker": "Evelyn",
+      "cn": "伊芙琳：你会取吗？",
+      "en": "Evelyn: Will you?"
+    },
+    {
+      "line": 985,
+      "cn_line": 984,
+      "speaker": "Falcone",
+      "cn": "法尔科内：看你表现",
+      "en": "Falcone: Depends how you behave."
+    },
+    {
+      "line": 987,
+      "cn_line": 986,
+      "speaker": "Evelyn",
+      "cn": "伊芙琳：（小声哀求）求你了，求你给我取出来",
+      "en": "Evelyn: (in a small plea) Please. Take it out, please."
+    },
+    {
+      "line": 990,
+      "cn_line": 989,
+      "speaker": "Evelyn",
+      "cn": "伊芙琳：你要怎么取？有没有镊子",
+      "en": "Evelyn: How? Do you have tweezers?"
+    },
+    {
+      "line": 993,
+      "cn_line": 992,
+      "speaker": "Falcone",
+      "cn": "法尔科内：用它",
+      "en": "Falcone: With this."
+    },
+    {
+      "line": 1000,
+      "cn_line": 999,
+      "speaker": "Falcone",
+      "cn": "法尔科内：我从来不给女人做这个",
+      "en": "Falcone: I don't do this for women."
+    },
+    {
+      "line": 1002,
+      "cn_line": 1001,
+      "speaker": "Evelyn",
+      "cn": "伊芙琳：（平息着喘声）我不信",
+      "en": "Evelyn: (catching her breath) I don't believe you."
+    },
+    {
+      "line": 1004,
+      "cn_line": 1003,
+      "speaker": "Falcone",
+      "cn": "法尔科内：为什么不信？",
+      "en": "Falcone: Why not?"
+    },
+    {
+      "line": 1006,
+      "cn_line": 1005,
+      "speaker": "Evelyn",
+      "cn": "伊芙琳：你太熟练了",
+      "en": "Evelyn: You're too good at it."
+    },
+    {
+      "line": 1009,
+      "cn_line": 1008,
+      "speaker": "Falcone",
+      "cn": "法尔科内：刚刚我伺候过你，现在该你伺候我了",
+      "en": "Falcone: I served you just now. Time for you to serve me."
+    },
+    {
+      "line": 1011,
+      "cn_line": 1010,
+      "speaker": "Evelyn",
+      "cn": "伊芙琳：等一下，我给你口，你不要…",
+      "en": "Evelyn: Wait. I'll use my mouth. Just don't..."
+    },
+    {
+      "line": 1015,
+      "cn_line": 1014,
+      "speaker": "Driver (VO)",
+      "cn": "司机VO：教父，里奥闯进来了",
+      "en": "Driver (VO): Godfather, Leo's broken in."
+    }
+  ],
+  "13": [
+    {
+      "line": 1029,
+      "cn_line": 1028,
+      "speaker": "Man in Black (panicked)",
+      "cn": "黑衣人（慌）：对不起，先生。殿下硬闯进来，我们……拦不住。",
+      "en": "Man in Black (panicked): Sorry, sir. His Highness forced his way in. We... couldn't stop him."
+    },
+    {
+      "line": 1032,
+      "cn_line": 1031,
+      "speaker": "Falcone (laughing)",
+      "cn": "法尔科内（笑）：殿下。来我这里做客，怎么也不打个招呼？",
+      "en": "Falcone (laughing): Your Highness. Visiting me, and you don't even say hello?"
+    },
+    {
+      "line": 1035,
+      "cn_line": 1034,
+      "speaker": "Leo",
+      "cn": "里奥：法尔科内，我的人，你还真敢碰。",
+      "en": "Leo: Falcone. You really did touch what's mine."
+    },
+    {
+      "line": 1041,
+      "cn_line": 1040,
+      "speaker": "Leo",
+      "cn": "里奥：伊芙琳。",
+      "en": "Leo: Evelyn."
+    },
+    {
+      "line": 1044,
+      "cn_line": 1043,
+      "speaker": "Leo",
+      "cn": "里奥：伊芙琳，出来。",
+      "en": "Leo: Evelyn. Come out."
+    },
+    {
+      "line": 1048,
+      "cn_line": 1047,
+      "speaker": "Falcone",
+      "cn": "法尔科内：殿下这是捉奸来了？你的女人，滋味真不做。你亲手送给我，我不碰倒显得我不领情。何况，我也不是什么正人君子。",
+      "en": "Falcone: Here to catch us in bed, Your Highness? Your woman does taste good. You handed her to me. Not touching her would be rude. I'm no gentleman anyway."
+    },
+    {
+      "line": 1052,
+      "cn_line": 1051,
+      "speaker": "Falcone",
+      "cn": "法尔科内：殿下，事情好商量。不过，我先穿衣服，正好有笔账，稍后咱们慢慢算。（朝门口抬了抬下巴）人跑不了。您先出去，行个方便。",
+      "en": "Falcone: Your Highness, we can talk. But let me dress first. There's a debt to settle between us. (jerks his chin at the door) She won't run. Step outside. Give us a moment."
+    },
+    {
+      "line": 1055,
+      "cn_line": 1054,
+      "speaker": "Leo",
+      "cn": "里奥：两分钟。",
+      "en": "Leo: Two minutes."
+    },
+    {
+      "line": 1058,
+      "cn_line": 1057,
+      "speaker": "Leo",
+      "cn": "里奥：伊芙琳，两分钟后，我要见你人。",
+      "en": "Leo: Evelyn. In two minutes, I want you out here."
+    },
+    {
+      "line": 1063,
+      "cn_line": 1062,
+      "speaker": "Evelyn (VO)",
+      "cn": "伊芙琳（os）：稳住，伊芙琳",
+      "en": "Evelyn (VO): Hold it together, Evelyn."
+    },
+    {
+      "line": 1067,
+      "cn_line": 1066,
+      "speaker": "Falcone",
+      "cn": "法尔科内：伊芙琳，你真没良心。用完就扔。",
+      "en": "Falcone: Evelyn. You have no heart. Use me, then throw me away."
+    },
+    {
+      "line": 1070,
+      "cn_line": 1069,
+      "speaker": "Evelyn",
+      "cn": "伊芙琳：那是你逼我的！",
+      "en": "Evelyn: You gave me no choice!"
+    },
+    {
+      "line": 1073,
+      "cn_line": 1072,
+      "speaker": "Falcone",
+      "cn": "法尔科内：你就这么怕他，既然他对你不好。你不如，跟我试试，怎么样？",
+      "en": "Falcone: You're that afraid of him? He doesn't treat you well. Try me instead. What do you say?"
+    },
+    {
+      "line": 1079,
+      "cn_line": 1078,
+      "speaker": "Falcone",
+      "cn": "法尔科内：别害怕。是麻醉枪。",
+      "en": "Falcone: Don't be scared. It's a tranquilizer gun."
+    },
+    {
+      "line": 1091,
+      "cn_line": 1090,
+      "speaker": "Leo",
+      "cn": "里奥：你睡了她了吗？",
+      "en": "Leo: Did you sleep with her?"
+    }
+  ],
+  "14": [
+    {
+      "line": 1097,
+      "cn_line": 1096,
+      "speaker": "Leo (barely audible)",
+      "cn": "里奥（声音压得极低）：你睡了吗？",
+      "en": "Leo (barely audible): Did you sleep with her?"
+    },
+    {
+      "line": 1100,
+      "cn_line": 1099,
+      "speaker": "Leo",
+      "cn": "里奥：今天你不说，我让你永远做哑巴。",
+      "en": "Leo: Say nothing today, and you'll never speak again."
+    },
+    {
+      "line": 1103,
+      "cn_line": 1102,
+      "speaker": "Falcone (laughing)",
+      "cn": "法尔科内（笑）：殿下不是都看到了吗？",
+      "en": "Falcone (laughing): Didn't you see it all, Your Highness?"
+    },
+    {
+      "line": 1106,
+      "cn_line": 1105,
+      "speaker": "Leo",
+      "cn": "里奥：我要听你说。",
+      "en": "Leo: I want to hear you say it."
+    },
+    {
+      "line": 1109,
+      "cn_line": 1108,
+      "speaker": "Falcone",
+      "cn": "法尔科内：睡了，怎样？",
+      "en": "Falcone: I did. So what?"
+    },
+    {
+      "line": 1114,
+      "cn_line": 1113,
+      "speaker": "Falcone (against the muzzle)",
+      "cn": "法尔科内（贴着枪口）：我尝了她。算睡吗？",
+      "en": "Falcone (against the muzzle): I tasted her. Does that count?"
+    },
+    {
+      "line": 1119,
+      "cn_line": 1118,
+      "speaker": "Leo",
+      "cn": "里奥：还没有谁敢这么狂，睡我里奥的女人。",
+      "en": "Leo: No one has ever been this bold. Sleeping with Leo's woman."
+    },
+    {
+      "line": 1122,
+      "cn_line": 1121,
+      "speaker": "Falcone",
+      "cn": "法尔科内：殿下，你觉得，你的女人值那么多吗？（顿了顿）我警告你一句。你手压下去，子弹就出来了。我的命，不是这么容易要的。",
+      "en": "Falcone: Is your woman worth that much, Your Highness? (a pause) One warning. Press that trigger, and the bullet comes out. My life isn't so easy to take."
+    },
+    {
+      "line": 1125,
+      "cn_line": 1124,
+      "speaker": "Falcone (eyes on him)",
+      "cn": "法尔科内（盯着他）：朝这里开，一枪毙命。",
+      "en": "Falcone (eyes on him): Right here. One shot, and it's done."
+    },
+    {
+      "line": 1128,
+      "cn_line": 1127,
+      "speaker": "Falcone",
+      "cn": "法尔科内：可你要知道。王室也好，联邦也好，不敢不容我法尔科内。谁不容我，他一定比我先死。",
+      "en": "Falcone: Understand this. The Crown, the Feds, neither dares to move against me. Whoever does dies first."
+    },
+    {
+      "line": 1132,
+      "cn_line": 1131,
+      "speaker": "Evelyn (very quietly)",
+      "cn": "伊芙琳（很小声）：里奥……",
+      "en": "Evelyn (very quietly): Leo..."
+    }
+  ],
+  "15": [
+    {
+      "line": 1149,
+      "cn_line": 1148,
+      "speaker": "Leo (roaring)",
+      "cn": "里奥（吼）：一边待着！一会儿再上来！",
+      "en": "Leo (roaring): Stay back! You can get in later!"
+    },
+    {
+      "line": 1157,
+      "cn_line": 1156,
+      "speaker": "Evelyn (brokenly)",
+      "cn": "伊芙琳（断断续续）：我和他……什么都没做……",
+      "en": "Evelyn (brokenly): We... we didn't do anything..."
+    },
+    {
+      "line": 1161,
+      "cn_line": 1160,
+      "speaker": "Evelyn",
+      "cn": "伊芙琳：你是不是……真的用我换了码头？",
+      "en": "Evelyn: Did you... really trade me for the docks?"
+    },
+    {
+      "line": 1166,
+      "cn_line": 1165,
+      "speaker": "Evelyn",
+      "cn": "伊芙琳：你给我一个答案。是，或者不是。（声音发抖）我不要你不理我。",
+      "en": "Evelyn: Give me an answer. Yes or no. (voice shaking) Don't shut me out."
+    },
+    {
+      "line": 1169,
+      "cn_line": 1168,
+      "speaker": "Leo",
+      "cn": "里奥：我不会让超出我掌控的可能发生。",
+      "en": "Leo: I don't let things happen outside my control."
+    },
+    {
+      "line": 1172,
+      "cn_line": 1171,
+      "speaker": "",
+      "cn": "司机（从后视镜看了一眼，迟疑）：小姐，殿下在码头的事还没办完，就赶过来了。殿下……很在意您。只是殿下这个位置，要做的事情，太多了。",
+      "en": "Driver (glances in the mirror, hesitant): Miss. His Highness left the docks early and came straight here. He... cares about you. It's just that a man in his position has too much to do."
+    }
+  ],
+  "16": [
+    {
+      "line": 1181,
+      "cn_line": 1180,
+      "speaker": "Matteo",
+      "cn": "马泰奥：殿下，法尔科内比谁都清楚，码头他保不住。他的军火生意遍布全球，他这么狂，不拿点真东西出来，再大的胃口也消化不了。只不过这一回，我们比其他人提前了一步。",
+      "en": "Matteo: Your Highness, Falcone knows he can't hold the docks. His arms trade runs worldwide. All that swagger. Without something real, even he would choke on it. Only this time, we moved first."
+    },
+    {
+      "line": 1184,
+      "cn_line": 1183,
+      "speaker": "Matteo (hesitant)",
+      "cn": "马泰奥（迟疑）：殿下，是不是……有什么差错？",
+      "en": "Matteo (hesitant): Your Highness. Is something... off?"
+    },
+    {
+      "line": 1186,
+      "cn_line": 1185,
+      "speaker": "Leo",
+      "cn": "里奥：法尔科内绝对不会明知道我要突袭，还把机会留给我。（抬眼）他另有目的。",
+      "en": "Leo: Falcone wouldn't hand me an opening he saw coming. (looks up) He wants something else."
+    },
+    {
+      "line": 1189,
+      "cn_line": 1188,
+      "speaker": "Matteo",
+      "cn": "马泰奥：他会不会是因为……我们不是把伊芙琳留下，诱他上钩吗？",
+      "en": "Matteo: Could it be because...? Didn't we leave Evelyn as bait?"
+    },
+    {
+      "line": 1192,
+      "cn_line": 1191,
+      "speaker": "Leo",
+      "cn": "里奥：你觉得可能吗？（顿了顿）盯紧法尔科内。",
+      "en": "Leo: You think so? (a pause) Watch Falcone."
+    },
+    {
+      "line": 1194,
+      "cn_line": 1193,
+      "speaker": "Matteo",
+      "cn": "马泰奥：是。",
+      "en": "Matteo: Yes."
+    },
+    {
+      "line": 1213,
+      "cn_line": 1212,
+      "speaker": "",
+      "cn": "法尔科内（VO带笑）：伊芙琳。你这么想念我吗？听了一分钟我的呼吸，还不肯挂。",
+      "en": "Falcone (VO, amused): Evelyn. Miss me that much? A full minute of my breathing, and you still won't hang up."
+    },
+    {
+      "line": 1216,
+      "cn_line": 1215,
+      "speaker": "Falcone (VO)",
+      "cn": "法尔科内（VO）：眼皮不疼吗？",
+      "en": "Falcone (VO): Aren't your eyes tired?"
+    },
+    {
+      "line": 1219,
+      "cn_line": 1218,
+      "speaker": "Evelyn (hushed)",
+      "cn": "伊芙琳（压低声音）：你……",
+      "en": "Evelyn (hushed): You..."
+    },
+    {
+      "line": 1221,
+      "cn_line": 1220,
+      "speaker": "",
+      "cn": "法尔科内（电话里，笑意收了，认真的，声音很轻）：昨天晚上，吃苦头了吗？",
+      "en": "Falcone (on the phone, serious, very soft): Did you get hurt last night?"
+    },
+    {
+      "line": 1224,
+      "cn_line": 1223,
+      "speaker": "Falcone (on the phone)",
+      "cn": "法尔科内（电话里）：我想看看你，打开窗户。",
+      "en": "Falcone (on the phone): I want to see you. Open the window."
+    },
+    {
+      "line": 1227,
+      "cn_line": 1226,
+      "speaker": "Falcone (VO)",
+      "cn": "法尔科内（VO）：我在你楼下。",
+      "en": "Falcone (VO): I'm downstairs."
+    },
+    {
+      "line": 1233,
+      "cn_line": 1232,
+      "speaker": "Falcone (on the phone)",
+      "cn": "法尔科内（电话里）：就是想见你一面。（顿了顿）休息吧。",
+      "en": "Falcone (on the phone): I just wanted to see you. (a pause) Get some rest."
+    },
+    {
+      "line": 1239,
+      "cn_line": 1238,
+      "speaker": "Evelyn",
+      "cn": "伊芙琳：我好像，不受控制了",
+      "en": "Evelyn: I think I'm losing control."
+    }
+  ],
+  "17": [
+    {
+      "line": 1244,
+      "cn_line": 1243,
+      "speaker": "Matteo (VO)",
+      "cn": "马泰奥（画外）：殿下，消息确定了，后天夜里，客轮进港。",
+      "en": "Matteo (VO): Your Highness, it's confirmed. The liner docks the night after next."
+    },
+    {
+      "line": 1247,
+      "cn_line": 1246,
+      "speaker": "Matteo (VO)",
+      "cn": "马泰奥（画外）：船是法尔科内花高价临时加派的。走客轮，掩人耳目，真正的货压在舱底，道上管它叫\"王座\"。",
+      "en": "Matteo (VO): Falcone paid a fortune to charter it at the last minute. A passenger liner draws no eyes. The real cargo sits in the hold. The street calls it the Throne."
+    },
+    {
+      "line": 1249,
+      "cn_line": 1248,
+      "speaker": "Leo (VO)",
+      "cn": "里奥（画外）：\"王座\"？口气不小。",
+      "en": "Leo (VO): The Throne? Bold name."
+    },
+    {
+      "line": 1251,
+      "cn_line": 1250,
+      "speaker": "Matteo (VO)",
+      "cn": "马泰奥（画外）：三万吨军火，还有他这些年攒下的黄金。这批货一落地，他就是这条道上的皇帝。谁拿到它，谁就握住了黑道帝国这条线。",
+      "en": "Matteo (VO): Thirty thousand tons of arms. Plus the gold he's saved up. Once it lands, he's emperor of this whole trade. Whoever takes it holds the empire."
+    },
+    {
+      "line": 1254,
+      "cn_line": 1253,
+      "speaker": "Evelyn (VO)",
+      "cn": "伊芙琳（os）：\"王座\"，是法尔科内的命根。",
+      "en": "Evelyn (VO): The Throne. Falcone's lifeline."
+    },
+    {
+      "line": 1257,
+      "cn_line": 1256,
+      "speaker": "Leo (VO)",
+      "cn": "里奥（画外）：伊芙琳",
+      "en": "Leo (VO): Evelyn."
+    },
+    {
+      "line": 1261,
+      "cn_line": 1260,
+      "speaker": "Leo",
+      "cn": "里奥：伊芙琳，进来",
+      "en": "Leo: Evelyn. Come in."
+    },
+    {
+      "line": 1264,
+      "cn_line": 1263,
+      "speaker": "Evelyn (laughing)",
+      "cn": "伊芙琳（笑）：我怕打扰你们谈正事。",
+      "en": "Evelyn (laughing): I didn't want to interrupt."
+    },
+    {
+      "line": 1268,
+      "cn_line": 1267,
+      "speaker": "Leo",
+      "cn": "里奥：在门外站多久了？嗯？",
+      "en": "Leo: How long were you out there? Hm?"
+    },
+    {
+      "line": 1271,
+      "cn_line": 1270,
+      "speaker": "Evelyn",
+      "cn": "伊芙琳：刚走到，就听见一句什么……船。（撇嘴）你们的生意，我听不懂，也不敢听。",
+      "en": "Evelyn: Just got here. Caught one word... ship. (pouts) Your business. I don't follow it, and I don't dare to."
+    },
+    {
+      "line": 1274,
+      "cn_line": 1273,
+      "speaker": "Leo",
+      "cn": "里奥：听不懂好。（掐了烟）省得害怕。",
+      "en": "Leo: Good. (stubs out the cigarette) Saves you the fear."
+    },
+    {
+      "line": 1277,
+      "cn_line": 1276,
+      "speaker": "Leo",
+      "cn": "里奥：回去早点睡。后天晚上打扮漂亮点，跟我去趟码头。",
+      "en": "Leo: Go to bed early. Dress well the night after next. You're coming to the docks."
+    },
+    {
+      "line": 1280,
+      "cn_line": 1279,
+      "speaker": "Evelyn (VO)",
+      "cn": "伊芙琳（os）：码头……他要带我…",
+      "en": "Evelyn (VO): The docks... he's taking me..."
+    },
+    {
+      "line": 1283,
+      "cn_line": 1282,
+      "speaker": "Evelyn (very softly)",
+      "cn": "伊芙琳（声音很轻）：好。",
+      "en": "Evelyn (very softly): All right."
+    },
+    {
+      "line": 1289,
+      "cn_line": 1288,
+      "speaker": "Matteo (checks his watch)",
+      "cn": "马泰奥（看了眼表）：殿下，客轮还有十分钟到港。教父的人，具体人数不详。他产业多，根基深。从前咱们夺他那些小营生，他当破财消灾，不肯跟咱们撕破脸。可\"王座\"不一样，这一回，咱们跟黑手党之间，注定是场硬仗。不过还好，教父的命脉，现在还在咱们手上。",
+      "en": "Matteo (checks his watch): Your Highness, the liner docks in ten minutes. The Godfather's numbers are unknown. He has many businesses, deep roots. We took his small operations. He called it the cost of peace. He wouldn't break with us. The Throne is different. This time, we and the Mafia are in for a real fight. Good thing his lifeline is still in our hands."
+    },
+    {
+      "line": 1294,
+      "cn_line": 1293,
+      "speaker": "Leo (eyes closed)",
+      "cn": "里奥（没睁眼）：手怎么这么凉？",
+      "en": "Leo (eyes closed): Why are your hands so cold?"
+    },
+    {
+      "line": 1297,
+      "cn_line": 1296,
+      "speaker": "Evelyn (forced smile)",
+      "cn": "伊芙琳（勉强笑）：没有，从来没有参与过这种事情，紧张。",
+      "en": "Evelyn (forced smile): No. I've never been part of anything like this. I'm nervous."
+    },
+    {
+      "line": 1300,
+      "cn_line": 1299,
+      "speaker": "Leo",
+      "cn": "里奥：一会儿跟紧我。",
+      "en": "Leo: Stay close to me."
+    },
+    {
+      "line": 1302,
+      "cn_line": 1301,
+      "speaker": "Evelyn",
+      "cn": "伊芙琳：嗯。",
+      "en": "Evelyn: Mm."
+    },
+    {
+      "line": 1307,
+      "cn_line": 1306,
+      "speaker": "Leo",
+      "cn": "里奥：船来了。",
+      "en": "Leo: The ship's here."
+    }
+  ],
+  "18": [
+    {
+      "line": 1320,
+      "cn_line": 1319,
+      "speaker": "Evelyn (VO)",
+      "cn": "伊芙琳（os）：是法尔科内的人…",
+      "en": "Evelyn (VO): One of Falcone's men..."
+    },
+    {
+      "line": 1334,
+      "cn_line": 1333,
+      "speaker": "Evelyn (VO)",
+      "cn": "伊芙琳（os）：我背叛了里奥",
+      "en": "Evelyn (VO): I betrayed Leo."
+    },
+    {
+      "line": 1337,
+      "cn_line": 1336,
+      "speaker": "Matteo",
+      "cn": "马泰奥：伊芙琳小姐。刚才那位，是什么人？",
+      "en": "Matteo: Miss Evelyn. That man just now. Who is he?"
+    },
+    {
+      "line": 1339,
+      "cn_line": 1338,
+      "speaker": "Evelyn (flat)",
+      "cn": "伊芙琳（淡淡）：一个地痞流氓，无关紧要的人",
+      "en": "Evelyn (flat): Some thug. Nobody important."
+    },
+    {
+      "line": 1342,
+      "cn_line": 1341,
+      "speaker": "Matteo",
+      "cn": "马泰奥：这艘船，里里外外，我们查了三遍。一个可疑的影子都没有。",
+      "en": "Matteo: We've searched this ship three times. Inside and out. Not one suspicious shadow."
+    },
+    {
+      "line": 1344,
+      "cn_line": 1343,
+      "speaker": "Evelyn",
+      "cn": "伊芙琳：说不定被他们钻了漏洞",
+      "en": "Evelyn: Maybe they found a hole."
+    },
+    {
+      "line": 1346,
+      "cn_line": 1345,
+      "speaker": "Matteo (stops in front of her)",
+      "cn": "马泰奥（停在她面前）：不可能。在我的眼皮子底下，目标逃不了。这点把握都没有，我不会在殿下面前待到今天。",
+      "en": "Matteo (stops in front of her): Impossible. No target slips past me. Without that much confidence, I wouldn't be here."
+    },
+    {
+      "line": 1349,
+      "cn_line": 1348,
+      "speaker": "Matteo",
+      "cn": "马泰奥：除非，是伊芙琳小姐动了不该动的念头，瞒着殿下，帮外人做了手脚。",
+      "en": "Matteo: Unless Miss Evelyn had a thought she shouldn't have. And helped an outsider behind His Highness's back."
+    },
+    {
+      "line": 1352,
+      "cn_line": 1351,
+      "speaker": "Evelyn",
+      "cn": "伊芙琳：马泰奥。我若有这个心思，何必跟着来？他们跑了，我脱得了干系吗？",
+      "en": "Evelyn: Matteo. If I had, why would I come? They ran. Would I walk away clean?"
+    },
+    {
+      "line": 1354,
+      "cn_line": 1353,
+      "speaker": "Matteo (not giving an inch)",
+      "cn": "马泰奥（寸步不让）：正因为您来了，才没人会查您。",
+      "en": "Matteo (not giving an inch): Because you came, no one searches you."
+    },
+    {
+      "line": 1358,
+      "cn_line": 1357,
+      "speaker": "Matteo",
+      "cn": "马泰奥：封锁码头。就算今天打草惊蛇，也不能放过跟教父接头的人。",
+      "en": "Matteo: Lock down the docks. Even if it tips them off, we catch anyone meeting him."
+    },
+    {
+      "line": 1361,
+      "cn_line": 1360,
+      "speaker": "Evelyn (VO)",
+      "cn": "伊芙琳（os）：一旦封锁，那些人就会浮出水面。酷刑之下，没人守口如瓶……那张纸条，会把我供出来。",
+      "en": "Evelyn (VO): Once they lock it down, those men surface. Under torture, no one stays quiet. That note will give me up."
+    }
+  ],
+  "19": [
+    {
+      "line": 1379,
+      "cn_line": 1378,
+      "speaker": "Evelyn (VO)",
+      "cn": "伊芙琳（os）：他怎么会过来，他不应该来的",
+      "en": "Evelyn (VO): Why is he here? He shouldn't be here."
+    },
+    {
+      "line": 1385,
+      "cn_line": 1384,
+      "speaker": "Matteo",
+      "cn": "马泰奥：教父，您带这么多人上来，是什么意思？",
+      "en": "Matteo: Godfather. What does this mean? Bringing this many men aboard?"
+    },
+    {
+      "line": 1389,
+      "cn_line": 1388,
+      "speaker": "Enzo (raising his voice)",
+      "cn": "恩佐（扬声）：诸位受惊。教父丢了一批货，手下的人不懂事，卷着东西跑了。（抬手）不相干的人，原地待着。",
+      "en": "Enzo (raising his voice): Apologies for the fright. The Godfather lost a shipment. Some of his men got ideas and ran with it. (raises a hand) Everyone else stays put."
+    },
+    {
+      "line": 1391,
+      "cn_line": 1390,
+      "speaker": "Enzo",
+      "cn": "恩佐：一节一节地搜。",
+      "en": "Enzo: Search it section by section."
+    },
+    {
+      "line": 1397,
+      "cn_line": 1396,
+      "speaker": "Evelyn",
+      "cn": "伊芙琳：马泰奥，不能动手",
+      "en": "Evelyn: Matteo. Don't shoot."
+    },
+    {
+      "line": 1399,
+      "cn_line": 1398,
+      "speaker": "Matteo (through her teeth)",
+      "cn": "马泰奥（咬牙）：他都要骑到殿下头上了！",
+      "en": "Matteo (through her teeth): He's walking all over His Highness!"
+    },
+    {
+      "line": 1401,
+      "cn_line": 1400,
+      "speaker": "Evelyn",
+      "cn": "伊芙琳：你能保证现在这条船上，只有教父和殿下的人？万一有其他势力掺在里面，枪一响，殿下今晚的计划就全暴露了！这个责任，你担不起，我也担不起！",
+      "en": "Evelyn: Can you swear only his people and ours are aboard? If another faction is aboard, one shot blows the plan. You can't carry that. Neither can I."
+    },
+    {
+      "line": 1404,
+      "cn_line": 1403,
+      "speaker": "Matteo",
+      "cn": "马泰奥：伊芙琳小姐…您到底是为了殿下，还是为了法尔科内，您自己心里清楚，你做了什么什么您心里也清楚，您是谁的人，不用我提醒。殿下不会允许任何人背叛他，你最好不要挑战他的底线",
+      "en": "Matteo: Miss Evelyn. You know if this is for His Highness or for Falcone. What you did, you know. Whose woman you are, I don't need to say. He forgives no betrayal. Don't test his limits."
+    },
+    {
+      "line": 1407,
+      "cn_line": 1406,
+      "speaker": "Evelyn",
+      "cn": "伊芙琳：我只知道，殿下今晚不能输。他们现在人多，留下来闹大了，只能让王座的还策略更棘手",
+      "en": "Evelyn: All I know is he can't lose tonight. They have the numbers. A fight here makes the Throne harder to take."
+    },
+    {
+      "line": 1412,
+      "cn_line": 1411,
+      "speaker": "Man in Black",
+      "cn": "黑衣人：教父有令。搜完之前，谁都不许走。",
+      "en": "Man in Black: The Godfather's orders. No one leaves until the search is done."
+    },
+    {
+      "line": 1416,
+      "cn_line": 1415,
+      "speaker": "Falcone",
+      "cn": "法尔科内：伊芙琳。",
+      "en": "Falcone: Evelyn."
+    },
+    {
+      "line": 1420,
+      "cn_line": 1419,
+      "speaker": "Evelyn (VO)",
+      "cn": "伊芙琳（os）：他看到消息，知道我要替他瞒天过海，便赶来了……他是不愿我，替他当这个赌注。",
+      "en": "Evelyn (VO): He saw the note. He knew I was covering for him, so he came. He won't let me be the stake in his gamble."
+    },
+    {
+      "line": 1423,
+      "cn_line": 1422,
+      "speaker": "Evelyn",
+      "cn": "伊芙琳：法尔科内",
+      "en": "Evelyn: Falcone."
+    },
+    {
+      "line": 1426,
+      "cn_line": 1425,
+      "speaker": "Falcone",
+      "cn": "法尔科内：跟我走吗？",
+      "en": "Falcone: Will you come with me?"
+    }
+  ],
+  "20": [
+    {
+      "line": 1433,
+      "cn_line": 1432,
+      "speaker": "Leo",
+      "cn": "里奥：教父，这话问我的女人不合适。不如，你亲口问我。",
+      "en": "Leo: Godfather. That's not a question for my woman. Ask me instead."
+    },
+    {
+      "line": 1436,
+      "cn_line": 1435,
+      "speaker": "Leo",
+      "cn": "里奥：挖墙脚的事，想不到教父也会做。",
+      "en": "Leo: Poaching. I didn't think the Godfather did that."
+    },
+    {
+      "line": 1439,
+      "cn_line": 1438,
+      "speaker": "Falcone",
+      "cn": "法尔科内：我们之间，不用说这些客套话。该交火的时候，谁都平息不了，不到时候，哪怕骂起来，也能和平共处。",
+      "en": "Falcone: Between us, no need for courtesies. When it's time to shoot, no one can calm it. Before that, we can curse each other. And still share a table."
+    },
+    {
+      "line": 1441,
+      "cn_line": 1440,
+      "speaker": "Leo",
+      "cn": "里奥：教父的意思是，你我很快就要斗一场了。",
+      "en": "Leo: Then you're saying we'll be at war soon."
+    },
+    {
+      "line": 1443,
+      "cn_line": 1442,
+      "speaker": "Falcone",
+      "cn": "法尔科内：殿下，这次的货，你动不了。整个王室，谁也没这个本事。这背后牵扯的势力和东西，王室不会同意你卷进来。",
+      "en": "Falcone: Your Highness, you can't touch this cargo. No one in the Crown has that power. The forces behind it, the Crown won't let you near."
+    },
+    {
+      "line": 1446,
+      "cn_line": 1445,
+      "speaker": "Leo",
+      "cn": "里奥：不放手一搏，怎么知道动不了？教父不也被我逼得现身了吗。（眯眼）按理说，你不该出现的。",
+      "en": "Leo: How would I know if I don't try? Didn't I force you out into the open? (narrows his eyes) By rights, you shouldn't be here."
+    },
+    {
+      "line": 1449,
+      "cn_line": 1448,
+      "speaker": "Falcone",
+      "cn": "法尔科内：这世上存在一种无形的东西，是不为人知的命门。一旦暴露，谁都可以拿捏，赢家也会成为输家。因此，我从未有过它。",
+      "en": "Falcone: There is a thing in this world with no shape. A weakness no one knows. Once it shows, anyone can hold it. The winner becomes the loser. So I never had one."
+    },
+    {
+      "line": 1452,
+      "cn_line": 1451,
+      "speaker": "Falcone",
+      "cn": "法尔科内：也许，我该感谢殿下。把伊芙琳送进这场诡计，成了我的命门。虽是麻烦……尝尝人间疾苦，七情六欲，未尝不可。",
+      "en": "Falcone: Perhaps I should thank you. Sending Evelyn into this scheme gave me a weakness. A nuisance. But tasting a little suffering, a little desire. Not so bad."
+    },
+    {
+      "line": 1455,
+      "cn_line": 1454,
+      "speaker": "Leo",
+      "cn": "里奥：教父一直让我挑明。怎么到了你这里，这话就开始绕了？",
+      "en": "Leo: You've always wanted it said plainly. Why circle it now?"
+    },
+    {
+      "line": 1458,
+      "cn_line": 1457,
+      "speaker": "Falcone",
+      "cn": "法尔科内：我向殿下，要了伊芙琳。你开个肯交换的条件，可以吗？",
+      "en": "Falcone: I've asked you for Evelyn. Name your price. Will you trade?"
+    }
+  ],
+  "21": [
+    {
+      "line": 1467,
+      "cn_line": 1466,
+      "speaker": "Leo",
+      "cn": "里奥：教父打算，用什么来换？",
+      "en": "Leo: What will you trade, Godfather?"
+    },
+    {
+      "line": 1469,
+      "cn_line": 1468,
+      "speaker": "Falcone (laughing)",
+      "cn": "法尔科内（笑）：条件，殿下随便开。",
+      "en": "Falcone (laughing): Name your terms, Your Highness."
+    },
+    {
+      "line": 1474,
+      "cn_line": 1473,
+      "speaker": "Leo",
+      "cn": "里奥：\"王座\"。教父肯留下，伊芙琳，我就给。",
+      "en": "Leo: The Throne. Hand it over, and Evelyn is yours."
+    },
+    {
+      "line": 1477,
+      "cn_line": 1476,
+      "speaker": "Falcone (laughing)",
+      "cn": "法尔科内（笑）：怎么？殿下不是开玩笑，是真心想做交易？",
+      "en": "Falcone (laughing): What? You're not joking. You truly want to trade?"
+    },
+    {
+      "line": 1479,
+      "cn_line": 1478,
+      "speaker": "Leo",
+      "cn": "里奥：当然。",
+      "en": "Leo: Of course."
+    },
+    {
+      "line": 1482,
+      "cn_line": 1481,
+      "speaker": "Falcone",
+      "cn": "法尔科内：这艘船，加上船上所有的货，换伊芙琳，我肯做。",
+      "en": "Falcone: This ship, and everything in her hold, for Evelyn. Done."
+    },
+    {
+      "line": 1486,
+      "cn_line": 1485,
+      "speaker": "Leo",
+      "cn": "里奥：教父如此看重我的女人，倒让我不好意思拒绝了。",
+      "en": "Leo: You value my woman this much. Now I'd feel rude saying no."
+    },
+    {
+      "line": 1489,
+      "cn_line": 1488,
+      "speaker": "Falcone",
+      "cn": "法尔科内：殿下不珍惜的，还不许我接手吗？",
+      "en": "Falcone: You don't treasure her. Am I not allowed to take over?"
+    },
+    {
+      "line": 1491,
+      "cn_line": 1490,
+      "speaker": "Leo (watching him)",
+      "cn": "里奥（看着他）：教父很有勇气。敢明目张胆跟我抢女人，连自己的后路都不要。这点，我佩服。",
+      "en": "Leo (watching him): You're bold, Godfather. Taking my woman in the open. Cutting off your own retreat. I respect that."
+    },
+    {
+      "line": 1495,
+      "cn_line": 1494,
+      "speaker": "Evelyn",
+      "cn": "伊芙琳：我不想离开你，殿下",
+      "en": "Evelyn: I don't want to leave you, Your Highness."
+    },
+    {
+      "line": 1498,
+      "cn_line": 1497,
+      "speaker": "Evelyn",
+      "cn": "伊芙琳：教父，我值那么多价吗？",
+      "en": "Evelyn: Godfather. Am I worth that much?"
+    },
+    {
+      "line": 1500,
+      "cn_line": 1499,
+      "speaker": "Falcone",
+      "cn": "法尔科内：没什么值不值。再贵重的，只要你肯，我也舍得换。",
+      "en": "Falcone: There's no worth to it. However precious, if you're willing, I'll trade."
+    },
+    {
+      "line": 1504,
+      "cn_line": 1503,
+      "speaker": "Evelyn",
+      "cn": "伊芙琳：这些货的价值……我远远抵不过。",
+      "en": "Evelyn: This cargo... I'm not worth a fraction of it."
+    },
+    {
+      "line": 1506,
+      "cn_line": 1505,
+      "speaker": "Falcone",
+      "cn": "法尔科内：抵不抵得过，我说了算。我认为值，赔了，我也认。",
+      "en": "Falcone: That's for me to decide. If I say you're worth it, I'll take the loss."
+    },
+    {
+      "line": 1509,
+      "cn_line": 1508,
+      "speaker": "Falcone (going on)",
+      "cn": "法尔科内（接着道）：我答应的条件，殿下随便开。有言在先，我绝不反悔。",
+      "en": "Falcone (going on): I'll accept whatever terms you name. I'm telling you now. I won't take it back."
+    },
+    {
+      "line": 1513,
+      "cn_line": 1512,
+      "speaker": "Enzo",
+      "cn": "恩佐：教父！不行，不能答应！否则我们会得罪很多人！",
+      "en": "Enzo: Godfather! No. You can't agree. We'd make enemies of everyone."
+    },
+    {
+      "line": 1515,
+      "cn_line": 1514,
+      "speaker": "Enzo (pointing at Leo)",
+      "cn": "恩佐（指着里奥）：里奥哪里有本事揽下\"王座\"的买卖？！他分明就是想把您、把整个黑手党推进纷争里，让我们所有人大乱！",
+      "en": "Enzo (pointing at Leo): Leo can't handle the Throne! He wants to drag you into a war. All of us. Throw the whole Mafia into chaos!"
+    },
+    {
+      "line": 1518,
+      "cn_line": 1517,
+      "speaker": "Enzo",
+      "cn": "恩佐：兄弟们跟您打拼了这么多年，眼看着就要做这地下的皇帝！我们有能力扶持您坐头把交椅！里奥把他的女人送过来，这明显就是计谋！您接下这个计谋，我们这么多年的谋划，算什么？！",
+      "en": "Enzo: We've fought beside you all these years. We're about to crown you emperor down here. We can put you at the head of the table. Then Leo sends his woman. It's a trap. If you take it, what were all these years for?"
+    }
+  ],
+  "22": [
+    {
+      "line": 1528,
+      "cn_line": 1527,
+      "speaker": "Leo",
+      "cn": "里奥：教父的确够诚意，不惜下血本。只是，\"王座\"没了，你，还撑得住吗？",
+      "en": "Leo: You've shown real commitment, Godfather. But with the Throne gone, can you still stand?"
+    },
+    {
+      "line": 1530,
+      "cn_line": 1529,
+      "speaker": "Falcone (laughing)",
+      "cn": "法尔科内（笑）：只要有王室在，殿下就垮不了。（顿了顿）怎么，在殿下眼里，我就这么轻易倒台吗？",
+      "en": "Falcone (laughing): With the Crown behind you, you can't fall. (a pause) Do I look that easy to bring down?"
+    },
+    {
+      "line": 1533,
+      "cn_line": 1532,
+      "speaker": "Leo",
+      "cn": "里奥：原来……教父还留了一手。",
+      "en": "Leo: So... you kept something in reserve."
+    },
+    {
+      "line": 1537,
+      "cn_line": 1536,
+      "speaker": "Leo",
+      "cn": "里奥：伊芙琳是我心爱的女人，我暂时，还不想给。（看着法尔科内）教父若还有别的诚意，三日之内，送到我面前。分量够足，我亲自把她，给你送过去。",
+      "en": "Leo: Evelyn is a woman I love. For now, I won't give her up. (eyes on Falcone) Any other show of sincerity? Bring it within three days. Heavy enough, and I'll deliver her myself."
+    },
+    {
+      "line": 1540,
+      "cn_line": 1539,
+      "speaker": "Evelyn (VO)",
+      "cn": "伊芙琳（os）：他要把我送出去……这么久同床共枕的情意，竟然敌不过一场权谋。",
+      "en": "Evelyn (VO): He's giving me away. All these nights in his bed, and it loses to a scheme."
+    },
+    {
+      "line": 1543,
+      "cn_line": 1542,
+      "speaker": "Falcone",
+      "cn": "法尔科内：殿下，过时不候的道理，你懂。",
+      "en": "Falcone: You know the rule, Your Highness. Late offers aren't taken."
+    },
+    {
+      "line": 1545,
+      "cn_line": 1544,
+      "speaker": "Leo (nodding)",
+      "cn": "里奥（点头）：不着急，三天，你慢慢找筹码。（笑了笑）你应该知道，我最想要什么。",
+      "en": "Leo (nodding): No rush. Three days. Take your time finding chips. (smiles) You know what I want most."
+    },
+    {
+      "line": 1553,
+      "cn_line": 1552,
+      "speaker": "Evelyn (VO)",
+      "cn": "伊芙琳（os）：我和里奥心里都知道，我们越走越远了。在一次又一次的阴谋、意外和猜忌算计里……彼此离散。",
+      "en": "Evelyn (VO): Leo and I both know it. We're drifting. Scheme after scheme. Accident after accident. Doubt after doubt. Further apart."
+    }
+  ],
+  "23": [
+    {
+      "line": 1559,
+      "cn_line": 1558,
+      "speaker": "Leo",
+      "cn": "里奥：跟我去书房。",
+      "en": "Leo: Come to the study."
+    },
+    {
+      "line": 1563,
+      "cn_line": 1562,
+      "speaker": "",
+      "cn": "里奥（把玩她的手指，声音很缓）：伊芙琳，知道你为什么，能在我身边待这么久吗？",
+      "en": "Leo (playing with her fingers, unhurried): Evelyn. Do you know why you've stayed beside me so long?"
+    },
+    {
+      "line": 1566,
+      "cn_line": 1565,
+      "speaker": "Leo",
+      "cn": "里奥：因为你总能猜到，我在想什么，要什么。（顿了顿，侧头看她）就比如这一次，你能猜到，对吗？",
+      "en": "Leo: Because you always guess what I'm thinking. What I want. (a pause, turns to her) This time too. You can guess. Can't you?"
+    },
+    {
+      "line": 1570,
+      "cn_line": 1569,
+      "speaker": "Evelyn",
+      "cn": "伊芙琳：殿下。我对你，绝对没有二心。",
+      "en": "Evelyn: Your Highness. I have never been anything but loyal."
+    },
+    {
+      "line": 1573,
+      "cn_line": 1572,
+      "speaker": "Leo",
+      "cn": "里奥：我知道你没有。所以我相信，你以后也不会有。（捏了捏她的脸）而且，我交给你的事，你一定能办得很漂亮。对吗？",
+      "en": "Leo: I know. So I trust you won't be. (pinches her cheek) What I give you, you'll do well. Won't you?"
+    },
+    {
+      "line": 1577,
+      "cn_line": 1576,
+      "speaker": "Leo",
+      "cn": "里奥：回答我。在他那里，守得住你自己吗？",
+      "en": "Leo: Answer me. With him, can you hold on to yourself?"
+    },
+    {
+      "line": 1580,
+      "cn_line": 1579,
+      "speaker": "Leo",
+      "cn": "里奥：守得住吗？",
+      "en": "Leo: Can you?"
+    },
+    {
+      "line": 1582,
+      "cn_line": 1581,
+      "speaker": "",
+      "cn": "伊芙琳（嘶哑，红着眼眶）：守得住。",
+      "en": "Evelyn (hoarse, eyes red): I can."
+    },
+    {
+      "line": 1585,
+      "cn_line": 1584,
+      "speaker": "Leo",
+      "cn": "里奥：你从来不会做让我失望的事。这是我最喜欢你的地方。",
+      "en": "Leo: You never disappoint me. That's what I like most about you."
+    },
+    {
+      "line": 1593,
+      "cn_line": 1592,
+      "speaker": "Matteo",
+      "cn": "马泰奥：殿下今天不回来。",
+      "en": "Matteo: His Highness isn't coming home today."
+    },
+    {
+      "line": 1596,
+      "cn_line": 1595,
+      "speaker": "Matteo (behind her)",
+      "cn": "马泰奥（在身后）：伊芙琳小姐。有些事情做完了，皆大欢喜。殿下从来没有把您带回过王室，这一次，是难得的机会。",
+      "en": "Matteo (behind her): Miss Evelyn. Once this is done, everyone's happy. His Highness has never taken you home to the palace. This is a rare chance."
+    },
+    {
+      "line": 1599,
+      "cn_line": 1598,
+      "speaker": "Evelyn",
+      "cn": "伊芙琳：你是来劝我，去做间谍的？（顿了顿）这是殿下的意思吗？",
+      "en": "Evelyn: You're here to talk me into spying? (a pause) Is this his idea?"
+    },
+    {
+      "line": 1602,
+      "cn_line": 1601,
+      "speaker": "Matteo",
+      "cn": "马泰奥：殿下的意思，昨晚已经跟您挑明了。您何必为难我，再讲一遍。",
+      "en": "Matteo: He made it clear last night. Why make me say it again?"
+    },
+    {
+      "line": 1605,
+      "cn_line": 1604,
+      "speaker": "Evelyn (VO)",
+      "cn": "伊芙琳（os）：猜到了是一回事。亲耳听到……还是觉得荒唐。",
+      "en": "Evelyn (VO): Guessing it is one thing. Hearing it... it's still absurd."
+    },
+    {
+      "line": 1608,
+      "cn_line": 1607,
+      "speaker": "Matteo",
+      "cn": "马泰奥：我送您过去。教父现在在会所应酬。您什么都不用带，至于怎么演才能把他糊弄住，我不是您的对手。",
+      "en": "Matteo: I'll take you. The Godfather is at the club now. Bring nothing. As for how to play him, I'm no match for you."
+    },
+    {
+      "line": 1611,
+      "cn_line": 1610,
+      "speaker": "Evelyn",
+      "cn": "伊芙琳：让我换件衣服。",
+      "en": "Evelyn: Let me change."
+    },
+    {
+      "line": 1615,
+      "cn_line": 1614,
+      "speaker": "Evelyn",
+      "cn": "伊芙琳：殿下，不送我一程吗？",
+      "en": "Evelyn: Your Highness. Won't you see me off?"
+    },
+    {
+      "line": 1617,
+      "cn_line": 1616,
+      "speaker": "Matteo",
+      "cn": "马泰奥：殿下对您狠不下心。他只要见了您，一定舍不得，索性不来。（顿了顿）您也知道，眼下紧要关头，殿下动用了不少人跟教父对抗。这种时候，他顾不上儿女情长。",
+      "en": "Matteo: He can't be hard with you. If he saw you, he'd never let you go. So he stayed away. (a pause) You know how it is. He's committed men against the Godfather. He has no time for tenderness now."
+    },
+    {
+      "line": 1623,
+      "cn_line": 1622,
+      "speaker": "Evelyn",
+      "cn": "伊芙琳：教父在哪？",
+      "en": "Evelyn: Where's the Godfather?"
+    },
+    {
+      "line": 1625,
+      "cn_line": 1624,
+      "speaker": "Enzo (frowning)",
+      "cn": "恩佐（皱眉）：楼上。黑手党的几位堂主都到了，是为了\"王座\"的事。这种时候，教父不会见人。",
+      "en": "Enzo (frowning): Upstairs. The capos are here about the Throne. He won't see anyone now."
+    },
+    {
+      "line": 1628,
+      "cn_line": 1627,
+      "speaker": "Evelyn",
+      "cn": "伊芙琳：你带我过去就好。",
+      "en": "Evelyn: Just take me up."
+    },
+    {
+      "line": 1631,
+      "cn_line": 1630,
+      "speaker": "Man in Black",
+      "cn": "黑衣人：稍等。我先进去通报。",
+      "en": "Man in Black: One moment. Let me announce you."
+    },
+    {
+      "line": 1634,
+      "cn_line": 1633,
+      "speaker": "Evelyn",
+      "cn": "伊芙琳：用不着。我跟你们教父之间，不讲究这个。",
+      "en": "Evelyn: No need. The Godfather and I don't stand on that."
+    },
+    {
+      "line": 1636,
+      "cn_line": 1635,
+      "speaker": "Man in Black (hesitating)",
+      "cn": "黑衣人（犹豫）：可是里面……",
+      "en": "Man in Black (hesitating): But inside..."
+    },
+    {
+      "line": 1638,
+      "cn_line": 1637,
+      "speaker": "Evelyn (picking up his words)",
+      "cn": "伊芙琳（接着他的话）：里面是贵客？比我怎么样，更尊贵？",
+      "en": "Evelyn (picking up his words): Important guests? More important than me?"
+    },
+    {
+      "line": 1641,
+      "cn_line": 1640,
+      "speaker": "Man in Black",
+      "cn": "黑衣人：不敢。",
+      "en": "Man in Black: I wouldn't dare."
+    }
+  ],
+  "24": [
+    {
+      "line": 1652,
+      "cn_line": 1651,
+      "speaker": "Carlo",
+      "cn": "卡洛：现在王室、政府，还有黑道上盯着这批货的人，太多了。棘手是棘手，可只要能顺利登陆，放进咱们的码头，拴在咱们的地盘上，到时候，谁都抢不走。",
+      "en": "Carlo: Everyone's watching this cargo. The Crown. The government. Every outfit on the street. It's a mess. But once it lands clean, on our docks, no one takes it."
+    },
+    {
+      "line": 1654,
+      "cn_line": 1653,
+      "speaker": "Carlo",
+      "cn": "卡洛：码头第一道关卡，我打过招呼，不难。难的是第二道，里奥的人。他那关，不好过。",
+      "en": "Carlo: The first checkpoint at the docks, I've smoothed it. Easy. The second is Leo's men. That one won't be easy."
+    },
+    {
+      "line": 1660,
+      "cn_line": 1659,
+      "speaker": "Falcone",
+      "cn": "法尔科内：伊芙琳小姐。有事吗？",
+      "en": "Falcone: Miss Evelyn. Something you need?"
+    },
+    {
+      "line": 1663,
+      "cn_line": 1662,
+      "speaker": "Evelyn",
+      "cn": "伊芙琳：怎么？我说没事，你还要把我赶出去不成？",
+      "en": "Evelyn: What? If I said I had no business, would you throw me out?"
+    },
+    {
+      "line": 1666,
+      "cn_line": 1665,
+      "speaker": "Evelyn",
+      "cn": "伊芙琳：我就不能，想你吗？",
+      "en": "Evelyn: Can't I miss you?"
+    },
+    {
+      "line": 1668,
+      "cn_line": 1667,
+      "speaker": "Falcone",
+      "cn": "法尔科内：哦？是想我，还是巴不得算计我，回去邀功？",
+      "en": "Falcone: Oh? Miss me, or scheme against me and take the credit?"
+    },
+    {
+      "line": 1671,
+      "cn_line": 1670,
+      "speaker": "Falcone",
+      "cn": "法尔科内：里奥知不知道，他爱若珍宝的伊芙琳小姐，私下是这副投怀送抱的模样？",
+      "en": "Falcone: Does Leo know about his precious Miss Evelyn? She throws herself at men like this?"
+    },
+    {
+      "line": 1674,
+      "cn_line": 1673,
+      "speaker": "Evelyn",
+      "cn": "伊芙琳：教父挖苦谁呢。",
+      "en": "Evelyn: Who are you mocking, Godfather?"
+    },
+    {
+      "line": 1677,
+      "cn_line": 1676,
+      "speaker": "Evelyn",
+      "cn": "伊芙琳：教父若是不喜欢，大可以拒绝，不必顾虑我的感受。（作势起身）我走就是。",
+      "en": "Evelyn: If you don't like it, refuse. Don't spare my feelings. (starts to rise) I'll go."
+    },
+    {
+      "line": 1680,
+      "cn_line": 1679,
+      "speaker": "Falcone",
+      "cn": "法尔科内：你肯来，我求之不得。",
+      "en": "Falcone: You came. I couldn't ask for more."
+    },
+    {
+      "line": 1683,
+      "cn_line": 1682,
+      "speaker": "Carlo",
+      "cn": "卡洛：教父，不出意外，就是这几天。有什么变数，您再派人知会。",
+      "en": "Carlo: Godfather. Barring surprises, it's these next few days. If anything shifts, send word."
+    },
+    {
+      "line": 1686,
+      "cn_line": 1685,
+      "speaker": "Enzo (can't help it)",
+      "cn": "恩佐（忍不住）：教父…",
+      "en": "Enzo (can't help it): Godfather..."
+    },
+    {
+      "line": 1688,
+      "cn_line": 1687,
+      "speaker": "",
+      "cn": "法尔科内（打断，拨弄着伊芙琳的头发）：我知道。她的格局和野心，无非就是男女之间这点事。你想多了。",
+      "en": "Falcone (cutting in, playing with her hair): I know. Her ambitions go no further than a man and a bed. You're overthinking."
+    },
+    {
+      "line": 1690,
+      "cn_line": 1689,
+      "speaker": "Enzo (indignant)",
+      "cn": "恩佐（愤愤不平）：这个情况，明摆着是里奥的安排！他在我们身边插了人，我们防不胜防！",
+      "en": "Enzo (indignant): This is Leo's doing, plain as day! He's put someone beside us. We can't guard against it!"
+    },
+    {
+      "line": 1696,
+      "cn_line": 1695,
+      "speaker": "",
+      "cn": "伊芙琳（凑在他唇边，哈着气）：那天晚上在轮船上……你不惜拿最重要的东西换我。这话，还算数吗？",
+      "en": "Evelyn (at his lips, breathing warm): On that ship... you'd give your most valuable thing for me. Does that still stand?"
+    },
+    {
+      "line": 1699,
+      "cn_line": 1698,
+      "speaker": "Falcone",
+      "cn": "法尔科内：我最重要的东西是什么，我自己都不清楚。伊芙琳小姐，不妨说给我听听。",
+      "en": "Falcone: I don't even know what my most valuable thing is. Miss Evelyn, tell me."
+    },
+    {
+      "line": 1702,
+      "cn_line": 1701,
+      "speaker": "Evelyn",
+      "cn": "伊芙琳：那你现在，还要我吗？",
+      "en": "Evelyn: So. Do you still want me?"
+    },
+    {
+      "line": 1706,
+      "cn_line": 1705,
+      "speaker": "Falcone",
+      "cn": "法尔科内：里奥喂不饱你吗？",
+      "en": "Falcone: Leo doesn't feed you enough?"
+    },
+    {
+      "line": 1708,
+      "cn_line": 1707,
+      "speaker": "Evelyn",
+      "cn": "伊芙琳：我最近食素。教父你吃肉，我喝汤，花不了你几个钱。",
+      "en": "Evelyn: I've gone vegetarian. You eat the meat, I'll take the soup. It won't cost you much."
+    },
+    {
+      "line": 1711,
+      "cn_line": 1710,
+      "speaker": "Falcone",
+      "cn": "法尔科内：原来是跑到我这里吃白饭。你倒是会挑地方。",
+      "en": "Falcone: So you came here for a free meal. You do pick your spots."
+    },
+    {
+      "line": 1714,
+      "cn_line": 1713,
+      "speaker": "Falcone",
+      "cn": "法尔科内：我的汤，喝吗？",
+      "en": "Falcone: My soup. Want some?"
+    }
+  ],
+  "25": [
+    {
+      "line": 1719,
+      "cn_line": 1718,
+      "speaker": "Evelyn",
+      "cn": "伊芙琳：喝不喝，取决于你有没有本事，让我张嘴。",
+      "en": "Evelyn: Whether I drink depends on you. Can you make me open my mouth?"
+    },
+    {
+      "line": 1722,
+      "cn_line": 1721,
+      "speaker": "Falcone",
+      "cn": "法尔科内：你不是不沾荤腥？（顿了顿）你猜，要几天，我让你求我操。",
+      "en": "Falcone: You don't touch meat, remember? (a pause) How many days before you beg me to fuck you?"
+    },
+    {
+      "line": 1732,
+      "cn_line": 1731,
+      "speaker": "Falcone",
+      "cn": "法尔科内：伊芙琳是我的女人。看不惯的，来找我。但要是让我知道，你们私下有人为难她——我绝不轻饶。",
+      "en": "Falcone: Evelyn is mine. Anyone who can't stand it comes to me. But if one of you goes at her, I won't forgive it."
+    },
+    {
+      "line": 1735,
+      "cn_line": 1734,
+      "speaker": "Enzo",
+      "cn": "恩佐：您有命令，我们服从。但我也有言在先，凡是把主意打到您身上的，出卖、算计、泼脏，不管哪一条，我定让她，生不如死。",
+      "en": "Enzo: You give an order, we obey. But I'll say this first. Anyone who turns on you. Selling you out, scheming, smearing you. Any one of those, I'll make her wish she were dead."
+    },
+    {
+      "line": 1740,
+      "cn_line": 1739,
+      "speaker": "Falcone",
+      "cn": "法尔科内：不懂规矩。",
+      "en": "Falcone: No manners."
+    },
+    {
+      "line": 1747,
+      "cn_line": 1746,
+      "speaker": "Falcone (very low)",
+      "cn": "法尔科内（声音很低）：伊芙琳，你为什么，来找我？",
+      "en": "Falcone (very low): Evelyn. Why did you come to me?"
+    }
+  ],
+  "26": [
+    {
+      "line": 1753,
+      "cn_line": 1752,
+      "speaker": "Falcone",
+      "cn": "法尔科内：伊芙琳。为什么来找我？",
+      "en": "Falcone: Evelyn. Why did you come to me?"
+    },
+    {
+      "line": 1756,
+      "cn_line": 1755,
+      "speaker": "Evelyn",
+      "cn": "伊芙琳：想你不行吗？",
+      "en": "Evelyn: Can't I miss you?"
+    },
+    {
+      "line": 1759,
+      "cn_line": 1758,
+      "speaker": "Evelyn",
+      "cn": "伊芙琳：你说过，任何时候，你都为我留一个位置。",
+      "en": "Evelyn: You said there'd always be a place for me. Any time."
+    },
+    {
+      "line": 1763,
+      "cn_line": 1762,
+      "speaker": "Falcone",
+      "cn": "法尔科内：我信你。",
+      "en": "Falcone: I believe you."
+    },
+    {
+      "line": 1766,
+      "cn_line": 1765,
+      "speaker": "Evelyn (VO)",
+      "cn": "伊芙琳（os）：我知道他不信。可他明面上，给了我这个台阶。他要是说\"不信\"，这盘局，我满盘皆输。",
+      "en": "Evelyn (VO): I know he doesn't. But he handed me a way out. If he'd said he didn't believe me, I'd have lost it all."
+    },
+    {
+      "line": 1769,
+      "cn_line": 1768,
+      "speaker": "Falcone",
+      "cn": "法尔科内：好好休息。",
+      "en": "Falcone: Get some rest."
+    },
+    {
+      "line": 1780,
+      "cn_line": 1779,
+      "speaker": "Evelyn (VO)",
+      "cn": "伊芙琳（os）：这样的他……看上去，一点都不像坏人。",
+      "en": "Evelyn (VO): Like this... he doesn't look like a bad man at all."
+    },
+    {
+      "line": 1786,
+      "cn_line": 1785,
+      "speaker": "Evelyn",
+      "cn": "伊芙琳：啪。",
+      "en": "Evelyn: Bang."
+    },
+    {
+      "line": 1789,
+      "cn_line": 1788,
+      "speaker": "Falcone",
+      "cn": "法尔科内：胡闹。",
+      "en": "Falcone: Nonsense."
+    },
+    {
+      "line": 1791,
+      "cn_line": 1790,
+      "speaker": "Evelyn (smug)",
+      "cn": "伊芙琳（得意）：防人之心太弱。我在你身后站了那么久，我要是真开枪，你没有活命的机会。你在我手上，死里逃生。",
+      "en": "Evelyn (smug): Your guard is down. I stood behind you that long. If I'd really fired, you'd be dead. You slipped out of my hands alive."
+    },
+    {
+      "line": 1794,
+      "cn_line": 1793,
+      "speaker": "Falcone",
+      "cn": "法尔科内：可你没有开枪。对吗？",
+      "en": "Falcone: But you didn't fire. Did you?"
+    },
+    {
+      "line": 1798,
+      "cn_line": 1797,
+      "speaker": "Falcone",
+      "cn": "法尔科内：你为什么，不开枪？",
+      "en": "Falcone: Why didn't you fire?"
+    },
+    {
+      "line": 1801,
+      "cn_line": 1800,
+      "speaker": "Evelyn",
+      "cn": "伊芙琳：…因为我没有枪。",
+      "en": "Evelyn: ...Because I don't have a gun."
+    },
+    {
+      "line": 1804,
+      "cn_line": 1803,
+      "speaker": "Falcone",
+      "cn": "法尔科内：就算有，你也不会对我开枪。（声音低下来）人骗不了自己的心意。我在任何时候，也舍不得对你下手。",
+      "en": "Falcone: Even if you did, you wouldn't shoot me. (lower) You can't lie to your own heart. And I could never bring myself to hurt you."
+    },
+    {
+      "line": 1807,
+      "cn_line": 1806,
+      "speaker": "Falcone",
+      "cn": "法尔科内：这几天忙。等过了这阵子，带你去看雪。",
+      "en": "Falcone: I'm busy these days. When this is over, I'll take you to see the snow."
+    },
+    {
+      "line": 1810,
+      "cn_line": 1809,
+      "speaker": "Evelyn",
+      "cn": "伊芙琳：真的？",
+      "en": "Evelyn: Really?"
+    },
+    {
+      "line": 1812,
+      "cn_line": 1811,
+      "speaker": "Falcone (looking at her seriously)",
+      "cn": "法尔科内（认真地看她）：真的。我很怕哪天醒过来，你不见了，所有地方都找不到。",
+      "en": "Falcone (looking at her seriously): Really. I'm afraid of waking up one day and you're gone. Nowhere to be found."
+    },
+    {
+      "line": 1815,
+      "cn_line": 1814,
+      "speaker": "Falcone",
+      "cn": "法尔科内：伊芙琳，你还在，我很高兴。（顿了顿）不走了，好吗？",
+      "en": "Falcone: Evelyn. You're still here. I'm glad. (a pause) Don't leave. All right?"
+    },
+    {
+      "line": 1819,
+      "cn_line": 1818,
+      "speaker": "Evelyn",
+      "cn": "伊芙琳：你是坏人吗？",
+      "en": "Evelyn: Are you a bad man?"
+    },
+    {
+      "line": 1821,
+      "cn_line": 1820,
+      "speaker": "Falcone",
+      "cn": "法尔科内：是。",
+      "en": "Falcone: Yes."
+    },
+    {
+      "line": 1823,
+      "cn_line": 1822,
+      "speaker": "Evelyn",
+      "cn": "伊芙琳：坏到什么程度？",
+      "en": "Evelyn: How bad?"
+    },
+    {
+      "line": 1825,
+      "cn_line": 1824,
+      "speaker": "Falcone",
+      "cn": "法尔科内：无恶不作。",
+      "en": "Falcone: Every kind of bad there is."
+    },
+    {
+      "line": 1828,
+      "cn_line": 1827,
+      "speaker": "Evelyn (against his lips)",
+      "cn": "伊芙琳（贴着他的唇）：无论我做什么，你都不会要我的命。是吗？",
+      "en": "Evelyn (against his lips): Whatever I do, you won't take my life. Right?"
+    },
+    {
+      "line": 1830,
+      "cn_line": 1829,
+      "speaker": "Falcone",
+      "cn": "法尔科内：是。",
+      "en": "Falcone: Yes."
+    }
+  ],
+  "27": [
+    {
+      "line": 1836,
+      "cn_line": 1835,
+      "speaker": "Evelyn (VO)",
+      "cn": "伊芙琳（os）：我住进来这些天，他们看我的眼神，从来没变过。",
+      "en": "Evelyn (VO): Since I moved in, the way they look at me hasn't changed."
+    },
+    {
+      "line": 1838,
+      "cn_line": 1837,
+      "speaker": "Enzo (to Falcone)",
+      "cn": "恩佐（对法尔科内）：明晚跟卖家接头，路线、人手都定了。（瞥伊芙琳）后面的事，不方便外人听。",
+      "en": "Enzo (to Falcone): Tomorrow night we meet the seller. Route and men are set. (glances at Evelyn) What comes next isn't for outsiders."
+    },
+    {
+      "line": 1841,
+      "cn_line": 1840,
+      "speaker": "Evelyn",
+      "cn": "伊芙琳：让我去接这个头。",
+      "en": "Evelyn: Let me make the contact."
+    },
+    {
+      "line": 1844,
+      "cn_line": 1843,
+      "speaker": "Evelyn",
+      "cn": "伊芙琳：你们的脸，道上都熟，一露头就被盯死。我不一样，里奥的人认识我，联邦的人不认识我。万一暴露，被抓的只有我一个，咬死是女人的好奇心，谁也说不出什么。",
+      "en": "Evelyn: The street knows your faces. Show one and you're marked. I'm different. Leo's people know me. The Feds don't. If it goes wrong, only I get caught. A woman's curiosity. No one can prove otherwise."
+    },
+    {
+      "line": 1846,
+      "cn_line": 1845,
+      "speaker": "",
+      "cn": "伊芙琳（顿了顿，看着他们）：要是没事，以后，别这么天天防着我。日子不是一天两天，你们不累，我还累。",
+      "en": "Evelyn (a pause, looking at them): If nothing happens, stop watching me like this. This isn't a day or two. You may not be tired. I am."
+    },
+    {
+      "line": 1849,
+      "cn_line": 1848,
+      "speaker": "Falcone",
+      "cn": "法尔科内：不行。",
+      "en": "Falcone: No."
+    },
+    {
+      "line": 1851,
+      "cn_line": 1850,
+      "speaker": "Evelyn",
+      "cn": "伊芙琳：为什么？",
+      "en": "Evelyn: Why?"
+    },
+    {
+      "line": 1853,
+      "cn_line": 1852,
+      "speaker": "Falcone",
+      "cn": "法尔科内：我不想把你扯进这些事。盯着这批货的势力太多，到处是缝，漏一个，就是命。",
+      "en": "Falcone: I won't drag you into this. Too many factions want this cargo. Gaps everywhere. One slip, and it costs a life."
+    },
+    {
+      "line": 1855,
+      "cn_line": 1854,
+      "speaker": "Evelyn",
+      "cn": "伊芙琳：所以更该我去。",
+      "en": "Evelyn: Then I should be the one."
+    },
+    {
+      "line": 1858,
+      "cn_line": 1857,
+      "speaker": "Enzo",
+      "cn": "恩佐：教父。她说得有道理。这一趟，论露脸，她比我们都干净。",
+      "en": "Enzo: Godfather. She has a point. For this run, she's cleaner than any of us."
+    },
+    {
+      "line": 1861,
+      "cn_line": 1860,
+      "speaker": "Enzo",
+      "cn": "恩佐：出了事，损失最小。这是实话。",
+      "en": "Enzo: If it goes wrong, we lose the least. That's the truth."
+    },
+    {
+      "line": 1864,
+      "cn_line": 1863,
+      "speaker": "Falcone",
+      "cn": "法尔科内：伊芙琳，记得回来。",
+      "en": "Falcone: Evelyn. Come back to me."
+    },
+    {
+      "line": 1866,
+      "cn_line": 1865,
+      "speaker": "Evelyn (laughing)",
+      "cn": "伊芙琳（笑）：嗯。",
+      "en": "Evelyn (laughing): Mm."
+    },
+    {
+      "line": 1871,
+      "cn_line": 1870,
+      "speaker": "",
+      "cn": "恩佐（耳麦，最后一次）：记住。出了事，被抓的，只会是你一个人。",
+      "en": "Enzo (earpiece, last time): Remember. If this goes wrong, you're the only one they take."
+    },
+    {
+      "line": 1873,
+      "cn_line": 1872,
+      "speaker": "Evelyn",
+      "cn": "伊芙琳：知道。",
+      "en": "Evelyn: I know."
+    }
+  ],
+  "28": [
+    {
+      "line": 1883,
+      "cn_line": 1882,
+      "speaker": "Evelyn (VO)",
+      "cn": "伊芙琳（os）：是里奥的人……这趟接头，是他喂出来的局。",
+      "en": "Evelyn (VO): One of Leo's men. This meeting was a trap he set."
+    },
+    {
+      "line": 1888,
+      "cn_line": 1887,
+      "speaker": "Evelyn",
+      "cn": "伊芙琳：恩佐！改路线！货不动，原车掉头，往反方向走旧港道，无论如何，把货保住！",
+      "en": "Evelyn: Enzo! Change the route! Don't move the cargo. Turn the trucks around. Take the old harbor road, the other way. Save the cargo, no matter what."
+    },
+    {
+      "line": 1890,
+      "cn_line": 1889,
+      "speaker": "Enzo (earpiece)",
+      "cn": "恩佐（耳麦）：那你——",
+      "en": "Enzo (earpiece): Then you..."
+    },
+    {
+      "line": 1892,
+      "cn_line": 1891,
+      "speaker": "Evelyn (roaring)",
+      "cn": "伊芙琳（吼）：保住货！",
+      "en": "Evelyn (roaring): Save the cargo!"
+    },
+    {
+      "line": 1900,
+      "cn_line": 1899,
+      "speaker": "Leo (eyes on her)",
+      "cn": "里奥（盯着她）：消息，是谁漏出去的？",
+      "en": "Leo (eyes on her): Who leaked it?"
+    },
+    {
+      "line": 1902,
+      "cn_line": 1901,
+      "speaker": "Evelyn (meeting his eyes)",
+      "cn": "伊芙琳（迎着他的目光）：我不清楚。教父的人猜忌我，防着我，里面的门道，从来轮不到我问。",
+      "en": "Evelyn (meeting his eyes): I don't know. His people distrust me, watch me. I've never been allowed to ask how it works."
+    },
+    {
+      "line": 1905,
+      "cn_line": 1904,
+      "speaker": "Evelyn (VO)",
+      "cn": "伊芙琳（os）：他的局，是要把法尔科内连根拔起，驱逐出境，取而代之。今晚他算到了每一步，除了我。",
+      "en": "Evelyn (VO): His plan was to tear Falcone out by the roots. Drive him out. Take his place. Tonight he counted every step. Except me."
+    },
+    {
+      "line": 1907,
+      "cn_line": 1906,
+      "speaker": "Leo",
+      "cn": "里奥：好。",
+      "en": "Leo: Good."
+    },
+    {
+      "line": 1910,
+      "cn_line": 1909,
+      "speaker": "Evelyn",
+      "cn": "伊芙琳：殿下……教父的人找不到我，会起疑心。",
+      "en": "Evelyn: Your Highness... they'll notice if I'm gone."
+    },
+    {
+      "line": 1915,
+      "cn_line": 1914,
+      "speaker": "Leo",
+      "cn": "里奥：伊芙琳。我跟你说过这件事的分量。这是我求你为我做的，最后一件事。这件事之后，你会是我的王妃。我许诺的，决不食言。",
+      "en": "Leo: Evelyn. I told you how much this weighs. This is the last thing I'll ever ask of you. After this, you'll be my princess. I keep my word."
+    },
+    {
+      "line": 1918,
+      "cn_line": 1917,
+      "speaker": "Leo",
+      "cn": "里奥：你不是等了很久，才盼到这一天吗？",
+      "en": "Leo: Didn't you wait a long time for this day?"
+    },
+    {
+      "line": 1922,
+      "cn_line": 1921,
+      "speaker": "Leo",
+      "cn": "里奥：告诉我。是谁，改变了路线。",
+      "en": "Leo: Tell me. Who changed the route?"
+    },
+    {
+      "line": 1925,
+      "cn_line": 1924,
+      "speaker": "Evelyn",
+      "cn": "伊芙琳：不知道……我真的不知道……",
+      "en": "Evelyn: I don't know... I really don't..."
+    },
+    {
+      "line": 1928,
+      "cn_line": 1927,
+      "speaker": "Leo",
+      "cn": "里奥：你就是有本事。让知道你背叛的人——也下不了手了断你。",
+      "en": "Leo: You have a gift. Even knowing you betrayed him, he can't finish you."
+    },
+    {
+      "line": 1930,
+      "cn_line": 1929,
+      "speaker": "Evelyn (eyes red)",
+      "cn": "伊芙琳（红着眼眶）：我没有。不是我。",
+      "en": "Evelyn (eyes red): I didn't. It wasn't me."
+    },
+    {
+      "line": 1932,
+      "cn_line": 1931,
+      "speaker": "Evelyn",
+      "cn": "伊芙琳：殿下若认定是我，何必问我。我这条命是殿下捡的，殿下要，随时拿去，但别给我安莫须有的罪名。",
+      "en": "Evelyn: If you've decided it's me, why ask? You saved my life. Take it whenever you want. But don't hang a crime on me I didn't commit."
+    },
+    {
+      "line": 1935,
+      "cn_line": 1934,
+      "speaker": "Leo",
+      "cn": "里奥：滚。",
+      "en": "Leo: Get out."
+    },
+    {
+      "line": 1940,
+      "cn_line": 1939,
+      "speaker": "Evelyn (VO)",
+      "cn": "伊芙琳（os）：这一战——我得了教父的心，丢了殿下的心。",
+      "en": "Evelyn (VO): This fight. I won the Godfather's heart. I lost his."
+    },
+    {
+      "line": 1943,
+      "cn_line": 1942,
+      "speaker": "",
+      "cn": "恩佐（画外，带人找过来）：伊芙琳小姐！",
+      "en": "Enzo (VO, leading the search): Miss Evelyn!"
+    }
+  ],
+  "29": [
+    {
+      "line": 1950,
+      "cn_line": 1949,
+      "speaker": "Evelyn (VO)",
+      "cn": "伊芙琳（os）：倘若那晚，我选了利益……他现在，该是被拔了爪牙的狼，拴在里奥的桩子上。他的利爪，他的獠牙，都会被一根一根拔掉。",
+      "en": "Evelyn (VO): If I'd chosen the profit that night, he'd be a wolf. Claws pulled. Tied to Leo's post. His claws, his fangs, pulled out one by one."
+    },
+    {
+      "line": 1952,
+      "cn_line": 1951,
+      "speaker": "Evelyn (VO)",
+      "cn": "伊芙琳（os）：他一定会恨毒了我。可我要他的恨吗，不要。我厌恶那一幕。",
+      "en": "Evelyn (VO): He'd hate me for it. Do I want his hate? No. I loathe that image."
+    },
+    {
+      "line": 1955,
+      "cn_line": 1954,
+      "speaker": "Evelyn (uncomfortable)",
+      "cn": "伊芙琳（不自在）：……干什么。",
+      "en": "Evelyn (uncomfortable): ...What?"
+    },
+    {
+      "line": 1958,
+      "cn_line": 1957,
+      "speaker": "Falcone",
+      "cn": "法尔科内：伊芙琳。我很高兴。货物失而复得，不如你回来重要。",
+      "en": "Falcone: Evelyn. I'm glad. Getting the cargo back doesn't matter. You coming back does."
+    },
+    {
+      "line": 1961,
+      "cn_line": 1960,
+      "speaker": "Evelyn",
+      "cn": "伊芙琳：就一句\"高兴\"？我出生入死，三言两语可打发不了。犒赏呢？",
+      "en": "Evelyn: Just glad? I walked through hell. Two words won't do. Where's my reward?"
+    },
+    {
+      "line": 1963,
+      "cn_line": 1962,
+      "speaker": "Falcone (laughing)",
+      "cn": "法尔科内（笑）：既然是犒赏，就得厚重一些。",
+      "en": "Falcone (laughing): A reward should be substantial."
+    },
+    {
+      "line": 1966,
+      "cn_line": 1965,
+      "speaker": "Falcone",
+      "cn": "法尔科内：我。够诚意吗？",
+      "en": "Falcone: Me. Sincere enough?"
+    },
+    {
+      "line": 1969,
+      "cn_line": 1968,
+      "speaker": "Evelyn",
+      "cn": "伊芙琳：这份诚意何止厚重，简直没了脸皮。你爱送谁送谁，我不稀罕。",
+      "en": "Evelyn: This isn't substantial, it's shameless. Give it to someone else. I don't want it."
+    },
+    {
+      "line": 1972,
+      "cn_line": 1971,
+      "speaker": "Falcone",
+      "cn": "法尔科内：是吗？我可从来没把自己当礼物送出去过。（低头，气息落在她耳边）伊芙琳——我的第一次，你不喜欢吗？",
+      "en": "Falcone: Is that so? I've never given myself away as a gift. (bows his head, breath at her ear) Evelyn. My first time. Don't you like it?"
+    },
+    {
+      "line": 1974,
+      "cn_line": 1973,
+      "speaker": "",
+      "cn": "伊芙琳（耳根通红，推他）：不要脸……",
+      "en": "Evelyn (ears red, pushing him): Shameless..."
+    },
+    {
+      "line": 1978,
+      "cn_line": 1977,
+      "speaker": "Evelyn (softly)",
+      "cn": "伊芙琳（轻声）：法尔科内，你不怕我出卖你吗？",
+      "en": "Evelyn (softly): Falcone. Aren't you afraid I'll sell you out?"
+    },
+    {
+      "line": 1981,
+      "cn_line": 1980,
+      "speaker": "Falcone",
+      "cn": "法尔科内：我的命门，早就交在你手里了。（抬起眼，看着她）捏不捏碎，随你。",
+      "en": "Falcone: My weakness has been in your hands a long time. (looks up at her) Crush it or not. Your choice."
+    }
+  ],
+  "30": [
+    {
+      "line": 1988,
+      "cn_line": 1987,
+      "speaker": "Leo (looking at Evelyn)",
+      "cn": "里奥（看着伊芙琳）：玩了这么久，该回家了。我的，王妃。",
+      "en": "Leo (looking at Evelyn): You've played long enough. Time to come home. My princess."
+    },
+    {
+      "line": 1991,
+      "cn_line": 1990,
+      "speaker": "",
+      "cn": "里奥（笑，看向法尔科内）：她没告诉你吗？她是我的人。你跟前的温柔乡，是我亲手铺的。船上那张纸条，货场那晚改道的命令——都是我的女人，替我\"护\"你的证据。",
+      "en": "Leo (laughing, looking at Falcone): Didn't she tell you? She's mine. The comfort you've been sleeping in, I built it. The note on the ship. The order to change route at the yard. All of it my woman, covering for me."
+    },
+    {
+      "line": 1995,
+      "cn_line": 1994,
+      "speaker": "Falcone",
+      "cn": "法尔科内：我知道。",
+      "en": "Falcone: I know."
+    },
+    {
+      "line": 1998,
+      "cn_line": 1997,
+      "speaker": "Falcone",
+      "cn": "法尔科内：她接近我的每一回，恩佐都查过底，报告摞在我桌上。（顿了顿）我留着她，不是查不出来——是舍不得。",
+      "en": "Falcone: Every time she came near me, Enzo ran a check. The reports are stacked on my desk. (a pause) I kept her because I couldn't bear to lose her. Not because I couldn't tell."
+    },
+    {
+      "line": 2001,
+      "cn_line": 2000,
+      "speaker": "Leo (a step closer)",
+      "cn": "里奥（逼近一步）：你——",
+      "en": "Leo (a step closer): You..."
+    },
+    {
+      "line": 2003,
+      "cn_line": 2002,
+      "speaker": "Falcone (sets down his cup)",
+      "cn": "法尔科内（放下茶盏）：殿下。你以为你在下棋。可这棋盘上，从来不是只有两个人。",
+      "en": "Falcone (sets down his cup): Your Highness. You think you're playing chess. There were never only two players on this board."
+    },
+    {
+      "line": 2006,
+      "cn_line": 2005,
+      "speaker": "Matteo",
+      "cn": "马泰奥：殿下。王室急电……让您即刻启程，回国述职。（艰涩）码头和货，移交联邦监管。咱们的人……全撤。",
+      "en": "Matteo: Your Highness. An urgent cable from the Crown. You're to leave at once and report home. (roughly) The docks and the cargo go to the Feds. Our people... all withdraw."
+    },
+    {
+      "line": 2009,
+      "cn_line": 2008,
+      "speaker": "Leo (eyes on Falcone)",
+      "cn": "里奥（盯着法尔科内）：你背后，到底是谁。",
+      "en": "Leo (eyes on Falcone): Who's really behind you?"
+    },
+    {
+      "line": 2011,
+      "cn_line": 2010,
+      "speaker": "Falcone",
+      "cn": "法尔科内：我说过。这背后牵扯的东西，王室不会让你卷进来。（起身）现在，你信了。",
+      "en": "Falcone: I told you. What's behind this, the Crown won't let you near. (stands) Now you believe me."
+    },
+    {
+      "line": 2014,
+      "cn_line": 2013,
+      "speaker": "Matteo (alarmed)",
+      "cn": "马泰奥（大惊）：殿下——！",
+      "en": "Matteo (alarmed): Your Highness!"
+    },
+    {
+      "line": 2019,
+      "cn_line": 2018,
+      "speaker": "Leo (hoarse)",
+      "cn": "里奥（声音哑的）：你赢了。",
+      "en": "Leo (hoarse): You win."
+    },
+    {
+      "line": 2022,
+      "cn_line": 2021,
+      "speaker": "Leo",
+      "cn": "里奥：伊芙琳。跟我走——最后一次问你。",
+      "en": "Leo: Evelyn. Come with me. Last time I'll ask."
+    },
+    {
+      "line": 2024,
+      "cn_line": 2023,
+      "speaker": "Evelyn (softly)",
+      "cn": "伊芙琳（轻声）：殿下。保重。",
+      "en": "Evelyn (softly): Your Highness. Take care."
+    },
+    {
+      "line": 2029,
+      "cn_line": 2028,
+      "speaker": "Evelyn",
+      "cn": "伊芙琳：你早就知道……为什么不说？",
+      "en": "Evelyn: You knew all along... why didn't you say?"
+    },
+    {
+      "line": 2031,
+      "cn_line": 2030,
+      "speaker": "Falcone",
+      "cn": "法尔科内：我在等你自己告诉我。（顿了顿）后来，不等了。",
+      "en": "Falcone: I was waiting for you to tell me. (a pause) Then I stopped waiting."
+    },
+    {
+      "line": 2033,
+      "cn_line": 2032,
+      "speaker": "Evelyn",
+      "cn": "伊芙琳：为什么？",
+      "en": "Evelyn: Why?"
+    },
+    {
+      "line": 2035,
+      "cn_line": 2034,
+      "speaker": "Falcone",
+      "cn": "法尔科内：因为我答应过你——无论你做什么，我不会要你的命。（笑了笑）法尔科内说话，算数。",
+      "en": "Falcone: Because I promised you. Whatever you did, I wouldn't take your life. (smiles) Falcone keeps his word."
+    },
+    {
+      "line": 2042,
+      "cn_line": 2041,
+      "speaker": "Enzo",
+      "cn": "恩佐：……拿着。外面冷。",
+      "en": "Enzo: ...Take it. It's cold."
+    },
+    {
+      "line": 2045,
+      "cn_line": 2044,
+      "speaker": "Evelyn",
+      "cn": "伊芙琳：货没了，码头没了，地下皇帝也没了。（偏头看他）后悔吗？",
+      "en": "Evelyn: The cargo's gone. The docks are gone. The emperor of the underworld is gone. (tilts her head at him) Any regrets?"
+    },
+    {
+      "line": 2047,
+      "cn_line": 2046,
+      "speaker": "Falcone",
+      "cn": "法尔科内：我这辈子抢来的东西，没有一样留得住。（看着她）只有一样——是她自己留下来的。",
+      "en": "Falcone: Nothing I took in my life ever stayed. (looks at her) Except one thing. She stayed on her own."
+    },
+    {
+      "line": 2050,
+      "cn_line": 2049,
+      "speaker": "Falcone",
+      "cn": "法尔科内：伊芙琳",
+      "en": "Falcone: Evelyn."
+    },
+    {
+      "line": 2052,
+      "cn_line": 2051,
+      "speaker": "Evelyn",
+      "cn": "伊芙琳：嗯？",
+      "en": "Evelyn: Hm?"
+    },
+    {
+      "line": 2054,
+      "cn_line": 2053,
+      "speaker": "Falcone",
+      "cn": "法尔科内：下雪了。",
+      "en": "Falcone: It's snowing."
+    }
+  ]
+}

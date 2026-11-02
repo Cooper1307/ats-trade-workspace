@@ -1,0 +1,344 @@
+*** EPISODE 01 ***
+L9 [Evelyn (VO)]
+  CN: 伊芙琳（VO）：遇到法尔科内的时候，我是别人见不得人的情妇，而他，是权势滔天的意大利黑手党教父。
+  EN: Evelyn (VO): When I met Falcone, I was a mistress. The kind no one could be seen with. He was the godfather of the Italian Mafia. A man with power over everything.
+L15 [Thug (VO)]
+  CN: 混混（VO）：法尔科内！你把黑吃黑这套玩到我头上了？老子等了你这么多天，你总算落单了！你不是厉害吗？老子今天废了你，看你拿什么狂！
+  EN: Thug (VO): Falcone! You're pulling that double-cross on me? I waited days for this. You're finally alone! Thought you were tough? I'll finish you tonight. Let's see what you're so proud of then.
+L23 [Fat Man (sobbing)]
+  CN: 胖子（带着哭腔）：……求求您，饶了我。是我狗仗人势，我以后再也不敢了！
+  EN: Fat Man (sobbing): Please... spare me. I was throwing your name around. I'll never do it again.
+L31 []
+  CN: 法尔科内（身后，声音很轻）：你看到什么了？
+  EN: Falcone (behind her, very softly): What did you see?
+L34 [Evelyn]
+  CN: 伊芙琳：我、我什么都没有看到……
+  EN: Evelyn: I... I didn't see anything...
+L38 [Evelyn (voice shaking)]
+  CN: 伊芙琳（声音发颤）：大哥…你是想找小姐吧？您有车吗？去车里行吗？外面…外面太冷了。
+  EN: Evelyn (voice shaking): Mister... you're looking for a girl, right? Do you have a car? Can we go to your car? It's... it's too cold out here.
+L41 [Evelyn (sobbing)]
+  CN: 伊芙琳（带着哭腔）：我不会报警的。
+  EN: Evelyn (sobbing): I won't call the police.
+L54 [Evelyn (sweetly)]
+  CN: 伊芙琳（娇声）：殿下，回来怎么不通知我？让我伺候你。
+  EN: Evelyn (sweetly): Your Highness, why didn't you tell me you were back? Let me take care of you.
+L57 [Leo]
+  CN: 里奥：别发骚。
+  EN: Leo: Don't be so easy.
+L60 [Matteo (still reporting)]
+  CN: 马泰奥（继续汇报）：殿下，法尔科内已经盯上圣卡洛港。我们的人跟他交了两次手，都没占到便宜。
+  EN: Matteo (still reporting): Your Highness. Falcone has his eye on the Port of San Carlo. We've clashed with his men twice. We came out no better either time.
+L65 [Evelyn]
+  CN: 伊芙琳：我只是好奇，什么人这么大胆子，敢跟殿下抢东西。
+  EN: Evelyn: I'm just curious. Who has the nerve to take from Your Highness?
+L67 [Leo]
+  CN: 里奥：法尔科内大名鼎鼎的意大利黑手党教父。世界上一半的地下势力，都是他的。
+  EN: Leo: Falcone. The famous godfather of the Italian Mafia. Half the underworld answers to him.
+L70 [Leo]
+  CN: 里奥：只要他拿下圣卡洛港，以后整个地下世界，就只剩他一个王。
+  EN: Leo: Once he takes the Port of San Carlo. He'll be the only king left in the underworld.
+L73 [Evelyn]
+  CN: 伊芙琳：别人怎么称王，我不管。在我这里，殿下就是全世界最厉害的男人。
+  EN: Evelyn: I don't care who else calls himself king. To me, you're the greatest man alive.
+L77 [Leo (looking at Matteo)]
+  CN: 里奥（看向马泰奥）：还有别的事？
+  EN: Leo (looking at Matteo): Anything else?
+L80 [Matteo]
+  CN: 马泰奥：殿下，薇拉…她不按吩咐吃避孕药。管家发现好几次她偷偷把药吐掉，不放心就报到我这里了
+  EN: Matteo: Your Highness, Vera... she won't take her pills as told. The butler caught her spitting them out. More than once. He reported it to me.
+L84 [Leo]
+  CN: 里奥：不吃药，就摘子宫，让她自己选。
+  EN: Leo: No pills, then take out her womb. Let her choose.
+*** EPISODE 02 ***
+L91 [Leo]
+  CN: 里奥：怎么，害怕了？
+  EN: Leo: What, scared?
+L95 [Leo]
+  CN: 里奥：放心，只要你听话，我可舍不得这么对你。
+  EN: Leo: Relax. As long as you behave, I could never do that to you.
+L98 [Evelyn]
+  CN: 伊芙琳：殿下，我会好好听话的
+  EN: Evelyn: Your Highness, I'll behave. I'll do as I'm told.
+L101 [Leo]
+  CN: 里奥：我明天派人来接你去吃饭，准备一下。
+  EN: Leo: I'll send a car for you tomorrow. Dinner. Get ready.
+L106 [Butler]
+  CN: 管家：伊芙琳小姐，您这一身都乱了，脚踝还在流血。先去清洗一下，换身衣服吧。
+  EN: Butler: Miss Evelyn, you're a mess. Your ankle's bleeding. Go clean up. Change your clothes.
+L109 [Evelyn]
+  CN: 伊芙琳：殿下今晚是从哪里过来的？
+  EN: Evelyn: Where did His Highness come from tonight?
+L111 [Butler]
+  CN: 管家：从薇拉小姐那边。
+  EN: Butler: From Miss Vera's place.
+L113 [Butler]
+  CN: 管家：殿下最近很宠薇拉，只是这几天，她闹得有些过，殿下烦了。
+  EN: Butler: His Highness has been favoring Vera lately. But she's been pushing too hard these past few days. He's tired of it.
+L116 [Evelyn]
+  CN: 伊芙琳：我知道了。
+  EN: Evelyn: I see.
+L119 [Evelyn]
+  CN: 伊芙琳：帮我准备一下明天的衣服吧。
+  EN: Evelyn: Lay out something for me for tomorrow.
+L126 [Evelyn]
+  CN: 伊芙琳：殿下，我去个洗手间
+  EN: Evelyn: Your Highness, I need the restroom.
+L133 [Sonny]
+  CN: 桑尼：哟呵，这会所还有这么靓的女人？我怎么没见过。经理找死，还敢跟我藏货。
+  EN: Sonny: Whoa. A woman this fine, in this club? How have I never seen you? The manager's dead meat. Hiding stock from me.
+L136 [Sonny]
+  CN: 桑尼：真他妈翘，又紧又圆，肯定很爽。
+  EN: Sonny: Damn, that ass. Tight and round. Must feel amazing.
+L139 [Thug (low)]
+  CN: 混混手下（低声）：大哥，咱这两天先别惹事了。这小姐，不像会所里的人。
+  EN: Thug (low): Boss, let's not start trouble these next few days. That girl doesn't look like she works here.
+L144 [Sonny (screaming)]
+  CN: 桑尼（惨叫）：啊——！
+  EN: Sonny (screaming): Aaah!
+L150 [Sonny (face twisted in pain)]
+  CN: 桑尼（疼得面目狰狞）：贱女人！给脸不要脸！给老子抓住她！
+  EN: Sonny (face twisted in pain): You bitch! I try to be nice, and you spit in my face! Get her!
+L156 [Matteo]
+  CN: 马泰奥：殿下，法尔科内有一批货要出，现在太多人盯着他，我担心会影响到我们的货
+  EN: Matteo: Your Highness, Falcone is moving a shipment. Too many eyes are on him right now. It could put our cargo at risk.
+L162 [Matteo]
+  CN: 马泰奥：桑尼，你走错门了吧？
+  EN: Matteo: Sonny. You've got the wrong room.
+L164 [Sonny (savage)]
+  CN: 桑尼（凶狠）：有个小贱人挠了老子，跑进了这扇门。
+  EN: Sonny (savage): Some little bitch clawed me. She ran in here.
+L168 [Matteo]
+  CN: 马泰奥：你什么意思？
+  EN: Matteo: What do you mean?
+L170 [Sonny (brazen)]
+  CN: 桑尼（混不吝）：怎么，你是她的男人？我要人，你不给？
+  EN: Sonny (brazen): What, you her man? I want her. You going to say no?
+L174 [Leo (cold)]
+  CN: 里奥（声音冰冷）：放肆。
+  EN: Leo (cold): You forget yourself.
+L177 [Matteo]
+  CN: 马泰奥：你知道她是谁的人吗？你算个什么东西？还敢上门抢？
+  EN: Matteo: Do you know whose woman she is? What are you, anyway? You've got the nerve to come take her?
+L181 [Matteo (eyes on Sonny)]
+  CN: 马泰奥（盯着桑尼）：桑尼，你要是还想要这条命，我劝你，别往跟前凑。
+  EN: Matteo (eyes on Sonny): Sonny. If you want to keep breathing, back off.
+L187 [Sonny]
+  CN: 桑尼：教父…法尔科内的女人？！……是，是，我立刻就走。
+  EN: Sonny: The Godfather... Falcone's woman? Yes. Yes, I'm leaving right now.
+L192 [Leo]
+  CN: 里奥：刚才那个电话，是谁打的？
+  EN: Leo: Who called you just now?
+L194 [Matteo (frowning)]
+  CN: 马泰奥（皱眉）：听声音，好像是法尔科内亲自打的。可奇怪得很，他一向瞧不上这些老鼠，从来不会亲自出面。
+  EN: Matteo (frowning): The voice sounded like Falcone himself. Strange, though. He looks down on rats like them. He never steps out personally.
+L199 [Evelyn]
+  CN: 伊芙琳：殿、殿下，我没……
+  EN: Evelyn: Your... Your Highness, I didn't...
+L202 [Leo]
+  CN: 里奥：伊芙琳，你跟着我多久了？
+  EN: Leo: Evelyn. How long have you been with me?
+L204 [Evelyn]
+  CN: 伊芙琳：两年零一个月，殿下。
+  EN: Evelyn: Two years and one month, Your Highness.
+L206 [Leo]
+  CN: 里奥：你知道，你为什么是留在我身边最久的女人吗？
+  EN: Leo: Do you know why you lasted longest?
+L209 [Leo]
+  CN: 里奥：因为你永远能摆清自己的位置，知道什么能做，什么不能做。
+  EN: Leo: Because you always know your place. What you can do, and what you can't.
+L213 [Leo]
+  CN: 里奥：告诉我，法尔科内为什么护你？为什么他说，你是他的女人？你跟他，以前在一起过？
+  EN: Leo: Tell me. Why does Falcone protect you? Why does he call you his woman? Were you with him before?
+L216 [Leo]
+  CN: 里奥：还是，你背着我，跟他在一起？
+  EN: Leo: Or are you with him behind my back?
+*** EPISODE 03 ***
+L222 [Evelyn]
+  CN: 伊芙琳：没有……我从来没有见过他……真的没有……
+  EN: Evelyn: No... I've never met him... I swear...
+L225 [Leo]
+  CN: 里奥：没见过，他会为你打这通电话？
+  EN: Leo: You never met him, and he makes that call for you?
+L233 [Leo (looking down at her)]
+  CN: 里奥（居高临下）：伊芙琳，你最好没有骗我。你和法尔科内之间发生过什么，我会查清楚。
+  EN: Leo (looking down at her): You'd better not be lying to me. I'll find out what happened between you and Falcone.
+L236 [Leo]
+  CN: 里奥：敢骗我，今天这些，只是开始。
+  EN: Leo: Lie to me, and tonight was just the beginning.
+L238 [Matteo (low)]
+  CN: 里奥：敢骗我，今天这些，只是开始。
+  EN: Matteo (low): Your Highness, Miss Evelyn... she wouldn't dare lie.
+L241 [Leo]
+  CN: 里奥：穿好衣服。
+  EN: Leo: Get dressed.
+L246 [Leo (without turning)]
+  CN: 里奥（头也不回）：盯紧圣卡洛港。法尔科内出货我不管，他要是敢动我的，他也别想痛快。
+  EN: Leo (without turning): Watch the Port of San Carlo. Falcone can move his own goods. But if he touches mine, I'll make him pay.
+L248 [Matteo]
+  CN: 马泰奥：是。
+  EN: Matteo: Yes.
+L255 [Matteo]
+  CN: 马泰奥：殿下，是法尔科内。
+  EN: Matteo: Your Highness. It's Falcone.
+L265 [Enzo (low)]
+  CN: 恩佐（低声）：那是王室的里奥殿下，我们要过去吗？
+  EN: Enzo (low): That's His Highness Leo, of the royal house. Should we go over?
+*** EPISODE 04 ***
+L278 [Falcone]
+  CN: 法尔科内：恩佐
+  EN: Falcone: Enzo.
+L281 [Enzo]
+  CN: 恩佐：教父
+  EN: Enzo: Godfather.
+L283 [Falcone]
+  CN: 法尔科内：明天，把伊芙琳带过来。
+  EN: Falcone: Bring Evelyn to me tomorrow.
+L288 [Enzo]
+  CN: 恩佐：伊芙琳小姐，教父在等您，有事情想问清楚。您……赏个脸？
+  EN: Enzo: Miss Evelyn. The Godfather is waiting. He has questions. Would you do him the honor?
+L291 [Evelyn]
+  CN: 伊芙琳：我不认识法尔科内。
+  EN: Evelyn: I don't know Falcone.
+L294 [Enzo]
+  CN: 恩佐：教父有请，您不去，怕是不行。（顿了顿）还没有人，敢驳教父的面子。
+  EN: Enzo: The Godfather invites you. You can't refuse. (a pause) No one turns him down.
+L303 [Evelyn (VO)]
+  CN: 伊芙琳（OS）：如果刚才我没跟恩佐过来，这些人，也不会放过我。
+  EN: Evelyn (VO): If I hadn't come with Enzo, they'd have taken me.
+L309 [Evelyn (VO)]
+  CN: 伊芙琳（os）：他把我带到这里，到底想做什么？
+  EN: Evelyn (VO): Why did he bring me here? What does he want?
+L312 [Falcone]
+  CN: 法尔科内：伊芙琳小姐。观赏我这么久，对你看到的，是满意，还是失望？
+  EN: Falcone: Miss Evelyn. You've had a good look. Satisfied, or disappointed?
+L316 []
+  CN: 法尔科内（在她身后，不紧不慢）：我记得，有谁对我说过，让我跟她，去车里做。
+  EN: Falcone (behind her, unhurried): I remember someone asking me into her car.
+L321 [Evelyn (VO)]
+  CN: 伊芙琳（OS）：他记得…这件事要是传到里奥耳朵里，我活不成。
+  EN: Evelyn (VO): He remembers... If this reaches Leo, I'm dead.
+L324 [Evelyn]
+  CN: 伊芙琳：我没有得罪你。
+  EN: Evelyn: I haven't wronged you.
+L327 [Falcone]
+  CN: 法尔科内：过来。
+  EN: Falcone: Come here.
+L332 [Falcone]
+  CN: 法尔科内：怕水吗？
+  EN: Falcone: Afraid of water?
+L334 [Evelyn (nodding)]
+  CN: 伊芙琳（点头）：……有点。
+  EN: Evelyn (nodding): ...A little.
+L345 [Falcone]
+  CN: 法尔科内：你欠我的这一次，打算什么时候还？
+  EN: Falcone: You owe me one. When do you plan to pay it back?
+L348 [Evelyn]
+  CN: 伊芙琳：你当时没干，过时不候。
+  EN: Evelyn: You didn't take it then. The offer's expired.
+L351 [Falcone]
+  CN: 法尔科内：你是里奥的女人。那晚，是他让你靠近我的？目的是什么？
+  EN: Falcone: You're Leo's woman. That night, did he send you to me? What for?
+L354 [Evelyn (shaking her head)]
+  CN: 伊芙琳（摇头）：不是，只是意外。
+  EN: Evelyn (shaking her head): No. It was an accident.
+L356 [Falcone (sneering)]
+  CN: 法尔科内（冷笑）：这么美好又巧合的意外？
+  EN: Falcone (sneering): Such a sweet, convenient accident?
+L359 [Evelyn]
+  CN: 伊芙琳：我只是他的女人之一，他的生意，我连多问一句的资格都没有。你觉得，他会让我替他做这种事？
+  EN: Evelyn: I'm one of his women. I'm not allowed to ask about his business. You think he'd send me to do that?
+L366 [Henchman]
+  CN: 手下：不好了！场子……
+  EN: Henchman: Something's wrong! The club...
+L369 []
+  CN: 法尔科内（头也没回，冷声）：滚。
+  EN: Falcone (without turning, cold): Get out.
+L374 [Falcone (at her ear)]
+  CN: 法尔科内（在她耳后）：别闹，对你没好处。
+  EN: Falcone (at her ear): Don't fight me. It won't end well for you.
+L378 [Falcone]
+  CN: 法尔科内：熟悉吗？
+  EN: Falcone: Familiar?
+L383 [Falcone]
+  CN: 法尔科内：伊芙琳，有没有人说过，你的唇很软，口感很好。
+  EN: Falcone: Evelyn. Has anyone told you your lips are soft? That you taste good?
+L386 [Evelyn]
+  CN: 伊芙琳：法尔科内，你担心的事情，我已经告诉你了
+  EN: Evelyn: Falcone. I already told you what you wanted to know.
+L389 [Evelyn]
+  CN: 伊芙琳：现在，放开我。
+  EN: Evelyn: Now let me go.
+*** EPISODE 05 ***
+L399 [Driver (awkward)]
+  CN: 司机（尴尬）：伊芙琳小姐，您别难过。薇拉小姐现在再得宠，也只是一时的。殿下最暗中的还是您，不然也不会让我专程等您。
+  EN: Driver (awkward): Miss Evelyn, don't be upset. Miss Vera may be his favorite now, but that won't last. You're still the one he values most. Why else would he send me to wait for you?
+L402 [Evelyn]
+  CN: 伊芙琳：什么？
+  EN: Evelyn: What?
+L404 [Driver]
+  CN: 司机：您这样……不是薇拉小姐欺负您了吗？刚才殿下陪她出来，没过多久，您就湿成这样下来了……
+  EN: Driver: Like this... didn't Miss Vera do this to you? His Highness came out with her. Then you came down soaked...
+L407 [Evelyn]
+  CN: 伊芙琳：殿下……刚才从这里出来？
+  EN: Evelyn: His Highness... came out of here just now?
+L410 [Driver]
+  CN: 司机：嗯，他刚出来，您就出来了。殿下的车还没走呢。
+  EN: Driver: Yes. He came out right before you. His car is still here.
+L415 [Evelyn (VO)]
+  CN: 伊芙琳（OS）：殿下这个时候出现在这里，是知道了什么，还是巧合？
+  EN: Evelyn (VO): Why is he here, right now? Does he know something, or is it a coincidence?
+L418 [Matteo]
+  CN: 马泰奥：伊芙琳小姐，让司机送您回去吧。殿下他现在……
+  EN: Matteo: Miss Evelyn, let the driver take you home. His Highness, he's...
+L422 [Evelyn]
+  CN: 伊芙琳：马泰奥，殿下今天来这里，是有什么事吗？
+  EN: Evelyn: Matteo. Is there a reason His Highness came here today?
+L424 [Matteo]
+  CN: 马泰奥：薇拉小姐吵着要来商场买东西，殿下陪她来的。
+  EN: Matteo: Miss Vera wanted to shop. His Highness came with her.
+L427 [Evelyn]
+  CN: 伊芙琳：刚才在楼上出了点意外，我现在这个样子不方便见殿下，我先回去了。
+  EN: Evelyn: There was an accident upstairs. I'm in no state to see him like this. I'll go home.
+L435 [Matteo]
+  CN: 马泰奥：殿下，伊芙琳小姐下来了，浑身都湿了。不过看上去，应该没发生什么。
+  EN: Matteo: Your Highness, Miss Evelyn came down soaked. But it doesn't look like anything happened.
+L438 [Leo]
+  CN: 里奥：应该？
+  EN: Leo: Doesn't look like?
+L440 [Matteo]
+  CN: 马泰奥：顶层全都是法尔科内的人，具体发生了什么，不好查。
+  EN: Matteo: The top floor is all Falcone's people. What happened up there isn't easy to find out.
+L446 [Leo]
+  CN: 里奥：派人把薇拉送回去。
+  EN: Leo: Send Vera home.
+L449 [Matteo]
+  CN: 马泰奥：殿下要去哪？
+  EN: Matteo: Where are you going, Your Highness?
+L453 [Matteo]
+  CN: 马泰奥：知道了。
+  EN: Matteo: Understood.
+L461 [Matteo (continuing)]
+  CN: 马泰奥（接着回）：码头那边都盯着，货还没动。
+  EN: Matteo (continuing): We have eyes on the docks. The cargo hasn't moved.
+L463 [Leo (chin on her hair)]
+  CN: 里奥（下巴抵着她的发顶）：那就看，这批货最后落在谁手里。（低笑一声）有意思。
+  EN: Leo (chin on her hair): Then let's see whose hands it ends up in. (a low laugh) Interesting.
+L466 [Leo (jerks his chin at Matteo)]
+  CN: 里奥（朝马泰奥抬了抬下巴）：盯紧点。这批货一天不出手，法尔科内就一天睡不安稳。货什么时候动，我要第一时间知道。
+  EN: Leo (jerks his chin at Matteo): Keep watching. Every day that cargo sits, Falcone doesn't sleep. The moment it moves, I want to know.
+L468 [Matteo]
+  CN: 马泰奥：是。
+  EN: Matteo: Yes.
+L473 [Evelyn]
+  CN: 伊芙琳：殿下，好痛。
+  EN: Evelyn: Your Highness, that hurts.
+L476 [Leo]
+  CN: 里奥：这么干？是我不好，最近冷落你了。
+  EN: Leo: This dry? My fault. I've neglected you lately.
+L481 [Evelyn]
+  CN: 伊芙琳：怎么了，殿下？是我没洗干净吗？
+  EN: Evelyn: What is it, Your Highness? Did I not wash properly?
+L484 [Leo]
+  CN: 里奥：伊芙琳，你听话些。我打你、骂你，也舍不得不要你。你明白吗？
+  EN: Leo: Evelyn, be good. I can hit you, I can curse you. But I'd never throw you away. Understand?

@@ -1,0 +1,239 @@
+*** EPISODE 21 ***
+L1467 [Leo]
+  CN: 里奥：教父打算，用什么来换？
+  EN: Leo: What will you trade, Godfather?
+L1469 [Falcone (laughing)]
+  CN: 法尔科内（笑）：条件，殿下随便开。
+  EN: Falcone (laughing): Name your terms, Your Highness.
+L1474 [Leo]
+  CN: 里奥："王座"。教父肯留下，伊芙琳，我就给。
+  EN: Leo: The Throne. Hand it over, and Evelyn is yours.
+L1477 [Falcone (laughing)]
+  CN: 法尔科内（笑）：怎么？殿下不是开玩笑，是真心想做交易？
+  EN: Falcone (laughing): What? You're not joking. You truly want to trade?
+L1479 [Leo]
+  CN: 里奥：当然。
+  EN: Leo: Of course.
+L1482 [Falcone]
+  CN: 法尔科内：这艘船，加上船上所有的货，换伊芙琳，我肯做。
+  EN: Falcone: This ship, and everything in her hold, for Evelyn. Done.
+L1486 [Leo]
+  CN: 里奥：教父如此看重我的女人，倒让我不好意思拒绝了。
+  EN: Leo: You value my woman this much. Now I'd feel rude saying no.
+L1489 [Falcone]
+  CN: 法尔科内：殿下不珍惜的，还不许我接手吗？
+  EN: Falcone: You don't treasure her. Am I not allowed to take over?
+L1491 [Leo (watching him)]
+  CN: 里奥（看着他）：教父很有勇气。敢明目张胆跟我抢女人，连自己的后路都不要。这点，我佩服。
+  EN: Leo (watching him): You're bold, Godfather. Taking my woman in the open. Cutting off your own retreat. I respect that.
+L1495 [Evelyn]
+  CN: 伊芙琳：我不想离开你，殿下
+  EN: Evelyn: I don't want to leave you, Your Highness.
+L1498 [Evelyn]
+  CN: 伊芙琳：教父，我值那么多价吗？
+  EN: Evelyn: Godfather. Am I worth that much?
+L1504 [Evelyn]
+  CN: 伊芙琳：这些货的价值……我远远抵不过。
+  EN: Evelyn: This cargo... I'm not worth a fraction of it.
+L1506 [Falcone]
+  CN: 法尔科内：抵不抵得过，我说了算。我认为值，赔了，我也认。
+  EN: Falcone: That's for me to decide. If I say you're worth it, I'll take the loss.
+L1509 [Falcone (going on)]
+  CN: 法尔科内（接着道）：我答应的条件，殿下随便开。有言在先，我绝不反悔。
+  EN: Falcone (going on): I'll accept whatever terms you name. I'm telling you now. I won't take it back.
+L1513 [Enzo]
+  CN: 恩佐：教父！不行，不能答应！否则我们会得罪很多人！
+  EN: Enzo: Godfather! No. You can't agree. We'd make enemies of everyone.
+L1515 [Enzo (pointing at Leo)]
+  CN: 恩佐（指着里奥）：里奥哪里有本事揽下"王座"的买卖？！他分明就是想把您、把整个黑手党推进纷争里，让我们所有人大乱！
+  EN: Enzo (pointing at Leo): Leo can't handle the Throne! He wants to drag you into a war. All of us. Throw the whole Mafia into chaos!
+L1518 [Enzo]
+  CN: 恩佐：兄弟们跟您打拼了这么多年，眼看着就要做这地下的皇帝！我们有能力扶持您坐头把交椅！里奥把他的女人送过来，这明显就是计谋！您接下这个计谋，我们这么多年的谋划，算什么？！
+  EN: Enzo: We've fought beside you all these years. We're about to crown you emperor down here. We can put you at the head of the table. Then Leo sends his woman. It's a trap. If you take it, what were all these years for?
+*** EPISODE 22 ***
+L1528 [Leo]
+  CN: 里奥：教父的确够诚意，不惜下血本。只是，"王座"没了，你，还撑得住吗？
+  EN: Leo: You've shown real commitment, Godfather. But with the Throne gone, can you still stand?
+L1530 [Falcone (laughing)]
+  CN: 法尔科内（笑）：只要有王室在，殿下就垮不了。（顿了顿）怎么，在殿下眼里，我就这么轻易倒台吗？
+  EN: Falcone (laughing): With the Crown behind you, you can't fall. (a pause) Do I look that easy to bring down?
+L1533 [Leo]
+  CN: 里奥：原来……教父还留了一手。
+  EN: Leo: So... you kept something in reserve.
+L1537 [Leo]
+  CN: 里奥：伊芙琳是我心爱的女人，我暂时，还不想给。（看着法尔科内）教父若还有别的诚意，三日之内，送到我面前。分量够足，我亲自把她，给你送过去。
+  EN: Leo: Evelyn is a woman I love. For now, I won't give her up. (eyes on Falcone) Any other show of sincerity? Bring it within three days. Heavy enough, and I'll deliver her myself.
+L1540 [Evelyn (VO)]
+  CN: 伊芙琳（os）：他要把我送出去……这么久同床共枕的情意，竟然敌不过一场权谋。
+  EN: Evelyn (VO): He's giving me away. All these nights in his bed, and it loses to a scheme.
+L1543 [Falcone]
+  CN: 法尔科内：殿下，过时不候的道理，你懂。
+  EN: Falcone: You know the rule, Your Highness. Late offers aren't taken.
+L1545 [Leo (nodding)]
+  CN: 里奥（点头）：不着急，三天，你慢慢找筹码。（笑了笑）你应该知道，我最想要什么。
+  EN: Leo (nodding): No rush. Three days. Take your time finding chips. (smiles) You know what I want most.
+L1553 [Evelyn (VO)]
+  CN: 伊芙琳（os）：我和里奥心里都知道，我们越走越远了。在一次又一次的阴谋、意外和猜忌算计里……彼此离散。
+  EN: Evelyn (VO): Leo and I both know it. We're drifting. Scheme after scheme. Accident after accident. Doubt after doubt. Further apart.
+*** EPISODE 23 ***
+L1559 [Leo]
+  CN: 里奥：跟我去书房。
+  EN: Leo: Come to the study.
+L1563 []
+  CN: 里奥（把玩她的手指，声音很缓）：伊芙琳，知道你为什么，能在我身边待这么久吗？
+  EN: Leo (playing with her fingers, unhurried): Evelyn. Do you know why you've stayed beside me so long?
+L1566 [Leo]
+  CN: 里奥：因为你总能猜到，我在想什么，要什么。（顿了顿，侧头看她）就比如这一次，你能猜到，对吗？
+  EN: Leo: Because you always guess what I'm thinking. What I want. (a pause, turns to her) This time too. You can guess. Can't you?
+L1570 [Evelyn]
+  CN: 伊芙琳：殿下。我对你，绝对没有二心。
+  EN: Evelyn: Your Highness. I have never been anything but loyal.
+L1573 [Leo]
+  CN: 里奥：我知道你没有。所以我相信，你以后也不会有。（捏了捏她的脸）而且，我交给你的事，你一定能办得很漂亮。对吗？
+  EN: Leo: I know. So I trust you won't be. (pinches her cheek) What I give you, you'll do well. Won't you?
+L1577 [Leo]
+  CN: 里奥：回答我。在他那里，守得住你自己吗？
+  EN: Leo: Answer me. With him, can you hold on to yourself?
+L1580 [Leo]
+  CN: 里奥：守得住吗？
+  EN: Leo: Can you?
+L1582 []
+  CN: 伊芙琳（嘶哑，红着眼眶）：守得住。
+  EN: Evelyn (hoarse, eyes red): I can.
+L1585 [Leo]
+  CN: 里奥：你从来不会做让我失望的事。这是我最喜欢你的地方。
+  EN: Leo: You never disappoint me. That's what I like most about you.
+L1593 [Matteo]
+  CN: 马泰奥：殿下今天不回来。
+  EN: Matteo: His Highness isn't coming home today.
+L1596 [Matteo (behind her)]
+  CN: 马泰奥（在身后）：伊芙琳小姐。有些事情做完了，皆大欢喜。殿下从来没有把您带回过王室，这一次，是难得的机会。
+  EN: Matteo (behind her): Miss Evelyn. Once this is done, everyone's happy. His Highness has never taken you home to the palace. This is a rare chance.
+L1599 [Evelyn]
+  CN: 伊芙琳：你是来劝我，去做间谍的？（顿了顿）这是殿下的意思吗？
+  EN: Evelyn: You're here to talk me into spying? (a pause) Is this his idea?
+L1602 [Matteo]
+  CN: 马泰奥：殿下的意思，昨晚已经跟您挑明了。您何必为难我，再讲一遍。
+  EN: Matteo: He made it clear last night. Why make me say it again?
+L1605 [Evelyn (VO)]
+  CN: 伊芙琳（os）：猜到了是一回事。亲耳听到……还是觉得荒唐。
+  EN: Evelyn (VO): Guessing it is one thing. Hearing it... it's still absurd.
+L1608 [Matteo]
+  CN: 马泰奥：我送您过去。教父现在在会所应酬。您什么都不用带，至于怎么演才能把他糊弄住，我不是您的对手。
+  EN: Matteo: I'll take you. The Godfather is at the club now. Bring nothing. As for how to play him, I'm no match for you.
+L1611 [Evelyn]
+  CN: 伊芙琳：让我换件衣服。
+  EN: Evelyn: Let me change.
+L1615 [Evelyn]
+  CN: 伊芙琳：殿下，不送我一程吗？
+  EN: Evelyn: Your Highness. Won't you see me off?
+L1617 [Matteo]
+  CN: 马泰奥：殿下对您狠不下心。他只要见了您，一定舍不得，索性不来。（顿了顿）您也知道，眼下紧要关头，殿下动用了不少人跟教父对抗。这种时候，他顾不上儿女情长。
+  EN: Matteo: He can't be hard with you. If he saw you, he'd never let you go. So he stayed away. (a pause) You know how it is. He's committed men against the Godfather. He has no time for tenderness now.
+L1623 [Evelyn]
+  CN: 伊芙琳：教父在哪？
+  EN: Evelyn: Where's the Godfather?
+L1625 [Enzo (frowning)]
+  CN: 恩佐（皱眉）：楼上。黑手党的几位堂主都到了，是为了"王座"的事。这种时候，教父不会见人。
+  EN: Enzo (frowning): Upstairs. The capos are here about the Throne. He won't see anyone now.
+L1628 [Evelyn]
+  CN: 伊芙琳：你带我过去就好。
+  EN: Evelyn: Just take me up.
+L1631 [Man in Black]
+  CN: 黑衣人：稍等。我先进去通报。
+  EN: Man in Black: One moment. Let me announce you.
+L1634 [Evelyn]
+  CN: 伊芙琳：用不着。我跟你们教父之间，不讲究这个。
+  EN: Evelyn: No need. The Godfather and I don't stand on that.
+L1636 [Man in Black (hesitating)]
+  CN: 黑衣人（犹豫）：可是里面……
+  EN: Man in Black (hesitating): But inside...
+L1638 [Evelyn (picking up his words)]
+  CN: 伊芙琳（接着他的话）：里面是贵客？比我怎么样，更尊贵？
+  EN: Evelyn (picking up his words): Important guests? More important than me?
+L1641 [Man in Black]
+  CN: 黑衣人：不敢。
+  EN: Man in Black: I wouldn't dare.
+*** EPISODE 24 ***
+L1652 [Carlo]
+  CN: 卡洛：现在王室、政府，还有黑道上盯着这批货的人，太多了。棘手是棘手，可只要能顺利登陆，放进咱们的码头，拴在咱们的地盘上，到时候，谁都抢不走。
+  EN: Carlo: Everyone's watching this cargo. The Crown. The government. Every outfit on the street. It's a mess. But once it lands clean, on our docks, no one takes it.
+L1654 [Carlo]
+  CN: 卡洛：码头第一道关卡，我打过招呼，不难。难的是第二道，里奥的人。他那关，不好过。
+  EN: Carlo: The first checkpoint at the docks, I've smoothed it. Easy. The second is Leo's men. That one won't be easy.
+L1660 [Falcone]
+  CN: 法尔科内：伊芙琳小姐。有事吗？
+  EN: Falcone: Miss Evelyn. Something you need?
+L1663 [Evelyn]
+  CN: 伊芙琳：怎么？我说没事，你还要把我赶出去不成？
+  EN: Evelyn: What? If I said I had no business, would you throw me out?
+L1666 [Evelyn]
+  CN: 伊芙琳：我就不能，想你吗？
+  EN: Evelyn: Can't I miss you?
+L1668 [Falcone]
+  CN: 法尔科内：哦？是想我，还是巴不得算计我，回去邀功？
+  EN: Falcone: Oh? Miss me, or scheme against me and take the credit?
+L1671 [Falcone]
+  CN: 法尔科内：里奥知不知道，他爱若珍宝的伊芙琳小姐，私下是这副投怀送抱的模样？
+  EN: Falcone: Does Leo know about his precious Miss Evelyn? She throws herself at men like this?
+L1674 [Evelyn]
+  CN: 伊芙琳：教父挖苦谁呢。
+  EN: Evelyn: Who are you mocking, Godfather?
+L1677 [Evelyn]
+  CN: 伊芙琳：教父若是不喜欢，大可以拒绝，不必顾虑我的感受。（作势起身）我走就是。
+  EN: Evelyn: If you don't like it, refuse. Don't spare my feelings. (starts to rise) I'll go.
+L1680 [Falcone]
+  CN: 法尔科内：你肯来，我求之不得。
+  EN: Falcone: You came. I couldn't ask for more.
+L1683 [Carlo]
+  CN: 卡洛：教父，不出意外，就是这几天。有什么变数，您再派人知会。
+  EN: Carlo: Godfather. Barring surprises, it's these next few days. If anything shifts, send word.
+L1686 [Enzo (can't help it)]
+  CN: 恩佐（忍不住）：教父…
+  EN: Enzo (can't help it): Godfather...
+L1688 []
+  CN: 法尔科内（打断，拨弄着伊芙琳的头发）：我知道。她的格局和野心，无非就是男女之间这点事。你想多了。
+  EN: Falcone (cutting in, playing with her hair): I know. Her ambitions go no further than a man and a bed. You're overthinking.
+L1690 [Enzo (indignant)]
+  CN: 恩佐（愤愤不平）：这个情况，明摆着是里奥的安排！他在我们身边插了人，我们防不胜防！
+  EN: Enzo (indignant): This is Leo's doing, plain as day! He's put someone beside us. We can't guard against it!
+L1696 []
+  CN: 伊芙琳（凑在他唇边，哈着气）：那天晚上在轮船上……你不惜拿最重要的东西换我。这话，还算数吗？
+  EN: Evelyn (at his lips, breathing warm): On that ship... you'd give your most valuable thing for me. Does that still stand?
+L1699 [Falcone]
+  CN: 法尔科内：我最重要的东西是什么，我自己都不清楚。伊芙琳小姐，不妨说给我听听。
+  EN: Falcone: I don't even know what my most valuable thing is. Miss Evelyn, tell me.
+L1702 [Evelyn]
+  CN: 伊芙琳：那你现在，还要我吗？
+  EN: Evelyn: So. Do you still want me?
+L1706 [Falcone]
+  CN: 法尔科内：里奥喂不饱你吗？
+  EN: Falcone: Leo doesn't feed you enough?
+L1708 [Evelyn]
+  CN: 伊芙琳：我最近食素。教父你吃肉，我喝汤，花不了你几个钱。
+  EN: Evelyn: I've gone vegetarian. You eat the meat, I'll take the soup. It won't cost you much.
+L1711 [Falcone]
+  CN: 法尔科内：原来是跑到我这里吃白饭。你倒是会挑地方。
+  EN: Falcone: So you came here for a free meal. You do pick your spots.
+L1714 [Falcone]
+  CN: 法尔科内：我的汤，喝吗？
+  EN: Falcone: My soup. Want some?
+*** EPISODE 25 ***
+L1719 [Evelyn]
+  CN: 伊芙琳：喝不喝，取决于你有没有本事，让我张嘴。
+  EN: Evelyn: Whether I drink depends on you. Can you make me open my mouth?
+L1722 [Falcone]
+  CN: 法尔科内：你不是不沾荤腥？（顿了顿）你猜，要几天，我让你求我操。
+  EN: Falcone: You don't touch meat, remember? (a pause) How many days before you beg me to fuck you?
+L1732 [Falcone]
+  CN: 法尔科内：伊芙琳是我的女人。看不惯的，来找我。但要是让我知道，你们私下有人为难她——我绝不轻饶。
+  EN: Falcone: Evelyn is mine. Anyone who can't stand it comes to me. But if one of you goes at her, I won't forgive it.
+L1735 [Enzo]
+  CN: 恩佐：您有命令，我们服从。但我也有言在先，凡是把主意打到您身上的，出卖、算计、泼脏，不管哪一条，我定让她，生不如死。
+  EN: Enzo: You give an order, we obey. But I'll say this first. Anyone who turns on you. Selling you out, scheming, smearing you. Any one of those, I'll make her wish she were dead.
+L1740 [Falcone]
+  CN: 法尔科内：不懂规矩。
+  EN: Falcone: No manners.
+L1747 [Falcone (very low)]
+  CN: 法尔科内（声音很低）：伊芙琳，你为什么，来找我？
+  EN: Falcone (very low): Evelyn. Why did you come to me?

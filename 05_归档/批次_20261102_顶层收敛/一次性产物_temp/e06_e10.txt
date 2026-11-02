@@ -1,0 +1,284 @@
+*** EPISODE 06 ***
+L496 [Falcone (laughing)]
+  CN: 法尔科内（笑）：为了给伊芙琳小姐还债的机会，我特意换了一辆大容量的车。（拍了拍身旁的座椅）上来试试，舒不舒服？
+  EN: Falcone (laughing): I swapped to a roomier car. All so Miss Evelyn could pay me back. (pats the seat) Get in. See if it's comfortable.
+L498 [Evelyn (cold)]
+  CN: 伊芙琳（冷冷地）：你想要玩，什么女人睡不到？为什么偏偏是我？明知道我有男人，你也不膈应？
+  EN: Evelyn (cold): You want to play. Is there a woman you can't have? Why me? You know I have a man. Doesn't that bother you?
+L500 [Falcone]
+  CN: 法尔科内：你对自己的评价，还真狠。（晃了晃手指）对我来说，玩谁不重要。我只是不喜欢欠别人，也不喜欢别人欠我。
+  EN: Falcone: You're harsh on yourself. (wags a finger) Who I play with doesn't matter. I just don't like owing people. Or being owed.
+L506 []
+  CN: 法尔科内（在她身后，不紧不慢）：三步之后，你可以试试看。
+  EN: Falcone (behind her, unhurried): Three steps. Then see what happens.
+L509 [Falcone]
+  CN: 法尔科内：十秒钟。考虑要不要上来。
+  EN: Falcone: Ten seconds. Decide if you're getting in.
+L512 [Evelyn]
+  CN: 伊芙琳：车不满意。换一辆，再来找我。
+  EN: Evelyn: Not impressed. Get a better car, then come find me.
+L524 []
+  CN: 法尔科内（耳后，带笑）：里奥知道，你在我怀里，湿得这么快吗？
+  EN: Falcone (at her ear, amused): Does Leo know how fast you get wet in my arms?
+L529 [Falcone]
+  CN: 法尔科内：伊芙琳小姐，会的真多。
+  EN: Falcone: Miss Evelyn. You know so many tricks.
+L532 [Falcone]
+  CN: 法尔科内：敏感的身体，总是很诱人。
+  EN: Falcone: A body this responsive is always tempting.
+L537 [Evelyn (meeting his eyes)]
+  CN: 伊芙琳（迎着他的目光）：数不清。
+  EN: Evelyn (meeting his eyes): Too many to count.
+L540 [Falcone]
+  CN: 法尔科内：那就一个一个数。
+  EN: Falcone: Then count them. One by one.
+L542 [Evelyn]
+  CN: 伊芙琳：……第五个。
+  EN: Evelyn: ...The fifth.
+L547 [Falcone]
+  CN: 法尔科内：很甜。
+  EN: Falcone: Sweet.
+L550 [Evelyn]
+  CN: 伊芙琳：算一次吗？
+  EN: Evelyn: Does that count as one?
+L553 [Falcone]
+  CN: 法尔科内：半次。
+  EN: Falcone: Half of one.
+L556 [Falcone]
+  CN: 法尔科内：伊芙琳小姐爽了，就不管我了？（挑眉）天下哪有这种便宜。
+  EN: Falcone: Miss Evelyn gets hers and forgets me? (raises an eyebrow) Nothing in this world is that cheap.
+L565 [Driver (startled)]
+  CN: 司机（愣住）：小姐？您……您去哪儿了？
+  EN: Driver (startled): Miss? Where... where did you go?
+L567 [Evelyn (offhand)]
+  CN: 伊芙琳（随口）：碰到一只宠物，逗了一会儿。
+  EN: Evelyn (offhand): Ran into a pet. Played with it a while.
+L570 [Driver]
+  CN: 司机：殿下催我们回去了。
+  EN: Driver: His Highness wants us back.
+*** EPISODE 07 ***
+L580 [Leo]
+  CN: 里奥：怎么不说话？
+  EN: Leo: Why so quiet?
+L585 [Matteo (bursting in)]
+  CN: 马泰奥（冲进来）：殿下！消息确定了！黑手党那边…
+  EN: Matteo (bursting in): Your Highness! It's confirmed! The Mafia, they're...
+L591 [Leo (without turning)]
+  CN: 里奥（头也不回）：什么事？
+  EN: Leo (without turning): What is it?
+L593 [Matteo (not daring to look back)]
+  CN: 马泰奥（不敢回头）：眼线递回消息，黑手党教父法尔科内今晚十一点，在港区出一批军火，至少三十箱。
+  EN: Matteo (not daring to look back): Word from our eyes. The Mafia Godfather, Falcone, moves arms at eleven tonight. The port district. Thirty crates at least.
+L596 [Evelyn (blurts out)]
+  CN: 伊芙琳（脱口而出）：军火？
+  EN: Evelyn (blurts out): Arms?
+L599 [Leo]
+  CN: 里奥：怎么，好奇？
+  EN: Leo: What, curious?
+L602 [Evelyn (VO)]
+  CN: 伊芙琳（os）：之前消息说，他只跟要死人的事打交道。
+  EN: Evelyn (VO): They said he only deals in things that get people killed.
+L605 [Matteo]
+  CN: 马泰奥：这回的消息捂得极紧，联邦一直在等您的信儿。沾上黑手党的都是大买卖，联邦想请您出面，一起拿下。
+  EN: Matteo: This one's locked down tight. The Feds have been waiting on you. Anything touching the Mafia is big money. They want you to help take it down.
+L607 [Leo]
+  CN: 里奥：消息确实吗？
+  EN: Leo: Is it solid?
+L609 [Matteo]
+  CN: 马泰奥：确实。这批货，我们的人也盯了很久，黑手党要是再不出手，就砸在手里了。卢卡·法尔科内做军火以来，没赔过。他不会在这个时候砸自己的招牌。
+  EN: Matteo: Solid. Our people have watched this cargo a long time. If the Mafia sits on it much longer, it rots. Luca Falcone has never lost money on arms. He won't wreck his name now.
+L612 [Leo]
+  CN: 里奥：去安排，所有人待命。
+  EN: Leo: Set it up. Everyone stands by.
+L614 [Matteo]
+  CN: 马泰奥：是
+  EN: Matteo: Yes.
+L616 [Leo]
+  CN: 里奥：伊芙琳，你跟我一起去
+  EN: Leo: Evelyn. You're coming with me.
+L622 [Matteo (low)]
+  CN: 马泰奥（低声）：法尔科内极其狡猾。我们的人跟他杠了几十次，一点把柄都抓不到，每次，都只差一点。
+  EN: Matteo (low): Falcone is slippery. We've gone at him dozens of times. Never a thing to hold against him. Always one step short.
+L630 [Federal Marshal]
+  CN: 联邦长官：法尔科内到了。殿下，下令动手吧。
+  EN: Federal Marshal: Falcone's here. Give the word, Your Highness.
+L633 [Leo]
+  CN: 里奥：你看，像有诈吗？
+  EN: Leo: Does this smell like a trap to you?
+L638 [Leo]
+  CN: 里奥：法尔科内除了做军火，还有个最大的爱好。你知道是什么吗？
+  EN: Leo: Besides arms, Falcone has one great hobby. Know what it is?
+L641 [Leo]
+  CN: 里奥：耍你们玩。
+  EN: Leo: Toying with you.
+L647 []
+  CN: 里奥（盯着那片灯影，声音很轻）：动手。
+  EN: Leo (eyes on the light, very softly): Move.
+L652 [Mafia Gunman (shouting)]
+  CN: 黑手党（大喊）：是联邦的人！
+  EN: Mafia Gunman (shouting): The Feds!
+L656 [Falcone]
+  CN: 法尔科内：殿下，你这是干什么？
+  EN: Falcone: Your Highness. What is this?
+L659 [Leo]
+  CN: 里奥：教父这盘棋，下得尽兴吗？
+  EN: Leo: Enjoying your game, Godfather?
+L661 [Falcone (hands spread)]
+  CN: 法尔科内（摊手）：听不懂。倒是殿下你，跟我过不去。
+  EN: Falcone (hands spread): I don't follow. You're the one coming after me, Your Highness.
+L663 [Leo]
+  CN: 里奥：教父肯本本分分做生意，我犯不着跟你过不去。
+  EN: Leo: If you did honest business, I'd have no quarrel with you.
+L666 [Falcone]
+  CN: 法尔科内：联邦，我看不上。但殿下的面子，不能不给，请。
+  EN: Falcone: The Feds mean nothing to me. But I won't refuse you, Your Highness. Go ahead.
+L669 [Falcone]
+  CN: 法尔科内：且慢。
+  EN: Falcone: Wait.
+L672 [Leo (watching him)]
+  CN: 里奥（看着他）：教父这是什么意思？
+  EN: Leo (watching him): What does this mean, Godfather?
+L674 [Falcone]
+  CN: 法尔科内：别急。这批货要是没问题，殿下打算怎么补偿我？总不能因为殿下是王室，就随便搅我的场子。
+  EN: Falcone: Easy. If the cargo's clean, how do you plan to make it up to me? You can't wreck my business. Not just because you're royalty.
+L676 [Leo]
+  CN: 里奥：你想要如何？
+  EN: Leo: What do you want?
+L679 [Falcone]
+  CN: 法尔科内：把你的女人，给我。
+  EN: Falcone: Give me your woman.
+*** EPISODE 08 ***
+L688 [Falcone]
+  CN: 法尔科内：这笔买卖，殿下舍得做吗？
+  EN: Falcone: Would you make that trade, Your Highness?
+L691 [Matteo (angry)]
+  CN: 马泰奥（怒斥）：把殿下的女人送出去？你这是在羞辱我们殿下！
+  EN: Matteo (angry): Hand over his woman? You're insulting His Highness.
+L696 [Leo]
+  CN: 里奥：这笔买卖，我是不是亏了？
+  EN: Leo: Am I getting the worse end of this?
+L698 [Falcone]
+  CN: 法尔科内：做生意嘛。尤其是你我这样的人，输赢的风险，当然更大。
+  EN: Falcone: It's business. For men like us, the stakes are always higher.
+L701 [Falcone]
+  CN: 法尔科内：长官和殿下一口咬定我走私，要查我的货，我自然配合，请。
+  EN: Falcone: You and the Marshal are convinced I'm smuggling. Want to search my cargo? I'll cooperate. Go ahead.
+L706 [Leo]
+  CN: 里奥：好计谋，为了引我，肯下这么大血本。
+  EN: Leo: Clever. You'd pay this much just to draw me out.
+L708 [Falcone (a soft laugh)]
+  CN: 法尔科内（轻笑）：小打小闹罢了。殿下不也在试探我吗？要真想扳倒我，就凭这些人，怎么够用？
+  EN: Falcone (a soft laugh): Small stakes. Weren't you testing me too? To bring me down, this many men aren't enough.
+L711 [Leo]
+  CN: 里奥：我们想到一起去了。
+  EN: Leo: We think alike.
+L714 [Leo]
+  CN: 里奥：连挑女人的眼光，都一模一样。
+  EN: Leo: Even our taste in women is the same.
+L717 [Leo]
+  CN: 里奥：要我查吗？教父看上你了。这里要是没问题，你就得去陪他一晚。
+  EN: Leo: Should I check? The Godfather wants you. If this cargo's clean, you spend a night with him.
+L721 [Evelyn]
+  CN: 伊芙琳：不要，我是殿下的女人
+  EN: Evelyn: No. I'm your woman, Your Highness.
+L724 [Leo]
+  CN: 里奥：抱歉，我的女人不肯，我也不能强迫她。今晚，就当我们是来观赏江景的。
+  EN: Leo: Sorry. She refuses, and I won't force her. Tonight, we came for the view.
+L729 [Falcone]
+  CN: 法尔科内：有意思
+  EN: Falcone: Interesting.
+*** EPISODE 09 ***
+L734 [Matteo]
+  CN: 马泰奥：殿下，明天晚上的宴会，法尔科内也会到场
+  EN: Matteo: Your Highness. Falcone will be at tomorrow's banquet.
+L737 [Leo]
+  CN: 里奥：你明天晚上跟我一起。
+  EN: Leo: You're with me tomorrow night.
+L745 [Butler]
+  CN: 管家：小姐，殿下在宴会厅门口等您。
+  EN: Butler: Miss. His Highness is waiting at the ballroom door.
+L748 [Evelyn]
+  CN: 伊芙琳：这个……是不是太露了点？
+  EN: Evelyn: Is this... a little too revealing?
+L750 [Butler (bowing)]
+  CN: 管家（躬身）：这是殿下的意思。
+  EN: Butler (bowing): His Highness asked for it.
+L758 [Leo (breath at her ear)]
+  CN: 里奥（气息落在她耳侧）：我就喜欢你这又纯又骚的样子（顿了顿，声音更低）更喜欢你在我身下浪叫。
+  EN: Leo (breath at her ear): I love how you look innocent and filthy at once. (a pause, lower) I love it more when you moan under me.
+L765 [Guest (raising his glass)]
+  CN: 宾客（举杯）：殿下
+  EN: Guest (raising his glass): Your Highness.
+L771 [Matteo]
+  CN: 马泰奥：殿下，法尔科内的货已经出了。
+  EN: Matteo: Your Highness. Falcone's cargo has already moved.
+L773 [Leo]
+  CN: 里奥：什么时候？
+  EN: Leo: When?
+L775 [Matteo]
+  CN: 马泰奥：今天下午。昨晚仓库里放的就是军火。当时他是硬着头皮跟您呛，您要是开了箱，他就栽了。
+  EN: Matteo: This afternoon. Those crates last night were the arms. He was bluffing. If you'd opened one, he was finished.
+L779 [Leo]
+  CN: 里奥：都准备好了吗？
+  EN: Leo: Is everything ready?
+L781 [Matteo]
+  CN: 马泰奥：没大问题，只要能拴住他就行。
+  EN: Matteo: Nothing serious. We just have to keep him leashed.
+L787 [Leo]
+  CN: 里奥：在这儿等我，很快回来。
+  EN: Leo: Wait here. I'll be back.
+L798 [Manager]
+  CN: 经理：抱歉，刚才是电路烧毁，已经抢修完毕，绝不会再发生，请大家继续！
+  EN: Manager: Apologies. A circuit burned out. It's repaired. It won't happen again. Please, enjoy.
+L804 []
+  CN: 法尔科内（耳边，低笑）：窗帘外面有很多人。
+  EN: Falcone (at her ear, low laugh): There are a lot of people past that curtain.
+L810 [Evelyn (soft voiced)]
+  CN: 伊芙琳（声音绵软）：你……给我抹了什么？
+  EN: Evelyn (soft voiced): What... what did you put on me?
+L813 [Falcone (whispering)]
+  CN: 法尔科内（耳语）：伊芙琳，你知道今晚，你有多香，多诱惑吗？
+  EN: Falcone (whispering): Evelyn. Do you know how good you smell tonight? How tempting?
+L817 []
+  CN: 法尔科内（咬着她的耳垂，声音又轻又慢）：你猜，我放了什么进去？
+  EN: Falcone (biting her earlobe, slow and soft): Guess what I put inside you.
+*** EPISODE 10 ***
+L824 [Falcone]
+  CN: 法尔科内：是我的扳指。
+  EN: Falcone: My thumb ring.
+L828 [Evelyn (VO)]
+  CN: 伊芙琳（os）：道上人人都认得教父这枚扳指……现在，它埋在我身体里最私密的地方。要是让里奥知道…
+  EN: Evelyn (VO): Everyone on the street knows that ring. Now it's inside me, in the one place I can't show. If Leo finds out...
+L830 [Evelyn (hushed)]
+  CN: 伊芙琳（压着嗓子）：你到底要做什么？
+  EN: Evelyn (hushed): What do you actually want?
+L834 [Falcone]
+  CN: 法尔科内：别白费力气。只有我能取出来，用让你很舒服的方式。不必手术，也不会有人知晓。
+  EN: Falcone: Don't waste your strength. Only I can take it out. In a way you'll enjoy. No surgery. No one will know.
+L838 [Falcone (eyes on her)]
+  CN: 法尔科内（盯着她）：伊芙琳。这一巴掌打下来，你想过后果吗？
+  EN: Falcone (eyes on her): Evelyn. That slap. Did you think about what comes after?
+L841 [Evelyn]
+  CN: 伊芙琳：你卑鄙！
+  EN: Evelyn: You're despicable!
+L844 [Falcone (a hum)]
+  CN: 法尔科内（嗯了一声）：还有吗？
+  EN: Falcone (a hum): Anything else?
+L846 [Evelyn]
+  CN: 伊芙琳：你无耻！
+  EN: Evelyn: You're shameless!
+L848 [Falcone]
+  CN: 法尔科内：我知道。说点我不知道的。
+  EN: Falcone: I know. Tell me something I don't.
+L850 [Evelyn (through her teeth)]
+  CN: 伊芙琳（咬牙）：…你很丑。
+  EN: Evelyn (through her teeth): ...You're ugly.
+L853 [Falcone]
+  CN: 法尔科内：这倒是，第一次听。
+  EN: Falcone: That one's new.
+L858 [Falcone]
+  CN: 法尔科内：宴会结束来我住处，我的车在后门等。我的耐心不多，洗完澡半个小时。你人不到，这枚扳指，我亲自找里奥去要。
+  EN: Falcone: Come to my house after the banquet. My car waits at the back door. I'm short on patience. Half an hour, after your bath. If you're not there, I'll ask Leo for the ring myself.
+L862 [Falcone]
+  CN: 法尔科内：月亮很美。有你的夜晚，一定更美。
+  EN: Falcone: The moon is beautiful. A night with you will be more so.

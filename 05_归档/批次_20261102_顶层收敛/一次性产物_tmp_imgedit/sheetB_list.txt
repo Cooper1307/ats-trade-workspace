@@ -1,0 +1,75 @@
+# Sheet B 代表样本：每个产品目录抽 1-5 张 + 全部视频首帧
+500kg Tilting Slab Table Cart/H0004ffbaa1234f6d96405f5291a490b0b.png
+500kg Tilting Slab Table Cart/H269470a44e954680bbdee68065814f17c.jpg
+500kg Tilting Slab Table Cart/H358a70483ea642fdaade0f8e6ba0c315m.jpg
+500kg Tilting Slab Table Cart/Hecd1d7bd4a014ce79dd483b0eaf7c8f33.png
+500kg Tilting Slab Table Cart/滚轮版/H65cbd05fcf30457e889a674dc0283405K.jpg
+500kg Tilting Slab Table Cart/滚轮版/Ha6c4ee38c5224f4baca903410b73211aK.avif
+500kg Tilting Slab Table Cart/滚轮版/c497f638-85b5-4e45-98a5-40153326f2c5.png
+500kg Tilting Slab Table Cart/滚轮版/gpt-image-2_5-flare_2026-09-19T08-58-47-288Z.png
+500kg Tilting Slab Table Cart/滚轮版/处理好/gpt-image-2_5-all_2026-09-19T08-54-02-298Z.png
+500kg Tilting Slab Table Cart/滚轮版/处理好/gpt-image-2_5-flare_2026-09-19T09-20-53-887Z.png
+500kg Tilting Slab Table Cart/滚轮版/详情/H2dc0e95d94c3482f90b17a4037e9a466K.jpg
+AGV/H183cf1d1dfda4bdf9130978c77d778edU.jpg
+AGV/H808d124c56b74dbe90eeaf5b27d1aeb0l.jpg
+AGV/Hcca01d65eef840efa66677550fb37547d.jpg
+AGV/Snipaste_2026-09-18_17-34-05.jpg
+AGV/gpt-image-2_5-all_2026-09-18T10-01-14-809Z.png
+AGV/处理后/002e213f-afa8-44fb-8005-b67d888f7414.png
+AGV/处理后/gpt-image-2_5-all_2026-09-19T00-35-32-025Z.png
+CDD10R/Snipaste_2026-09-18_15-44-29.jpg
+CDD10R/gpt-image-2_5-all_2026-09-18T04-00-41-784Z.png
+CDD10R/202609181123版本/81b0ba41-9f7e-4437-8d8e-29296618a74e.png
+CDD10R/202609181123版本/Weixin Image_20260918112248_476_260.png
+CDD10R/New folder/053627ca-ad02-4dd8-8bdf-518c12691730.png
+CDD10R/New folder/download.png
+CDD10R/New folder/tmNlv.jpg
+CDD10R/New folder/色差且更糊一点image.jpg
+CDD10R/New folder/gpt-image-2_5-all_2026-09-17T11-07-31-809Z.png
+CDD15N/29bddfd2-534a-49ad-a9f5-1dbc12fe80a1.png
+CDD15N/H12eab4bc9a5543159e5de9ed3c43a7afx.jpg
+CDD15N/Hc91a1b8dadf94b0fbb353bde9a316bd16.jpg
+CDD15N/已处理好/Ha3ca37b0384e4ec3bca5fd32fc944f49w.jpg
+CDD15N/已处理好/e35fdb06-44f3-4a67-b5e8-7037bcba550b.png
+CDD15N/已处理好/gpt-image-2_5-flare_2026-09-19T07-13-02-000Z.png
+fifo货架/Weixin Image_20260918181617_604_260.png
+fifo货架/素材待处理/H2dd23ed5f53949cf950505562a5d0e73K.jpg
+fifo货架/素材待处理/Snipaste_2026-09-18_18-30-21.jpg
+fifo货架/素材待处理/gpt-image-2_5-all_2026-09-18T10-51-57-362Z.png
+fifo货架/素材待处理/处理好/1a9fa8d7-2cf3-434f-ad20-7cb1860f650e.png
+fifo货架/素材待处理/处理好/H0126766314ed4f1b9903d553645a2857q.png
+universial propeller/Weixin Image_20260918125320_514_260.png
+universial propeller/Weixin Image_20260918125320_520_260.png
+universial propeller/废/2a0a0fcb-7432-4694-9425-73a1e206e57d.png
+universial propeller/废/H5acf113d515b46a5b0d74086b30bd7dfC.jpg
+universial propeller/废/gpt-image-2_5-all_2026-09-18T08-53-16-877Z.png
+公司壁纸/gpt-image-2_5-all_2026-09-18T16-35-14-760Z.png
+氢燃料电动叉车/Snipaste_2026-09-18_20-04-42.jpg
+液压剪式堆高/Hd608850d94364a2da2a2dfa3d2e7537dF.avif
+液压剪式堆高/New folder/Snipaste_2026-09-19_12-45-09.jpg
+液压剪式堆高/New folder/gpt-image-2_5-flare_2026-09-19T04-41-56-657Z.png
+液压剪式堆高/待处理/H42ebf96a15c7470eac27235917f38c69Y.jpg
+液压剪式堆高/待处理/s.png
+液压剪式堆高/待处理/批次3/H12fd1e465b1f4681a4d8c209fe2585c4v.jpg
+液压剪式堆高/待处理/批次3/Snipaste_2026-09-19_12-53-33.jpg
+液压剪式堆高/核心主图/Hd608850d94364a2da2a2dfa3d2e7537dF.jpg
+液压剪式堆高/核心主图/gpt-image-2_5-all_2026-09-19T04-15-58-961Z.png
+移动式电葫芦/H4ae6e2c1d1664fc88aa2dfede6a263ecU.jpg
+移动式电葫芦/H54135da308f8450db7c3b11f7fb2d9a1T.png
+移动式电葫芦/基准图/91335b4f-cc4e-4183-bea7-8ef179b88af2_image.png
+移动式电葫芦/已处理/57328ca2-3434-4b28-aee6-d2ed0bada4f2.png
+移动式电葫芦/已处理/Snipaste_2026-09-19_11-52-26.jpg
+移动式电葫芦/待处理/H0a75bd83857a45bfaba7bb3acd1927a4c.jpg
+麦克纳姆轮/Weixin Image_20260918125244_500_260.png
+麦克纳姆轮/Weixin Image_20260918125320_514_260.png
+麦克纳姆轮/废/Hb1a096a835d54ac886b9770f6ea7bcbeZ.png
+d:/MyData/projects/01-活跃项目/07_外贸业务/.tmp_imgedit/vframes/v001.png
+d:/MyData/projects/01-活跃项目/07_外贸业务/.tmp_imgedit/vframes/v002.png
+d:/MyData/projects/01-活跃项目/07_外贸业务/.tmp_imgedit/vframes/v003.png
+d:/MyData/projects/01-活跃项目/07_外贸业务/.tmp_imgedit/vframes/v004.png
+d:/MyData/projects/01-活跃项目/07_外贸业务/.tmp_imgedit/vframes/v005.png
+d:/MyData/projects/01-活跃项目/07_外贸业务/.tmp_imgedit/vframes/v006.png
+d:/MyData/projects/01-活跃项目/07_外贸业务/.tmp_imgedit/vframes/v007.png
+d:/MyData/projects/01-活跃项目/07_外贸业务/.tmp_imgedit/vframes/v008.png
+d:/MyData/projects/01-活跃项目/07_外贸业务/.tmp_imgedit/vframes/v009.png
+d:/MyData/projects/01-活跃项目/07_外贸业务/.tmp_imgedit/vframes/v010.png

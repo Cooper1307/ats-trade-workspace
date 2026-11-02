@@ -1,0 +1,21 @@
+﻿旧名,新名,大小,MD5,原因,引用数,处理人
+ats-skills-t1,05_归档\批次_20261102_顶层收敛\旧技能包_ats-skills-t1-t3\ats-skills-t1,10 文件,目录(NA),旧版技能包已被 .codebuddy/skills 取代,0,CodeBuddy
+ats-skills-t2,05_归档\批次_20261102_顶层收敛\旧技能包_ats-skills-t1-t3\ats-skills-t2,10 文件,目录(NA),旧版技能包已被 .codebuddy/skills 取代,0,CodeBuddy
+ats-skills-t3,05_归档\批次_20261102_顶层收敛\旧技能包_ats-skills-t1-t3\ats-skills-t3,18 文件,目录(NA),旧版技能包已被 .codebuddy/skills 取代,0,CodeBuddy
+temp,05_归档\批次_20261102_顶层收敛\一次性产物_temp,39 文件,目录(NA),剧本 MTPE 一次性体检脚本，已无引用,0,CodeBuddy
+media-output,05_归档\批次_20261102_顶层收敛\一次性产物_media-output,29 文件,目录(NA),生图产物，按 D6 本应归 08_生图工作流/_产物，本轮统一归档,0,CodeBuddy
+.tmp_imgedit,05_归档\批次_20261102_顶层收敛\一次性产物_tmp_imgedit,49 文件,目录(NA),图像编辑调试缓存，无引用,0,CodeBuddy
+_tmp,05_归档\批次_20261102_顶层收敛\一次性产物_tmp,4 文件,目录(NA),_tmp 7 天 TTL 已过期,0,CodeBuddy
+1008塑料托盘上架素材与方案,05_归档\批次_20261102_顶层收敛\发品专案_1008塑料托盘,13 文件,目录(NA),历史发品专案，无现行引用,0,CodeBuddy
+CHILWEE 3-EVF-200A铅酸蓄电池_上架素材与方案,05_归档\批次_20261102_顶层收敛\发品专案_CHILWEE,1 文件,目录(NA),单文件产品档案，无现行引用,0,CodeBuddy
+头像,01_原始素材\个人素材_头像,3 文件,目录(NA),个人头像，无引用，归入只读素材区,0,CodeBuddy
+.codebuddy (2).zip,05_归档\批次_20261102_顶层收敛\根目录散件\.codebuddy (2).zip,522983 字节,483bea122b5e260452e6fd927b59cf98,历史压缩包，此前待裁定，现归档,0,CodeBuddy
+.gitignore.bak-20261022,05_归档\批次_20261102_顶层收敛\根目录散件\.gitignore.bak-20261022,2874 字节,9df2f14e6e914d73ada7c9c839588ef1,.gitignore 备份件,0,CodeBuddy
+.gitignore.bak-20261028,05_归档\批次_20261102_顶层收敛\根目录散件\.gitignore.bak-20261028,3604 字节,f384913f81d21d1e5b86983e6d56c258,.gitignore 备份件,0,CodeBuddy
+.gitignore.bak-20261028-2,05_归档\批次_20261102_顶层收敛\根目录散件\.gitignore.bak-20261028-2,4679 字节,c3b0ae2b97652a9b7c73cafb75932fb5,.gitignore 备份件,0,CodeBuddy
+ai-memory.log.2026-10-27,05_归档\批次_20261102_顶层收敛\根目录散件\ai-memory.log.2026-10-27,1880 字节,d01728ae63712ec5257007bead10607f,AI 记忆运行日志,0,CodeBuddy
+FEDEX操作指引(2).xlsx,05_归档\批次_20261102_顶层收敛\根目录散件\FEDEX操作指引(2).xlsx,180535 字节,1256eb468e46b69ed4bb9519cc6960b4,FedEx 操作指引副本,0,CodeBuddy
+中领发票模板.xls,05_归档\批次_20261102_顶层收敛\根目录散件\中领发票模板.xls,20480 字节,10f731b26da181a7656de4eb32354b8c,中领发票模板,0,CodeBuddy
+Acciowork installation,D:\MyData\installations\Acciowork,2 文件,目录(NA),376MB 安装包，非工作区文件，移出至 D:\MyData\installations,0,CodeBuddy
+implementation,(解除联接入口),目录联接,NA,目录联接，指向 09_阿里后台AI知识库；只解除入口不搬内容,0,CodeBuddy
+.screenshots,(删除空目录),空目录,NA,空目录（仅含 .tmp 空子目录），清理,0,CodeBuddy

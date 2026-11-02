@@ -1,0 +1,233 @@
+*** EPISODE 11 ***
+L871 [Guest]
+  CN: 宾客：还以为您先走了，好一会儿没瞧见您人。
+  EN: Guest: Thought you'd left. Haven't seen you for a while.
+L873 []
+  CN: 法尔科内（晃着酒杯，笑）：逗一只急了的小野狗，忘了时间。
+  EN: Falcone (swirling his glass, laughing): Teasing a little wild dog. It got riled up. Lost track of time.
+L877 [Evelyn (wary)]
+  CN: 伊芙琳（警惕）：谁？
+  EN: Evelyn (wary): Who's there?
+L879 [Hostess (through the door)]
+  CN: 礼仪小姐（隔着门）：您好，我是宴会的礼仪。法尔科内先生让我给您带句话。
+  EN: Hostess (through the door): Hello. I'm with the banquet staff. Mr. Falcone asked me to bring you a message.
+L881 [Evelyn]
+  CN: 伊芙琳：什么话？
+  EN: Evelyn: What message?
+L883 [Hostess]
+  CN: 礼仪小姐：他说让您老实点，不要尝试办不到的事，自讨苦吃。一旦折腾进医院，丑闻会闹得很大。
+  EN: Hostess: He says stay in line. Don't try what you can't do. Once you land in a hospital, the scandal gets loud.
+L886 [Evelyn (VO)]
+  CN: 伊芙琳（os）：他连我下一步要做什么，都算得毫无偏差。
+  EN: Evelyn (VO): He's already worked out my next move. Down to the inch.
+L893 [Driver]
+  CN: 司机：伊芙琳小姐？先生让我在这儿等您。
+  EN: Driver: Miss Evelyn? Mr. Falcone told me to wait here.
+L898 [Evelyn]
+  CN: 伊芙琳：他…脾气大吗？
+  EN: Evelyn: Is he... short tempered?
+L900 [Driver (stops short)]
+  CN: 司机（脚步一顿）：他不怎么发脾气。他都是动真格的。
+  EN: Driver (stops short): He doesn't lose his temper much. He just doesn't bluff.
+L904 [Evelyn (cries out)]
+  CN: 伊芙琳（吓得叫出声）：啊
+  EN: Evelyn (cries out): Ah!
+L908 [Evelyn (low)]
+  CN: 伊芙琳（低声）：……是真牙。
+  EN: Evelyn (low): ...Real teeth.
+L914 [Falcone]
+  CN: 法尔科内：等急了吗？
+  EN: Falcone: Were you waiting long?
+L917 [Evelyn]
+  CN: 伊芙琳：没急
+  EN: Evelyn: No.
+L920 [Falcone (very low)]
+  CN: 法尔科内（声音压得很低）：那……它急吗？
+  EN: Falcone (very low): Then... is it in a hurry?
+*** EPISODE 12 ***
+L926 [Falcone (a soft laugh)]
+  CN: 法尔科内（轻笑）：好了，我不问了。你不想说就不说。
+  EN: Falcone (a soft laugh): All right. I'll stop asking. Say nothing if you'd rather not.
+L928 [Evelyn (softly)]
+  CN: 伊芙琳（轻声）：你快点取出来，行吗？我要赶紧回去。
+  EN: Evelyn (softly): Just take it out. Please. I need to get back.
+L930 [Falcone (a soft oh)]
+  CN: 法尔科内（哦了一声）：回哪里？
+  EN: Falcone (a soft oh): Back where?
+L932 [Evelyn]
+  CN: 伊芙琳：回到殿下身边。
+  EN: Evelyn: Back to His Highness.
+L935 [Falcone]
+  CN: 法尔科内：我用码头，和里奥换了你。他应该懂规矩，今晚，他就没想过让你回去。我押上这么大代价，不好好享用，岂不是亏了？
+  EN: Falcone: I traded the docks to Leo for you. He knows the rules. Tonight, he never planned on you coming home. I paid this much. Wouldn't I be a fool not to enjoy it?
+L937 [Evelyn (shocked)]
+  CN: 伊芙琳（震惊）：什么？
+  EN: Evelyn (shocked): What?
+L940 [Evelyn (VO)]
+  CN: 伊芙琳（os）：殿下把我……给了教父？他怎么可能……
+  EN: Evelyn (VO): His Highness gave me... to the Godfather? How could he...
+L944 [Evelyn (shaking her head)]
+  CN: 伊芙琳（摇头）：不可能，法尔科内，你是骗子！你挑拨离间！
+  EN: Evelyn (shaking her head): No. Falcone, you're lying! You're trying to turn me against him!
+L948 [Falcone]
+  CN: 法尔科内：怎么，委屈了？
+  EN: Falcone: What, feeling wronged?
+L951 [Falcone]
+  CN: 法尔科内：码头一年的盈利，你知道有多少吗？别说一个你，一百个你，都不值。
+  EN: Falcone: Do you know what the docks earn in a year? Not one of you. A hundred of you aren't worth it.
+L955 [Falcone]
+  CN: 法尔科内：只有我，会在你身上砸这么多钱。
+  EN: Falcone: Only I would spend that much on you.
+L962 [Falcone]
+  CN: 法尔科内：我有三不碰。第一，不碰有夫之妇。第二，不碰不情不愿。第三，不碰对手的女人。
+  EN: Falcone: Three things I don't touch. Married women. Unwilling women. My rival's women.
+L965 [Falcone]
+  CN: 法尔科内：但不管你是哪一种，今天，我都要你。
+  EN: Falcone: Whichever you are, tonight I'm having you.
+L968 [Falcone]
+  CN: 法尔科内：你最好让我爱上和你偷欢的滋味。万一哪天里奥不要你了，你可以来找我。
+  EN: Falcone: You'd better make me love sneaking around with you. If Leo ever throws you out, you can come to me.
+L972 [Falcone]
+  CN: 法尔科内：伊芙琳。对你看到的，还满意吗？
+  EN: Falcone: Evelyn. Satisfied with what you see?
+L976 [Falcone]
+  CN: 法尔科内：伊芙琳，你的这副身子，供男人淫乱的乐趣真多
+  EN: Falcone: Evelyn. This body of yours. So many ways to please a man.
+L979 [Falcone]
+  CN: 法尔科内：想要我把扳指取出来吗？
+  EN: Falcone: Want me to take the ring out?
+L982 [Evelyn]
+  CN: 伊芙琳：你会取吗？
+  EN: Evelyn: Will you?
+L985 [Falcone]
+  CN: 法尔科内：看你表现
+  EN: Falcone: Depends how you behave.
+L987 [Evelyn]
+  CN: 伊芙琳：（小声哀求）求你了，求你给我取出来
+  EN: Evelyn: (in a small plea) Please. Take it out, please.
+L990 [Evelyn]
+  CN: 伊芙琳：你要怎么取？有没有镊子
+  EN: Evelyn: How? Do you have tweezers?
+L993 [Falcone]
+  CN: 法尔科内：用它
+  EN: Falcone: With this.
+L1000 [Falcone]
+  CN: 法尔科内：我从来不给女人做这个
+  EN: Falcone: I don't do this for women.
+L1002 [Evelyn]
+  CN: 伊芙琳：（平息着喘声）我不信
+  EN: Evelyn: (catching her breath) I don't believe you.
+L1004 [Falcone]
+  CN: 法尔科内：为什么不信？
+  EN: Falcone: Why not?
+L1006 [Evelyn]
+  CN: 伊芙琳：你太熟练了
+  EN: Evelyn: You're too good at it.
+L1009 [Falcone]
+  CN: 法尔科内：刚刚我伺候过你，现在该你伺候我了
+  EN: Falcone: I served you just now. Time for you to serve me.
+L1011 [Evelyn]
+  CN: 伊芙琳：等一下，我给你口，你不要…
+  EN: Evelyn: Wait. I'll use my mouth. Just don't...
+L1015 [Driver (VO)]
+  CN: 司机VO：教父，里奥闯进来了
+  EN: Driver (VO): Godfather, Leo's broken in.
+*** EPISODE 13 ***
+L1029 [Man in Black (panicked)]
+  CN: 黑衣人（慌）：对不起，先生。殿下硬闯进来，我们……拦不住。
+  EN: Man in Black (panicked): Sorry, sir. His Highness forced his way in. We... couldn't stop him.
+L1032 [Falcone (laughing)]
+  CN: 法尔科内（笑）：殿下。来我这里做客，怎么也不打个招呼？
+  EN: Falcone (laughing): Your Highness. Visiting me, and you don't even say hello?
+L1035 [Leo]
+  CN: 里奥：法尔科内，我的人，你还真敢碰。
+  EN: Leo: Falcone. You really did touch what's mine.
+L1041 [Leo]
+  CN: 里奥：伊芙琳。
+  EN: Leo: Evelyn.
+L1044 [Leo]
+  CN: 里奥：伊芙琳，出来。
+  EN: Leo: Evelyn. Come out.
+L1048 [Falcone]
+  CN: 法尔科内：殿下这是捉奸来了？你的女人，滋味真不做。你亲手送给我，我不碰倒显得我不领情。何况，我也不是什么正人君子。
+  EN: Falcone: Here to catch us in bed, Your Highness? Your woman does taste good. You handed her to me. Not touching her would be rude. I'm no gentleman anyway.
+L1052 [Falcone]
+  CN: 法尔科内：殿下，事情好商量。不过，我先穿衣服，正好有笔账，稍后咱们慢慢算。（朝门口抬了抬下巴）人跑不了。您先出去，行个方便。
+  EN: Falcone: Your Highness, we can talk. But let me dress first. There's a debt to settle between us. (jerks his chin at the door) She won't run. Step outside. Give us a moment.
+L1055 [Leo]
+  CN: 里奥：两分钟。
+  EN: Leo: Two minutes.
+L1058 [Leo]
+  CN: 里奥：伊芙琳，两分钟后，我要见你人。
+  EN: Leo: Evelyn. In two minutes, I want you out here.
+L1063 [Evelyn (VO)]
+  CN: 伊芙琳（os）：稳住，伊芙琳
+  EN: Evelyn (VO): Hold it together, Evelyn.
+L1067 [Falcone]
+  CN: 法尔科内：伊芙琳，你真没良心。用完就扔。
+  EN: Falcone: Evelyn. You have no heart. Use me, then throw me away.
+L1070 [Evelyn]
+  CN: 伊芙琳：那是你逼我的！
+  EN: Evelyn: You gave me no choice!
+L1073 [Falcone]
+  CN: 法尔科内：你就这么怕他，既然他对你不好。你不如，跟我试试，怎么样？
+  EN: Falcone: You're that afraid of him? He doesn't treat you well. Try me instead. What do you say?
+L1079 [Falcone]
+  CN: 法尔科内：别害怕。是麻醉枪。
+  EN: Falcone: Don't be scared. It's a tranquilizer gun.
+L1091 [Leo]
+  CN: 里奥：你睡了她了吗？
+  EN: Leo: Did you sleep with her?
+*** EPISODE 14 ***
+L1097 [Leo (barely audible)]
+  CN: 里奥（声音压得极低）：你睡了吗？
+  EN: Leo (barely audible): Did you sleep with her?
+L1100 [Leo]
+  CN: 里奥：今天你不说，我让你永远做哑巴。
+  EN: Leo: Say nothing today, and you'll never speak again.
+L1103 [Falcone (laughing)]
+  CN: 法尔科内（笑）：殿下不是都看到了吗？
+  EN: Falcone (laughing): Didn't you see it all, Your Highness?
+L1106 [Leo]
+  CN: 里奥：我要听你说。
+  EN: Leo: I want to hear you say it.
+L1109 [Falcone]
+  CN: 法尔科内：睡了，怎样？
+  EN: Falcone: I did. So what?
+L1114 [Falcone (against the muzzle)]
+  CN: 法尔科内（贴着枪口）：我尝了她。算睡吗？
+  EN: Falcone (against the muzzle): I tasted her. Does that count?
+L1119 [Leo]
+  CN: 里奥：还没有谁敢这么狂，睡我里奥的女人。
+  EN: Leo: No one has ever been this bold. Sleeping with Leo's woman.
+L1122 [Falcone]
+  CN: 法尔科内：殿下，你觉得，你的女人值那么多吗？（顿了顿）我警告你一句。你手压下去，子弹就出来了。我的命，不是这么容易要的。
+  EN: Falcone: Is your woman worth that much, Your Highness? (a pause) One warning. Press that trigger, and the bullet comes out. My life isn't so easy to take.
+L1125 [Falcone (eyes on him)]
+  CN: 法尔科内（盯着他）：朝这里开，一枪毙命。
+  EN: Falcone (eyes on him): Right here. One shot, and it's done.
+L1128 [Falcone]
+  CN: 法尔科内：可你要知道。王室也好，联邦也好，不敢不容我法尔科内。谁不容我，他一定比我先死。
+  EN: Falcone: Understand this. The Crown, the Feds, neither dares to move against me. Whoever does dies first.
+L1132 [Evelyn (very quietly)]
+  CN: 伊芙琳（很小声）：里奥……
+  EN: Evelyn (very quietly): Leo...
+*** EPISODE 15 ***
+L1149 [Leo (roaring)]
+  CN: 里奥（吼）：一边待着！一会儿再上来！
+  EN: Leo (roaring): Stay back! You can get in later!
+L1157 [Evelyn (brokenly)]
+  CN: 伊芙琳（断断续续）：我和他……什么都没做……
+  EN: Evelyn (brokenly): We... we didn't do anything...
+L1161 [Evelyn]
+  CN: 伊芙琳：你是不是……真的用我换了码头？
+  EN: Evelyn: Did you... really trade me for the docks?
+L1166 [Evelyn]
+  CN: 伊芙琳：你给我一个答案。是，或者不是。（声音发抖）我不要你不理我。
+  EN: Evelyn: Give me an answer. Yes or no. (voice shaking) Don't shut me out.
+L1169 [Leo]
+  CN: 里奥：我不会让超出我掌控的可能发生。
+  EN: Leo: I don't let things happen outside my control.
+L1172 []
+  CN: 司机（从后视镜看了一眼，迟疑）：小姐，殿下在码头的事还没办完，就赶过来了。殿下……很在意您。只是殿下这个位置，要做的事情，太多了。
+  EN: Driver (glances in the mirror, hesitant): Miss. His Highness left the docks early and came straight here. He... cares about you. It's just that a man in his position has too much to do.

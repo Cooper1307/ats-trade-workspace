@@ -4,7 +4,7 @@
 配套技能：.codebuddy/skills/deal-folder-hygiene/SKILL.md
 
 生成物（幂等：已存在则跳过，绝不覆盖）
-  <deal-dir>/00_索引_README.md      # 唯一真源地图（四段模板，占位符已填）
+  <deal-dir>/00_索引.md      # 唯一真源地图（四段模板，占位符已填）
   <deal-dir>/_历史/README.md         # 归因表模板
   <deal-dir>/_历史/旧稿/             # 被取代的稿子
   <deal-dir>/_历史/_临时/            # 一次性产物
@@ -88,7 +88,7 @@ python tools\\gate_<单号>.py
 HIST_TMPL = """# _历史 · 归档说明
 
 > **规则**：只移不删、原文件名不动。取回时按本表查到文件名，`Move-Item` 回根目录即可。
-> 根目录只留现行件，索引见 `../00_索引_README.md`。
+> 根目录只留现行件，索引见 `../00_索引.md`。
 
 ## 一、旧稿
 
@@ -108,7 +108,7 @@ HIST_TMPL = """# _历史 · 归档说明
 Move-Item -LiteralPath "_历史\\旧稿\\<文件名>" -Destination "."
 ```
 
-取回后请顺手在 `../00_索引_README.md` 里登记一行。
+取回后请顺手在 `../00_索引.md` 里登记一行。
 """
 
 
@@ -147,7 +147,7 @@ def main() -> int:
         code=args.code, customer=args.customer, order=args.order,
         amount=args.amount, pi_src=args.pi_src, date=args.date, status=args.status,
     )
-    write_if_absent(os.path.join(deal_dir, "00_索引_README.md"), index_md, args.dry_run, created, skipped)
+    write_if_absent(os.path.join(deal_dir, "00_索引.md"), index_md, args.dry_run, created, skipped)
     write_if_absent(os.path.join(deal_dir, "_历史", "README.md"), HIST_TMPL, args.dry_run, created, skipped)
 
     for sub in ("_历史/旧稿", "_历史/_临时"):
@@ -168,7 +168,7 @@ def main() -> int:
     print("-" * 60)
     print(f"新建 {len(created)} 项 / 跳过 {len(skipped)} 项")
     if not args.dry_run:
-        print("下一步：把现行件放进根目录 → 在 00_索引_README.md 里逐行登记 → 旧稿移入 _历史/旧稿/")
+        print("下一步：把现行件放进根目录 → 在 00_索引.md 里逐行登记 → 旧稿移入 _历史/旧稿/")
     return 0
 
 
