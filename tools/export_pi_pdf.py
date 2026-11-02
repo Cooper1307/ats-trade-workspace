@@ -25,8 +25,8 @@ import fitz
 ROOT = Path(r"D:\MyData\projects\01-活跃项目\07_外贸业务")
 CHROME = r"C:\Program Files\Google\Chrome\Application\chrome.exe"
 
-DEFAULT_HTML = ROOT / "05_单据" / "Ascender" / "01_形式发票PI" / "加价版_现行发送" / "PI-ATS-20261013-CO01-R1_Ascender_Ingenieria.html"
-DEFAULT_PDF = ROOT / "05_单据" / "Ascender" / "01_形式发票PI" / "加价版_现行发送" / "PI-ATS-20261013-CO01-R1_Ascender_Ingenieria.pdf"
+DEFAULT_HTML = ROOT / "11_单据" / "Ascender" / "01_形式发票PI" / "加价版_现行发送" / "PI-ATS-20261013-CO01-R1_Ascender_Ingenieria.html"
+DEFAULT_PDF = ROOT / "11_单据" / "Ascender" / "01_形式发票PI" / "加价版_现行发送" / "PI-ATS-20261013-CO01-R1_Ascender_Ingenieria.pdf"
 
 PI_MUST_HAVE = [
     "ATS INTERNATIONAL TRADING",

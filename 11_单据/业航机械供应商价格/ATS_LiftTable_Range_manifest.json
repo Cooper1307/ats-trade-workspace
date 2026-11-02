@@ -1,0 +1,91 @@
+{
+  "_note": "业航机械全型号参数与指示价总表。全部参数逐行来自 液压平台车2026.9月最新价格.xlsx Sheet1；USD 由 CNY × 1.72 ÷ 6.6140 换算后取整（与 ALECO 报价 1,248.28 同口径）。电动段原表无外包装列，用 — 表示，不得臆填。",
+  "layout": "matrix",
+  "orientation": "landscape",
+  "brand": "ATS INTERNATIONAL TRADING",
+  "brand_sub": "INDUSTRIAL EQUIPMENT & MATERIAL HANDLING",
+  "doc_type": {
+    "en": "Model Range & Indicative Price List",
+    "ro": "Gamă de modele și listă de prețuri orientative",
+    "ru": "Модельный ряд и ориентировочный прайс-лист"
+  },
+  "ref": "ATS-LT-RANGE / 2026-10-29",
+  "customer_line": {
+    "en": "Prepared for: ALECO S.R.L., Moldova",
+    "ro": "Pregătit pentru: ALECO S.R.L., Moldova",
+    "ru": "Подготовлено для: ALECO S.R.L., Молдова"
+  },
+  "locales": ["en", "ro", "ru"],
+  "title": {
+    "en": "Hydraulic scissor lift tables — full range",
+    "ro": "Mese elevatoare cu foarfecă — gama completă",
+    "ru": "Гидравлические подъёмные столы ножничного типа — полный ряд"
+  },
+  "subtitle": {
+    "en": "All parameters below are confirmed for this range. Fields we cannot confirm are marked —.",
+    "ro": "Toate datele de mai jos sunt confirmate pentru această gamă. Câmpurile neconfirmate sunt marcate —.",
+    "ru": "Все параметры ниже подтверждены для данного ряда. Неподтверждённые поля отмечены —."
+  },
+  "columns": [
+    { "label": { "en": "Model", "ro": "Model", "ru": "Модель" }, "w": "13%" },
+    { "label": { "en": "Platform, cm", "ro": "Platformă, cm", "ru": "Платформа, см" }, "w": "11%" },
+    { "label": { "en": "Lowered", "ro": "Coborâtă", "ru": "Опущено" }, "w": "8%" },
+    { "label": { "en": "Pump / drive", "ro": "Pompă / acționare", "ru": "Насос / привод" }, "w": "13%" },
+    { "label": { "en": "Battery / motor", "ro": "Baterie / motor", "ru": "Аккум. / двигатель" }, "w": "12%" },
+    { "label": { "en": "Wheels", "ro": "Roți", "ru": "Колёса" }, "w": "8%" },
+    { "label": { "en": "Net wt", "ro": "Greut. netă", "ru": "Вес, кг" }, "w": "8%" },
+    { "label": { "en": "Packing, cm", "ro": "Ambalaj, cm", "ru": "Упаковка, см" }, "w": "12%" },
+    { "label": { "en": "EXW USD", "ro": "EXW USD", "ru": "EXW USD" }, "w": "9%" }
+  ],
+  "groups": [
+    {
+      "heading": { "en": "Manual hydraulic", "ro": "Hidraulic manual", "ru": "Ручной гидравлический" },
+      "rows": [
+        { "cells": ["150 kg × 0.72 m", "45 × 70", "230 mm", { "en": "Integrated pump", "ro": "Pompă integrată", "ru": "Встроенный насос" }, "—", "100 mm", "46", "82 × 47 × 25", "172"], "src": "S2#6", "conf": "verified" },
+        { "cells": ["150 kg × 1.26 m", "45 × 70", "250 mm", { "en": "Integrated pump", "ro": "Pompă integrată", "ru": "Встроенный насос" }, "—", "100 mm", "56", "82 × 47 × 33", "195"], "src": "S2#8", "conf": "verified" },
+        { "cells": ["350 kg × 0.9 m", "50 × 80", "280 mm", { "en": "Integrated pump", "ro": "Pompă integrată", "ru": "Встроенный насос" }, "—", "125 mm", "68", "95 × 53 × 30", "247"], "src": "S2#10", "conf": "verified" },
+        { "cells": ["350 kg × 1.3 m", "50 × 92", "370 mm", { "en": "Integrated pump", "ro": "Pompă integrată", "ru": "Встроенный насос" }, "—", "125 mm", "100", "105 × 53 × 39", "304"], "src": "S2#12", "conf": "verified" },
+        { "cells": ["350 kg × 1.5 m", "50 × 92", "370 mm", { "en": "Integrated pump", "ro": "Pompă integrată", "ru": "Встроенный насос" }, "—", "125 mm", "105", "105 × 53 × 39", "257"], "src": "S2#14", "conf": "verified" },
+        { "cells": ["500 kg × 0.9 m", "50 × 80", "280 mm", { "en": "Integrated pump", "ro": "Pompă integrată", "ru": "Встроенный насос" }, "—", "125 mm", "70", "95 × 53 × 39", "252"], "src": "S2#16", "conf": "verified" },
+        { "cells": ["500 kg × 1.3 m", "50 × 92", "370 mm", { "en": "Integrated pump", "ro": "Pompă integrată", "ru": "Встроенный насос" }, "—", "125 mm", "103", "105 × 53 × 39", "312"], "src": "S2#18", "conf": "verified" },
+        { "cells": ["500 kg × 1.5 m", "50 × 92", "370 mm", { "en": "Integrated pump", "ro": "Pompă integrată", "ru": "Встроенный насос" }, "—", "125 mm", "108", "105 × 53 × 39", "330"], "src": "S2#20", "conf": "verified" },
+        { "cells": ["500 kg × 1.5 m", "50 × 92", "370 mm", { "en": "Separate pump", "ro": "Pompă separată", "ru": "Выносной насосный блок" }, "—", "125 mm", "123", "105 × 53 × 39", "372"], "src": "S2#22", "conf": "verified" },
+        { "cells": ["200 kg × 2.0 m", "50 × 92", "400 mm", { "en": "Integrated pump", "ro": "Pompă integrată", "ru": "Встроенный насос" }, "—", "125 mm", "135", "105 × 53 × 40", "320"], "src": "S2#23", "conf": "verified" },
+        { "cells": ["500 kg × 2.0 m", "50 × 92", "400 mm", { "en": "Separate pump", "ro": "Pompă separată", "ru": "Выносной насосный блок" }, "—", "125 mm", "145", "105 × 53 × 39", "481"], "src": "S2#24", "conf": "verified" },
+        { "cells": ["500 kg × 2.5 m", "60 × 120", "450 mm", { "en": "Separate pump", "ro": "Pompă separată", "ru": "Выносной насосный блок" }, "—", "150 mm", "220", "130 × 63 × 45", "585"], "src": "S2#25", "conf": "verified" },
+        { "cells": ["500 kg × 3.0 m", "80 × 130", "450 mm", { "en": "Separate pump", "ro": "Pompă separată", "ru": "Выносной насосный блок" }, "—", "150 mm", "240", "145 × 83 × 45", "780"], "src": "S2#26", "conf": "verified" },
+        { "cells": ["800 kg × 1.5 m", "60 × 120", "380 mm", { "en": "Separate pump", "ro": "Pompă separată", "ru": "Выносной насосный блок" }, "—", "150 mm", "138", "137 × 63 × 38", "468"], "src": "S2#28", "conf": "verified" },
+        { "cells": ["1,000 kg × 1.0 m", "50 × 100", "400 mm", { "en": "Integrated pump", "ro": "Pompă integrată", "ru": "Встроенный насос" }, "—", "150 mm", "115", "120 × 53 × 40", "325"], "src": "S2#30", "conf": "verified" },
+        { "cells": ["1,000 kg × 1.0 m", "60 × 120", "400 mm", { "en": "Separate pump", "ro": "Pompă separată", "ru": "Выносной насосный блок" }, "—", "150 mm", "145", "137 × 63 × 40", "520"], "src": "S2#32", "conf": "verified" },
+        { "cells": ["1,000 kg × 1.7 m", "60 × 120", "400 mm", { "en": "Separate pump", "ro": "Pompă separată", "ru": "Выносной насосный блок" }, "—", "150 mm", "185", "137 × 63 × 40", "572"], "src": "S2#34", "conf": "verified" },
+        { "cells": ["2,000 kg × 1.0 m", "60 × 120", "420 mm", { "en": "Separate pump", "ro": "Pompă separată", "ru": "Выносной насосный блок" }, "—", "150 mm", "180", "137 × 63 × 38", "637"], "src": "S2#36", "conf": "verified" }
+      ]
+    },
+    {
+      "heading": { "en": "Battery electric", "ro": "Electric cu acumulator", "ru": "Электрический с аккумулятором" },
+      "rows": [
+        { "cells": ["150 kg × 0.72 m", "45 × 70", "230 mm", { "en": "Battery electric", "ro": "Cu acumulator", "ru": "С аккумулятором" }, "20 Ah / 0.8 kW", "100 mm", "85", "—", "572"], "src": "S2#42", "conf": "verified" },
+        { "cells": ["150 kg × 1.26 m", "45 × 70", "250 mm", { "en": "Battery electric", "ro": "Cu acumulator", "ru": "С аккумулятором" }, "20 Ah / 0.8 kW", "100 mm", "88", "—", "650"], "src": "S2#44", "conf": "verified" },
+        { "cells": ["500 kg × 0.9 m", "50 × 92", "280 mm", { "en": "Battery electric", "ro": "Cu acumulator", "ru": "С аккумулятором" }, "80 Ah / 1.2 kW", "125 mm", "120", "—", "702"], "src": "S2#46", "conf": "verified" },
+        { "cells": ["500 kg × 1.5 m", "50 × 92", "370 mm", { "en": "Battery electric", "ro": "Cu acumulator", "ru": "С аккумулятором" }, "80 Ah / 1.2 kW", "125 mm", "140", "—", "754"], "src": "S2#48", "conf": "verified" },
+        { "cells": ["500 kg × 2.0 m", "50 × 92", "400 mm", { "en": "Battery electric", "ro": "Cu acumulator", "ru": "С аккумулятором" }, "80 Ah / 1.2 kW", "125 mm", "160", "—", "858"], "src": "S2#50", "conf": "verified" },
+        { "cells": ["500 kg × 3.0 m", "80 × 130", "450 mm", { "en": "Battery electric", "ro": "Cu acumulator", "ru": "С аккумулятором" }, "100 Ah / 1.5 kW", "150 mm", "280", "—", "1,248"], "src": "S2#52", "conf": "verified" },
+        { "cells": ["1,000 kg × 1.0 m", "60 × 120", "400 mm", { "en": "Battery electric", "ro": "Cu acumulator", "ru": "С аккумулятором" }, "100 Ah / 1.5 kW", "150 mm", "210", "—", "1,326"], "src": "S2#54", "conf": "verified" },
+        { "cells": ["1,000 kg × 1.7 m", "60 × 120", "400 mm", { "en": "Battery electric", "ro": "Cu acumulator", "ru": "С аккумулятором" }, "100 Ah / 1.5 kW", "150 mm", "230", "—", "1,378"], "src": "S2#56", "conf": "verified" }
+      ]
+    }
+  ],
+  "notes": {
+    "en": "Prices are EXW China, export wooden case included; China inland transport, export clearance, ocean freight, insurance and import duties are not included. Prices are indicative for one unit and are confirmed in the PI.",
+    "ro": "Prețurile sunt EXW China, cu lada de lemn pentru export inclusă; transportul intern în China, vama de export, transportul maritim, asigurarea și taxele de import nu sunt incluse. Prețurile sunt orientative pentru o unitate și se confirmă în PI.",
+    "ru": "Цены EXW Китай, экспортная деревянная обрешётка включена; внутренняя перевозка по Китаю, экспортное оформление, морской фрахт, страхование и импортные пошлины не входят. Цены ориентировочные для одной единицы и подтверждаются в PI."
+  },
+  "footer": {
+    "left": {
+      "en": "ATS INTERNATIONAL TRADING | Export sales: Cooper | cooper.c@atstrading.cn | +86 152 8265 1307",
+      "ro": "ATS INTERNATIONAL TRADING | Vânzări export: Cooper | cooper.c@atstrading.cn | +86 152 8265 1307",
+      "ru": "ATS INTERNATIONAL TRADING | Экспортные продажи: Cooper | cooper.c@atstrading.cn | +86 152 8265 1307"
+    },
+    "right": { "en": "Page {page}", "ro": "Pagina {page}", "ru": "Стр. {page}" }
+  }
+}

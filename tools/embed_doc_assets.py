@@ -17,8 +17,8 @@ import sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
-DEFAULT_LOGO = ROOT / r"05_单据\_assets\ATS_logo.png"
-DEFAULT_SIGN = ROOT / r"05_单据\_assets\ATS_signature.png"
+DEFAULT_LOGO = ROOT / r"11_单据\_assets\ATS_logo.png"
+DEFAULT_SIGN = ROOT / r"11_单据\_assets\ATS_signature.png"
 
 IMG_TAG = re.compile(
     r'(<img\s+src=")(?:__ATS_(?:LOGO|SIGN)_B64__|data:image/[a-z]+;base64,[A-Za-z0-9+/=]+)(")',

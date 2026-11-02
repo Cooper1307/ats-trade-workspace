@@ -7,7 +7,7 @@ Generates two English business PDFs (US Letter) for Jerry Canfield / D&S Car Was
   1. Formal Quotation  -- two volume tiers + technical compliance note + authorized signature
   2. Proforma Invoice  -- PI-ATS-20261019-DS01: mold + 8 prototype wheels, SAY total, bank details, dual signature
 
-Layout baseline: 05_单据/Ascender/02_正式报价单CO/FM04_公立学校升降平台/ATS-CO-20261019-FM04_Ascender_Colegio_Kit.html (house CO standard FM04):
+Layout baseline: 11_单据/Ascender/02_正式报价单CO/FM04_公立学校升降平台/ATS-CO-20261019-FM04_Ascender_Colegio_Kit.html (house CO standard FM04):
 brand #132442, header band #F7F9FC, table header #EEF2F8, hairlines #D5DAE3/#C9D2DF, right-hand meta block,
 two-column info band, SAY strip, disclaimer zone, dual signature band, legal footer.
 
@@ -20,7 +20,7 @@ Locked commercial rulings (user, 2026-10-19) -- do NOT change:
   * Prices: $42.65 prototype / $34.85 production / $285.00 tooling / $626.20 total (already quoted).
 
 Usage:
-    python tools/gen_ds_drivewheel_docs.py [--outdir "05_单据"] [--logo "05_单据/_assets/ATS_logo.png"]
+    python tools/gen_ds_drivewheel_docs.py [--outdir "11_单据"] [--logo "11_单据/_assets/ATS_logo.png"]
 """
 
 import argparse
@@ -1217,7 +1217,7 @@ def verify_documents(quote_path, pi_path, report_path=None):
 
 def main():
     ap = argparse.ArgumentParser(description="Generate D&S drive wheel quotation + PI PDFs (FM04 house layout)")
-    ap.add_argument("--outdir", default=str(ROOT / "05_单据" / "DS_CarWash"))
+    ap.add_argument("--outdir", default=str(ROOT / "11_单据" / "DS_CarWash"))
     ap.add_argument("--logo", default=str(ROOT / "05_\u5355\u636e" / "_assets" / "ATS_logo.png"))
     ap.add_argument("--sig", default=str(SIG_DEFAULT),
                     help="Max's e-signature raster (omit to fall back to a plain text rule)")

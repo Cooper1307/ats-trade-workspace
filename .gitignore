@@ -34,10 +34,11 @@
 **/*.xlsx
 **/*.pdf
 
-# ---------- 例外：05_单据 为对外单证正本，必须版本化 ----------
+# ---------- 例外：11_单据 为对外单证正本，必须版本化 ----------
 # 2026-10-25 用户裁定：PI / 正式报价单 / 形式发票 的 PDF 与 XLSX 母版须进 Git
-!05_单据/**/*.pdf
-!05_单据/**/*.xlsx
+# 2026-11-01 目录重号修复已将 05_单据 顺延为 11_单据（详见 04_审核记录/整理_工作区结构_20261101_执行记录.md），此处同步改前缀
+!11_单据/**/*.pdf
+!11_单据/**/*.xlsx
 
 # ---------- 系统 / 临时文件 ----------
 ~$*
@@ -131,7 +132,7 @@ star_rating_raw.json
 
 # ---------- 00_Inbox 原始导出 / 网页另存快照 / 提取临时目录 ----------
 # 2026-10-28 用户裁定：00_Inbox 只入库文本笔记，原始导出与快照留本地同步盘
-00_Inbox/GoogleAIStudio_20261007/
+# 2026-11-02：GoogleAIStudio_20261007（825 件导出包）已迁至 01_原始素材/20261007_GoogleAIStudio导出/（01_原始素材/* 整体忽略，故此处规则作废）
 00_Inbox/**/*_files/
 00_Inbox/_zipcheck/
 00_Inbox/_extracted/
@@ -155,10 +156,22 @@ tools/libredwg/
 _tmp/
 ai-memory.log.*
 
+# ---------- 工具运行时 / AI 记忆缓存（2026-11-02 整理新增） ----------
+# 以下目录为 AI 平台/工具运行时写入，非工作区资产；.buyer-execution-hooks/.workbuddy/.workbuddy-ai 当前已跟踪，
+# 待后续 git rm --cached 移出索引（基线 commit 先行保留）。deliveries/ 为外部工具产物落盘区仍在使用中。
+.ai-memory.toml
+.skills-sync.log
+deliveries/
+.bgcheck_runs/
+.buyer-execution-hooks/
+.scheduled-workflows/
+.workbuddy/
+.workbuddy-ai/
+
 # ---------- Office 旧格式二进制 ----------
 **/*.xls
 
 # ---------- 超 10MB 单文件（GitHub 红线，只留本地） ----------
-05_单据/_qc/DS_20261019/compare_FM04_vs_DS.pdf
-05_单据/产品册/陈工科技/产品手册(中文版)-2026-5.pdf
+11_单据/_qc/DS_20261019/compare_FM04_vs_DS.pdf
+11_单据/产品册/陈工科技/产品手册(中文版)-2026-5.pdf
 

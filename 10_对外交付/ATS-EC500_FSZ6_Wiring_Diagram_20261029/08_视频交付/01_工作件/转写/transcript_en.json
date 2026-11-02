@@ -1,0 +1,1645 @@
+{
+ "text": " So actually ATS we provide not only about the products, for all the other complicated solutions we can provide very specific components for any kinds of electronic devices For example, this is a smart control which for a five-floor domestic using lifting components and there is one of our client from Tunisia and he told me that now his lift is there some problem inside and the whole shop place doesn't work because of the lift doesn't work anymore and they need very urgently about this component and then we identify the problems and we find out the very original factories who can produce this kind of components which can help this client to solve these problems So now we are checking this component if this is 100% compatible with the lifter that he is using right now So ATS can provide the specific solutions for any kinds of electric machinery's demand Okay, so if you have any questions about your machines in your country If you have any component that you cannot find in your local place then you can contact with us We can provide you a very professional solutions Contact us if you have any requests See you",
+ "segments": [
+  {
+   "id": 0,
+   "seek": 0,
+   "start": 0.0,
+   "end": 12.4,
+   "text": " So actually ATS we provide not only about the products, for all the other complicated solutions we can provide very specific components for any kinds of electronic devices",
+   "tokens": [
+    50365,
+    407,
+    767,
+    316,
+    7327,
+    321,
+    2893,
+    406,
+    787,
+    466,
+    264,
+    3383,
+    11,
+    337,
+    439,
+    264,
+    661,
+    6179,
+    6547,
+    321,
+    393,
+    2893,
+    588,
+    2685,
+    6677,
+    337,
+    604,
+    3685,
+    295,
+    10092,
+    5759,
+    50997
+   ],
+   "temperature": 0.0,
+   "avg_logprob": -0.27345400723544033,
+   "compression_ratio": 1.497175141242938,
+   "no_speech_prob": 3.0671624962064215e-11,
+   "words": [
+    {
+     "word": " So",
+     "start": 0.0,
+     "end": 0.4,
+     "probability": 0.5323072671890259
+    },
+    {
+     "word": " actually",
+     "start": 0.4,
+     "end": 0.84,
+     "probability": 0.8056470155715942
+    },
+    {
+     "word": " ATS",
+     "start": 0.84,
+     "end": 1.44,
+     "probability": 0.6677104234695435
+    },
+    {
+     "word": " we",
+     "start": 1.44,
+     "end": 1.88,
+     "probability": 0.7244527339935303
+    },
+    {
+     "word": " provide",
+     "start": 1.88,
+     "end": 2.32,
+     "probability": 0.976652979850769
+    },
+    {
+     "word": " not",
+     "start": 2.32,
+     "end": 2.66,
+     "probability": 0.931738555431366
+    },
+    {
+     "word": " only",
+     "start": 2.66,
+     "end": 2.92,
+     "probability": 0.9957931041717529
+    },
+    {
+     "word": " about",
+     "start": 2.92,
+     "end": 3.08,
+     "probability": 0.9811999201774597
+    },
+    {
+     "word": " the",
+     "start": 3.08,
+     "end": 3.2,
+     "probability": 0.9347613453865051
+    },
+    {
+     "word": " products,",
+     "start": 3.2,
+     "end": 3.64,
+     "probability": 0.841670572757721
+    },
+    {
+     "word": " for",
+     "start": 4.08,
+     "end": 4.34,
+     "probability": 0.7642496824264526
+    },
+    {
+     "word": " all",
+     "start": 4.34,
+     "end": 5.02,
+     "probability": 0.9858360290527344
+    },
+    {
+     "word": " the",
+     "start": 5.02,
+     "end": 5.16,
+     "probability": 0.9639903903007507
+    },
+    {
+     "word": " other",
+     "start": 5.16,
+     "end": 5.44,
+     "probability": 0.9972755312919617
+    },
+    {
+     "word": " complicated",
+     "start": 5.44,
+     "end": 6.2,
+     "probability": 0.9744579792022705
+    },
+    {
+     "word": " solutions",
+     "start": 6.2,
+     "end": 6.74,
+     "probability": 0.9944934844970703
+    },
+    {
+     "word": " we",
+     "start": 6.74,
+     "end": 7.08,
+     "probability": 0.7432358264923096
+    },
+    {
+     "word": " can",
+     "start": 7.08,
+     "end": 7.2,
+     "probability": 0.9951763153076172
+    },
+    {
+     "word": " provide",
+     "start": 7.2,
+     "end": 7.56,
+     "probability": 0.997965931892395
+    },
+    {
+     "word": " very",
+     "start": 7.56,
+     "end": 8.06,
+     "probability": 0.5848237872123718
+    },
+    {
+     "word": " specific",
+     "start": 8.06,
+     "end": 9.2,
+     "probability": 0.9876260161399841
+    },
+    {
+     "word": " components",
+     "start": 9.2,
+     "end": 9.96,
+     "probability": 0.9573554396629333
+    },
+    {
+     "word": " for",
+     "start": 9.96,
+     "end": 10.62,
+     "probability": 0.9724460244178772
+    },
+    {
+     "word": " any",
+     "start": 10.62,
+     "end": 10.98,
+     "probability": 0.9966931343078613
+    },
+    {
+     "word": " kinds",
+     "start": 10.98,
+     "end": 11.26,
+     "probability": 0.657924473285675
+    },
+    {
+     "word": " of",
+     "start": 11.26,
+     "end": 11.46,
+     "probability": 0.9956001043319702
+    },
+    {
+     "word": " electronic",
+     "start": 11.46,
+     "end": 11.92,
+     "probability": 0.9852602481842041
+    },
+    {
+     "word": " devices",
+     "start": 11.92,
+     "end": 12.4,
+     "probability": 0.9963192939758301
+    }
+   ]
+  },
+  {
+   "id": 1,
+   "seek": 0,
+   "start": 12.4,
+   "end": 19.22,
+   "text": " For example, this is a smart control which for a five-floor domestic using lifting components",
+   "tokens": [
+    50997,
+    1171,
+    1365,
+    11,
+    341,
+    307,
+    257,
+    4069,
+    1969,
+    597,
+    337,
+    257,
+    1732,
+    12,
+    43645,
+    284,
+    10939,
+    1228,
+    15798,
+    6677,
+    51345
+   ],
+   "temperature": 0.0,
+   "avg_logprob": -0.27345400723544033,
+   "compression_ratio": 1.497175141242938,
+   "no_speech_prob": 3.0671624962064215e-11,
+   "words": [
+    {
+     "word": " For",
+     "start": 12.4,
+     "end": 12.94,
+     "probability": 0.23892740905284882
+    },
+    {
+     "word": " example,",
+     "start": 12.94,
+     "end": 13.24,
+     "probability": 0.9946761131286621
+    },
+    {
+     "word": " this",
+     "start": 13.66,
+     "end": 13.78,
+     "probability": 0.9838931560516357
+    },
+    {
+     "word": " is",
+     "start": 13.78,
+     "end": 13.96,
+     "probability": 0.9946724772453308
+    },
+    {
+     "word": " a",
+     "start": 13.96,
+     "end": 14.56,
+     "probability": 0.7094263434410095
+    },
+    {
+     "word": " smart",
+     "start": 14.56,
+     "end": 14.84,
+     "probability": 0.9432827830314636
+    },
+    {
+     "word": " control",
+     "start": 14.84,
+     "end": 15.32,
+     "probability": 0.9516379833221436
+    },
+    {
+     "word": " which",
+     "start": 15.32,
+     "end": 15.66,
+     "probability": 0.7372817993164062
+    },
+    {
+     "word": " for",
+     "start": 15.66,
+     "end": 15.86,
+     "probability": 0.7005553245544434
+    },
+    {
+     "word": " a",
+     "start": 15.86,
+     "end": 16.06,
+     "probability": 0.7279428243637085
+    },
+    {
+     "word": " five",
+     "start": 16.06,
+     "end": 16.28,
+     "probability": 0.5411477088928223
+    },
+    {
+     "word": "-floor",
+     "start": 16.28,
+     "end": 16.64,
+     "probability": 0.8312042156855265
+    },
+    {
+     "word": " domestic",
+     "start": 16.64,
+     "end": 17.12,
+     "probability": 0.9785163998603821
+    },
+    {
+     "word": " using",
+     "start": 17.12,
+     "end": 17.8,
+     "probability": 0.897651195526123
+    },
+    {
+     "word": " lifting",
+     "start": 17.8,
+     "end": 18.32,
+     "probability": 0.9560495018959045
+    },
+    {
+     "word": " components",
+     "start": 18.32,
+     "end": 19.22,
+     "probability": 0.899379312992096
+    }
+   ]
+  },
+  {
+   "id": 2,
+   "seek": 1922,
+   "start": 19.22,
+   "end": 36.6,
+   "text": " and there is one of our client from Tunisia and he told me that now his lift is there some problem inside and the whole shop place doesn't work because of the lift doesn't work anymore",
+   "tokens": [
+    50365,
+    293,
+    456,
+    307,
+    472,
+    295,
+    527,
+    6423,
+    490,
+    21363,
+    15877,
+    293,
+    415,
+    1907,
+    385,
+    300,
+    586,
+    702,
+    5533,
+    307,
+    456,
+    512,
+    1154,
+    1854,
+    293,
+    264,
+    1379,
+    3945,
+    1081,
+    1177,
+    380,
+    589,
+    570,
+    295,
+    264,
+    5533,
+    1177,
+    380,
+    589,
+    3602,
+    51245
+   ],
+   "temperature": 0.0,
+   "avg_logprob": -0.2377202575271194,
+   "compression_ratio": 1.755,
+   "no_speech_prob": 5.8133649803726595e-12,
+   "words": [
+    {
+     "word": " and",
+     "start": 19.22,
+     "end": 19.94,
+     "probability": 0.3320483863353729
+    },
+    {
+     "word": " there",
+     "start": 19.94,
+     "end": 20.16,
+     "probability": 0.9618279933929443
+    },
+    {
+     "word": " is",
+     "start": 20.16,
+     "end": 20.3,
+     "probability": 0.39778944849967957
+    },
+    {
+     "word": " one",
+     "start": 20.3,
+     "end": 20.6,
+     "probability": 0.5710641145706177
+    },
+    {
+     "word": " of",
+     "start": 20.6,
+     "end": 20.96,
+     "probability": 0.9757111072540283
+    },
+    {
+     "word": " our",
+     "start": 20.96,
+     "end": 21.12,
+     "probability": 0.9933784604072571
+    },
+    {
+     "word": " client",
+     "start": 21.12,
+     "end": 21.46,
+     "probability": 0.8253871202468872
+    },
+    {
+     "word": " from",
+     "start": 21.46,
+     "end": 21.84,
+     "probability": 0.9821702241897583
+    },
+    {
+     "word": " Tunisia",
+     "start": 21.84,
+     "end": 23.16,
+     "probability": 0.9820494055747986
+    },
+    {
+     "word": " and",
+     "start": 23.16,
+     "end": 23.74,
+     "probability": 0.7027952075004578
+    },
+    {
+     "word": " he",
+     "start": 23.74,
+     "end": 23.86,
+     "probability": 0.9845939874649048
+    },
+    {
+     "word": " told",
+     "start": 23.86,
+     "end": 24.02,
+     "probability": 0.9939708709716797
+    },
+    {
+     "word": " me",
+     "start": 24.02,
+     "end": 24.18,
+     "probability": 0.9974064230918884
+    },
+    {
+     "word": " that",
+     "start": 24.18,
+     "end": 24.4,
+     "probability": 0.9685503840446472
+    },
+    {
+     "word": " now",
+     "start": 24.4,
+     "end": 24.74,
+     "probability": 0.9122179746627808
+    },
+    {
+     "word": " his",
+     "start": 24.74,
+     "end": 25.22,
+     "probability": 0.835110068321228
+    },
+    {
+     "word": " lift",
+     "start": 25.22,
+     "end": 25.54,
+     "probability": 0.7483862042427063
+    },
+    {
+     "word": " is",
+     "start": 25.54,
+     "end": 26.04,
+     "probability": 0.6060214638710022
+    },
+    {
+     "word": " there",
+     "start": 26.04,
+     "end": 27.58,
+     "probability": 0.5072163939476013
+    },
+    {
+     "word": " some",
+     "start": 27.58,
+     "end": 27.82,
+     "probability": 0.2643236815929413
+    },
+    {
+     "word": " problem",
+     "start": 27.82,
+     "end": 28.2,
+     "probability": 0.7507572174072266
+    },
+    {
+     "word": " inside",
+     "start": 28.2,
+     "end": 28.64,
+     "probability": 0.9901559352874756
+    },
+    {
+     "word": " and",
+     "start": 28.64,
+     "end": 29.2,
+     "probability": 0.9374715685844421
+    },
+    {
+     "word": " the",
+     "start": 29.2,
+     "end": 29.6,
+     "probability": 0.981812596321106
+    },
+    {
+     "word": " whole",
+     "start": 29.6,
+     "end": 29.9,
+     "probability": 0.5656014084815979
+    },
+    {
+     "word": " shop",
+     "start": 29.9,
+     "end": 31.86,
+     "probability": 0.6377323269844055
+    },
+    {
+     "word": " place",
+     "start": 31.86,
+     "end": 33.26,
+     "probability": 0.7895326018333435
+    },
+    {
+     "word": " doesn't",
+     "start": 33.26,
+     "end": 33.94,
+     "probability": 0.949378490447998
+    },
+    {
+     "word": " work",
+     "start": 33.94,
+     "end": 34.16,
+     "probability": 0.9956517815589905
+    },
+    {
+     "word": " because",
+     "start": 34.16,
+     "end": 34.5,
+     "probability": 0.977719783782959
+    },
+    {
+     "word": " of",
+     "start": 34.5,
+     "end": 35.38,
+     "probability": 0.6221751570701599
+    },
+    {
+     "word": " the",
+     "start": 35.38,
+     "end": 35.54,
+     "probability": 0.9922584891319275
+    },
+    {
+     "word": " lift",
+     "start": 35.54,
+     "end": 35.76,
+     "probability": 0.9863801598548889
+    },
+    {
+     "word": " doesn't",
+     "start": 35.76,
+     "end": 36.08,
+     "probability": 0.9632911086082458
+    },
+    {
+     "word": " work",
+     "start": 36.08,
+     "end": 36.24,
+     "probability": 0.9984861016273499
+    },
+    {
+     "word": " anymore",
+     "start": 36.24,
+     "end": 36.6,
+     "probability": 0.9882766604423523
+    }
+   ]
+  },
+  {
+   "id": 3,
+   "seek": 1922,
+   "start": 36.6,
+   "end": 49.2,
+   "text": " and they need very urgently about this component and then we identify the problems and we find out the very original factories who can produce this kind of components",
+   "tokens": [
+    51245,
+    293,
+    436,
+    643,
+    588,
+    49390,
+    466,
+    341,
+    6542,
+    293,
+    550,
+    321,
+    5876,
+    264,
+    2740,
+    293,
+    321,
+    915,
+    484,
+    264,
+    588,
+    3380,
+    24813,
+    567,
+    393,
+    5258,
+    341,
+    733,
+    295,
+    6677,
+    51845
+   ],
+   "temperature": 0.0,
+   "avg_logprob": -0.2377202575271194,
+   "compression_ratio": 1.755,
+   "no_speech_prob": 5.8133649803726595e-12,
+   "words": [
+    {
+     "word": " and",
+     "start": 36.6,
+     "end": 37.1,
+     "probability": 0.916803777217865
+    },
+    {
+     "word": " they",
+     "start": 37.1,
+     "end": 37.24,
+     "probability": 0.7448405027389526
+    },
+    {
+     "word": " need",
+     "start": 37.24,
+     "end": 37.48,
+     "probability": 0.9735540747642517
+    },
+    {
+     "word": " very",
+     "start": 37.48,
+     "end": 37.74,
+     "probability": 0.775266170501709
+    },
+    {
+     "word": " urgently",
+     "start": 37.74,
+     "end": 38.16,
+     "probability": 0.9812096953392029
+    },
+    {
+     "word": " about",
+     "start": 38.16,
+     "end": 38.42,
+     "probability": 0.9899011850357056
+    },
+    {
+     "word": " this",
+     "start": 38.42,
+     "end": 38.6,
+     "probability": 0.9894241690635681
+    },
+    {
+     "word": " component",
+     "start": 38.6,
+     "end": 38.98,
+     "probability": 0.9968515038490295
+    },
+    {
+     "word": " and",
+     "start": 38.98,
+     "end": 39.64,
+     "probability": 0.8892285823822021
+    },
+    {
+     "word": " then",
+     "start": 39.64,
+     "end": 39.78,
+     "probability": 0.9900414347648621
+    },
+    {
+     "word": " we",
+     "start": 39.78,
+     "end": 39.98,
+     "probability": 0.9970478415489197
+    },
+    {
+     "word": " identify",
+     "start": 39.98,
+     "end": 40.72,
+     "probability": 0.6452125906944275
+    },
+    {
+     "word": " the",
+     "start": 40.72,
+     "end": 40.98,
+     "probability": 0.99688321352005
+    },
+    {
+     "word": " problems",
+     "start": 40.98,
+     "end": 41.42,
+     "probability": 0.9750809669494629
+    },
+    {
+     "word": " and",
+     "start": 41.42,
+     "end": 41.9,
+     "probability": 0.829704761505127
+    },
+    {
+     "word": " we",
+     "start": 41.9,
+     "end": 42.08,
+     "probability": 0.9875713586807251
+    },
+    {
+     "word": " find",
+     "start": 42.08,
+     "end": 42.46,
+     "probability": 0.9817515015602112
+    },
+    {
+     "word": " out",
+     "start": 42.46,
+     "end": 42.78,
+     "probability": 0.9969950914382935
+    },
+    {
+     "word": " the",
+     "start": 42.78,
+     "end": 43.74,
+     "probability": 0.9502697587013245
+    },
+    {
+     "word": " very",
+     "start": 43.74,
+     "end": 44.74,
+     "probability": 0.9933245778083801
+    },
+    {
+     "word": " original",
+     "start": 44.74,
+     "end": 45.66,
+     "probability": 0.9983046054840088
+    },
+    {
+     "word": " factories",
+     "start": 45.66,
+     "end": 46.42,
+     "probability": 0.961607038974762
+    },
+    {
+     "word": " who",
+     "start": 46.42,
+     "end": 46.74,
+     "probability": 0.9883258938789368
+    },
+    {
+     "word": " can",
+     "start": 46.74,
+     "end": 46.96,
+     "probability": 0.9995104074478149
+    },
+    {
+     "word": " produce",
+     "start": 46.96,
+     "end": 47.48,
+     "probability": 0.9993436932563782
+    },
+    {
+     "word": " this",
+     "start": 47.48,
+     "end": 48.14,
+     "probability": 0.8627910614013672
+    },
+    {
+     "word": " kind",
+     "start": 48.14,
+     "end": 48.36,
+     "probability": 0.9992534518241882
+    },
+    {
+     "word": " of",
+     "start": 48.36,
+     "end": 48.56,
+     "probability": 0.9998751878738403
+    },
+    {
+     "word": " components",
+     "start": 48.56,
+     "end": 49.2,
+     "probability": 0.7717889547348022
+    }
+   ]
+  },
+  {
+   "id": 4,
+   "seek": 4920,
+   "start": 49.2,
+   "end": 52.16,
+   "text": " which can help this client to solve these problems",
+   "tokens": [
+    50365,
+    597,
+    393,
+    854,
+    341,
+    6423,
+    281,
+    5039,
+    613,
+    2740,
+    50525
+   ],
+   "temperature": 0.0,
+   "avg_logprob": -0.26252497567070854,
+   "compression_ratio": 1.5047619047619047,
+   "no_speech_prob": 5.820930109451394e-12,
+   "words": [
+    {
+     "word": " which",
+     "start": 49.2,
+     "end": 50.04,
+     "probability": 0.14853814244270325
+    },
+    {
+     "word": " can",
+     "start": 50.04,
+     "end": 50.2,
+     "probability": 0.9907355904579163
+    },
+    {
+     "word": " help",
+     "start": 50.2,
+     "end": 50.46,
+     "probability": 0.9983171224594116
+    },
+    {
+     "word": " this",
+     "start": 50.46,
+     "end": 50.64,
+     "probability": 0.6511719226837158
+    },
+    {
+     "word": " client",
+     "start": 50.64,
+     "end": 50.96,
+     "probability": 0.9890669584274292
+    },
+    {
+     "word": " to",
+     "start": 50.96,
+     "end": 51.34,
+     "probability": 0.9910422563552856
+    },
+    {
+     "word": " solve",
+     "start": 51.34,
+     "end": 51.6,
+     "probability": 0.8630852103233337
+    },
+    {
+     "word": " these",
+     "start": 51.6,
+     "end": 51.76,
+     "probability": 0.6431050300598145
+    },
+    {
+     "word": " problems",
+     "start": 51.76,
+     "end": 52.16,
+     "probability": 0.9921905398368835
+    }
+   ]
+  },
+  {
+   "id": 5,
+   "seek": 4920,
+   "start": 52.16,
+   "end": 60.78,
+   "text": " So now we are checking this component if this is 100% compatible with the lifter that he is using right now",
+   "tokens": [
+    50525,
+    407,
+    586,
+    321,
+    366,
+    8568,
+    341,
+    6542,
+    498,
+    341,
+    307,
+    2319,
+    4,
+    18218,
+    365,
+    264,
+    4545,
+    391,
+    300,
+    415,
+    307,
+    1228,
+    558,
+    586,
+    50945
+   ],
+   "temperature": 0.0,
+   "avg_logprob": -0.26252497567070854,
+   "compression_ratio": 1.5047619047619047,
+   "no_speech_prob": 5.820930109451394e-12,
+   "words": [
+    {
+     "word": " So",
+     "start": 52.16,
+     "end": 52.62,
+     "probability": 0.14559772610664368
+    },
+    {
+     "word": " now",
+     "start": 52.62,
+     "end": 52.8,
+     "probability": 0.9847329258918762
+    },
+    {
+     "word": " we",
+     "start": 52.8,
+     "end": 52.98,
+     "probability": 0.9809150695800781
+    },
+    {
+     "word": " are",
+     "start": 52.98,
+     "end": 53.1,
+     "probability": 0.9858865737915039
+    },
+    {
+     "word": " checking",
+     "start": 53.1,
+     "end": 53.44,
+     "probability": 0.9976071119308472
+    },
+    {
+     "word": " this",
+     "start": 53.44,
+     "end": 54.08,
+     "probability": 0.9032113552093506
+    },
+    {
+     "word": " component",
+     "start": 54.08,
+     "end": 54.5,
+     "probability": 0.9806419014930725
+    },
+    {
+     "word": " if",
+     "start": 54.5,
+     "end": 54.86,
+     "probability": 0.7649514079093933
+    },
+    {
+     "word": " this",
+     "start": 54.86,
+     "end": 55.24,
+     "probability": 0.9924167394638062
+    },
+    {
+     "word": " is",
+     "start": 55.24,
+     "end": 55.5,
+     "probability": 0.9860184192657471
+    },
+    {
+     "word": " 100",
+     "start": 55.5,
+     "end": 55.9,
+     "probability": 0.5173265337944031
+    },
+    {
+     "word": "%",
+     "start": 55.9,
+     "end": 56.18,
+     "probability": 0.8828199505805969
+    },
+    {
+     "word": " compatible",
+     "start": 56.18,
+     "end": 57.12,
+     "probability": 0.9466663002967834
+    },
+    {
+     "word": " with",
+     "start": 57.12,
+     "end": 57.74,
+     "probability": 0.9786871075630188
+    },
+    {
+     "word": " the",
+     "start": 57.74,
+     "end": 57.94,
+     "probability": 0.8587790727615356
+    },
+    {
+     "word": " lifter",
+     "start": 57.94,
+     "end": 59.32,
+     "probability": 0.6993438005447388
+    },
+    {
+     "word": " that",
+     "start": 59.32,
+     "end": 59.72,
+     "probability": 0.9671621322631836
+    },
+    {
+     "word": " he",
+     "start": 59.72,
+     "end": 59.94,
+     "probability": 0.9861820936203003
+    },
+    {
+     "word": " is",
+     "start": 59.94,
+     "end": 60.1,
+     "probability": 0.9722406268119812
+    },
+    {
+     "word": " using",
+     "start": 60.1,
+     "end": 60.36,
+     "probability": 0.9985179305076599
+    },
+    {
+     "word": " right",
+     "start": 60.36,
+     "end": 60.54,
+     "probability": 0.9869341850280762
+    },
+    {
+     "word": " now",
+     "start": 60.54,
+     "end": 60.78,
+     "probability": 0.9981069564819336
+    }
+   ]
+  },
+  {
+   "id": 6,
+   "seek": 4920,
+   "start": 60.78,
+   "end": 70.8,
+   "text": " So ATS can provide the specific solutions for any kinds of electric machinery's demand",
+   "tokens": [
+    50945,
+    407,
+    316,
+    7327,
+    393,
+    2893,
+    264,
+    2685,
+    6547,
+    337,
+    604,
+    3685,
+    295,
+    5210,
+    27302,
+    311,
+    4733,
+    51445
+   ],
+   "temperature": 0.0,
+   "avg_logprob": -0.26252497567070854,
+   "compression_ratio": 1.5047619047619047,
+   "no_speech_prob": 5.820930109451394e-12,
+   "words": [
+    {
+     "word": " So",
+     "start": 60.78,
+     "end": 61.32,
+     "probability": 0.18908412754535675
+    },
+    {
+     "word": " ATS",
+     "start": 61.32,
+     "end": 62.58,
+     "probability": 0.9023185670375824
+    },
+    {
+     "word": " can",
+     "start": 62.58,
+     "end": 63.06,
+     "probability": 0.9905779361724854
+    },
+    {
+     "word": " provide",
+     "start": 63.06,
+     "end": 63.56,
+     "probability": 0.9965671300888062
+    },
+    {
+     "word": " the",
+     "start": 63.56,
+     "end": 64.34,
+     "probability": 0.7516307234764099
+    },
+    {
+     "word": " specific",
+     "start": 64.34,
+     "end": 66.0,
+     "probability": 0.6957181096076965
+    },
+    {
+     "word": " solutions",
+     "start": 66.0,
+     "end": 66.64,
+     "probability": 0.9416980743408203
+    },
+    {
+     "word": " for",
+     "start": 66.64,
+     "end": 67.04,
+     "probability": 0.9935221076011658
+    },
+    {
+     "word": " any",
+     "start": 67.04,
+     "end": 67.38,
+     "probability": 0.9968647360801697
+    },
+    {
+     "word": " kinds",
+     "start": 67.38,
+     "end": 67.78,
+     "probability": 0.6404733061790466
+    },
+    {
+     "word": " of",
+     "start": 67.78,
+     "end": 68.0,
+     "probability": 0.9969238638877869
+    },
+    {
+     "word": " electric",
+     "start": 68.0,
+     "end": 69.08,
+     "probability": 0.8468629121780396
+    },
+    {
+     "word": " machinery's",
+     "start": 69.08,
+     "end": 70.06,
+     "probability": 0.4155731052160263
+    },
+    {
+     "word": " demand",
+     "start": 70.06,
+     "end": 70.8,
+     "probability": 0.9633134603500366
+    }
+   ]
+  },
+  {
+   "id": 7,
+   "seek": 4920,
+   "start": 70.8,
+   "end": 76.9,
+   "text": " Okay, so if you have any questions about your machines in your country",
+   "tokens": [
+    51445,
+    1033,
+    11,
+    370,
+    498,
+    291,
+    362,
+    604,
+    1651,
+    466,
+    428,
+    8379,
+    294,
+    428,
+    1941,
+    51745
+   ],
+   "temperature": 0.0,
+   "avg_logprob": -0.26252497567070854,
+   "compression_ratio": 1.5047619047619047,
+   "no_speech_prob": 5.820930109451394e-12,
+   "words": [
+    {
+     "word": " Okay,",
+     "start": 70.8,
+     "end": 71.36,
+     "probability": 0.15727156400680542
+    },
+    {
+     "word": " so",
+     "start": 71.72,
+     "end": 71.82,
+     "probability": 0.9780463576316833
+    },
+    {
+     "word": " if",
+     "start": 71.82,
+     "end": 72.06,
+     "probability": 0.7823473215103149
+    },
+    {
+     "word": " you",
+     "start": 72.06,
+     "end": 72.42,
+     "probability": 0.9740031361579895
+    },
+    {
+     "word": " have",
+     "start": 72.42,
+     "end": 72.66,
+     "probability": 0.9748502969741821
+    },
+    {
+     "word": " any",
+     "start": 72.66,
+     "end": 72.96,
+     "probability": 0.9943854808807373
+    },
+    {
+     "word": " questions",
+     "start": 72.96,
+     "end": 73.48,
+     "probability": 0.992561399936676
+    },
+    {
+     "word": " about",
+     "start": 73.48,
+     "end": 74.18,
+     "probability": 0.997556209564209
+    },
+    {
+     "word": " your",
+     "start": 74.18,
+     "end": 74.62,
+     "probability": 0.9838514924049377
+    },
+    {
+     "word": " machines",
+     "start": 74.62,
+     "end": 76.06,
+     "probability": 0.6968594789505005
+    },
+    {
+     "word": " in",
+     "start": 76.06,
+     "end": 76.36,
+     "probability": 0.9740251898765564
+    },
+    {
+     "word": " your",
+     "start": 76.36,
+     "end": 76.48,
+     "probability": 0.9984338879585266
+    },
+    {
+     "word": " country",
+     "start": 76.48,
+     "end": 76.9,
+     "probability": 0.9979106783866882
+    }
+   ]
+  },
+  {
+   "id": 8,
+   "seek": 7690,
+   "start": 76.9,
+   "end": 82.66,
+   "text": " If you have any component that you cannot find in your local place then you can contact with us",
+   "tokens": [
+    50365,
+    759,
+    291,
+    362,
+    604,
+    6542,
+    300,
+    291,
+    2644,
+    915,
+    294,
+    428,
+    2654,
+    1081,
+    550,
+    291,
+    393,
+    3385,
+    365,
+    505,
+    50645
+   ],
+   "temperature": 0.0,
+   "avg_logprob": -0.3368867450290256,
+   "compression_ratio": 1.492063492063492,
+   "no_speech_prob": 8.27287630761342e-12,
+   "words": [
+    {
+     "word": " If",
+     "start": 76.9,
+     "end": 78.02,
+     "probability": 0.017530549317598343
+    },
+    {
+     "word": " you",
+     "start": 78.02,
+     "end": 78.04,
+     "probability": 0.8619469404220581
+    },
+    {
+     "word": " have",
+     "start": 78.04,
+     "end": 78.04,
+     "probability": 0.565626323223114
+    },
+    {
+     "word": " any",
+     "start": 78.04,
+     "end": 78.04,
+     "probability": 0.4481603801250458
+    },
+    {
+     "word": " component",
+     "start": 78.04,
+     "end": 79.0,
+     "probability": 0.33479562401771545
+    },
+    {
+     "word": " that",
+     "start": 79.0,
+     "end": 79.34,
+     "probability": 0.8587174415588379
+    },
+    {
+     "word": " you",
+     "start": 79.34,
+     "end": 79.46,
+     "probability": 0.9935913681983948
+    },
+    {
+     "word": " cannot",
+     "start": 79.46,
+     "end": 79.74,
+     "probability": 0.7447906732559204
+    },
+    {
+     "word": " find",
+     "start": 79.74,
+     "end": 80.16,
+     "probability": 0.9958924055099487
+    },
+    {
+     "word": " in",
+     "start": 80.16,
+     "end": 80.34,
+     "probability": 0.9079076051712036
+    },
+    {
+     "word": " your",
+     "start": 80.34,
+     "end": 80.48,
+     "probability": 0.9862204790115356
+    },
+    {
+     "word": " local",
+     "start": 80.48,
+     "end": 80.76,
+     "probability": 0.9966745376586914
+    },
+    {
+     "word": " place",
+     "start": 80.76,
+     "end": 81.16,
+     "probability": 0.977687418460846
+    },
+    {
+     "word": " then",
+     "start": 81.16,
+     "end": 81.58,
+     "probability": 0.29678675532341003
+    },
+    {
+     "word": " you",
+     "start": 81.58,
+     "end": 81.66,
+     "probability": 0.9666369557380676
+    },
+    {
+     "word": " can",
+     "start": 81.66,
+     "end": 81.8,
+     "probability": 0.9883402585983276
+    },
+    {
+     "word": " contact",
+     "start": 81.8,
+     "end": 82.22,
+     "probability": 0.9952424764633179
+    },
+    {
+     "word": " with",
+     "start": 82.22,
+     "end": 82.42,
+     "probability": 0.6595054268836975
+    },
+    {
+     "word": " us",
+     "start": 82.42,
+     "end": 82.66,
+     "probability": 0.9990642666816711
+    }
+   ]
+  },
+  {
+   "id": 9,
+   "seek": 7690,
+   "start": 82.66,
+   "end": 85.54,
+   "text": " We can provide you a very professional solutions",
+   "tokens": [
+    50645,
+    492,
+    393,
+    2893,
+    291,
+    257,
+    588,
+    4843,
+    6547,
+    50785
+   ],
+   "temperature": 0.0,
+   "avg_logprob": -0.3368867450290256,
+   "compression_ratio": 1.492063492063492,
+   "no_speech_prob": 8.27287630761342e-12,
+   "words": [
+    {
+     "word": " We",
+     "start": 82.66,
+     "end": 83.08,
+     "probability": 0.13106216490268707
+    },
+    {
+     "word": " can",
+     "start": 83.08,
+     "end": 83.24,
+     "probability": 0.9957557916641235
+    },
+    {
+     "word": " provide",
+     "start": 83.24,
+     "end": 83.58,
+     "probability": 0.9970093965530396
+    },
+    {
+     "word": " you",
+     "start": 83.58,
+     "end": 83.84,
+     "probability": 0.9612380266189575
+    },
+    {
+     "word": " a",
+     "start": 83.84,
+     "end": 84.26,
+     "probability": 0.7326143980026245
+    },
+    {
+     "word": " very",
+     "start": 84.26,
+     "end": 84.48,
+     "probability": 0.9754852056503296
+    },
+    {
+     "word": " professional",
+     "start": 84.48,
+     "end": 84.98,
+     "probability": 0.9926835894584656
+    },
+    {
+     "word": " solutions",
+     "start": 84.98,
+     "end": 85.54,
+     "probability": 0.4068071246147156
+    }
+   ]
+  },
+  {
+   "id": 10,
+   "seek": 7690,
+   "start": 85.54,
+   "end": 87.8,
+   "text": " Contact us if you have any requests",
+   "tokens": [
+    50785,
+    30683,
+    505,
+    498,
+    291,
+    362,
+    604,
+    12475,
+    50885
+   ],
+   "temperature": 0.0,
+   "avg_logprob": -0.3368867450290256,
+   "compression_ratio": 1.492063492063492,
+   "no_speech_prob": 8.27287630761342e-12,
+   "words": [
+    {
+     "word": " Contact",
+     "start": 85.54,
+     "end": 86.32,
+     "probability": 0.5810221433639526
+    },
+    {
+     "word": " us",
+     "start": 86.32,
+     "end": 86.68,
+     "probability": 0.9945681095123291
+    },
+    {
+     "word": " if",
+     "start": 86.68,
+     "end": 86.9,
+     "probability": 0.9621012806892395
+    },
+    {
+     "word": " you",
+     "start": 86.9,
+     "end": 87.0,
+     "probability": 0.997983455657959
+    },
+    {
+     "word": " have",
+     "start": 87.0,
+     "end": 87.16,
+     "probability": 0.9974650144577026
+    },
+    {
+     "word": " any",
+     "start": 87.16,
+     "end": 87.34,
+     "probability": 0.9967827796936035
+    },
+    {
+     "word": " requests",
+     "start": 87.34,
+     "end": 87.8,
+     "probability": 0.4983155429363251
+    }
+   ]
+  },
+  {
+   "id": 11,
+   "seek": 7690,
+   "start": 87.8,
+   "end": 88.56,
+   "text": " See you",
+   "tokens": [
+    50885,
+    3008,
+    291,
+    50985
+   ],
+   "temperature": 0.0,
+   "avg_logprob": -0.3368867450290256,
+   "compression_ratio": 1.492063492063492,
+   "no_speech_prob": 8.27287630761342e-12,
+   "words": [
+    {
+     "word": " See",
+     "start": 87.8,
+     "end": 88.44,
+     "probability": 0.34447619318962097
+    },
+    {
+     "word": " you",
+     "start": 88.44,
+     "end": 88.56,
+     "probability": 0.9822295904159546
+    }
+   ]
+  }
+ ],
+ "language": "en",
+ "_offset": 2.34,
+ "_source": "main_vertical.mp4"
+}

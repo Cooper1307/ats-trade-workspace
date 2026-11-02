@@ -29,7 +29,7 @@ import zipfile
 import fitz
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-PI_DIR = os.path.join(ROOT, "05_单据", "ATS_Fabian_20261013")
+PI_DIR = os.path.join(ROOT, "11_单据", "ATS_Fabian_20261013")
 
 EN_PDF = "PI-ATS-20261026-CO01-R2_EN_英文版PI.pdf"
 ES_PDF = "PI-ATS-20261026-CO01-R2_ES_西语版PI.pdf"

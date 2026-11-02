@@ -21902,12 +21902,60 @@
       "id": "DEAL-DS-DW100",
       "status": "议价已成交，待付首款与新交期",
       "customer": "D&S Car Wash Supply Co.（美国密苏里 High Ridge，52 年商用洗车设备厂商）",
-      "customer_contact": "Jerry Canfield <jcanfield@dscarwash.com>（CIO/前 COO）",
+      "customer_contact": "Jerry Canfield <jcanfield@dscarwash.com>｜Office +1 636-671-9904｜Cell +1 636-253-1182（头衔 Chief Innovation Officer，均出自本人 2026-10-31 邮件签名）",
+      "customer_contact_legacy": [
+        "Gerald L. \"Jerry\" Canfield / CIO / 前 COO —— 我方 OSINT 推断，2026-11-02 作废，仅留痕",
+        "1-636-677-3442 —— D&S 总部总机（图纸标题栏），非 Jerry 直线，2026-10-19 起不再作本人号码使用"
+      ],
       "product": "洗车机天车驱动轮（聚氨酯包胶 + 316/316L 不锈钢轴芯）",
       "internal_model": "ATS-DW100-280",
       "customer_drawing": "16WHL001 Rev 001（客户图号；对外已脱敏为 ATS-DW100-280，2026-10-16 五点脱敏 + 抬头替换）",
       "ecn": "261001",
       "rfq_channel": "阿里国际站 RFQ + 直达邮件（CC techsupport），已提交",
+      "buyer_reply_20261031": {
+        "received_bjt": "2026-10-31 22:33",
+        "source": "Re PI DS01 Drive Wheel (DWG 16WHL001) - order ready to pay.eml（Sat, 31 Oct 2026 14:33:21 +0000）",
+        "buyer_stance": "I'm ready to move forward with the 8-piece prototype run once these are confirmed",
+        "five_conditions": [
+          "订单备注须改为 626.20 goods + tooling、294.80 door delivery、921.00 total，并写明 tooling credit terms",
+          "确认 16-18 working days 自收到定金起算",
+          "说明哪家工厂浇注与粘接 PU，并提供同类件照片",
+          "确认 polyether PU 70±5A、316/316L 芯、bond-test coupon、MTR、A967 证书",
+          "改单并付款前 hold USD 921.00"
+        ],
+        "status": "待我方逐条答复；答复后买家即可付款"
+      },
+      "ta_order": {
+        "order_no_page": "319665966001028112",
+        "order_no_export_json": "319665966001028100",
+        "note": "两值并列登记，以后台显示为准，未猜断",
+        "platform": "Alibaba Trade Assurance",
+        "created": "2026-10-19T19:33:16+08:00",
+        "status": "unpay",
+        "buyer_todo": "pay",
+        "total_usd": 921.2,
+        "received_usd": 0.0,
+        "service_fee_usd": 27.64,
+        "seller_net_usd": 893.56,
+        "ship_within": "预付款到账后 28 个自然日发货",
+        "incoterm": "DAP",
+        "note_status": "订单备注仍为 v1.1 文本（DAP 891.20 / 运费 265 / 模具 500 pcs），须按 v1.2 重写",
+        "delta_vs_pi": "订单 921.20 − PI 921.00 = 0.20；起因＝建单时运费按 295，PI 终值 294.80"
+      },
+      "pi_v12_current": {
+        "quote_no": "QT-ATS-20261019-DS01",
+        "pi_no": "PI-ATS-20261019-DS01",
+        "version": "v1.2 Final Commercial Binding",
+        "incoterm": "DAP High Ridge, MO 63049, USA (Incoterms 2020)",
+        "goods_and_tooling_usd": 626.2,
+        "door_freight_usd": 294.8,
+        "total_usd": 921.0,
+        "collect_basis_usd": 626.2,
+        "validity": "15 calendar days (expires 2026-11-03)",
+        "fx_band": "1 USD = 6.7208 CNY (CFETS 2026-10-19 09:15)；±2.0% 带 6.5864–6.8552，超出可书面复议",
+        "tier2_usd_pc": { "100pcs": 36.98, "300pcs_plus": 34.85 },
+        "tooling_terms_conflict": "Tier2 写 300 pcs 退 100 美元；Tooling 栏写累计 500 pcs 抵扣 —— 两处并存，待用户二选一定稿"
+      },
       "customer_side_quotes": {
         "prototype_8pcs": { "usd_pc": 42.65, "incoterm": "FOB", "note": "模具费另计 $285，口头说明单独另算" },
         "batch_100pcs": { "usd_pc": 34.85, "incoterm": "FOB", "status": "⚠️ 结构性倒挂：按 CFETS 6.7208 ≈ ¥234.2，低于厂端 ¥240" },
@@ -22037,6 +22085,88 @@
       "archive_ref": "03_distilled/ATS业务交接档案/06_业务交接_20261025_阿根廷Diego手柄与五线业务快照.md",
       "memory_ref": "memory/project_deal10_argentina_diego.md",
       "sensitivity": "🔒 含买家身份推断、清关代号、集运仓联系人与厂价，严禁对外披露"
+    },
+    {
+      "id": "DEAL-CO-ASCENDER-MULTI",
+      "status": "多线并行：扶手带报价待发（出厂价未锁 + 双通道运费待实测）/ OTIS 驱动板新询盘待确认采购范围 / 首单 EC500·FSZ6 图纸包已发、在途",
+      "customer": "ASCENDER INGENIERIA & ELEVADORES SAS（哥伦比亚 · Barranquilla；NIT 901318254-9）",
+      "customer_contact": "MERCADO TERAN FABIAN ALBERTO（C.C. 1051819150）· WhatsApp +57 323 2898631 / +57 302 2503578 · ascenderingenieriaelevadores@gmail.com",
+      "customer_profile_ref": "03_distilled/02_客户/02_客户_Fabian_Mercado_哥伦比亚.md",
+      "lines": [
+        {
+          "line": "现代 Hyundai 26.30m 哑光黑扶手带 ×2 条 + Semperit 热硫化工具箱",
+          "status": "待报价（价源未锁）",
+          "quoted_unit_usd_exw": 888.25,
+          "quote_status": "🔴 未发出；无出厂依据（待核实）",
+          "buyer_instruction": "拆两票、FedEx + DHL 同时发货，规避哥伦比亚单票 < 50kg 海关红线",
+          "profile_mm": "外宽 80 / 内宽 62-73 / 开口 39 / 总高 28.5 / 唇边 10.6（🔴 待核实，无图纸存档）",
+          "toolbox": "Semperit 热硫化工具箱：型号与价格均待核实（全工作区 Semperit 零命中）",
+          "price_conflict": "🔴 口径冲突：$888.25 ÷ 26.30m ≈ $33.77/米（@6.69 ≈ ¥226/米），与在档 Miya SJEC 橡胶扶手带 ¥66/米 差约 3.4 倍 → 属不同款，禁止用 Miya 底价 × 26.30m 反推报价",
+          "training_asked": "买家索要热硫化工具箱使用培训（分步实操视频 + 手册 + 技术人员远程视频）",
+          "brand_endorsement_risk": "🔴 无出处不得对外称 Semperit 为 Schindler / Otis 代工厂"
+        },
+        {
+          "line": "奥的斯（Otis）变频驱动板新询盘",
+          "status": "待确认采购范围（单板 vs 带风扇总成）",
+          "part_number": "GCA26800PS8（🔴 待我方对件）",
+          "serial": "107631390029（待核实）",
+          "board_date": "Kw15 / PCB 丝印 (C) 2013（待核实）",
+          "firmware_labels": ["U34 AP131400CBC", "U41 AAA31485AAC", "U31 AAA31471AAC", "U15 KAA616A4B"],
+          "version": "G4",
+          "assembly": "绿色机柜内，含大型黑色电容、环形电感、底部双风扇的驱动器",
+          "image_source": "买家 2026-11-02 00:31（北京时间）转发 3 张实拍图；图片尚未入工作区 → 裁水印动作待图到手",
+          "hard_rules": ["底牌未锁不报价不承诺交期", "对内询价前必裁工程师姓名与设备时间水印", "A 级品牌件：保留 Logo 但物理切除封底联系方式"],
+          "draft_bubbles_es": ["recibido hermano ya vi que es la placa otis gca26800ps8 con version g4", "necesitas solo la tarjeta electronica o el drive completo con ventiladores", "aca ya es lunes asi que hoy mismo lo reviso mientras disfrutas tu viaje"],
+          "bubbles_status": "未发送"
+        },
+        {
+          "line": "首单控制板 ATS-EC500 + FSZ6 图纸包与交底",
+          "status": "图纸包已发、在途（长周末暂停派送，预计周二送达）",
+          "delivery_zip": "10_对外交付/ATS-EC500_FSZ6_Wiring_Diagram_20261029/07_打包/ATS-EC500_FSZ6_Wiring_Delivery_20261030.zip（实测 14 MB）",
+          "package_contents": "01_CAD_Files（3 dxf + 3 pdf + 3 svg）/ 02_Wiring_Images / 03_PDF_Manuals / 04_Original_Chinese_Reference",
+          "on_site_print_asked": "让现场打印图纸备用（箱内塞不进纸质图）",
+          "anti_mismatch_rule": "带防尘保护盖 = ec500（别墅梯 ascensor residencial）；无盖 = fsz（发货匆忙未贴标签）",
+          "logistics_caveat": "🟡 「已抵波哥大附近、预计周二送达」为原文自述，工作区无物流截图留档"
+        },
+        {
+          "line": "意大利 Patrick 重载搬运车（跨客户线）",
+          "status": "客户顾虑体积难操控，约下周再谈",
+          "buyer_quote": "ho paura che sia molto grande da manovrare",
+          "language_rule": "对 Patrick 一律用意大利语（禁英语代发）",
+          "answer_options": "支持定制尺寸或更紧凑型号（型号参数取自交接档案 02，勿凭空承诺）"
+        }
+      ],
+      "hard_constraints_registered": {
+        "asset_desensitization_levels": "A 国际大牌保留 Logo 但物理切除封底联系方式/网站；B 同行与代工厂水印 100% 抹除；C 中立件冠名 ATS",
+        "anti_bypass": "转买家实拍图给国内厂家前裁姓名/设备/时间水印，防坐地起价与跳单",
+        "sourcing_hierarchy": "1 产业带原厂或授权总代（上海 Semperit 李良 / 苏州新达 Miya）→ 2 产地本地源头厂（武汉金圣电气）→ 3 贸易商（四川容百川 郭帅，仅套原厂件号）",
+        "texting_style": "Fabián：全小写、零标点（禁 : () / ¿¡）、2–5 条短气泡、单条 ≤20 词、熟词 hermano/listo/claro/de una/afan/muchachos",
+        "translation_3step": "中文语意重构 → 英文转述 → 西语网聊直发版",
+        "native_language": "意大利客户一律用意大利语",
+        "skill_ref": ".codebuddy/skills/asset-desensitization-preflight/SKILL.md"
+      },
+      "customs_redline": {
+        "rule": "单票航空包裹计费重量严禁 > 50 KG，否则触发哥伦比亚商业进口清关罚税与繁琐程序（买家反复强调）",
+        "packaging": "严禁加木架/外木架（会超尺寸与 50KG）",
+        "source": "03_distilled/02_客户/02_客户_Fabian_Mercado_哥伦比亚.md L16 / L79"
+      },
+      "related_orders": {
+        "CO01": "PI-ATS-20261013-CO01 / USD 813.50（信保全额预付，扣 3% 服务费 24.41 后实收 789.09）；4PX 4PX3003293406822CN（PCB 0.7kg）+ FedEx 879157594027（梯级 实重 31.5kg 材积计费 43.015kg）；运费亏损差额 76.00 已并入 CO01-2",
+        "CO01_R2": "PI-ATS-20261026-CO01-R2 / USD 1,807.07 定稿，🔴 对外邮件与 WhatsApp 尚未发送（待 Max 裁决）"
+      },
+      "fx_basis": { "source": "中国货币网 chinamoney.com.cn（CFETS 中间价）", "date": "报价日复核", "usd_cny": null, "note": "本次未取价；引用须注明日期时刻并留 1%~1.5% 安全垫" },
+      "open_risks": [
+        "🔴 扶手带出厂价未锁：$888.25/条 无依据，且与在档 Miya ¥66/米 差约 3.4 倍，误用将报错 3 倍以上",
+        "🔴 Semperit 工具箱型号/价格/是否随行均无档；「代工 Schindler 与 Otis」背书无出处，不得对外说",
+        "🔴 OTIS GCA26800PS8 件号未对件，3 张原图未入工作区，固件版本未核",
+        "🟡 ec500/fsz 带盖-无盖防呆口径、包裹「已抵波哥大附近」状态均无工作区留档",
+        "🟡 RED TECH SAS 甲方与项目背景不明（11-03 跟进节点）",
+        "🔒 三条西语确认气泡、扶手带报价单、双通道运费均未发出/未核算"
+      ],
+      "archive_ref": "03_distilled/ATS业务交接档案/07_业务交接_20261102_哥伦比亚Fabian多线_扶手带报价与OTIS驱动板询盘.md",
+      "evidence_ref": ["00_Inbox/20261102_Fabian_多线推进_扶手带报价与OTIS板询盘_会话总结_照录与复核.md"],
+      "memory_ref": "memory/project_ascender_fabian_multiline.md",
+      "sensitivity": "🔒 含底价推算、客户海关红线、第三方工程师姓名与供应商名，严禁对外披露"
     }
   ],
   "pricing_methodology": {

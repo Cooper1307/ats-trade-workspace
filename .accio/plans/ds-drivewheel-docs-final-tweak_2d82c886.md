@@ -46,14 +46,14 @@ todos:
 
 ## 交付效果
 
-两份 PDF 重新覆盖落盘（05_单据 主本 + D&S 交付目录副本），PI 签署区为纯文本横线（无贴图）、银行区仅三行、SAY 行下带材质法务脚注；索引第八节描述同步；全量事实断言 + 整页渲染目检通过后交付。
+两份 PDF 重新覆盖落盘（11_单据 主本 + D&S 交付目录副本），PI 签署区为纯文本横线（无贴图）、银行区仅三行、SAY 行下带材质法务脚注；索引第八节描述同步；全量事实断言 + 整页渲染目检通过后交付。
 
 ## 技术栈
 
 - 生成引擎：Python 3 + reportlab 5.0.1（platypus，已装）；脚本 `tools/gen_ds_drivewheel_docs.py` 参数化结构不变
 - 目检工具：PyMuPDF（fitz，已装）渲染整页 PNG
 - 审核：`[subagent:trade-reviewer]` 对改后两单做 R1-R15 回归（重点验 R2 签署/R3 银行/数值复算三项改动波及面）
-- 版式基线：房屋单证实源 `05_单据/PI-ATS-20261013-CO01-R1_Ascender_Ingenieria.html`（品牌色 #1F3864），沿用现有脚本样式体系
+- 版式基线：房屋单证实源 `11_单据/PI-ATS-20261013-CO01-R1_Ascender_Ingenieria.html`（品牌色 #1F3864），沿用现有脚本样式体系
 
 ## 实现方案
 
@@ -75,18 +75,18 @@ todos:
 - 删除贴图后 `_qc` 渲染图中 PI 签署区不得再出现任何签名图片残影；
 - md 类文件（索引、记忆）按项目铁律用 replace_in_file，禁脚本编辑；
 - 临时文件（TEMP 抽取文本）用完即清；
-- `05_单据/00_索引_20261018.md` 第八节两处描述同步：「ATS / Buyer 双签区」→「Cooper 文本签名线 + Buyer 签署线」；「招行 USD 四要素」→「招行 USD 三要素（户名/账号/银行）」；
+- `11_单据/00_索引_20261018.md` 第八节两处描述同步：「ATS / Buyer 双签区」→「Cooper 文本签名线 + Buyer 签署线」；「招行 USD 四要素」→「招行 USD 三要素（户名/账号/银行）」；
 - 记忆 `feedback_title_and_signature.md` 先读后补：小额试单 PI 签署人判例。
 
 ## 目录结构
 
 ```
 tools/gen_ds_drivewheel_docs.py          # [MODIFY] build_pi() 签署区重构、Beneficiary 3 行、SAY 后插脚注；清理 Image/ImageReader import 与 --sig 链路
-05_单据/ATS_Formal_Quote_Drive_Wheel_DS.pdf   # [REGEN] 覆盖重生成（主本）
-05_单据/ATS_PI_20261019_DS01.pdf              # [REGEN] 覆盖重生成（主本，4 处微调全部落此单）
-04_对外交付/D&S_DriveWheel_ATS-DW100-280/     # [REGEN] 两份副本同步覆盖
-05_单据/_qc/DS_20261019/*.png                 # [REGEN] 4 张目检图刷新
-05_单据/00_索引_20261018.md                   # [MODIFY] 第八节签署区/银行描述同步
+11_单据/ATS_Formal_Quote_Drive_Wheel_DS.pdf   # [REGEN] 覆盖重生成（主本）
+11_单据/ATS_PI_20261019_DS01.pdf              # [REGEN] 覆盖重生成（主本，4 处微调全部落此单）
+10_对外交付/D&S_DriveWheel_ATS-DW100-280/     # [REGEN] 两份副本同步覆盖
+11_单据/_qc/DS_20261019/*.png                 # [REGEN] 4 张目检图刷新
+11_单据/00_索引_20261018.md                   # [MODIFY] 第八节签署区/银行描述同步
 memory/feedback_title_and_signature.md       # [MODIFY] 补充小额试单签署判例（先读后改）
 ```
 

@@ -37,8 +37,8 @@
 
 # D&S 驱动轮双单证回归审核 · v1.1（DAP 到门双轨结算）
 
-- 审核对象：`05_单据/ATS_Formal_Quote_Drive_Wheel_DS.pdf`（QT-ATS-20261019-DS01，US Letter，2 页）
-- `05_单据/ATS_PI_20261019_DS01.pdf`（PI-ATS-20261019-DS01，US Letter，2 页）
+- 审核对象：`11_单据/ATS_Formal_Quote_Drive_Wheel_DS.pdf`（QT-ATS-20261019-DS01，US Letter，2 页）
+- `11_单据/ATS_PI_20261019_DS01.pdf`（PI-ATS-20261019-DS01，US Letter，2 页）
 - 版式基准（比对用，不审）：`ATS-CO-20261019-FM04_Ascender_Colegio_Kit.pdf`
 - 审核执行：**自跑**（`tools/audit_ds_docs.py` 46 项）+ 生成脚本断言套件（21 既有 + 21 版式 + 10 结算 = 52 项），2026-10-19
 - 未走 trade-reviewer subagent（用户指示：太慢太卡）
@@ -160,13 +160,13 @@ v1.0 时代断言 E01 是「必须单页」。v1.1 内容量（3 条明细含完
 
 | 文件 | 说明 |
 |---|---|
-| `05_单据/ATS_Formal_Quote_Drive_Wheel_DS.pdf` | 正式报价单 v1.1 主本（覆盖重生成） |
-| `05_单据/ATS_PI_20261019_DS01.pdf` | 形式发票 v1.1 主本（覆盖重生成） |
-| `04_对外交付/D&S_DriveWheel_ATS-DW100-280/` | 两份副本已同步，语义指纹一致 |
-| `04_对外交付/D&S_DriveWheel_ATS-DW100-280/阿里发送稿_Jerry_PI-DS01_v1.1_20261019.md` | 阿里单气泡英文发送稿（已去 100% refundable） |
-| `05_单据/_qc/DS_20261019/assertions.md` | 生成脚本断言报告（21 + 21 + 10 全过） |
-| `05_单据/_qc/DS_20261019/side_by_side_vs_FM04.md` / `.png` | 与 FM04 四轴并排比对 |
-| `05_单据/_qc/DS_20261019/{QUOTE,PI}_*.png` | 目检图（整页 + 页眉 / 明细 / 签署区） |
+| `11_单据/ATS_Formal_Quote_Drive_Wheel_DS.pdf` | 正式报价单 v1.1 主本（覆盖重生成） |
+| `11_单据/ATS_PI_20261019_DS01.pdf` | 形式发票 v1.1 主本（覆盖重生成） |
+| `10_对外交付/D&S_DriveWheel_ATS-DW100-280/` | 两份副本已同步，语义指纹一致 |
+| `10_对外交付/D&S_DriveWheel_ATS-DW100-280/阿里发送稿_Jerry_PI-DS01_v1.1_20261019.md` | 阿里单气泡英文发送稿（已去 100% refundable） |
+| `11_单据/_qc/DS_20261019/assertions.md` | 生成脚本断言报告（21 + 21 + 10 全过） |
+| `11_单据/_qc/DS_20261019/side_by_side_vs_FM04.md` / `.png` | 与 FM04 四轴并排比对 |
+| `11_单据/_qc/DS_20261019/{QUOTE,PI}_*.png` | 目检图（整页 + 页眉 / 明细 / 签署区） |
 | `04_审核记录/DS_DriveWheel_20261019_回归审核_自跑清单.md` | 自跑 46 项明细清单 |
 | `tools/{gen_ds_drivewheel_docs,audit_ds_docs,qc_side_by_side}.py` | 生成+断言 / 自跑审核 / 并排比对 |
 

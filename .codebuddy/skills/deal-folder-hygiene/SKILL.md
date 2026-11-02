@@ -15,7 +15,7 @@ description: >-
 
 超过 20 个文件挤在根目录、四代价格（1,395 / 1,517 / 1,598 / 1,807）混放在一起 → 每次核对先花十分钟辨认"哪份是真的"，这就是核验成本。
 
-> 2026-10-28 实测：`05_单据/ATS_Fabian_20261013/` 根目录 62 个文件 → 整理后 **16 个 + 两个目录**，找文件从"逐个打开确认"变成"看一屏索引"。用户原话：「文件太多太乱了」「减少我的工作核验成本」。
+> 2026-10-28 实测：`11_单据/ATS_Fabian_20261013/` 根目录 62 个文件 → 整理后 **16 个 + 两个目录**，找文件从"逐个打开确认"变成"看一屏索引"。用户原话：「文件太多太乱了」「减少我的工作核验成本」。
 
 ---
 
@@ -34,6 +34,19 @@ description: >-
 
 **现行件判定口径**：现在还要发、要改、要给人看的。
 被任何一版新数字/新说法取代的 → 立刻进 `_历史/`，不留在根目录"以防万一"。
+
+---
+
+## 1.5 素材来源归档位（图纸/产品类项目追加）
+
+技术图纸类项目除单据目录外，还要约定**素材与成品的落位**，否则下次又要去 `00_Inbox/未整理/` 翻找：
+
+| 位置 | 放什么 | 规矩 |
+| :--- | :--- | :--- |
+| `01_原始素材/<批次>/` | 原图、原视频、实拍、厂家原始 CAD | **只读**，改版一律不覆盖 |
+| `01_原始素材/<批次>/_提取_<日期>/` | 由原素材导出的中间件（DXF/PDF/SVG、抽帧、差分报告） | 与原素材同层，便于追溯 |
+| `10_对外交付/<项目>/` | 成品：CAD 交付、三类图片、合并 PDF、打包 zip | 打包只含 CAD + 图片 + 合并 PDF + 清单 |
+| 原位置 | 留 `_已迁移说明.md` 指针（写了"原文件名 → 现位置"） | **只移不删** |
 
 ---
 
@@ -84,10 +97,10 @@ foreach($f in $old){ if(Test-Path -LiteralPath $f){ Move-Item -LiteralPath $f -D
 
 ```powershell
 # 预览，不落盘
-python .codebuddy\skills\deal-folder-hygiene\scripts\scaffold_deal_folder.py --deal-dir "05_单据\ATS_NewDeal_20261101" --code NEW01 --customer "Carlos" --dry-run
+python .codebuddy\skills\deal-folder-hygiene\scripts\scaffold_deal_folder.py --deal-dir "11_单据\ATS_NewDeal_20261101" --code NEW01 --customer "Carlos" --dry-run
 
 # 真建（幂等：已存在的文件跳过，不覆盖）
-python .codebuddy\skills\deal-folder-hygiene\scripts\scaffold_deal_folder.py --deal-dir "05_单据\ATS_NewDeal_20261101" --code NEW01 --customer "Carlos" --amount "1,240.50" --order "#319535443001025958"
+python .codebuddy\skills\deal-folder-hygiene\scripts\scaffold_deal_folder.py --deal-dir "11_单据\ATS_NewDeal_20261101" --code NEW01 --customer "Carlos" --amount "1,240.50" --order "#319535443001025958"
 ```
 
 生成物：`00_索引_README.md`（四段模板已填）、`_历史/README.md`、`_历史/旧稿/`、`_历史/_临时/`。

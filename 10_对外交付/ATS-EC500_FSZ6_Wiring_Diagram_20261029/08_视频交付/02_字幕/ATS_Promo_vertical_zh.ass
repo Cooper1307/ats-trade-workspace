@@ -1,0 +1,30 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Main,Microsoft YaHei,40,&H00FFFFFF,&H00FFFFFF,&H00000000,&H80000000,-1,0,0,0,100,100,0,0,1,4,2,8,70,70,200,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,00:00:00.050,00:00:04.030,Main,,0,0,0,,在 ATS，我们提供的不只是成品。
+Dialogue: 0,00:00:04.030,00:00:12.440,Main,,0,0,0,,项目里更复杂的部分——任何一种电子设备所需的专用零部件，\N我们都能提供。
+Dialogue: 0,00:00:12.440,00:00:14.600,Main,,0,0,0,,比如，这就是我们的电梯控制板。
+Dialogue: 0,00:00:14.600,00:00:19.260,Main,,0,0,0,,本产品面向五层家用电梯，\N用于控制主要的升降部件。
+Dialogue: 0,00:00:19.260,00:00:23.200,Main,,0,0,0,,我们有一位客户位于北非。
+Dialogue: 0,00:00:23.200,00:00:27.310,Main,,0,0,0,,他告诉我们，他的电梯内部出现了故障。
+Dialogue: 0,00:00:27.310,00:00:36.330,Main,,0,0,0,,故障出在电梯内部，整间店铺因此无法营业，\N因为电梯已经停用。
+Dialogue: 0,00:00:36.330,00:00:40.760,Main,,0,0,0,,他们急需这块板件，\N于是我们先一步确定了具体问题。
+Dialogue: 0,00:00:40.760,00:00:48.220,Main,,0,0,0,,随后我们确认这类板件可以按所需规格生产。
+Dialogue: 0,00:00:48.220,00:00:51.180,Main,,0,0,0,,客户因此得以解决问题。
+Dialogue: 0,00:00:51.180,00:00:59.670,Main,,0,0,0,,目前我们正在对照该客户在用电梯的铭牌，\N核验这块板件。
+Dialogue: 0,00:00:59.670,00:01:08.410,Main,,0,0,0,,无论何种机电设备，\NATS 都能提供对应的解决方案。
+Dialogue: 0,00:01:08.410,00:01:14.370,Main,,0,0,0,,如果您对贵国的设备有任何疑问，欢迎随时咨询。
+Dialogue: 0,00:01:14.370,00:01:19.280,Main,,0,0,0,,如果当地找不到某个部件，请联系我们。
+Dialogue: 0,00:01:19.280,00:01:22.160,Main,,0,0,0,,我们可以提供专业方案。
+Dialogue: 0,00:01:22.160,00:01:24.900,Main,,0,0,0,,如有任何需求，请联系我们。感谢观看。
+Dialogue: 0,00:01:24.940,00:01:28.140,Main,,0,0,0,,ATS INTERNATIONAL TRADI\NNG\Ncooper.c@atstrading.\Ncn · www.atstrading.cn

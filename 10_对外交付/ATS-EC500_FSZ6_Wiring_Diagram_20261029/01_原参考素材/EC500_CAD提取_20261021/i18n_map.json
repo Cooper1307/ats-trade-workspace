@@ -1,0 +1,324 @@
+{
+  "_note": "三菱控制图三语映射表（CN 原文 / EN 取自图纸自带的英译 / ES 由英译反译）。按 handle 覆盖的条目为『原图无对应英文、需就地改写』；replace_by_text 命中的是图纸自带的英译实体。",
+  "_meta": {
+    "source_dxf": "三菱控制图_ASCII.dxf",
+    "language_of_drawing": "中文 + 图纸自带英文（Mitsubishi 原厂）",
+    "prepared": "2026-10-22",
+    "terminology_basis": "西语术语以英译为基准（电梯/扶梯行业习惯：botón 按钮、display 显示、nivelación 平层、contactor 接触器、límite 限位、alarma 报警、NA/NC 常开/常闭）"
+  },
+  "english": {
+    "replace_by_handle": {
+      "26E4": {
+        "text": "Fault alarm table",
+        "height": 3.5
+      },
+      "239A": {
+        "text": "Current floor position",
+        "height": 4.0
+      },
+      "239F": {
+        "text": "Maintenance status",
+        "height": 3.5
+      },
+      "2729": {
+        "text": "Name",
+        "height": 5.0
+      },
+      "26E5": {
+        "text": "Function",
+        "height": 5.0
+      },
+      "2728": {
+        "text": "Range",
+        "height": 5.0
+      },
+      "2712": {
+        "text": "Value",
+        "height": 5.0
+      },
+      "26E6": {
+        "text": "Parameter adjustment instructions",
+        "height": 4.0
+      },
+      "27A5": {
+        "text": "0:No flashing\\P1:Flicker",
+        "height": 3.0
+      },
+      "26B8": {
+        "text": "0:No prompt\\P1:Prompt",
+        "height": 3.5
+      },
+      "2834": {
+        "text": "0:Do not set\\P000.0-999.9 s",
+        "height": 3.5
+      },
+      "2BC6": {
+        "text": "0:Do not set\\P0.0-9.9 s",
+        "height": 3.5
+      },
+      "26BA": {
+        "text": "0:Do not set\\P0.0-9.9 s",
+        "height": 3.5
+      },
+      "2BC0": {
+        "text": "0:NC detect.\\P1:NO detect.",
+        "height": 3.0
+      },
+      "3313": {
+        "text": "0:NC detect.\\P1:NO detect.",
+        "height": 3.0
+      }
+    },
+    "hide_cjk_except_replaced": true,
+    "hide_handles": []
+  },
+  "spanish": {
+    "replace_by_text": {
+      "1st floor button light": "Luz de botón piso 1",
+      "2nd floor button light": "Luz de botón piso 2",
+      "3rd floor button light": "Luz de botón piso 3",
+      "4th floor button light": "Luz de botón piso 4",
+      "5th floor button light": "Luz de botón piso 5",
+      "6th floor button light": "Luz de botón piso 6",
+      "1st floor button signal input": "Entrada señal botón piso 1",
+      "2nd floor button signal input": "Entrada señal botón piso 2",
+      "3rd floor button signal input": "Entrada señal botón piso 3",
+      "4th floor button signal input": "Entrada señal botón piso 4",
+      "5th floor button signal input": "Entrada señal botón piso 5",
+      "6th floor button signal input": "Entrada señal botón piso 6",
+      "1st floor level signal input": "Entrada señal nivelación piso 1",
+      "2nd floor signal input": "Entrada señal nivelación piso 2",
+      "3rd floor signal input": "Entrada señal nivelación piso 3",
+      "4th floor signal input": "Entrada señal nivelación piso 4",
+      "5th floor signal input": "Entrada señal nivelación piso 5",
+      "6th floor signal input": "Entrada señal nivelación piso 6",
+      "1st floor display": "Display piso 1",
+      "2nd floor display": "Display piso 2",
+      "3rd floor display": "Display piso 3",
+      "4th floor display": "Display piso 4",
+      "5th floor display": "Display piso 5",
+      "6th floor display": "Display piso 6",
+      "down arrow": "Flecha de bajada",
+      "up arrow": "Flecha de subida",
+      "Lower limit signal input": "Entrada señal límite inferior",
+      "Upper limit signal input": "Entrada señal límite superior",
+      "Emergency stop signal input": "Entrada señal de parada de emergencia",
+      "Door Lock N Building": "Cerradura de puerta piso N",
+      "Emergency stop display": "Display de parada de emergencia",
+      "Open door display": "Display de puerta abierta",
+      "buzzer": "Zumbador",
+      "Button indicator light/display board common end": "Luz indicador de botón / común del panel",
+      "Contactor common terminal": "Terminal común de contactor",
+      "Contactor power supply": "Alimentación de contactor",
+      "Downstream contactor output A1": "Salida contactor bajada A1",
+      "Upward contactor output A1": "Salida contactor subida A1",
+      "Operating contactor output A1": "Salida contactor de marcha A1",
+      "Decimal display panel": "Panel de visualización decimal",
+      "Maintenance switch": "Interruptor de mantenimiento",
+      "Jogging upwards": "Marcha lenta (jog) hacia arriba",
+      "Jogging downwards": "Marcha lenta (jog) hacia abajo",
+      "24V power input": "Entrada de alimentación 24V",
+      "0V power input": "Entrada de alimentación 0V",
+      "Emergency stop (X22) closed/disconnected": "Parada de emergencia (X22) cerrada/desconectada",
+      "The door lock switch (X23) is disconnected": "El interruptor de la cerradura (X23) está desconectado",
+      "Upper limit (X21) closed/open": "Límite superior (X21) cerrado/abierto",
+      "Lower limit (X20) closed/open": "Límite inferior (X20) cerrado/abierto",
+      "Multiple level signals": "Múltiples señales de nivelación",
+      "Maintenance status": "Estado de mantenimiento",
+      "Leaving the level timeout": "Tiempo de espera al salir de nivelación",
+      "Single layer run timeout": "Espera de marcha de un solo nivel",
+      "Arrow display method": "Método de visualización de flechas",
+      "The door is not closed properly. Press the layer selection button and the current indicator light will light up to prompt": "Si la puerta no está bien cerrada, pulse el botón de selección de piso y el indicador del piso actual se enciende para avisar",
+      "1: Press the (Set) key, and the window will display P00.": "1: Pulse la tecla (Set) y la ventana mostrará P00.",
+      "2: Press the (add) or (subtract) keys to adjust the P00-P06 window.": "2: Pulse (más) o (menos) para ajustar la ventana P00-P06.",
+      "3: Press the (Set) button again, and the window will display the content inside P00.": "3: Pulse otra vez (Set) y la ventana mostrará el contenido de P00.",
+      "4: Press the (add) or (subtract) keys to adjust the current parameters,Press the (left shift) key to move the current digit to the left.": "4: Pulse (más) o (menos) para ajustar el parámetro actual; pulse (izquierda) para desplazar el dígito actual a la izquierda.",
+      "5: Press and hold the (Settings) key for at least 1 second to exit parameter adjustment,At the same time, the window displays the word RUN.": "5: Mantenga pulsada la tecla (Set) al menos 1 s para salir del ajuste de parámetros; la ventana muestra RUN.",
+      "Departure time from leveling": "Tiempo de salida de nivelación",
+      "Operating contactor opening time": "Tiempo de apertura del contactor de marcha",
+      "Stop signal": "Señal de parada",
+      "Limit": "Límite",
+      "select": "Seleccionar",
+      "normally open": "Normalmente abierto (NA)",
+      "normally closed": "Normalmente cerrado (NC)",
+      "set up": "Configurar",
+      "left shift": "Desplazar a la izquierda"
+    },
+    "replace_by_handle": {
+      "26E4": {
+        "text": "Alarmas de fallo",
+        "height": 3.5
+      },
+      "239A": {
+        "text": "Piso actual",
+        "height": 4.0
+      },
+      "239F": {
+        "text": "Estado de mantenimiento",
+        "height": 3.5
+      },
+      "2729": {
+        "text": "Nombre",
+        "height": 5.0
+      },
+      "26E5": {
+        "text": "Función",
+        "height": 5.0
+      },
+      "2728": {
+        "text": "Rango",
+        "height": 5.0
+      },
+      "2712": {
+        "text": "Valor",
+        "height": 5.0
+      },
+      "26E6": {
+        "text": "Instrucciones de ajuste de parámetros",
+        "height": 4.0
+      },
+      "27A5": {
+        "text": "0:Sin parpadeo\\P1:Con parpadeo",
+        "height": 3.0
+      },
+      "26B8": {
+        "text": "0:Sin aviso\\P1:Con aviso",
+        "height": 3.5
+      },
+      "2834": {
+        "text": "0:No configurar\\P000.0-999.9 s",
+        "height": 3.5
+      },
+      "2BC6": {
+        "text": "0:No configurar\\P0.0-9.9 s",
+        "height": 3.5
+      },
+      "26BA": {
+        "text": "0:No configurar\\P0.0-9.9 s",
+        "height": 3.5
+      },
+      "2BC0": {
+        "text": "0:Detección NC\\P1:Detección NA",
+        "height": 3.0
+      },
+      "3313": {
+        "text": "0:Detección NC\\P1:Detección NA",
+        "height": 3.0
+      }
+    },
+    "replace_by_handle_extra": {
+      "32DE": {
+        "text": "Panel de visualización decimal",
+        "height": 2.0
+      }
+    },
+    "hide_cjk_except_replaced": true,
+    "hide_handles": [
+      "330A",
+      "330B",
+      "3314",
+      "3315"
+    ],
+    "height_by_text": {
+      "Arrow display method": 1.8,
+      "The door is not closed properly. Press the layer selection button and the current indicator light will light up to prompt": 1.8,
+      "Single layer run timeout": 1.8,
+      "Departure time from leveling": 1.8,
+      "Operating contactor opening time": 1.8,
+      "Emergency stop (X22) closed/disconnected": 1.8,
+      "The door lock switch (X23) is disconnected": 1.8,
+      "Upper limit (X21) closed/open": 1.8,
+      "Lower limit (X20) closed/open": 1.8,
+      "1: Press the (Set) key, and the window will display P00.": 2.0,
+      "2: Press the (add) or (subtract) keys to adjust the P00-P06 window.": 2.0,
+      "3: Press the (Set) button again, and the window will display the content inside P00.": 2.0,
+      "4: Press the (add) or (subtract) keys to adjust the current parameters,Press the (left shift) key to move the current digit to the left.": 1.8,
+      "5: Press and hold the (Settings) key for at least 1 second to exit parameter adjustment,At the same time, the window displays the word RUN.": 1.8
+    },
+    "_height_note": "西语较英文长约 20%，表内长句按 1.8~2.0 缩字高以减少溢出；原图英文本身也有轻微溢出。"
+  },
+  "zh_to_en": {
+    "1楼按钮灯": "1st floor button light",
+    "1楼按钮信号输入": "1st floor button signal input",
+    "1楼显示": "1st floor display",
+    "1楼平层信号输入": "1st floor level signal input",
+    "2楼按钮灯": "2nd floor button light",
+    "2楼按钮信号输入": "2nd floor button signal input",
+    "2楼显示": "2nd floor display",
+    "2楼平层信号输入": "2nd floor signal input",
+    "3楼按钮灯": "3rd floor button light",
+    "3楼按钮信号输入": "3rd floor button signal input",
+    "3楼显示": "3rd floor display",
+    "3楼平层信号输入": "3rd floor signal input",
+    "4楼按钮灯": "4th floor button light",
+    "4楼按钮信号输入": "4th floor button signal input",
+    "4楼显示": "4th floor display",
+    "4楼平层信号输入": "4th floor signal input",
+    "5楼按钮灯": "5th floor button light",
+    "5楼按钮信号输入": "5th floor button signal input",
+    "5楼显示": "5th floor display",
+    "5楼平层信号输入": "5th floor signal input",
+    "6楼按钮灯": "6th floor button light",
+    "6楼按钮信号输入": "6th floor button signal input",
+    "6楼显示": "6th floor display",
+    "6楼平层信号输入": "6th floor signal input",
+    "下行箭头": "down arrow",
+    "上行箭头": "up arrow",
+    "下限位信号输入": "Lower limit signal input",
+    "上限位信号输入": "Upper limit signal input",
+    "急停信号输入": "Emergency stop signal input",
+    "急停显示": "Emergency stop display",
+    "开门显示": "Open door display",
+    "蜂鸣器": "buzzer",
+    "门锁N楼": "Door Lock N Building",
+    "接触器公共端": "Contactor common terminal",
+    "接触器电源": "Contactor power supply",
+    "上行接触器输出A1": "Upward contactor output A1",
+    "下行 接触器输出A1": "Downstream contactor output A1",
+    "运行接触器输出A1": "Operating contactor output A1",
+    "检修开关": "Maintenance switch",
+    "点动上行": "Jogging upwards",
+    "点动下行": "Jogging downwards",
+    "按钮指示灯\\显示板公共端": "Button indicator light/display board common end",
+    "24V电源输入": "24V power input",
+    "0V电源输入": "0V power input",
+    "十进制显示板": "Decimal display panel",
+    "设置": "set up",
+    "左移": "left shift",
+    "急停(X22)闭合\\断开": "Emergency stop (X22) closed/disconnected",
+    "门锁开关(X23)断开": "The door lock switch (X23) is disconnected",
+    "上限(X21)闭合\\断开": "Upper limit (X21) closed/open",
+    "下限(X20)闭合\\断开": "Lower limit (X20) closed/open",
+    "多个平层信号": "Multiple level signals",
+    "离开平层超时": "Leaving the level timeout",
+    "单层运行超时": "Single layer run timeout",
+    "单层运行超时时间": "Single layer run timeout",
+    "脱离平层时间": "Departure time from leveling",
+    "运行接触器开启时间": "Operating contactor opening time",
+    "箭头显示方式": "Arrow display method",
+    "门未关好按选层按钮当前指示灯亮起提示": "The door is not closed properly. Press the layer selection button and the current indicator light will light up to prompt",
+    "急停信号\\": "Stop signal",
+    "上下限位\\": "Limit",
+    "选择": "select",
+    "常开": "normally open",
+    "常闭": "normally closed",
+    "1：按下(设置)键，窗口显示P00。": "1: Press the (Set) key, and the window will display P00.",
+    "2：按下(加)或(减)键，调整P00-P06窗口。": "2: Press the (add) or (subtract) keys to adjust the P00-P06 window.",
+    "3：再次按下(设置)键，窗口显示P00里面的内容。": "3: Press the (Set) button again, and the window will display the content inside P00.",
+    "4：按下(加)或(减)键，对当前参数进行调整，按下(左移)键进行当前位数进行左移。": "4: Press the (add) or (subtract) keys to adjust the current parameters,Press the (left shift) key to move the current digit to the left.",
+    "5：按住(设置)键1秒以上时间，退出参数调整，同时窗口显示RUN字样。": "5: Press and hold the (Settings) key for at least 1 second to exit parameter adjustment,At the same time, the window displays the word RUN.",
+    "故障报警表": "Fault alarm table",
+    "当前楼层位置": "Current floor position",
+    "检修状态": "Maintenance status",
+    "名称": "Name",
+    "参数功能": "Function",
+    "参数范围及含义": "Range",
+    "默认值": "Value",
+    "参数调试说明": "Parameter adjustment instructions",
+    "0:不闪烁/No flashing1:闪烁/flicker": "0:No flashing 1:Flicker",
+    "0:不提示/No prompt1:提示/prompt": "0:No prompt 1:Prompt",
+    "0:不设置/Do not set000.0-999.9秒": "0:Do not set 000.0-999.9 s",
+    "0:不设置/Do not set0.0-9.9秒": "0:Do not set 0.0-9.9 s",
+    "0:常闭检测1:常开检测": "0:NC detect. 1:NO detect."
+  }
+}

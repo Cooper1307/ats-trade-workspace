@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 """
-从历史 PI 模板 xlsx 中提取 CEO 手写签名，做紧裁 + 背景提白，输出到 05_单据/_assets。
+从历史 PI 模板 xlsx 中提取 CEO 手写签名，做紧裁 + 背景提白，输出到 11_单据/_assets。
 
 要点（踩过的坑）：
 - 墨迹阈值必须放宽到 ~185：签名的细笔画/上升弧线灰度落在 110~185，阈值过严会把笔画当背景裁掉；
@@ -20,7 +20,7 @@ from PIL import Image
 ROOT = Path(r"D:\MyData\projects\01-活跃项目\07_外贸业务")
 TEMPLATE = ROOT / r"01_原始素材\ATS-JOY-离职文件整理\报价单\叉车报价\意大利\PDC\ATS20260511.xlsx"
 MEDIA = "xl/media/image2.jpeg"
-OUT = ROOT / r"05_单据\_assets\ATS_signature.png"
+OUT = ROOT / r"11_单据\_assets\ATS_signature.png"
 
 INK_TH = 178        # 判定为墨迹的灰度上限（含细笔画）
 BLACK_TH = 140      # 压成纯黑的灰度上限

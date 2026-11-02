@@ -13,8 +13,8 @@ import sys
 from pathlib import Path
 
 ROOT = Path(r"D:\MyData\projects\01-活跃项目\07_外贸业务")
-SRC = ROOT / "05_单据" / "Ascender" / "01_形式发票PI" / "未加价版_切勿发送" / "首版样板_251.50_无踏板" / "PI-ATS-20261005-CO01_Ascender_Ingenieria.html"
-DST = ROOT / "05_单据" / "Ascender" / "01_形式发票PI" / "未加价版_切勿发送" / "首版样板_未签署对照版" / "PI-ATS-20261005-CO01_Ascender_Ingenieria_unsigned.html"
+SRC = ROOT / "11_单据" / "Ascender" / "01_形式发票PI" / "未加价版_切勿发送" / "首版样板_251.50_无踏板" / "PI-ATS-20261005-CO01_Ascender_Ingenieria.html"
+DST = ROOT / "11_单据" / "Ascender" / "01_形式发票PI" / "未加价版_切勿发送" / "首版样板_未签署对照版" / "PI-ATS-20261005-CO01_Ascender_Ingenieria_unsigned.html"
 
 SIGN_IMG_RE = re.compile(r'<div class="sign-img"><img src="[^"]*" alt="Authorized Signature"></div>')
 

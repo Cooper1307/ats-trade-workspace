@@ -6,7 +6,7 @@ from pathlib import Path
 import fitz
 
 ROOT = Path(r"D:\MyData\projects\01-活跃项目\07_外贸业务")
-DOCS = ROOT / "05_单据"
+DOCS = ROOT / "11_单据"
 QC = DOCS / "_qc" / "DS_20261019"
 FM04 = DOCS / "Ascender" / "02_正式报价单CO" / "FM04_公立学校升降平台" / "ATS-CO-20261019-FM04_Ascender_Colegio_Kit.pdf"
 QC.mkdir(parents=True, exist_ok=True)

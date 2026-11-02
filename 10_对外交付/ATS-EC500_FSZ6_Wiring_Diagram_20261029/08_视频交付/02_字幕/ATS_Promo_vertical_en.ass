@@ -1,0 +1,30 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Main,Microsoft YaHei,40,&H00FFFFFF,&H00FFFFFF,&H00000000,&H80000000,-1,0,0,0,100,100,0,0,1,4,2,8,70,70,200,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,00:00:00.050,00:00:04.030,Main,,0,0,0,,Here at ATS, we supply more than just\Nfinished products.
+Dialogue: 0,00:00:04.030,00:00:12.440,Main,,0,0,0,,For the more complicated parts of a\Nproject, we can provide very specific\Ncomponents for any kind of electronic\Ndevice.
+Dialogue: 0,00:00:12.440,00:00:14.600,Main,,0,0,0,,For example, this is our elevator control\Nboard.
+Dialogue: 0,00:00:14.600,00:00:19.260,Main,,0,0,0,,It is built for five-floor home elevators\Nand handles the main lifting components.
+Dialogue: 0,00:00:19.260,00:00:23.200,Main,,0,0,0,,One of our customers is based in North\NAfrica.
+Dialogue: 0,00:00:23.200,00:00:27.310,Main,,0,0,0,,He told us that a fault had developed\Ninside his lift.
+Dialogue: 0,00:00:27.310,00:00:36.330,Main,,0,0,0,,The fault was inside the lift, so the\Nwhole shop had to stop working because the\Nlift was out of service.
+Dialogue: 0,00:00:36.330,00:00:40.760,Main,,0,0,0,,They needed the component urgently, so we\Nstarted by identifying the exact problem.
+Dialogue: 0,00:00:40.760,00:00:48.220,Main,,0,0,0,,Then we confirmed this type of component\Ncould be produced to the required\Nspecification.
+Dialogue: 0,00:00:48.220,00:00:51.180,Main,,0,0,0,,That is how the customer was able to solve\Nthe problem.
+Dialogue: 0,00:00:51.180,00:00:59.670,Main,,0,0,0,,Now we are checking this component against\Nthe nameplate of the lift the customer is\Nrunning.
+Dialogue: 0,00:00:59.670,00:01:08.410,Main,,0,0,0,,ATS can provide a specific solution for\Nany kind of electric machinery.
+Dialogue: 0,00:01:08.410,00:01:14.370,Main,,0,0,0,,So if you have any questions about the\Nmachines in your country, talk to us.
+Dialogue: 0,00:01:14.370,00:01:19.280,Main,,0,0,0,,If you cannot find a component locally,\Ncontact us.
+Dialogue: 0,00:01:19.280,00:01:22.160,Main,,0,0,0,,We can provide a professional solution.
+Dialogue: 0,00:01:22.160,00:01:24.900,Main,,0,0,0,,Contact us if you have a request. Thank\Nyou for watching.
+Dialogue: 0,00:01:24.940,00:01:28.140,Main,,0,0,0,,ATS INTERNATIONAL TRADING\Ncooper.c@atstrading.cn · www.atstrading.cn

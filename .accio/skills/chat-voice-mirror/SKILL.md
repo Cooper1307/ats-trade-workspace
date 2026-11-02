@@ -124,7 +124,7 @@ te paso la proforma. si está ok te genero el link y sale de una
 | :--- | :--- |
 | WhatsApp 导出 | `00_Inbox/whatsapp聊天记录/私聊/<客户>/<日期>导出版/_unzipped/chat.txt`（我方发言前缀是 `You:`） |
 | 阿里 IM | 后台会话导出，或历史 `03_distilled/` 归档里的对话片段 |
-| 邮件 | `05_单据/<单号>/` 下的历史邮件稿、`00_Inbox/` 里的往来存档 |
+| 邮件 | `11_单据/<单号>/` 下的历史邮件稿、`00_Inbox/` 里的往来存档 |
 | 自建档案 | 客户档案 `03_distilled/02_客户/02_客户_*.md` 里记的"沟通风格"段 |
 
 **提取命令（我方原话一次捞出来）**

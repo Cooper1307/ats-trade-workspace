@@ -136,6 +136,6 @@
 
 - [x] ~~给 `ai-studio-handoff` 与 `listing-ops-workflow` 补 `description` frontmatter~~ — **已完成（2026-10-16）**，两个技能现可自动触发。
 - [ ] `03_distilled/ATS业务交接档案/` 含供应商底价与客户身份信息原值，当前在 Git 仓库内。若要更严格，可整体移入 `_私密_勿入库/`（已 gitignore）。
-- [ ] `match-my-writing-style` 的 `style_card.md` §5 列出两个待补项：个人句长/用词统计画像、中文口头表达特征。需要时从 `04_对外交付/` 与历史中文对话取样补。
+- [ ] `match-my-writing-style` 的 `style_card.md` §5 列出两个待补项：个人句长/用词统计画像、中文口头表达特征。需要时从 `10_对外交付/` 与历史中文对话取样补。
 - [x] ~~`ats-trade-skills/` 导出包内另有 `alibaba-compliance-guard` 与 `b2b-nre-pivot-and-pacing` 两个技能，主源里没有。~~ — **已补装（2026-10-16）**，见 §三 同日补装表。
 - [x] ~~把导出包为 `ai-studio-handoff`、`listing-ops-workflow` 补写的 frontmatter 同步回主源~~ — **已完成（2026-10-16）**。按约定**只取 frontmatter**；`diff` 校验后确认 `listing-ops-workflow` 主源正文比导出包多 2 行（编辑禁用脚本铁律），**保留主源正文**。

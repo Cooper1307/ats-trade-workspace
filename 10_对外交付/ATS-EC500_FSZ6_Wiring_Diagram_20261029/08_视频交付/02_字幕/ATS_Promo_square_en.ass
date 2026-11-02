@@ -1,0 +1,21 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1080
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Main,Microsoft YaHei,40,&H00FFFFFF,&H00FFFFFF,&H00000000,&H80000000,-1,0,0,0,100,100,0,0,1,4,2,2,70,70,110,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,00:00:00.000,00:00:04.950,Main,,0,0,0,,Here at ATS we supply more than finished\Nproducts.
+Dialogue: 0,00:00:04.950,00:00:07.850,Main,,0,0,0,,For complex elevator projects, we provide\Nthe specific components you need.
+Dialogue: 0,00:00:07.850,00:00:12.620,Main,,0,0,0,,For example, this is our elevator control\Nboard, built for five-floor home\Nelevators.
+Dialogue: 0,00:00:12.620,00:00:18.120,Main,,0,0,0,,We check every component against the\Nnameplate of the lift it is going into.
+Dialogue: 0,00:00:18.120,00:00:21.220,Main,,0,0,0,,ATS can provide a specific solution for\Nany kind of electric machinery.
+Dialogue: 0,00:00:21.220,00:00:27.510,Main,,0,0,0,,If you have any questions about the\Nmachines in your country, talk to us.
+Dialogue: 0,00:00:27.510,00:00:32.920,Main,,0,0,0,,If you cannot find a component locally,\Ncontact us. We can provide a professional\Nsolution.
+Dialogue: 0,00:00:32.920,00:00:35.520,Main,,0,0,0,,ATS INTERNATIONAL TRADING\Ncooper.c@atstrading.cn · www.atstrading.cn

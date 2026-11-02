@@ -15,7 +15,7 @@ description: >-
 
 超过 20 个文件挤在根目录、四代价格（1,395 / 1,517 / 1,598 / 1,807）混放在一起 → 每次核对先花十分钟辨认"哪份是真的"，这就是核验成本。
 
-> 2026-10-28 实测：`05_单据/ATS_Fabian_20261013/` 根目录 62 个文件 → 整理后 **16 个 + 两个目录**，找文件从"逐个打开确认"变成"看一屏索引"。用户原话：「文件太多太乱了」「减少我的工作核验成本」。
+> 2026-10-28 实测：`11_单据/ATS_Fabian_20261013/` 根目录 62 个文件 → 整理后 **16 个 + 两个目录**，找文件从"逐个打开确认"变成"看一屏索引"。用户原话：「文件太多太乱了」「减少我的工作核验成本」。
 
 ---
 
@@ -84,10 +84,10 @@ foreach($f in $old){ if(Test-Path -LiteralPath $f){ Move-Item -LiteralPath $f -D
 
 ```powershell
 # 预览，不落盘
-python .codebuddy\skills\deal-folder-hygiene\scripts\scaffold_deal_folder.py --deal-dir "05_单据\ATS_NewDeal_20261101" --code NEW01 --customer "Carlos" --dry-run
+python .codebuddy\skills\deal-folder-hygiene\scripts\scaffold_deal_folder.py --deal-dir "11_单据\ATS_NewDeal_20261101" --code NEW01 --customer "Carlos" --dry-run
 
 # 真建（幂等：已存在的文件跳过，不覆盖）
-python .codebuddy\skills\deal-folder-hygiene\scripts\scaffold_deal_folder.py --deal-dir "05_单据\ATS_NewDeal_20261101" --code NEW01 --customer "Carlos" --amount "1,240.50" --order "#319535443001025958"
+python .codebuddy\skills\deal-folder-hygiene\scripts\scaffold_deal_folder.py --deal-dir "11_单据\ATS_NewDeal_20261101" --code NEW01 --customer "Carlos" --amount "1,240.50" --order "#319535443001025958"
 ```
 
 生成物：`00_索引_README.md`（四段模板已填）、`_历史/README.md`、`_历史/旧稿/`、`_历史/_临时/`。

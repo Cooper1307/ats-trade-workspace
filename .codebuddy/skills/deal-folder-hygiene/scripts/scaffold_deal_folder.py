@@ -10,7 +10,7 @@
   <deal-dir>/_历史/_临时/            # 一次性产物
 
 用法
-  python scaffold_deal_folder.py --deal-dir "05_单据/ATS_NewDeal_20261101" --code NEW01 --customer "Carlos"
+  python scaffold_deal_folder.py --deal-dir "11_单据/ATS_NewDeal_20261101" --code NEW01 --customer "Carlos"
   python scaffold_deal_folder.py --deal-dir "..." --code NEW01 --customer Carlos \
          --amount "1,240.50" --order "#319535443001025958" --date 2026-11-01 --dry-run
 
@@ -128,7 +128,7 @@ def main() -> int:
     if hasattr(sys.stdout, "reconfigure"):
         sys.stdout.reconfigure(encoding="utf-8", errors="replace")
     ap = argparse.ArgumentParser(description="为新 Deal 目录生成一屏化骨架")
-    ap.add_argument("--deal-dir", required=True, help="目录路径，如 05_单据/ATS_NewDeal_20261101")
+    ap.add_argument("--deal-dir", required=True, help="目录路径，如 11_单据/ATS_NewDeal_20261101")
     ap.add_argument("--code", required=True, help="单号代号，如 CO02 / NEW01")
     ap.add_argument("--customer", required=True, help="客户简称，如 Fabian / Carlos")
     ap.add_argument("--order", default="<待填阿里订单号>")

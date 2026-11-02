@@ -20,7 +20,7 @@ sys.stdout.reconfigure(encoding='utf-8', errors='replace')
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 TPL = os.path.join(ROOT, '中领发票模板.xls')
-DST = max(glob.glob(os.path.join(ROOT, '05_单据', 'Ascender', '03_出运执行件', '中领发票_CO01*.xls')), key=os.path.getmtime)
+DST = max(glob.glob(os.path.join(ROOT, '11_单据', 'Ascender', '03_出运执行件', '中领发票_CO01*.xls')), key=os.path.getmtime)
 
 PI = 'PI-ATS-20261013-CO01'          # 买家实收版
 R1 = 'PI-ATS-20261013-CO01-R1'       # 未采用版（须不得出现在票面）

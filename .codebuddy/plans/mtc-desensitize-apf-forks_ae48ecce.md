@@ -21,7 +21,7 @@ todos:
     dependencies:
       - calibrate
   - id: export
-    content: 用 [skill:pdf] 导出交付件：高清 JPG + A4 单页 PDF，剥 EXIF，落 04_对外交付/
+    content: 用 [skill:pdf] 导出交付件：高清 JPG + A4 单页 PDF，剥 EXIF，落 10_对外交付/
     status: completed
     dependencies:
       - qc-check
@@ -43,7 +43,7 @@ todos:
 3. **原样保留**：沙钢淮钢中英文抬头与地址电话、牌号 40Cr、执行标准 HGJX-11-029、规格 125×45、全部力学性能数据、右下角质量证明书专用章红章、签发人手签 100% 不动。
 4. **无痕融合**：按纸张光照渐变做逐列上下采样 + 垂直渐变填充，抹除区与周边纸面自然过渡，看不出涂改痕迹。
 5. **双重校验**：输出四个区域的放大前后对比图，并做全图分区巡检，确认无文字残影、无第二处工厂名、无误伤保留内容。
-6. **交付件**：高清 JPG + A4 单页 PDF（居中留白 200dpi），剥离 EXIF（含可能的 GPS 拍摄位置），落 `04_对外交付/`；原图只读、不改名、不覆盖。
+6. **交付件**：高清 JPG + A4 单页 PDF（居中留白 200dpi），剥离 EXIF（含可能的 GPS 拍摄位置），落 `10_对外交付/`；原图只读、不改名、不覆盖。
 
 ## 技术栈
 
@@ -87,7 +87,7 @@ todos:
 │   └── redact_image_regions.py                    # [NEW] 可复用图像区域脱敏工具。读取源图 + 区域配置（比例坐标/启用开关），
 │                                                   #       用逐列上下采样带均值做垂直渐变填充抹除指定区域，输出脱敏图、
 │                                                   #       before/after 放大 QC 图与全图巡检图；支持 --dry-run 只出 QC 不落成品。
-├── 04_对外交付/
+├── 10_对外交付/
 │   └── APF_Brazil_Forks_MTC_20261012/              # [NEW] 本次交付目录（沿用 客户_主题_日期 命名惯例）
 │       ├── MTC_40Cr_Fork_Steel_Sample_Redacted.jpg # [NEW] 高清脱敏样张（quality 95，原始分辨率，剥 EXIF）
 │       ├── MTC_40Cr_Fork_Steel_Sample_Redacted.pdf # [NEW] A4 单页 PDF（200dpi 白底居中留白）

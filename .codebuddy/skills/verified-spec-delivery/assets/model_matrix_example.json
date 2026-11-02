@@ -1,0 +1,38 @@
+{
+  "_note": "型号总表（矩阵型）manifest 范例。每组每行必须带 src 与 conf；型号总表建议横版 + 整数美元。",
+  "layout": "matrix",
+  "orientation": "landscape",
+  "brand": "ATS INTERNATIONAL TRADING",
+  "brand_sub": "INDUSTRIAL EQUIPMENT & MATERIAL HANDLING",
+  "doc_type": { "en": "Model Range & Indicative Price List" },
+  "ref": "ATS-LT-RANGE / 2026-01-01",
+  "customer_line": { "en": "Prepared for: Example Buyer" },
+  "locales": ["en"],
+  "title": { "en": "Scissor Lift Tables — Model Range" },
+  "subtitle": { "en": "Parameters below are confirmed against our supplier price list. Unconfirmed fields are omitted." },
+  "columns": [
+    { "label": { "en": "Capacity x lift" }, "w": "16%" },
+    { "label": { "en": "Platform (cm)" }, "w": "12%" },
+    { "label": { "en": "Lowered" }, "w": "9%" },
+    { "label": { "en": "Pump" }, "w": "12%" },
+    { "label": { "en": "Wheels" }, "w": "8%" },
+    { "label": { "en": "Net weight" }, "w": "10%" },
+    { "label": { "en": "EXW USD" }, "w": "11%" }
+  ],
+  "groups": [
+    {
+      "heading": { "en": "Manual hydraulic" },
+      "rows": [
+        {
+          "cells": ["150 kg x 0.72 m", "45 x 70", "230 mm", "Integrated pump", "100 mm", "46 kg", "1,928"],
+          "src": "S2#6", "conf": "verified"
+        }
+      ]
+    }
+  ],
+  "notes": { "en": "Prices are EXW China, indicative, binding price confirmed in the PI." },
+  "footer": {
+    "left": { "en": "ATS INTERNATIONAL TRADING | cooper.c@atstrading.cn" },
+    "right": { "en": "Page {page}" }
+  }
+}

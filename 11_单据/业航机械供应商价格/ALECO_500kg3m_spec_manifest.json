@@ -1,0 +1,123 @@
+{
+  "_note": "ALECO 500kg/3m 规格价格表 manifest。src 编号：S1#L80=我司 listing 标题第80行；S2#52=业航价格表 Sheet1 第52行；S2#46=同表第46行(0.9m)；S2#48=同表第48行(1.5m)；S3=公司统一商务口径；D1=派生算术值。凡 inferred/unconfirmed 一律未列入。",
+  "layout": "fields",
+  "orientation": "portrait",
+  "brand": "ATS INTERNATIONAL TRADING",
+  "brand_sub": "INDUSTRIAL EQUIPMENT & MATERIAL HANDLING",
+  "doc_type": {
+    "en": "Specification & Price Sheet",
+    "ro": "Fișă tehnică și preț",
+    "ru": "Спецификация и цена"
+  },
+  "ref": "ATS-LT500-3M / Rev.2 / 2026-10-29",
+  "customer_line": {
+    "en": "Prepared for: ALECO S.R.L., Moldova",
+    "ro": "Pregătit pentru: ALECO S.R.L., Moldova",
+    "ru": "Подготовлено для: ALECO S.R.L., Молдова"
+  },
+  "locales": ["en", "ro", "ru"],
+  "title": {
+    "en": "500 kg Electric Hydraulic Scissor Lift Table — 3 m platform height",
+    "ro": "Masă elevatoare cu foarfecă, electric-hidraulică — înălțime platformă 3 m",
+    "ru": "Электрический гидравлический подъёмный стол — высота платформы 3 м"
+  },
+  "subtitle": {
+    "en": "Battery-powered lift table, platform 1300 × 800 mm, for workshop and warehouse use.",
+    "ro": "Masă elevatoare cu acumulator, platformă 1300 × 800 mm, pentru atelier și depozit.",
+    "ru": "Стол с аккумуляторным приводом, платформа 1300 × 800 мм, для цеха и склада."
+  },
+  "sections": [
+    {
+      "heading": {
+        "en": "1. Technical data",
+        "ro": "1. Date tehnice",
+        "ru": "1. Технические данные"
+      },
+      "two_col": true,
+      "rows": [
+        { "label": { "en": "Rated capacity", "ro": "Capacitate nominală", "ru": "Грузоподъёмность" },
+          "value": { "en": "500 kg", "ro": "500 kg", "ru": "500 кг" }, "src": "S2#52", "conf": "verified", "hl": true },
+        { "label": { "en": "Max. platform height", "ro": "Înălțime maximă platformă", "ru": "Макс. высота платформы" },
+          "value": { "en": "3,000 mm", "ro": "3.000 mm", "ru": "3 000 мм" }, "src": "S2#52", "conf": "verified", "hl": true },
+        { "label": { "en": "Lowered height", "ro": "Înălțime coborâtă", "ru": "Высота в опущенном положении" },
+          "value": { "en": "450 mm", "ro": "450 mm", "ru": "450 мм" }, "src": "S2#52", "conf": "verified", "hl": true },
+        { "label": { "en": "Usable travel", "ro": "Cursă utilă", "ru": "Ход подъёма" },
+          "value": { "en": "2,550 mm", "ro": "2.550 mm", "ru": "2 550 мм" }, "src": "D1 = S2#52 (3000-450)", "conf": "derived" },
+        { "label": { "en": "Platform L × W", "ro": "Platformă L × l", "ru": "Платформа Д × Ш" },
+          "value": { "en": "1,300 × 800 mm", "ro": "1.300 × 800 mm", "ru": "1 300 × 800 мм" }, "src": "S1#L80", "conf": "verified" },
+        { "label": { "en": "Motor", "ro": "Motor", "ru": "Двигатель" },
+          "value": { "en": "12 V / 1.5 kW DC", "ro": "12 V / 1,5 kW DC", "ru": "12 В / 1,5 кВт, пост. ток" }, "src": "S2#52", "conf": "verified" },
+        { "label": { "en": "Battery", "ro": "Baterie", "ru": "Аккумулятор" },
+          "value": { "en": "100 Ah", "ro": "100 Ah", "ru": "100 А·ч" }, "src": "S2#52", "conf": "verified" },
+        { "label": { "en": "Wheels", "ro": "Roți", "ru": "Колёса" },
+          "value": { "en": "Ø150 mm", "ro": "Ø150 mm", "ru": "Ø150 мм" }, "src": "S2#52", "conf": "verified" },
+        { "label": { "en": "Net weight", "ro": "Greutate netă", "ru": "Собственный вес" },
+          "value": { "en": "280 kg", "ro": "280 kg", "ru": "280 кг" }, "src": "S2#52", "conf": "verified" }
+      ]
+    },
+    {
+      "heading": {
+        "en": "2. Same capacity, different lift height",
+        "ro": "2. Aceeași capacitate, înălțimi diferite",
+        "ru": "2. Одна грузоподъёмность — разные высоты"
+      },
+      "columns": [
+        { "label": { "en": "3 m model (this offer)", "ro": "Model 3 m (această ofertă)", "ru": "Модель 3 м (данное предложение)" } },
+        { "label": { "en": "0.9 m model", "ro": "Model 0,9 m", "ru": "Модель 0,9 м" } },
+        { "label": { "en": "1.5 m model", "ro": "Model 1,5 m", "ru": "Модель 1,5 м" } }
+      ],
+      "rows": [
+        { "label": { "en": "Rated capacity", "ro": "Capacitate nominală", "ru": "Грузоподъёмность" },
+          "cells": [{ "en": "500 kg", "ro": "500 kg", "ru": "500 кг" }, { "en": "500 kg", "ro": "500 kg", "ru": "500 кг" }, { "en": "500 kg", "ro": "500 kg", "ru": "500 кг" }],
+          "src": "S2#52/46/48", "conf": "verified" },
+        { "label": { "en": "Max. platform height", "ro": "Înălțime maximă platformă", "ru": "Макс. высота платформы" },
+          "cells": [{ "en": "3,000 mm", "ro": "3.000 mm", "ru": "3 000 мм" }, { "en": "900 mm", "ro": "900 mm", "ru": "900 мм" }, { "en": "1,500 mm", "ro": "1.500 mm", "ru": "1 500 мм" }],
+          "src": "S2#52/46/48", "conf": "verified" },
+        { "label": { "en": "Battery", "ro": "Baterie", "ru": "Аккумулятор" },
+          "cells": [{ "en": "100 Ah", "ro": "100 Ah", "ru": "100 А·ч" }, { "en": "80 Ah", "ro": "80 Ah", "ru": "80 А·ч" }, { "en": "80 Ah", "ro": "80 Ah", "ru": "80 А·ч" }],
+          "src": "S2#52/46/48", "conf": "verified" },
+        { "label": { "en": "Motor", "ro": "Motor", "ru": "Двигатель" },
+          "cells": [{ "en": "1.5 kW", "ro": "1,5 kW", "ru": "1,5 кВт" }, { "en": "1.2 kW", "ro": "1,2 kW", "ru": "1,2 кВт" }, { "en": "1.2 kW", "ro": "1,2 kW", "ru": "1,2 кВт" }],
+          "src": "S2#52/46/48", "conf": "verified" },
+        { "label": { "en": "Wheels", "ro": "Roți", "ru": "Колёса" },
+          "cells": [{ "en": "Ø150 mm", "ro": "Ø150 mm", "ru": "Ø150 мм" }, { "en": "Ø125 mm", "ro": "Ø125 mm", "ru": "Ø125 мм" }, { "en": "Ø125 mm", "ro": "Ø125 mm", "ru": "Ø125 мм" }],
+          "src": "S2#52/46/48", "conf": "verified" },
+        { "label": { "en": "Net weight", "ro": "Greutate netă", "ru": "Собственный вес" },
+          "cells": [{ "en": "280 kg", "ro": "280 kg", "ru": "280 кг" }, { "en": "120 kg", "ro": "120 kg", "ru": "120 кг" }, { "en": "140 kg", "ro": "140 kg", "ru": "140 кг" }],
+          "src": "S2#52/46/48", "conf": "verified" }
+      ]
+    }
+  ],
+  "prices": {
+    "heading": { "en": "3. Price", "ro": "3. Preț", "ru": "3. Цена" },
+    "head": { "en": "1 unit — USD", "ro": "1 unitate — USD", "ru": "1 единица — USD" },
+    "items": [
+      { "label": { "en": "EXW, our works in Hebei, China", "ro": "EXW, fabrica noastră, Hebei, China", "ru": "EXW, наш завод, Хэбэй, Китай" },
+        "amount": { "en": "1,248.28", "ro": "1.248,28", "ru": "1 248,28" }, "src": "D1 (S2#52 × 1.72 ÷ 6.6140)", "conf": "derived" }
+    ],
+    "note": {
+      "en": "Price includes the export wooden case. China inland transport and export clearance are not included in EXW. Ocean freight, insurance and import duties are not included.",
+      "ro": "Prețul include lada de lemn pentru export. Transportul intern în China și vama de export nu sunt incluse în EXW. Transportul maritim, asigurarea și taxele de import nu sunt incluse.",
+      "ru": "Цена включает экспортную деревянную обрешётку. Внутренняя перевозка по Китаю и экспортное оформление в EXW не входят. Морской фрахт, страхование и импортные пошлины не входят."
+    }
+  },
+  "lists": [
+    {
+      "heading": { "en": "4. Terms", "ro": "4. Condiții", "ru": "4. Условия" },
+      "items": [
+        { "en": "Warranty: 12 months, hydraulic pump and structural frame", "ro": "Garanție: 12 luni, pompă hidraulică și cadru structural", "ru": "Гарантия: 12 месяцев, гидравлический насос и несущая рама" },
+        { "en": "Price valid until 15 November 2026", "ro": "Preț valabil până la 15 noiembrie 2026", "ru": "Цена действительна до 15 ноября 2026 г." },
+        { "en": "Payment: Trade Assurance or T/T", "ro": "Plata: Trade Assurance sau T/T", "ru": "Оплата: Trade Assurance или T/T" },
+        { "en": "Specifications not listed here are confirmed in writing before order", "ro": "Specificațiile care nu apar aici se confirmă în scris înainte de comandă", "ru": "Характеристики, не указанные здесь, подтверждаются письменно до заказа" }
+      ]
+    }
+  ],
+  "footer": {
+    "left": {
+      "en": "ATS INTERNATIONAL TRADING | Export sales: Cooper | cooper.c@atstrading.cn | +86 152 8265 1307",
+      "ro": "ATS INTERNATIONAL TRADING | Vânzări export: Cooper | cooper.c@atstrading.cn | +86 152 8265 1307",
+      "ru": "ATS INTERNATIONAL TRADING | Экспортные продажи: Cooper | cooper.c@atstrading.cn | +86 152 8265 1307"
+    },
+    "right": { "en": "Page {page}", "ro": "Pagina {page}", "ru": "Стр. {page}" }
+  }
+}

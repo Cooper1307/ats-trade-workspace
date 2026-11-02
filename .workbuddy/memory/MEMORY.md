@@ -24,7 +24,7 @@
 12. **哥国关税**：<200 USD 申报货值免 10% 关税与 19% IVA。
 13. **对客沟通风格**：B2B-Casual-Mobile-Texting —— 全小写西班牙语、自然间距、句末不加僵硬标点、合伙人语气。
 
-## 单据资产索引（`05_单据/`）
+## 单据资产索引（`11_单据/`）
 `PI-ATS-20261013-CO01_Ascender_Ingenieria.pdf`（+`-R1` 修订版）｜`ATS-CO-20261009-FM01_Ascender_Otis.pdf`｜`ATS-CO-20261013-FM02_Ascender_Ruedas_6204.pdf`｜`ATS-CO-20261013-FM03_Ascender_Makro_SJEC.pdf`｜`PI-ATS-20261010-IT01-HTC1000.pdf`｜`RUT ACTUALIZADO.pdf`。
 
 ## 产品线

@@ -4,8 +4,11 @@ workspace = "ats-trade"
 project = "ats-trade-workspace"
 
 [briefing]
-inject_on_session_start = "true"
-max_chars = 3000
+# 2026-10-29 关闭自动注入：briefing 会把"上一个未结束会话"的碎片带进每个新对话，
+# 与 .codebuddy/memory/ 和 CODEBUDDY.md 形成三套并行记忆，互相打架。
+# 需要时手动调：max_chars 已压到 800，改 inject_on_session_start = "true" 即可临时开启。
+inject_on_session_start = "false"
+max_chars = 800
 
 [profile]
 # Keep business and client memory out of the cross-project profile.

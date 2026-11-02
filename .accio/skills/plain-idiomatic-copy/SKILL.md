@@ -106,13 +106,13 @@ description: >-
 
 ```powershell
 # 对客成品（禁用词 = FAIL）
-python .codebuddy\skills\plain-idiomatic-copy\scripts\copy_lint.py --dir "05_单据\ATS_Fabian_20261013" --glob "PI-*.pdf" --lang auto --budget pi
+python .codebuddy\skills\plain-idiomatic-copy\scripts\copy_lint.py --dir "11_单据\ATS_Fabian_20261013" --glob "PI-*.pdf" --lang auto --budget pi
 
 # 内部审阅件（禁用词降为 WARN；双语对照件加 --allow-bilingual）
-python .codebuddy\skills\plain-idiomatic-copy\scripts\copy_lint.py "05_单据\...\17_发Fabian邮件内部审阅草稿_呈送Max_20261028.md" --lang es --scope internal --allow-bilingual --budget mail
+python .codebuddy\skills\plain-idiomatic-copy\scripts\copy_lint.py "11_单据\...\17_发Fabian邮件内部审阅草稿_呈送Max_20261028.md" --lang es --scope internal --allow-bilingual --budget mail
 
 # 中文件
-python .codebuddy\skills\plain-idiomatic-copy\scripts\copy_lint.py "05_单据\...\10_内部中文审校版PI_....html" --lang zh --scope internal
+python .codebuddy\skills\plain-idiomatic-copy\scripts\copy_lint.py "11_单据\...\10_内部中文审校版PI_....html" --lang zh --scope internal
 ```
 
 脚本检查项：词数/字符数 · 超长句 · 禁用词 · 绝对化词 · 术语混用（DAP/FOB/CIF/DDP）· 双语混排（外语件里出现整段中文）· 句均词长。

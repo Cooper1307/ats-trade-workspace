@@ -44,6 +44,7 @@ description: >-
 5. **量词短语化**：并列参数用 `·` 分隔成短语而非整句（`J619001A201B · die-cast aluminum · yellow border, 3 sides · 30°`）。
 6. **金额不写装饰尾数**（2026-10-28 用户定，对外对内都适用）：`420.00` → `420`、`76.00` → `76`；本身有实小数的照写（`1,288.49`、`98.58`、`1,807.07`、`450.50`）；同一份文件内行项与合计风格必须统一；已发给买家/已上传平台/已收款的老单证**不回头改**。整元金额的大写行可写 `AND NO CENTS`。Excel 等计算文件保留两位小数格，不算交流文本。
 7. **改完必须体检**：跑 `scripts/copy_lint.py` + 目检渲染图；只看"替换成功"不算完成。
+8. **工程图/图纸标注的例外与补充**（2026-10-30）：图纸格位文字**不受**"整页 ≤500 词、单句 ≤25 词"约束——一个格位就是一句标签（如 `LEVEL SENSORS` / `LÍMITE FINAL SUP. (NC)`）；但 **①同一图内同一概念只用一个词**（不许 EN 用 `DOOR INTERLOCK`、ES 用 `ENCLAVAMIENTO PUERTA` 而别处又出现 `DOOR LOCK`）；**②三语术语与工程规范一致**（限位=limit/límite final、检修=inspection/inspección、光幕=light curtain/cortina de luz、平层=leveling/nivelación、到站=arrival/llegada）；**③金额不写装饰零尾**；**④窄格放不下时自动降字号或改短版，但不许换词义**。图纸改版流程见 `wiring-diagram-i18n`。
 
 ---
 
@@ -107,13 +108,13 @@ description: >-
 
 ```powershell
 # 对客成品（禁用词 = FAIL）
-python .codebuddy\skills\plain-idiomatic-copy\scripts\copy_lint.py --dir "05_单据\ATS_Fabian_20261013" --glob "PI-*.pdf" --lang auto --budget pi
+python .codebuddy\skills\plain-idiomatic-copy\scripts\copy_lint.py --dir "11_单据\ATS_Fabian_20261013" --glob "PI-*.pdf" --lang auto --budget pi
 
 # 内部审阅件（禁用词降为 WARN；双语对照件加 --allow-bilingual）
-python .codebuddy\skills\plain-idiomatic-copy\scripts\copy_lint.py "05_单据\...\17_发Fabian邮件内部审阅草稿_呈送Max_20261028.md" --lang es --scope internal --allow-bilingual --budget mail
+python .codebuddy\skills\plain-idiomatic-copy\scripts\copy_lint.py "11_单据\...\17_发Fabian邮件内部审阅草稿_呈送Max_20261028.md" --lang es --scope internal --allow-bilingual --budget mail
 
 # 中文件
-python .codebuddy\skills\plain-idiomatic-copy\scripts\copy_lint.py "05_单据\...\10_内部中文审校版PI_....html" --lang zh --scope internal
+python .codebuddy\skills\plain-idiomatic-copy\scripts\copy_lint.py "11_单据\...\10_内部中文审校版PI_....html" --lang zh --scope internal
 ```
 
 脚本检查项：词数/字符数 · 超长句 · 禁用词 · 绝对化词 · 术语混用（DAP/FOB/CIF/DDP）· 双语混排（外语件里出现整段中文）· 句均词长。

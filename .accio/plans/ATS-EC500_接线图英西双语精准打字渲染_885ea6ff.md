@@ -27,7 +27,7 @@ overview: 基于实测校准的 1024×655 清除版底图，用 Python Pillow �
 - **图版渲染**：Python 3 + Pillow（沿用现有 `tools/render_ec500_diagram.py`，零新增依赖），Windows 字体 `C:\Windows\Fonts\arialbd.ttf`
 - **PDF 生成**：reportlab 5.0.1（`platypus` 流式排版 + `canvas` 页眉页脚），字体注册 `C:\Windows\Fonts\arial.ttf` / `arialbd.ttf` / `ariali.ttf`
 - **PDF 校验**：pypdf 6.16.2（页数/文本回读）、PyMuPDF 1.26.4（逐页渲染成图做目检）
-- **既有先例**：`04_对外交付/D&S_DriveWheel_ATS-DW100-280/ATS-DW100-280_Carriage_Drive_Wheel_Specification.pdf`（A4 612×792pt，标题栏 + 页脚 + `PROPRIETARY & CONFIDENTIAL` 体例）；工作区 `tools/md2pdf.py`、`tools/export_card_pdf.py`
+- **既有先例**：`10_对外交付/D&S_DriveWheel_ATS-DW100-280/ATS-DW100-280_Carriage_Drive_Wheel_Specification.pdf`（A4 612×792pt，标题栏 + 页脚 + `PROPRIETARY & CONFIDENTIAL` 体例）；工作区 `tools/md2pdf.py`、`tools/export_card_pdf.py`
 
 ## 实施策略
 
@@ -102,7 +102,7 @@ overview: 基于实测校准的 1024×655 清除版底图，用 Python Pillow �
 │   ├── ATS-EC500_Wiring_Diagram_ES.png  # [改] 重出（含门组数字重排）
 │   ├── 渲染报备_ATS-EC500_双语接线图_20261021.md  # [改] 升 v1.7：门组重排记录 + PDF 交付记录
 │   └── ATS-EC500_Wiring_Manual_EN-ES.pdf  # [新] 合订说明书（主交付物）
-└── 04_对外交付/ATS-EC500_Wiring_Manual_EN-ES_20261022/
+└── 10_对外交付/ATS-EC500_Wiring_Manual_EN-ES_20261022/
     ├── ATS-EC500_Wiring_Manual_EN-ES.pdf  # [新] 对外交付副本
     └── README.md                          # [新] 交付清单：内容构成、适用客户、禁改说明
 ```

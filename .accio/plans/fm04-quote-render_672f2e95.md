@@ -1,6 +1,6 @@
 ---
 name: fm04-quote-render
-overview: 按用户提供的全量规范，克隆 FM03 调优好的单页 CSS，生成 ATS-CO-20261019-FM04（巴兰基亚公立学校蒂森克虏伯 325kg 残障液压升降平台改造急修包）正式商业报价单：单页 A4 HTML 源 + PDF 落盘 05_单据/，并在 export_pi_pdf.py 增加 fm04 校验档，交付前跑数值复算、R1-R15 审核与整页渲染目检。
+overview: 按用户提供的全量规范，克隆 FM03 调优好的单页 CSS，生成 ATS-CO-20261019-FM04（巴兰基亚公立学校蒂森克虏伯 325kg 残障液压升降平台改造急修包）正式商业报价单：单页 A4 HTML 源 + PDF 落盘 11_单据/，并在 export_pi_pdf.py 增加 fm04 校验档，交付前跑数值复算、R1-R15 审核与整页渲染目检。
 todos:
   - id: build-html
     content: 克隆 FM03 骨架生成 FM04 单页 HTML，逐字注入规范内容并内嵌 logo/签名
@@ -40,7 +40,7 @@ todos:
 
 - **报价依据（第一部分，对内账本）仅作上下文**：硬件底价合计 ￥1,545.00 + 空运实付 ￥945 = 总支出 ￥2,490（约 $372.20）；汇率口径 1 USD = 6.69 CNY（买家承诺口径）。**严禁进入任何对外文件**。
 - **内容以第三部分 1:1 单页版渲染文本为权威源，逐字注入**：抬头（ATS INTERNATIONAL TRADING + 中文法定名 + Cooper 联系方式）、单据参数（ATS-CO-20261019-FM04 / 19 Oct 2026 / 15 días calendario / vence 03 Nov 2026）、买卖双方双栏（NIT 901318254-9、Usuario aduanero 22 / 23、CR 13 15 A 05 Barranquilla CP 080001）、6 行明细（KD700-2T-4.0GB 变频器 $195.85 / 3 层控制板 $58.25 / 3 套带钥匙 LOP $24.85×3=$74.55 / COP $42.25 / CHINT 接触器包 $51.80 / 国际空运 $194.15，HS CODE 列照录 `(for ref.)`）、TOTAL 616.85、SAY 大写、4 条技术与法律条款、PAGO 区块、双签区（ATS 侧 Shujun Tan -- CEO）、DIAN 免责 footer。
-- **落盘指引**：`tools/export_pi_pdf.py` 增加 `--profile=fm04`，克隆此前调优好的单页 CSS；生成 `05_单据/ATS-CO-20261019-FM04_Ascender_Colegio_Kit.pdf`（单页 A4，约 160KB）；闭环核验合计 $616.85、签名栏、买方地址逐字。
+- **落盘指引**：`tools/export_pi_pdf.py` 增加 `--profile=fm04`，克隆此前调优好的单页 CSS；生成 `11_单据/ATS-CO-20261019-FM04_Ascender_Colegio_Kit.pdf`（单页 A4，约 160KB）；闭环核验合计 $616.85、签名栏、买方地址逐字。
 
 ## Product Overview
 
@@ -56,10 +56,10 @@ todos:
 
 ## Tech Stack Selection
 
-- **渲染载体**：静态单页 HTML（克隆 `05_单据/ATS-CO-20261013-FM03_Ascender_Makro_SJEC.html` 的 `@page A4` + `zoom: .90` 调优 CSS），不引入新框架
+- **渲染载体**：静态单页 HTML（克隆 `11_单据/ATS-CO-20261013-FM03_Ascender_Makro_SJEC.html` 的 `@page A4` + `zoom: .90` 调优 CSS），不引入新框架
 - **PDF 导出**：`tools/export_pi_pdf.py`（Chrome headless `--print-to-pdf`，每次全新临时 profile 防缓存），零新增依赖
 - **校验**：PyMuPDF（fitz）页数/文本哨兵/图像渲染尺寸检查；`--profile=fm04` 复用现有 PROFILES 机制
-- **资产**：`05_单据/_assets/ATS_logo.png`、`ATS_signature.png`（base64 内嵌，与 FM03 同款 data URI）
+- **资产**：`11_单据/_assets/ATS_logo.png`、`ATS_signature.png`（base64 内嵌，与 FM03 同款 data URI）
 
 ## Implementation Approach
 
@@ -98,7 +98,7 @@ graph LR
 
 ```
 d:/MyData/projects/01-活跃项目/07_外贸业务/
-├── 05_单据/
+├── 11_单据/
 │   ├── ATS-CO-20261019-FM04_Ascender_Colegio_Kit.html   # [NEW] 单页 HTML 源。克隆 FM03 CSS；抬头/右栏参数/双栏/6 行明细表/conditions/pay/双签/footer 全部按规范第三部分逐字注入；logo 与签名 base64 内嵌；严禁出现任何内部账本数字
 │   ├── ATS-CO-20261019-FM04_Ascender_Colegio_Kit.pdf    # [NEW] Chrome headless 导出单页 A4，约 160KB
 │   ├── _qc/FM04_20261019/*.png                          # [NEW] 交付前整页渲染目检图（数值+版式双查）

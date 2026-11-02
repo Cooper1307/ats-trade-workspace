@@ -6,7 +6,7 @@
     python tools/fill_pi_from_template.py
 
 设计要点：
-- 母版只读加载，绝不覆写；输出写到 05_单据 下新文件。
+- 母版只读加载，绝不覆写；输出写到 11_单据 下新文件。
 - 只改单元格"值"，不动合并区/列宽/字体/边框，最大限度保留母版版式。
 - 保留抬头 LOGO（锚点在首行的图），删除母版中与本单无关的产品图。
 """
@@ -20,7 +20,7 @@ TEMPLATE = os.path.join(
     ROOT,
     r"01_原始素材\ATS-JOY-离职文件整理\报价单\叉车报价\意大利\PDC\ATS20260511.xlsx",
 )
-OUTPUT = os.path.join(ROOT, "05_单据", "Ascender", "01_形式发票PI", "未加价版_切勿发送", "首版样板_251.50_无踏板", "PI-ATS-20261005-CO01_Ascender_Ingenieria.xlsx")
+OUTPUT = os.path.join(ROOT, "11_单据", "Ascender", "01_形式发票PI", "未加价版_切勿发送", "首版样板_251.50_无踏板", "PI-ATS-20261005-CO01_Ascender_Ingenieria.xlsx")
 
 SELLER = (
     "ATS INTERNATIONAL TRADING\n"

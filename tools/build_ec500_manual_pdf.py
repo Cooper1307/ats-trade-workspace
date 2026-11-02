@@ -2,8 +2,8 @@
 # -*- coding: utf-8 -*-
 """ATS-EC500 双语接线图 + 说明书 + 联系方式 合订 PDF 生成器
 
-输入：01_原始素材/202610091718fabian/PCB上品/ 下两张成图（EN / ES）
-输出：04_对外交付/ATS-EC500_Wiring_Manual_EN-ES_20261022/ATS-EC500_Wiring_Manual_EN-ES_20261022.pdf
+输入：10_对外交付/ATS-EC500_FSZ6_Wiring_Diagram_20261029/04_图片交付/ 下两张成图（EN / ES）
+输出：同项目 05_PDF交付/ATS-EC500_Wiring_Manual_EN-ES.pdf
 
 版式沿用同品牌既有规格书体例（Arial 字体 / ATS 抬头 / 文档号 / SHEET n OF m / 页脚联系方式）。
 正文全部可检索（reportlab 文本流绘制，不烤成图片）。
@@ -24,11 +24,12 @@ from reportlab.pdfgen import canvas
 # ------------------------------------------------------------------ 路径
 HERE = os.path.dirname(os.path.abspath(__file__))
 WS = os.path.normpath(os.path.join(HERE, '..'))
-SRC_DIR = os.path.join(WS, '01_原始素材', '202610091718fabian', 'PCB上品')
-OUT_DIR = os.path.join(WS, '04_对外交付', 'ATS-EC500_Wiring_Manual_EN-ES_20261022')
+PROJECT_DIR = os.path.join(WS, '10_对外交付', 'ATS-EC500_FSZ6_Wiring_Diagram_20261029')
+SRC_DIR = os.path.join(PROJECT_DIR, '04_图片交付')
+OUT_DIR = os.path.join(PROJECT_DIR, '05_PDF交付')
 EN_PNG = os.path.join(SRC_DIR, 'ATS-EC500_Wiring_Diagram_EN.png')
 ES_PNG = os.path.join(SRC_DIR, 'ATS-EC500_Wiring_Diagram_ES.png')
-PDF_NAME = 'ATS-EC500_Wiring_Manual_EN-ES_20261022.pdf'
+PDF_NAME = 'ATS-EC500_Wiring_Manual_EN-ES.pdf'
 
 # ------------------------------------------------------------------ 品牌与文档信息
 BRAND = 'ATS INTERNATIONAL TRADING'

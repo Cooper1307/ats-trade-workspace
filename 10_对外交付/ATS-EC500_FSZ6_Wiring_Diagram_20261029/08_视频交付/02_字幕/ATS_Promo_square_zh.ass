@@ -1,0 +1,21 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1080
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Main,Microsoft YaHei,40,&H00FFFFFF,&H00FFFFFF,&H00000000,&H80000000,-1,0,0,0,100,100,0,0,1,4,2,2,70,70,110,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,00:00:00.000,00:00:04.950,Main,,0,0,0,,在 ATS，我们提供的不只是成品。
+Dialogue: 0,00:00:04.950,00:00:07.850,Main,,0,0,0,,对于复杂的电梯项目，\N我们提供您所需的专用零部件。
+Dialogue: 0,00:00:07.850,00:00:12.620,Main,,0,0,0,,比如，这就是我们的电梯控制板，\N面向五层家用电梯。
+Dialogue: 0,00:00:12.620,00:00:18.120,Main,,0,0,0,,每一块板件，\N我们都会对照目标电梯的铭牌进行核验。
+Dialogue: 0,00:00:18.120,00:00:21.220,Main,,0,0,0,,无论何种机电设备，\NATS 都能提供对应的解决方案。
+Dialogue: 0,00:00:21.220,00:00:27.510,Main,,0,0,0,,如果您对贵国的设备有任何疑问，欢迎随时咨询。
+Dialogue: 0,00:00:27.510,00:00:32.920,Main,,0,0,0,,如果当地找不到某个部件，\N请联系我们，我们可以提供专业方案。
+Dialogue: 0,00:00:32.920,00:00:35.520,Main,,0,0,0,,ATS INTERNATIONAL TRADI\NNG\Ncooper.c@atstrading.\Ncn · www.atstrading.cn

@@ -1,7 +1,7 @@
 # 工作区 Skill 索引与调用说明
 
 > 本文件是 `.codebuddy/skills/` 的**总目录**，回答三个问题：有哪些技能、什么场景用哪个、怎么引用。
-> 建档：2026-10-16 ｜ 最近更新：2026-10-28（新增 `plain-idiomatic-copy` 简明地道门禁、`chat-voice-mirror` 语气镜像、`deal-folder-hygiene` 目录一屏化）
+> 建档：2026-10-16 ｜ 最近更新：2026-11-02（新增 `asset-desensitization-preflight` 外发脱敏与反跳单门禁；补建空目录 `ats-b2b-memory` 路由技能）
 
 ## 一、技能是怎么被调用的
 
@@ -33,12 +33,16 @@
 | `safe-command-guard` | **安全命令白名单闸门**：PreToolUse hook 每条命令判定 `allow/ask/deny`，红线不可覆盖；`scctl.py` 做增删改查 + 判定解释 + 日志审计 | 「白名单」「自动放行」「为什么这条要我确认」「命令被拒」「查命令日志」 |
 | `commitment-guard` | **利益承诺拦截闸门（常开）**：任何涉及钱/货/税/期/责/权的对客表述先拦截——三步流（亮牌+测算+权限 → 两个替代方案 → 授权后带有效期与调整机制）、五条硬禁、`【承诺核对】`块、发前六问；含已授权白名单与两份可移植浓缩版（ChatGPT/Claude/Gemini、AGENTS.md/.cursorrules） | 要发「运费我出」「税点我承担」「给他免了」「保证几天到门」「清关包过」「这单开票怎么开」，或起草任何含价格让步/账期/赔付/时效承诺的消息、PI、报价单 |
 | `deal-folder-hygiene` | **单据目录「一屏化」整理**：三段式（现行件 + `00_索引_README.md` + `_历史/` 只移不删）、索引四段模板、迁移三铁律、门禁两条自检（根目录白名单 / PDF 落后于 HTML 源）；附开单骨架脚本 `scripts/scaffold_deal_folder.py` | 用户说「文件太多太乱」「减少核验成本」「整理/归档目录」；每开一单新建目录时 |
+| `inquiry-preflight-guard` | **询盘报价前的「产品身份核验」门禁**：P1 认品（看图与 `Lift Drive/Actuation` 属性，不看标题）→ P2 商品页/工厂表/报价单三方对账 → P3 报价与页面展示价差额倍数预警（>1.2 停、>1.5 必停）→ P4 客户质疑时先回查再开口（禁 "outdated/旧价/系统错误"）；含内部汇报纪律（对老板一句话不用表格）与产品身份卡抽取脚本 `scripts/product_identity_card.py` | 收到询盘、要报价、客户说「你页面价不是这个数」、要判断手动还是电动时 |
+| `supplier-anonymity-guard` | **对外文件「源头厂家信息隔离」门禁**：七条红线（文件名/拼音厂名、"our supplier/factory price"措辞、厂址电话、源表行号、PDF与Excel元数据、页眉水印、把贸易商写成工厂）；标准替换写法对照；外发五步与 ATS 命名规范；附红线扫描脚本 `scripts/anonymity_lint.py`（扫文件名+正文+PDF元数据+Excel属性） | 用户说「不要体现厂家」「不要出现供应商」「脱敏」「隔离」「外发文件」「封装成 skill」；任何 PDF/Excel/图片/报价表要发给买家前 |
+| `asset-desensitization-preflight` | **外发资产脱敏与反跳单前置门禁（Priority #1）**：A/B/C 三级处置（A 国际大牌保留 Logo 但**物理切除封底联系方式与二维码** / B 同行代工厂水印 100% 抹除 / C 自研中立件冠名 `ATS`）；转国内厂家前必裁买家实拍图的姓名·设备·时间戳；**三级寻源顺序**（产业带原厂或总代 → 产地本地源头厂 → 贸易商仅套件号）；附自检脚本 `scripts/desensitization_lint.py`（EXIF / 带上下文电话 / 非白名单邮箱 / 海外人名 / 设备水印 / 时间戳 / 关系措辞，err 即不得外发） | 用户说「脱敏」「裁图」「水印」「外发」「发给工厂」「买家照片实拍图」「询价」「找厂家寻源」「防跳单」「防坐地起价」；任何图纸、画册、参数图、视频、照片、报价表对外或转厂前 |
+| `verified-spec-delivery` | **对外规格书「只输出已确认数据」闸门**：五级归类（verified/derived/inferred/unconfirmed/fabricated）、来源编号规范 S1–S4/D1、未确认项一律不渲染、多语种一页一语、单页与目检断言；附闸门脚本 `scripts/spec_fact_gate.py`（manifest → 校验 → 多语种 HTML → PDF）+ 三语术语表 + 两种 manifest 范例 | 用户说「不要输出没有确认过的东西」「这条数据哪来的」「参数来源何在」「重新出一版干净的」「翻成客户母语」；发任何规格书 / 型号总表 / 报价 PDF 前 |
 
 ### B. 上架与素材链路
 
 | 技能 | 用途 | 何时用 |
 | :--- | :--- | :--- |
-| `listing-ops-workflow` | **上架运营编排层**：供应商素材 → 可上架，调用下面三个兄弟技能 | 新产品线从 0 到上架 |
+| `listing-ops-workflow` | **上架运营编排层**：素材/后台草稿 → 可发布商品，七阶段（含 §零 常驻交付标准：A–D 置信度、18 语种、参数表重制、区域定价、索引收口） | 任何发品、后台草稿优化、标题/属性、国别定价 |
 | `alibaba-listing-guard` | 上架信息核验与填报：矛盾排查、标题、卖点、FAQ 8 条、填报清单 | 上传产品素材后要出上架方案 |
 | `image-edit-brief` | 改图指令翻译器 + 平台图片合规规格 | 上传主图/详情图说要「改图」「写成 prompt」 |
 | `image-prompt-guide` | **AI 图像生成与全场景视觉工程**：37 个全量场景指导库（白底图/去水印/文字修改/SKU换色/PDP详情页/技术图/平台规范） | 提示词工程、AI 生图、图生图编辑、电商套图制作 |
@@ -70,7 +74,7 @@
 | 技能 | 用途 | 何时用 |
 | :--- | :--- | :--- |
 | `ats-alibaba-kb` | 阿里生意助手知识库语料 + 统一商务口径（交期/付款/质保/免运费）。**正本在 `implementation/`** | 生成知识库条目、导出 Excel、核对对外口径 |
-| `ats-b2b-memory` | 业务线底牌与在谈项目状态总入口，路由到 `03_distilled/ATS业务交接档案/` 四份档案 | 提到具体客户/供应商/货代，或要「接续上次那条线」 |
+| `ats-b2b-memory` | 业务线底牌与在谈项目状态总入口，路由到 `03_distilled/ATS业务交接档案/` **01–07 号档案** | 提到具体客户/供应商/货代，或要「接续上次那条线」 |
 
 ### E. 商机甄别与客户开发
 
@@ -128,7 +132,11 @@
 | 买家发来 .dwg 图纸，要读里面的文字/坐标/翻译 | `dwg-cad-read` |
 | 起草一份对外方案，要求不像 AI 写的 | `match-my-writing-style` + `humanize` |
 | PI / 报价单要「简单地道、字数少、别像合同翻译腔」 | `plain-idiomatic-copy`（改完跑 `scripts/copy_lint.py`） |
+| 接线图/图纸要三语化、要交 CAD 或要脱敏 | `wiring-diagram-i18n`（素材三件套缺一即先要路径；实拍定顺序、原图定措辞） |
+| 要一份素材路径，但我不确定它在哪 | `evidence-first-no-guess`（只报实测路径与"缺什么、放哪里"） |
 | 给客户写 WhatsApp / IM 话术，怕"不像我们说话" | `chat-voice-mirror`（先读聊天记录提语气指纹）→ `b2b-casual-mobile-texting` |
+| 图纸/画册/照片要外发，或要把买家实拍图发给工厂询价 | `asset-desensitization-preflight`（先判 A/B/C 级，裁姓名·设备·时间戳水印）→ 再跑 `scripts/desensitization_lint.py` |
+| 找厂家、问底价、问件号 | `asset-desensitization-preflight` §5 三级寻源（不跳级）→ 报价前先锁底价 |
 | 单据目录太乱、不知道哪份是现行版 | `deal-folder-hygiene`（`00_索引_README.md` + `_历史/` 归档） |
 | 核实某个 HS Code / 汇率 / 平台费率 | `web-verify`；**汇率固定走** `fx-chinamoney` |
 | 把长文蒸馏成 SOP | `distill` |
@@ -146,6 +154,6 @@
 
 - [x] ~~给 `ai-studio-handoff` 与 `listing-ops-workflow` 补 `description` frontmatter~~ — **已完成（2026-10-16）**，两个技能现可自动触发。
 - [ ] `03_distilled/ATS业务交接档案/` 含供应商底价与客户身份信息原值，当前在 Git 仓库内。若要更严格，可整体移入 `_私密_勿入库/`（已 gitignore）。
-- [ ] `match-my-writing-style` 的 `style_card.md` §5 列出两个待补项：个人句长/用词统计画像、中文口头表达特征。需要时从 `04_对外交付/` 与历史中文对话取样补。
+- [ ] `match-my-writing-style` 的 `style_card.md` §5 列出两个待补项：个人句长/用词统计画像、中文口头表达特征。需要时从 `10_对外交付/` 与历史中文对话取样补。
 - [x] ~~`ats-trade-skills/` 导出包内另有 `alibaba-compliance-guard` 与 `b2b-nre-pivot-and-pacing` 两个技能，主源里没有。~~ — **已补装（2026-10-16）**，见 §三 同日补装表。
 - [x] ~~把导出包为 `ai-studio-handoff`、`listing-ops-workflow` 补写的 frontmatter 同步回主源~~ — **已完成（2026-10-16）**。按约定**只取 frontmatter**；`diff` 校验后确认 `listing-ops-workflow` 主源正文比导出包多 2 行（编辑禁用脚本铁律），**保留主源正文**。

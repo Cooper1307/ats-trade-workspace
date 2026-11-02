@@ -24,7 +24,7 @@ from pathlib import Path
 import fitz
 
 ROOT = Path(__file__).resolve().parents[1]
-DOCS = ROOT / "05_单据"
+DOCS = ROOT / "11_单据"
 
 TARGETS = [
     ("DS_QUOTE", DOCS / "DS_CarWash" / "01_报价单" / "ATS_Formal_Quote_Drive_Wheel_DS.pdf", "DS_20261019"),

@@ -16,7 +16,7 @@ from xlwt import Alignment, Borders, Font, Pattern, Protection, XFStyle
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SRC = os.path.join(ROOT, '中领发票模板.xls')
-DST = os.path.join(ROOT, '05_单据', 'Ascender', '03_出运执行件', '中领发票_CO01-R1_包裹2_三菱梯级_20261024.xls')
+DST = os.path.join(ROOT, '11_单据', 'Ascender', '03_出运执行件', '中领发票_CO01-R1_包裹2_三菱梯级_20261024.xls')
 
 
 def parse_font_names(path):

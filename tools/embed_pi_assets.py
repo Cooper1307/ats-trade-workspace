@@ -4,7 +4,7 @@ PI HTML 版式与资产注入器（幂等，可重复执行）。
 
 负责三件事：
 1. 官网/执照口径的公司名文本补丁；
-2. 抬头 LOGO 与 Max 手写签名的 base64 内嵌（从 05_单据/_assets 读取）；
+2. 抬头 LOGO 与 Max 手写签名的 base64 内嵌（从 11_单据/_assets 读取）；
 3. 签字栏 .sign 的 CSS 与 HTML 结构（左右两栏 flex 列布局、底端对齐、右栏等高签字占位）。
 
 用法：
@@ -16,9 +16,9 @@ import sys
 from pathlib import Path
 
 ROOT = Path(r"D:\MyData\projects\01-活跃项目\07_外贸业务")
-DEFAULT_HTML = ROOT / "05_单据" / "Ascender" / "01_形式发票PI" / "未加价版_切勿发送" / "首版样板_251.50_无踏板" / "PI-ATS-20261005-CO01_Ascender_Ingenieria.html"
-LOGO = ROOT / r"05_单据\_assets\ATS_logo.png"
-SIGN = ROOT / r"05_单据\_assets\ATS_signature.png"
+DEFAULT_HTML = ROOT / "11_单据" / "Ascender" / "01_形式发票PI" / "未加价版_切勿发送" / "首版样板_251.50_无踏板" / "PI-ATS-20261005-CO01_Ascender_Ingenieria.html"
+LOGO = ROOT / r"11_单据\_assets\ATS_logo.png"
+SIGN = ROOT / r"11_单据\_assets\ATS_signature.png"
 
 # 公司英文名口径（2026-10-06 定案）：以「银行户名 / 阿里后台 / 历史模板」三方一致的
 # `ATS INTERNATIONAL TRADING` 为准；自拟的英文拼音实体名（WUHAN AITESI...）无外部依据且与

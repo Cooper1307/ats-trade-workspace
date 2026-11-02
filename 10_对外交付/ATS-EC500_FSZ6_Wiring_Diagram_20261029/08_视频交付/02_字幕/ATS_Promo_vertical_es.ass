@@ -1,0 +1,30 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Main,Microsoft YaHei,40,&H00FFFFFF,&H00FFFFFF,&H00000000,&H80000000,-1,0,0,0,100,100,0,0,1,4,2,8,70,70,200,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,00:00:00.050,00:00:04.030,Main,,0,0,0,,En ATS, suministramos algo más que\Nproductos terminados.
+Dialogue: 0,00:00:04.030,00:00:12.440,Main,,0,0,0,,Para las partes más complejas de un\Nproyecto, podemos proporcionar componentes\Nmuy específicos para cualquier dispositivo\Nelectrónico.
+Dialogue: 0,00:00:12.440,00:00:14.600,Main,,0,0,0,,Por ejemplo, este es nuestro cuadro de\Ncontrol de ascensor.
+Dialogue: 0,00:00:14.600,00:00:19.260,Main,,0,0,0,,Está indicada para ascensores domésticos\Nde cinco plantas y controla los\Ncomponentes de elevación.
+Dialogue: 0,00:00:19.260,00:00:23.200,Main,,0,0,0,,Uno de nuestros clientes está en el norte\Nde África.
+Dialogue: 0,00:00:23.200,00:00:27.310,Main,,0,0,0,,Nos contó que se había producido una\Navería dentro de su ascensor.
+Dialogue: 0,00:00:27.310,00:00:36.330,Main,,0,0,0,,La avería estaba dentro del ascensor, así\Nque toda la tienda dejó de funcionar\Nporque el ascensor quedó fuera de\Nservicio.
+Dialogue: 0,00:00:36.330,00:00:40.760,Main,,0,0,0,,Necesitaban el componente con urgencia,\Nasí que primero identificamos el problema\Nexacto.
+Dialogue: 0,00:00:40.760,00:00:48.220,Main,,0,0,0,,Después confirmamos que ese tipo de\Ncomponente podía fabricarse con las\Nespecificaciones requeridas.
+Dialogue: 0,00:00:48.220,00:00:51.180,Main,,0,0,0,,Así el cliente pudo resolver el problema.
+Dialogue: 0,00:00:51.180,00:00:59.670,Main,,0,0,0,,Ahora estamos comprobando este componente\Nfrente a la placa de datos del ascensor\Nque usa el cliente.
+Dialogue: 0,00:00:59.670,00:01:08.410,Main,,0,0,0,,ATS puede ofrecer una solución específica\Npara cualquier tipo de maquinaria\Neléctrica.
+Dialogue: 0,00:01:08.410,00:01:14.370,Main,,0,0,0,,Si tiene alguna pregunta sobre las\Nmáquinas de su país, hable con nosotros.
+Dialogue: 0,00:01:14.370,00:01:19.280,Main,,0,0,0,,Si no encuentra un componente en su\Nmercado, contáctenos.
+Dialogue: 0,00:01:19.280,00:01:22.160,Main,,0,0,0,,Podemos darle una solución profesional.
+Dialogue: 0,00:01:22.160,00:01:24.900,Main,,0,0,0,,Contáctenos si tiene alguna solicitud.\NGracias por vernos.
+Dialogue: 0,00:01:24.940,00:01:28.140,Main,,0,0,0,,ATS INTERNATIONAL TRADING\Ncooper.c@atstrading.cn · www.atstrading.cn

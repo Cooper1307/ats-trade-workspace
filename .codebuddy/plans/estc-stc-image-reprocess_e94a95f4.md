@@ -84,7 +84,7 @@ todos:
 │   ├── ats-stc90-vertical-01.jpg        # [NEW] 新水印
 │   ├── ats-stc90-tilting-02.jpg         # [NEW] 同上
 │   └── ats-stc90-flat-03.jpg            # [NEW] 同上
-└── 20261008_Patrick_车间升级DDP交付方案_双轨执行.md  # [MODIFY] 登记输出清单
+└── 10_对外交付/Patrick_ATS-SC50_crusher_IT_20261012/20261008_Patrick_车间升级DDP交付方案_双轨执行.md  # [MODIFY] 登记输出清单
 ```
 
 ## Agent Extensions

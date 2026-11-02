@@ -207,7 +207,7 @@ $$
 
 ```bash
 python .codebuddy/skills/alibaba-listing-guard/scripts/validate_price_rules.py --selftest
-python .codebuddy/skills/alibaba-listing-guard/scripts/validate_price_rules.py --scan "ATS商品列表_清洗版.csv" --out "04_审核记录/定价规则存量扫描_20260929.md"
+python .codebuddy/skills/alibaba-listing-guard/scripts/validate_price_rules.py --scan "03_distilled/data/ATS商品列表_清洗版.csv" --out "04_审核记录/定价规则存量扫描_20260929.md"
 ```
 
 | 校验项 | 实测结果 |

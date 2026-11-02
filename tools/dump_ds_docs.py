@@ -3,8 +3,8 @@ import io, sys, fitz
 from pathlib import Path
 
 ROOT = Path(r"D:\MyData\projects\01-活跃项目\07_外贸业务")
-DOCS = ROOT / "05_单据"
-OUT = ROOT / "05_单据" / "_qc" / "ds_text_dump.txt"
+DOCS = ROOT / "11_单据"
+OUT = ROOT / "11_单据" / "_qc" / "ds_text_dump.txt"
 
 buf = io.StringIO()
 for name in ["ATS_Formal_Quote_Drive_Wheel_DS.pdf", "ATS_PI_20261019_DS01.pdf"]:
