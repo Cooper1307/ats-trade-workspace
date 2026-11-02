@@ -8,7 +8,7 @@
   同项目 03_CAD交付/
       ATS-EC500_Wiring_EN.dxf / _ES.dxf / _ZH-EN双图层.dxf  + 各自 .pdf / .svg
 
-改造内容（与 00_索引_README.md §一 口径一致）：
+改造内容（与 00_索引.md §一 口径一致）：
   1. 新增 FRAME 图层：页眉（公司中英文名 + 文档名 + Rev）与页脚（地址 + Cooper 联系方式 + 双域名）
   2. 新增 FRAME 图层：ATS 标题行（标题含 DOMESTIC / DOMÉSTICO / 家用，呼应原图"家用梯控制器"）
   3. 新增 NOTE 图层：数字顺序说明（按钮组/门组 1空2345 以实拍板为准，CAD 几何未重排）

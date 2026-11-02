@@ -48,7 +48,7 @@ OLD_VALUES = ["1,798", "1,798.00", "89.51", "13.51",
 TRAILING_ZERO_RE = re.compile(r"\d[\d,]*\.00(?!\d)")
 # 根目录只应出现的现行件（其余应已移入 _历史/）
 ROOT_WHITELIST = (
-    "00_索引_README.md", "20_对客WhatsApp", "02_内部正式PI", "10_内部中文审校版PI",
+    "00_索引.md", "20_对客WhatsApp", "02_内部正式PI", "10_内部中文审校版PI",
     "PI-ATS-20261026-CO01-R2", "03_对外邮件", "15_阿里信保订单草案", "17_发Fabian",
     "18_飞书汇报谭总", "19_交付前核对清单", "CO01_订单财务核算与风险模型_new2",
     "ATS_Cooper_Business_Card_WhatsApp_Swiss.png",
