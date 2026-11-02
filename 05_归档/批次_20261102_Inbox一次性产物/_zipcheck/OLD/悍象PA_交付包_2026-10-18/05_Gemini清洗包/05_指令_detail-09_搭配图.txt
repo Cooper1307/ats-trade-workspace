@@ -1,0 +1,22 @@
+【指令 05 · 底图 05_detail-09_搭配图.jpg】
+建议输出名：ats-pa600-detail-mounts-clean.jpg
+用法：Gemini → 上传本图 → 粘贴下面整段英文 → 发送 → 保存为「建议输出名」。
+
+------------------------------------------------------------
+Edit this image as an image-to-image retouch (Edit mode, do not regenerate).
+Remove, and only remove, the following; inpaint each removed area with the local background:
+
+1. Top red header banner text: 可搭配各种吊运机.
+2. The four black Chinese pill badges on the combination photos: 搭配 墙壁支架, 搭配 单立柱,
+   搭配 室外吊运机, 搭配 龙门吊.
+3. The bottom section header: 产品实拍.
+4. Any brand logo / wordmark / watermark / shop name / QR code anywhere on the canvas, including any
+   small brand marks on the hoist bodies or brackets.
+
+Preservation: keep the four combination setups (wall bracket, single column, outdoor crane, gantry
+crane) and the three bottom "actual product" photos unchanged - same equipment, proportions, positions,
+lighting and layout. Do not add any new text, logo or element.
+
+Overall quality requirements: clean look, smooth edges, no residual glyphs, no ghost text, no seams,
+no invented detail. Output at 790 x 2252 pixels, same aspect ratio.
+------------------------------------------------------------

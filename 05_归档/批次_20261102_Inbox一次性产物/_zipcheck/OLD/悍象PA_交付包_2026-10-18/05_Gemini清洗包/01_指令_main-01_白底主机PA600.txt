@@ -1,0 +1,29 @@
+【指令 01 · 底图 01_main-01_白底主机PA600.jpg】
+建议输出名：ats-pa600-main-clean.jpg
+用法：Gemini → 上传本图 → 粘贴下面整段英文 → 发送 → 保存为「建议输出名」。
+备注：已实测通过（输出 1254×1254，比源更清）
+
+------------------------------------------------------------
+Edit this image as an image-to-image retouch (Edit mode, do not regenerate).
+Remove, and only remove, the following from the canvas:
+
+Region A - black specification label on the red motor housing, upper area of the body
+(roughly x 49%-77%, y 12%-24% of the 800x800 canvas): this whole black label contains an
+elephant-shaped brand logo, the Chinese wordmark 悍象, the Chinese title PA600 微型电动葫芦,
+a block of small Chinese specification rows, and the manufacturer line 河北悍象起重机械有限公司.
+Erase the entire black label block and inpaint it with the same red as the surrounding housing,
+matching colour, shade, gradient and surface sheen so the repair is invisible. No text, no logo
+and no border may remain.
+
+Region B - top-left corner: the 悍象 brand logo and any HAN XIANG wordmark or semi-transparent
+watermark; inpaint to match the pure white background.
+
+Preservation: keep the large white model marking "PA600" on the red housing unchanged in position,
+size, font, weight and colour. Do not alter the motor housing, aluminium gear housing, rope drum,
+electrical cable, the yellow pendant controller, the spring, the load hook, or the pure white
+background. Do not add any text, logo, watermark, badge, border or new element anywhere.
+
+Overall quality requirements: the result must look like a clean original studio photograph, with no
+visible inpainting seams, no blurred patches, no residual glyphs, no ghost text, no duplicated edges
+and no invented detail. Output at 800 x 800 pixels, 1:1, pure white background.
+------------------------------------------------------------

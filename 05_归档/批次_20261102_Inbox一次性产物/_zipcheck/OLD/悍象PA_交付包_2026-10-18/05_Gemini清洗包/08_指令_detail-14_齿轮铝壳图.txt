@@ -1,0 +1,22 @@
+【指令 08 · 底图 08_detail-14_齿轮铝壳图.jpg】
+建议输出名：ats-pa600-detail-gears-clean.jpg
+用法：Gemini → 上传本图 → 粘贴下面整段英文 → 发送 → 保存为「建议输出名」。
+备注：已实测通过（输出 684×1920，略低于源）
+
+------------------------------------------------------------
+Edit this image as an image-to-image retouch (Edit mode, do not regenerate).
+Remove, and only remove, the following overlay text; inpaint each removed area with the local
+background so nothing remains:
+
+1. 高温淬火齿轮 and its tagline 高精齿轮不易损坏，无惧重物.
+2. 航空铝外壳 and its tagline 加大出风口，高速8页强力散热，整体降温.
+3. The two bottom captions: 8页风扇 - 快速流通空气 散热效率更高 and 航空铝合金金外壳 - 导热迅速 减少热量停留.
+4. Any brand logo, wordmark, watermark, shop name or QR code anywhere on the canvas.
+
+Preservation: keep the heat-treated gear-set photograph, the red hoist-with-fan cutaway illustration,
+the fan close-up photo and the aluminium-housing photo unchanged - same objects, proportions,
+positions and layout. Do not add any new text or element.
+
+Overall quality requirements: clean look, smooth edges, no residual glyphs, no ghost text, no seams,
+no invented detail. Output at 790 x 2219 pixels, same aspect ratio.
+------------------------------------------------------------

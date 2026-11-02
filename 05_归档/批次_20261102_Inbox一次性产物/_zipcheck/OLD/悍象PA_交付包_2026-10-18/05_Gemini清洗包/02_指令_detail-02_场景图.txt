@@ -1,0 +1,26 @@
+【指令 02 · 底图 02_detail-02_场景图.jpg】
+建议输出名：ats-pa600-detail-scene-clean.jpg
+用法：Gemini → 上传本图 → 粘贴下面整段英文 → 发送 → 保存为「建议输出名」。
+
+------------------------------------------------------------
+Edit this image as an image-to-image retouch (Edit mode, do not regenerate).
+Remove, and only remove, the following from the canvas:
+
+1. Top-left corner: the 悍象 elephant logo plus "悍象" / "HAN XIANG" wordmark.
+2. Top-center title text: 高楼层重物移动好帮手.
+3. The black specification label on the red hoist housing (contains 悍象 logo, PA600 微型电动葫芦,
+   Chinese spec rows and 河北悍象起重机械有限公司) - erase the whole black label block and inpaint
+   with the matching red housing surface.
+4. Bottom tag row: 装修吊运 / 粮食吊运 / 窗口吊运 (and any accompanying small hoist inset strip).
+5. Any semi-transparent watermark, shop name, URL or QR code anywhere on the canvas.
+
+Inpaint every removed area with the local background (white or surrounding surface colour/texture)
+so no trace of text or logo remains and edges blend smoothly.
+
+Preservation: keep the hoist unit, its mounting, the cable, pendant controller, hooks, the scene and
+the overall composition exactly unchanged. Keep the white "PA600" model marking on the housing.
+Do not add any new text, logo, mark or element.
+
+Overall quality requirements: clean original photograph look, no seams, no ghost text, no
+duplicated edges, no invented detail. Output at 800 x 800 pixels, 1:1 aspect ratio.
+------------------------------------------------------------

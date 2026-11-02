@@ -1,0 +1,22 @@
+【指令 04 · 底图 04_detail-07_多角度细节图.jpg】
+建议输出名：ats-pa600-detail-multiview-clean.jpg
+用法：Gemini → 上传本图 → 粘贴下面整段英文 → 发送 → 保存为「建议输出名」。
+
+------------------------------------------------------------
+Edit this image as an image-to-image retouch (Edit mode, do not regenerate).
+This is a four-panel vertical strip of hoist product photos. Remove, and only remove, any overlay
+text and marks on the canvas:
+
+1. All Chinese text of any size across the four panels (titles, captions, callouts, dimension notes).
+2. Any 悍象 logo / HAN XIANG wordmark / third-party brand mark / manufacturer text.
+3. Any semi-transparent watermark, shop name, URL or QR code on the strip or its dividers.
+
+Inpaint each removed area with the local background so no text or logo trace remains.
+
+Preservation: keep the four hoist-angle photographs, their arrangement, the dark divider bars and the
+overall canvas layout exactly unchanged. Do not redraw or merge panels, do not change the canvas size
+(790 x 2472). Do not add any new element.
+
+Overall quality requirements: clean product-photo look, no seams, no ghost text, no duplicated edges.
+Output at 790 x 2472 pixels, same aspect ratio.
+------------------------------------------------------------

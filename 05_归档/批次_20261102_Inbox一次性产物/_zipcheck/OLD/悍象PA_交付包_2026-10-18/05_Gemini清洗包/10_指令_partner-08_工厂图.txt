@@ -1,0 +1,23 @@
+【指令 10 · 底图 10_partner-08_工厂图.jpg】
+建议输出名：ats-pa600-partner-factory-clean.jpg
+用法：Gemini → 上传本图 → 粘贴下面整段英文 → 发送 → 保存为「建议输出名」。
+
+------------------------------------------------------------
+Edit this image as an image-to-image retouch (Edit mode, do not regenerate).
+This is partner-factory material. Remove, and only remove, the following; inpaint each removed area
+with the local background:
+
+1. Any factory name, company name, brand wordmark, address or signage on walls, boards, equipment or
+   uniforms (for example 河北悍象起重机械有限公司 or any 悍象 / HAN XIANG mark, certificate nameplates,
+   production-line tags).
+2. Any watermark, shop name, URL or QR code.
+3. Blur the faces of any identifiable workers for privacy (soft gaussian blur, keep natural).
+
+Preservation: keep the workshop scene, machines, workbenches, layout, lighting and overall industrial
+style unchanged. This material may only be presented as a "partner factory" - do NOT add any text
+claiming it is an ATS-owned manufacturing or assembly base. Do not add any new element other than the
+face blur.
+
+Overall quality requirements: natural photograph look, no seams, no visible reconstruction artefacts,
+no residual glyphs or ghost text. Output at 790 x 1877 pixels, same aspect ratio.
+------------------------------------------------------------

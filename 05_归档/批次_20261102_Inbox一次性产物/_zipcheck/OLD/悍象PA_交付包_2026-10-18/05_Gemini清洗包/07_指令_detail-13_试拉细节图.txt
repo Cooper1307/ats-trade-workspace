@@ -1,0 +1,22 @@
+【指令 07 · 底图 07_detail-13_试拉细节图.jpg】
+建议输出名：ats-pa600-detail-test-clean.jpg
+用法：Gemini → 上传本图 → 粘贴下面整段英文 → 发送 → 保存为「建议输出名」。
+
+------------------------------------------------------------
+Edit this image as an image-to-image retouch (Edit mode, do not regenerate).
+Remove, and only remove, the following; inpaint each removed area with the local background:
+
+1. Title 每一台都经过超载试拉 and its subtitle 试拉台，每一台都测试出厂 确保产品达到您的要求.
+2. The blue workshop sign 试拉区 in the scene.
+3. The section header 更多细节展示.
+4. The four detail captions: 可配无线遥控器, 限位装置 到顶自动断电, 优质配件, 控制器防泼溅设计
+   (and any small Chinese sub-notes beside them).
+5. Any brand logo, wordmark, watermark, shop name or QR code anywhere on the canvas.
+
+Preservation: keep the overload test-bench scene, the 200 kg weights, the rig, and the four detail
+photos (wireless remote, limit device, fittings, pendant controller) unchanged - same objects,
+positions, proportions, lighting. Do not add any new text or element.
+
+Overall quality requirements: clean look, smooth edges, no residual glyphs, no ghost text, no seams,
+no invented detail. Output at 790 x 2206 pixels, same aspect ratio.
+------------------------------------------------------------

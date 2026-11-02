@@ -1,0 +1,22 @@
+【指令 06 · 底图 06_detail-12_选型图.jpg】
+建议输出名：ats-pa600-detail-select-clean.jpg
+用法：Gemini → 上传本图 → 粘贴下面整段英文 → 发送 → 保存为「建议输出名」。
+
+------------------------------------------------------------
+Edit this image as an image-to-image retouch (Edit mode, do not regenerate).
+Remove, and only remove, the following; inpaint each removed area with the local background:
+
+1. Dark top header: 吊装利器 工业小吊机 and the three feature pills CE认证 / 动力强劲 / 持久续航 / 质量无忧.
+   Remove the "CE认证" pill completely - it is an unsupported compliance claim and must not appear.
+2. The line 专业品质 良好体验.
+3. The white bottom section header: 选择适合您的电动葫芦.
+4. The four category labels and their Chinese spec lines: 家用型 / 家装型 / 工厂装修型 / 建筑施工型
+   together with the Chinese use-case and duty text beside each model row.
+5. Any brand logo, wordmark, watermark, shop name or QR code anywhere on the canvas.
+
+Preservation: keep the hoist product photos and the overall layout unchanged. Do not add any new text
+or element.
+
+Overall quality requirements: clean look, smooth edges, no residual glyphs, no ghost text, no seams,
+no invented detail. Output at 790 x 1903 pixels, same aspect ratio.
+------------------------------------------------------------

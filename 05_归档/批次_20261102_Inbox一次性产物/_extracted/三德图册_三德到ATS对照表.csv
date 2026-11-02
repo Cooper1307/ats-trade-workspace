@@ -1,0 +1,174 @@
+﻿序号,三德原厂号(内部),ATS新编号(对外),状态,品类词根,词根含义,产品中文名,来源品类
+1,CXCC-A,ATS-PSR-A,新编待确认,PSR,Post Slab Rack (插销式大板储存架),插销式大板储存架-A (标准金属款),大板插销储存架系列
+2,CXCC-B,ATS-PSR-B,新编待确认,PSR,Post Slab Rack (插销式大板储存架),插销式大板储存架-B (地轨带胶条),大板插销储存架系列
+3,CXCC-C,ATS-PSR-C,新编待确认,PSR,Post Slab Rack (插销式大板储存架),插销式大板储存架-C (地轨+立柱带胶条),大板插销储存架系列
+4,CXCC-D-1.5,ATS-PSR-D,新编待确认,PSR,Post Slab Rack (插销式大板储存架),轻型插销式大板储存架-D系列 (1.5M / 1.2M / 0.85M),大板插销储存架系列
+5,CXCC-E,ATS-PSR-E,新编待确认,PSR,Post Slab Rack (插销式大板储存架),插销式台面板储存架-E (10T级),大板插销储存架系列
+6,CXCC-F,ATS-PSR-F,新编待确认,PSR,Post Slab Rack (插销式大板储存架),插销式台面板储存架-F (5T经济款),大板插销储存架系列
+7,CXCC-G,ATS-PSR-G,新编待确认,PSR,Post Slab Rack (插销式大板储存架),重型插销式A字大板储存架-G,大板插销储存架系列
+8,CXCC-GB,ATS-PSR-GB,新编待确认,PSR,Post Slab Rack (插销式大板储存架),重型插销式大板储存架-GB (6格位款),大板插销储存架系列
+9,CXCC-H,ATS-PSR-H,新编待确认,PSR,Post Slab Rack (插销式大板储存架),重型插销式大板储存架-H,大板插销储存架系列 / 止滑配件
+10,XWQ-HA,ATS-RPS-XWQ-HA,新编待确认,RPS,Rack Post Stop (立柱限位器),立柱限位器-HA,大板插销储存架系列 / 止滑配件
+11,GZ-HD,ATS-RPC-GZ-CAPS,新编待确认,RPC,Rack Protector Cap (立柱保护帽),立柱防撞保护帽系列 (硅胶/PP/尼龙滚轮),大板插销储存架系列 / 保护帽与石英石专用架
+12,SYSCC-I-2090,ATS-QSR-SYSCC-I,新编待确认,QSR,Quartz Slab Rack (石英石专用储存架),石英石专用存储架(可拆式)-I,大板插销储存架系列 / 保护帽与石英石专用架
+13,CGHCJ-L-32,ATS-TSR-CGHCJ-L,新编待确认,TSR,Transit Slab Rack (火车/重型大板架),常规火车大板架-L系列 / H钢底加高火车架-K,大板插销储存架系列 / 大板A架储存系列
+14,AJ-A,ATS-AFR-A,新编待确认,AFR,A-Frame Rack (A字大板架),重型货车A架-A,大板插销储存架系列 / 大板A架储存系列
+15,AJ-BA,ATS-AFR-BA,新编待确认,AFR,A-Frame Rack (A字大板架),重型货车A架-BA,大板A架储存系列
+16,AJ-B,ATS-AFR-B,新编待确认,AFR,A-Frame Rack (A字大板架),六连杆重型货车A架-B,大板A架储存系列
+17,AJ-CA-1500,ATS-AFR-CA,新编待确认,AFR,A-Frame Rack (A字大板架),石英石三联A架(3A)-CA,大板A架储存系列 / 石英石专用A架
+18,AJ-C,ATS-AFR-C,新编待确认,AFR,A-Frame Rack (A字大板架),石英石A架-C,大板A架储存系列 / 石英石专用A架
+19,AJ-CD,ATS-AFR-CD,新编待确认,AFR,A-Frame Rack (A字大板架),石英石A架-CD (高位款),大板A架储存系列 / 石英石专用A架
+20,AJ-CE,ATS-AFR-CE,新编待确认,AFR,A-Frame Rack (A字大板架),石英石单边A架-CE,大板A架储存系列 / 集装箱装柜A架
+21,AJ-DA,ATS-AFR-D-CONTAINER,新编待确认,AFR,A-Frame Rack (A字大板架),石英石装柜专用A架系列 (DA / DB / DC / DE),大板A架储存系列 / 集装箱装柜A架
+22,AJ-E,ATS-AFR-E,新编待确认,AFR,A-Frame Rack (A字大板架),重型叉车A架（双边）-E,大板A架储存系列
+23,AJ-F,ATS-AFR-F,新编待确认,AFR,A-Frame Rack (A字大板架),重型叉车A架（单边）-F,大板A架储存系列
+24,AJ-G-1500,ATS-AFR-G,新编待确认,AFR,A-Frame Rack (A字大板架),双边H钢A架(配立柱)-G,大板A架储存系列
+25,AJ-H-1200,ATS-AFR-H,新编待确认,AFR,A-Frame Rack (A字大板架),单边H钢A架(配立柱)-H,大板A架储存系列
+26,AJ-I-1300,ATS-AFR-I,新编待确认,AFR,A-Frame Rack (A字大板架),双边H钢A架-I (基础款),大板A架储存系列
+27,AJ-J-1200,ATS-AFR-J,新编待确认,AFR,A-Frame Rack (A字大板架),单边H钢A架-J (基础款),大板A架储存系列
+28,AJ-KA-1200,ATS-AFR-KA,新编待确认,AFR,A-Frame Rack (A字大板架),20公分方管底A架(带立柱)-KA,大板A架储存系列
+29,AJ-L-1200,ATS-AFR-L,新编待确认,AFR,A-Frame Rack (A字大板架),20公分方管底A架-L (标准款),大板A架储存系列
+30,AJ-M-1500,ATS-AFR-M,新编待确认,AFR,A-Frame Rack (A字大板架),插销A字存放架(配立柱)-M,大板A架储存系列
+31,AJ-N-1500,ATS-AFR-N,新编待确认,AFR,A-Frame Rack (A字大板架),插销A字存放架(配安全杆)-N,大板A架储存系列
+32,AJ-O-1650,ATS-AFR-O,新编待确认,AFR,A-Frame Rack (A字大板架),90度A字存放架(配安全杆)-O,大板A架储存系列
+33,AJ-P-1500,ATS-AFR-P,新编待确认,AFR,A-Frame Rack (A字大板架),90°A字存放架(配安全杆)-P,大板A架储存系列
+34,AJ-Q-1500,ATS-AFR-Q,新编待确认,AFR,A-Frame Rack (A字大板架),90°A字存放架-Q (低位款),大板A架储存系列
+35,AJ-R-1500,ATS-AFR-R,新编待确认,AFR,A-Frame Rack (A字大板架),90°A字存放架-R (高位款),大板A架储存系列
+36,AJ-S-1500,ATS-AFR-S,新编待确认,AFR,A-Frame Rack (A字大板架),10#槽钢A架(双连杆)-S,大板A架储存系列
+37,AJ-T-1500,ATS-AFR-T,新编待确认,AFR,A-Frame Rack (A字大板架),10#槽钢A架(单连杆)-T,大板A架储存系列
+38,AJ-VX,ATS-AFR-V,新编待确认,AFR,A-Frame Rack (A字大板架),8#槽钢A架系列 (槽向下-VX / 槽向上-VS),大板A架储存系列
+39,AJ-Y,ATS-AFR-SPECIAL,新编待确认,AFR,A-Frame Rack (A字大板架),常规 / 连体 / 单边尖头 / 台面板专用小A架系列 (Y / ZB / ZC / ZD / ZE),大板A架储存系列
+40,DBYS-A-2200,ATS-STR-A,新编待确认,STR,Slab Transport Rack (大板运输车),大板运输车-A,大板移动运输系列
+41,DBYS-B-2200,ATS-STR-B,新编待确认,STR,Slab Transport Rack (大板运输车),大板运输车-B (可拆式/带四向叉车槽/快拆轮),大板移动运输系列
+42,DBYS-C-1500,ATS-STR-C,新编待确认,STR,Slab Transport Rack (大板运输车),石材大板运输车-C (紧凑款),大板移动运输系列
+43,DBYS-DA-1500,ATS-STR-DA,新编待确认,STR,Slab Transport Rack (大板运输车),石材大板运输车-DA (带拖车把手/加宽底座),大板移动运输系列
+44,DBYS-D-1500,ATS-STR-D,新编待确认,STR,Slab Transport Rack (大板运输车),石材大板运输车-D,大板移动运输系列 / 成品运输车
+45,DBYS-E-1500,ATS-STR-E,新编待确认,STR,Slab Transport Rack (大板运输车),石材大板运输车-E (1.5米长紧凑款),大板移动运输系列 / 成品运输车
+46,CPYS-F-1200,ATS-FTR-F,新编待确认,FTR,Finished Transport Rack (成品运输车),石材成品运输车-F,大板移动运输系列 / 成品运输车
+47,CPYS-G,ATS-FTR-G,新编待确认,FTR,Finished Transport Rack (成品运输车),分体式成品运输车-G,大板移动运输系列 / 成品运输车
+48,JGYS-H,ATS-HBC-H,新编待确认,HBC,Height-Base Cart (加高底运输车),加高底运输车-H,大板移动运输系列
+49,GLYS-I,ATS-MWC-I,新编待确认,MWC,Multi-Wheel Cart (多轮运输车),6轮大板运输车-I,大板移动运输系列
+50,CXYS-L,ATS-PTC-L,新编待确认,PTC,Pin Transport Cart (插销式运输车),插销式运输车-L,大板移动运输系列
+51,CXYS-LB,ATS-PTC-LB,新编待确认,PTC,Pin Transport Cart (插销式运输车),V型运输车-LB,大板移动运输系列
+52,DBYS-J,ATS-STR-J,新编待确认,STR,Slab Transport Rack (大板运输车),单边大小轮运输车-J,大板移动运输系列 / 单边运输车
+53,DBYS-M,ATS-STR-M,新编待确认,STR,Slab Transport Rack (大板运输车),单边大小轮运输车-M系列 (M / N),大板移动运输系列 / 单边运输车
+54,FZJ-B1,ATS-SPS-B,新编待确认,SPS,Slab Placement Stand (大板/岩板放置架),大板放置架-B系列 (3T级/高位及常规款),大板移动运输系列 / 岩板放置架
+55,FZJ-C1,ATS-SPS-C,新编待确认,SPS,Slab Placement Stand (大板/岩板放置架),大板放置架-C系列 (2.5T级),大板移动运输系列 / 岩板放置架
+56,YBJ-D,ATS-SPS,新编待确认,SPS,Slab Placement Stand (大板/岩板放置架),岩板专用放置架系列 (D / E / F / G / H),大板移动运输系列 / 岩板放置架
+57,CPJ-A,ATS-FSR-SERIES,新编待确认,FSR,Finished Slab Rack (成品大板架),六孔/九孔成品大板架系列 (A / B / C / D / E / F),成品堆放系列
+58,FBTT-M,ATS-FSR-FBTT-CPJ,新编待确认,FSR,Finished Slab Rack (成品大板架),成品架翻板铁条 / 单孔成品架 / 重型大板架系列,成品堆放系列
+59,KCCPJ-K,ATS-FSR-KCCPJ-K,新编待确认,FSR,Finished Slab Rack (成品大板架),可拆六孔成品架-K,成品堆放系列
+60,DDJ-L,ATS-STK-DDJ-STACKING,新编待确认,STK,Stacking Rack (可堆垛工件架),可堆垛工件架系列 (DDJ-L / DDJ-Q),成品堆放系列
+61,FZJ-AA,ATS-SPS-AA,新编待确认,SPS,Slab Placement Stand (大板/岩板放置架),货车专用大板放置架-AA,成品堆放系列
+62,FZJ-AB,ATS-SPS-AB,新编待确认,SPS,Slab Placement Stand (大板/岩板放置架),折叠岩板放置架-AB,成品堆放系列
+63,JGZ-AA-2000,ATS-TWT-AA,新编待确认,TWT,Tabletop Work Table (台面板加工桌),可升降台面板加工桌(上下分体/高度可调)-AA,台面板加工系列
+64,JGZ-A-2000,ATS-TWT-A,新编待确认,TWT,Tabletop Work Table (台面板加工桌),连杆可调台面板加工桌(上下分体水平调节款)-A,台面板加工系列
+65,JGZ-B-2000,ATS-TWT-B,新编待确认,TWT,Tabletop Work Table (台面板加工桌),台面板加工桌(上下分体水平调节款)-B,台面板加工系列
+66,JGZ-C-2000,ATS-TWT-C,新编待确认,TWT,Tabletop Work Table (台面板加工桌),台面板加工桌(左右分体水平调节款)-C,台面板加工系列
+67,JGZ-D-2000,ATS-TWT-D,新编待确认,TWT,Tabletop Work Table (台面板加工桌),台面板加工桌(左右分体/经济款)-D,台面板加工系列
+68,JGZ-E-2000,ATS-TWT-E,新编待确认,TWT,Tabletop Work Table (台面板加工桌),台面板加工桌(上下分体/经济款)-E,台面板加工系列
+69,JGZ-H-2000,ATS-TWT-H,新编待确认,TWT,Tabletop Work Table (台面板加工桌),台面板加工桌(左右分体/无轮固定款)-H,台面板加工系列
+70,CASTERS,ATS-CAS-CASTERS,新编待确认,CAS,Casters (工业脚轮),工业重型脚轮系列 (4寸 / 5寸 / 6寸 / 8寸),台面板加工系列
+71,JGZ-I,ATS-TWT-I-J-K,新编待确认,TWT,Tabletop Work Table (台面板加工桌),升级款角铁 / 方管升降及移动加工桌系列 (I / J / K),台面板加工系列
+72,JGZ-L,ATS-TWT-L-M-N-P-Q-R,新编待确认,TWT,Tabletop Work Table (台面板加工桌),角铁 / 方管加工桌系列 (含工具箱及移动脚轮款 L 到 R),台面板加工系列
+73,JGZ-T,ATS-TWT-STANDS,新编待确认,TWT,Tabletop Work Table (台面板加工桌),固定托料架 / 水磨升降架 / 升降三角架系列 (T / V / W),台面板加工系列
+74,FBJGZ-X,ATS-FBT-X,新编待确认,FBT,Flip Board Table (翻板加工桌),大板翻板加工桌-X,台面板加工系列
+75,GLZ-AA,ATS-RTT-GLZ,新编待确认,RTT,Roller Transfer Table (滚轮传送桌),万向滚轮传送桌 / 移动桌系列 (GLZ-AA / GLZ-AB),台面板加工系列 / 翻板运输车系列
+76,FBYS-A,ATS-STC-A,新编待确认,STC,Slab Tilting Cart (翻板运输车),重型翻板传送车-A,台面板加工系列 / 翻板运输车系列
+77,FBYS-C,ATS-STC-C,新编待确认,STC,Slab Tilting Cart (翻板运输车),万向翻板运输车-C (不锈钢滚珠款),翻板运输车系列
+78,FBYS-D,ATS-STC-D,新编待确认,STC,Slab Tilting Cart (翻板运输车),定向翻板运输车-D (尼龙滚珠款),翻板运输车系列
+79,FBYS-E,ATS-STC-E,新编待确认,STC,Slab Tilting Cart (翻板运输车),木板面板翻板运输车-E,翻板运输车系列
+80,FBYS-F,ATS-STC-F,新编待确认,STC,Slab Tilting Cart (翻板运输车),胶条面板翻板运输车-F,翻板运输车系列
+81,FBYS-G,ATS-STC-G,新编待确认,STC,Slab Tilting Cart (翻板运输车),家装翻板运输车-G (伸缩臂窄体安装款),翻板运输车系列
+82,FBYS-HA,ATS-ESTC500-HA,已确认沿用,STC,Slab Tilting Cart (翻板运输车),电动家装翻板运输车(双升降柱)-HA,翻板运输车系列 / 吸盘加固压杆
+83,LHJ-HB,ATS-APR-BARS,新编待确认,APR,Aluminium Press Rod (铝合金压板/压杆),铝合金吸盘固定压板及加固压杆系列 (HB / HC),翻板运输车系列 / 吸盘加固压杆
+84,FBYS-J,ATS-STC-J,新编待确认,STC,Slab Tilting Cart (翻板运输车),电动家装翻板运输车(单升降柱)-J,翻板运输车系列
+85,FBYS-H,ATS-STC-H,新编待确认,STC,Slab Tilting Cart (翻板运输车),手动家装翻板运输车-H,翻板运输车系列
+86,FBYS-K,ATS-STC-K,新编待确认,STC,Slab Tilting Cart (翻板运输车),台面板四向翻板车-K,翻板运输车系列
+87,FBYS-L,ATS-STC-SPECIAL,新编待确认,STC,Slab Tilting Cart (翻板运输车),台面板翻板车 / 180度翻边车 / 链式翻石机系列 (L / M / MA / TSJ-N),翻板运输车系列
+88,FSJ-P,ATS-SFM-FSJ,新编待确认,SFM,Stone Flip Machine (行吊翻石机),行吊翻石机系列 (5T花岗岩款-P / 5T大板款-Q),翻板运输车系列 / 石材展示系列
+89,TGDJ-N,ATS-LDF-N,新编待确认,LDF,Light Display Frame (透光灯架),三色透光灯架-N (奢石大板展示),翻板运输车系列 / 石材展示系列
+90,ZJ-S,ATS-LDS-ZJ-DISPLAY,新编待确认,LDS,Luxury Display Stand (奢石背景墙展示架),立柱款奢石背景墙大板展示架系列 (S / H / HH / SS / HHH / SSSS),石材展示系列
+91,ZSJ-B,ATS-SDS-B-C,新编待确认,SDS,Slab Display Stand (大板展示架),大板移动展示车系列 (标准款-B / 带LED射灯款-C),石材展示系列
+92,ZSJ-D,ATS-SDS-D-E,新编待确认,SDS,Slab Display Stand (大板展示架),大板固定展示架系列 (双面款-D / 单面靠墙款-E),石材展示系列
+93,ZSJ-F,ATS-SDS-F-G,新编待确认,SDS,Slab Display Stand (大板展示架),地锁式业字型大板展示架系列 (带灯架款-F / 标准款-G),石材展示系列
+94,ZSJ-I,ATS-SDS-I,新编待确认,SDS,Slab Display Stand (大板展示架),地锁式立柱大板展示架-I (单立柱成对款),石材展示系列
+95,ZSJ-K,ATS-SDS-LEAN,新编待确认,SDS,Slab Display Stand (大板展示架),斜靠式横放 / 立放石材大板展示架系列 (K / L / M),石材展示系列
+96,YPZS-A,ATS-SSS-A-B-C,新编待确认,SSS,Stone Sample Stand (石材样品展架),小规格石材样品展架系列 (A / B / C / CA / CB / CD),石材展示系列
+97,YPZS-D,ATS-SSS-D-E-F,新编待确认,SSS,Stone Sample Stand (石材样品展架),单列/双列斜插式石材样品展架系列 (D / E / F),石材展示系列
+98,YPZS-G,ATS-SSS-G-H-HH-I,新编待确认,SSS,Stone Sample Stand (石材样品展架),倾斜层架 / 阶梯架 / 双面推拉展板架系列 (G / H / HH / I),石材展示系列
+99,YPZS-J,ATS-SSS-J-K-L-LA-LB,新编待确认,SSS,Stone Sample Stand (石材样品展架),微型样品三角架 / 桌面槽型展架系列 (J / K / L / LA / LB),石材展示系列
+100,YPZS-M,ATS-SSS-M-N-P,新编待确认,SSS,Stone Sample Stand (石材样品展架),旋转式及台式多层石材样品展架系列 (M / N / P),石材展示系列
+101,ZBJ-A,ATS-TRF-A,新编待确认,TRF,Turning Board Frame (转板/旋转上墙架),电动液压转板架(2.7米-6米垂直提升)-A,大板旋转上墙系列
+102,ZBJ-B-3.2米,ATS-TRF-B,新编待确认,TRF,Turning Board Frame (转板/旋转上墙架),电动液压转板架(3.2米/4米提升款)-B,大板旋转上墙系列
+103,ZBJ-C,ATS-TRF-C,新编待确认,TRF,Turning Board Frame (转板/旋转上墙架),电动液压转板架(2.1米进电梯款)-C,大板旋转上墙系列
+104,ZBJ-D,ATS-TRF-D,新编待确认,TRF,Turning Board Frame (转板/旋转上墙架),手动液压转板架(2.1米进电梯款)-D,大板旋转上墙系列
+105,ZBJ-E,ATS-TRF-E,新编待确认,TRF,Turning Board Frame (转板/旋转上墙架),普通机械转板架-E (脚手架辅助款),大板旋转上墙系列 / 高空作业设备
+106,GKSJ-H6,ATS-AWP-GKSJ-H,新编待确认,AWP,Aerial Work Platform (高空升降平台),移动式高空剪叉升降作业机系列 (6米至14米升程),大板旋转上墙系列 / 高空作业设备
+107,BDC-A,ATS-ETC-BATTERY,新编待确认,ETC,Electric Transfer Cart (电平车/摆渡车),蓄电池无轨全向转向摆渡车系列 (12T款-A / 5T款-B),电平车、摆渡车、运输系列
+108,BDC-C,ATS-ETC-380V,新编待确认,ETC,Electric Transfer Cart (电平车/摆渡车),"380V动力电缆无轨摆渡车系列 (转向款-C / 定向重载款-D, E)",电平车、摆渡车、运输系列
+109,BDC-F,ATS-ETC-RAIL-380V,新编待确认,ETC,Electric Transfer Cart (电平车/摆渡车),380V动力电缆轨道定向摆渡车系列 (F / G / H),电平车、摆渡车、运输系列
+110,BDC-J,ATS-ETC-MANUAL,新编待确认,ETC,Electric Transfer Cart (电平车/摆渡车),手动无动力定向摆渡车系列 (5T款 J-尼龙轮 / K-实心橡胶轮 / L-钢轮),电平车、摆渡车、运输系列
+111,1FLT-A-3mm,ATS-WTB-BOTTOM-DROP,新编待确认,WTB,Waste Bin (废料桶/回收箱),底落式吊运废料桶系列 (1m³ / 1.5m³ / 2m³ 款 A / B / C),废料桶回收系列
+112,FLT-D,ATS-WTB-SIDE-BOTTOM,新编待确认,WTB,Waste Bin (废料桶/回收箱),侧开门 / 翻面重型废料回收箱系列 (D / E / F),废料桶回收系列
+113,FLT-G,ATS-WTB-G-H,新编待确认,WTB,Waste Bin (废料桶/回收箱),双开底吊运废料桶-G / 移动式手推翻转斗车-H,废料桶回收系列
+114,FLT-J,ATS-WTB-J-K,新编待确认,WTB,Waste Bin (废料桶/回收箱),半自动铲车专用自卸料斗系列 (J / K),废料桶回收系列
+115,FLT-L-1100,ATS-WTB-L-M,新编待确认,WTB,Waste Bin (废料桶/回收箱),半自动自锁侧翻废料桶系列 (叉车专用 L / M),废料桶回收系列
+116,FLT-N-1100,ATS-WTB-N-1100,新编待确认,WTB,Waste Bin (废料桶/回收箱),可移动半自动废料桶(叉车专用)-N,废料桶回收系列 / U型吊起重系列
+117,UXD-A,ATS-UHS-A,新编待确认,UHS,U-shaped Hoist Spreader (U型起重吊具),集装箱U型起重吊具(单挂钩使用)-A,废料桶回收系列 / U型吊起重系列
+118,UXD-B,ATS-UHS-B,新编待确认,UHS,U-shaped Hoist Spreader (U型起重吊具),集装箱实心厚钢板U型吊(双挂钩使用)-B,U型吊起重系列
+119,UXD-C,ATS-UHS-C,新编待确认,UHS,U-shaped Hoist Spreader (U型起重吊具),集装箱无缝管U型吊(双挂钩使用)-C,U型吊起重系列
+120,QZDB-A,ATS-FBA-A,新编待确认,FBA,Forklift Boom Arm (叉车起重吊臂),重型多方位伸缩起重吊臂(叉车专用)-A,U型吊起重系列 / 叉车、行吊起重系列
+121,QZDB-B,ATS-FBA-B,新编待确认,FBA,Forklift Boom Arm (叉车起重吊臂),重型三用途起重吊臂(叉车专用)-B,U型吊起重系列 / 叉车、行吊起重系列
+122,QZDB-C (5.4M),ATS-FBA-C,新编待确认,FBA,Forklift Boom Arm (叉车起重吊臂),重型钢板分体式起重吊臂(叉车专用)-C系列 (5.4米 / 3.7米),叉车、行吊起重系列
+123,QZDB-D,ATS-FBA-D-E,新编待确认,FBA,Forklift Boom Arm (叉车起重吊臂),重型无缝钢管起重吊臂系列 (分体式-D / 连体一体式-E),叉车、行吊起重系列
+124,QZDB-F,ATS-FBA-F,新编待确认,FBA,Forklift Boom Arm (叉车起重吊臂),重型钢板加高起重吊臂(叉车专用)-F,叉车、行吊起重系列
+125,QZDB-G,ATS-FBA-G-H,新编待确认,FBA,Forklift Boom Arm (叉车起重吊臂),加高起重吊臂系列 (带旋转钩款-G / 一体式加高款-H),叉车、行吊起重系列
+126,QZDB-J,ATS-FBA-J,新编待确认,FBA,Forklift Boom Arm (叉车起重吊臂),3.3米钢板起重吊臂(小叉车专用)-J,叉车、行吊起重系列
+127,QZDB-KA,ATS-FBA-KA,新编待确认,FBA,Forklift Boom Arm (叉车起重吊臂),伸缩挂式起重吊臂(拆卸叉牙/直挂门架款)-KA,叉车、行吊起重系列
+128,QZDB-K,ATS-FBA-K,新编待确认,FBA,Forklift Boom Arm (叉车起重吊臂),加高挂式起重吊臂(拆卸叉牙/直挂门架款)-K,叉车、行吊起重系列
+129,JZXHC-L-3.5T,ATS-ERF-JZXHC-L,新编待确认,ERF,Extended Roller Fork (加长滚轮货叉),集装箱专用重型加长滚轮货叉系列 (3.5T / 4.5T),叉车、行吊起重系列
+130,QZDB-M,ATS-FBA-M-N,新编待确认,FBA,Forklift Boom Arm (叉车起重吊臂),平套伸缩起重吊臂系列 (重型款-M 5.7米 / 标准款-N 3.4米),叉车、行吊起重系列
+131,QZDB-P,ATS-FBA-P-Q,新编待确认,FBA,Forklift Boom Arm (叉车起重吊臂),增高及多角度可调伸缩吊臂系列 (增高款-P / 俯仰可调款-Q),叉车、行吊起重系列
+132,QZDB-R,ATS-FBA-R-S,新编待确认,FBA,Forklift Boom Arm (叉车起重吊臂),增高加宽伸缩起重吊臂系列 (15°上仰角款 R / S),叉车、行吊起重系列
+133,VYCCBC-T,ATS-FBA-VYCCBC-T-V,新编待确认,FBA,Forklift Boom Arm (叉车起重吊臂),油压叉车抱夹吊臂(定制款)-T / 圆管伸缩吊臂-V,叉车、行吊起重系列
+134,DG-A,ATS-SBB-A,新编待确认,SBB,Steel Lifting Beam (钢板吊梁/吊轨),叉车/行吊双用途伸缩吊轨(5T)-A,叉车、行吊起重系列
+135,DG-BA,ATS-SBB-BA,新编待确认,SBB,Steel Lifting Beam (钢板吊梁/吊轨),3.2米钢板吊轨(叉车行吊两用)-BA,叉车、行吊起重系列
+136,DG-B,ATS-SBB-B,新编待确认,SBB,Steel Lifting Beam (钢板吊梁/吊轨),3.2米钢板吊轨(叉车行吊两用)-B,叉车、行吊起重系列
+137,DG-C,ATS-SBB-C,新编待确认,SBB,Steel Lifting Beam (钢板吊梁/吊轨),3.2米钢板吊轨(行吊专用款)-C,叉车、行吊起重系列
+138,DG-D,ATS-SBB-D,新编待确认,SBB,Steel Lifting Beam (钢板吊梁/吊轨),翻转起吊两用吊轨(行吊专用)-D,叉车、行吊起重系列
+139,DG-E,ATS-SBB-E,新编待确认,SBB,Steel Lifting Beam (钢板吊梁/吊轨),H型加高吊轨(行吊专用)-E,叉车、行吊起重系列
+140,DG-F,ATS-SBB-F,新编待确认,SBB,Steel Lifting Beam (钢板吊梁/吊轨),多挂钩钢板吊轨-F,叉车、行吊起重系列
+141,DG-G,ATS-SBB-G-H-I,新编待确认,SBB,Steel Lifting Beam (钢板吊梁/吊轨),花岗岩加宽吊梁 / 可调翻转吊梁系列 (G / H / I),叉车、行吊起重系列
+142,DG-J,ATS-SBB-J-TO-O,新编待确认,SBB,Steel Lifting Beam (钢板吊梁/吊轨),大板吊梁 / 超低净空平衡梁 / 布绳保护垫铁系列 (J / K / L / M / N / O),叉车、行吊起重系列
+143,DG-MA,ATS-SBB-MA-MB,新编待确认,SBB,Steel Lifting Beam (钢板吊梁/吊轨),平衡吊梁-MA / 重型布绳保护垫铁-MB,叉车、行吊起重系列
+144,DG-P,ATS-SBB-P-Q-R-S,新编待确认,SBB,Steel Lifting Beam (钢板吊梁/吊轨),叉车加宽加长套叉及滑套装卸钩系列 (P / Q / R / S),叉车、行吊起重系列
+145,PHDX-3T,ATS-BCB-PHDX-T,新编待确认,BCB,Balance Crane Boom (平衡起重吊叉),行吊平衡起重吊叉系列 (3T / 5T),叉车、行吊起重系列
+146,DBD-U,ATS-JIB-U-V,新编待确认,JIB,Jib Crane (旋臂起重机),柱式旋臂起重机系列 (1T电动旋转-U / 1T手动旋转-V),叉车、行吊起重系列
+147,CCDCB-A,ATS-DBR-CCDCB-RAMPS,新编待确认,DBR,Dock Board Ramp (登车板/登车桥),集装箱装卸专用登车板及液压移动登车桥系列 (A / AB / B),叉车、行吊起重系列
+148,LSBC-A,ATS-VBC-A-B-C,新编待确认,VBC,Vertical Board Cart (立式板车),立式板车 / 双边大板移动车系列 (A / B / C),小推车、搬运车系列
+149,LHZXTC-D,ATS-ATC-LHZXTC-SERIES,新编待确认,ATC,Aluminium Transfer Cart (铝合金转向推车),铝合金转向推车 / 自锁夹板车 / 四轮矮板车系列 (D / E / F / G),小推车、搬运车系列
+150,XTC-H,ATS-MHC-SPECIAL-CARTS,新编待确认,MHC,Material Handling Cart (通用搬运车),路沿石推车 / 晒板车 / 剪式升降平台 / 手动液压搬运车 / 翻斗车系列 (H 到 N),小推车、搬运车系列
+151,CGTC-AA,ATS-KBC-CGTC,新编待确认,KBC,Kitchen/Bench Cart (橱柜搬运推车),重型石材台面及橱柜搬运推车系列 (A / B / AA),小推车、搬运车系列 / 橱柜推车
+152,TMJG,ATS-LAM-TMJG,新编待确认,LAM,Lamination Frame (加厚边粘贴加工架),台面板加厚边粘贴加工架 (5层胶合固化架),石材展示系列 / 车间加工架
+153,ZYFZJ,ATS-PLF-ZYFZJ,新编待确认,PLF,Profile/Line Frame (挡水板线条放置架),挡水板/线条两用放置架(平放/立放),石材展示系列 / 车间加工架
+154,WORKSHOP-EQUIPMENT,ATS-WSE-WORKSHOP-EQUIPMENT,新编待确认,WSE,Workshop Equipment (车间设备),可拆卸重型工件货架 / 台上盆移动车 / 磨具架 / 双层镀锌工具箱系列,铁链、锯片、叉车、小工具系列
+155,STONE-MANUAL-TOOLS,ATS-SMT-STONE-MANUAL-TOOLS,新编待确认,SMT,Stone Manual Tools (石材手动工具),石材夹具 / 切砖机 / 双人搬运夹 / 雕刻转台 / 扫地机系列 (A 到 G),铁链、锯片、叉车、小工具系列 / 起重索具配件
+156,RIGGING-HARDWARE,ATS-RGH-RIGGING-HARDWARE,新编待确认,RGH,Rigging Hardware (起重索具配件),高强度合金钢起重配件系列 (吊钩 / 卸扣 / 链条索具 / 扁平吊带 A 到 T),铁链、锯片、叉车、小工具系列 / 起重索具配件
+157,GRABO-TOOLS,ATS-EVP-GRABO-TOOLS,新编待确认,EVP,Electric Vacuum Lifter (电动真空吸盘),便携式电动真空吸盘 (GRABO款 170kg强效吸附),铁链、锯片、叉车、小工具系列 / 电动吸盘及金刚石工具
+158,PNEUMATIC-MACHINES,ATS-PNM-PNEUMATIC-MACHINES,新编待确认,PNM,Pneumatic Machines (气动石材机械),气动水磨机 / 气动切割机 / 便携式石材仿形磨边机 / 折叠蜘蛛腿加工台,铁链、锯片、叉车、小工具系列 / 电动吸盘及金刚石工具
+159,DIAMOND-CONSUMABLES,ATS-DMC-DIAMOND-CONSUMABLES,新编待确认,DMC,Diamond Consumables (金刚石耗材),石材深加工金刚石磨抛耗材系列 (水磨片 / 碗磨 / 仿形轮 / 金刚石锯片),铁链、锯片、叉车、小工具系列 / 电动吸盘及金刚石工具
+160,SUCTION-CUPS,ATS-VCP-SUCTION-CUPS,新编待确认,VCP,Vacuum Cup (真空吸盘),手泵抽气式真空吸盘 / 铝合金爪式吸盘系列 (K / L / M / C / D / H / J),真空吸盘、大板夹系列
+161,SEAM-SETTERS,ATS-SSM-SEAM-SETTERS,新编待确认,SSM,Seam Setter (拼缝拉紧器),石材无缝拼接拉紧器 / 90度阴阳角拼接器系列 (E / F / G / N / P / Q),真空吸盘、大板夹系列
+162,SLAB-CARRYING-SYSTEM,ATS-SCS-SLAB-CARRYING-SYSTEM,新编待确认,SCS,Slab Carrying System (岩板抬板器系统),井字形 / 一字型岩板铝合金多吸盘抬板器系统 (A / B),铁链、锯片、叉车、小工具系列 / 岩板抬板器与保护配件
+163,SINK-HOLE-SAVER,ATS-SHS-SINK-HOLE-SAVER,新编待确认,SHS,Sink Hole Saver (台面开孔保护器),台面板开孔防断裂加固保护器-C,铁链、锯片、叉车、小工具系列 / 岩板抬板器与保护配件
+164,PROTECTIVE-RUBBER-ACCESSORIES,ATS-PRA-PROTECTIVE-RUBBER-ACCESSORIES,新编待确认,PRA,Protective Rubber Accessories (防撞/防护胶配件),尼龙防倒卡板器 / 货架抗磨尼龙垫板 / 硫化加厚绿色防撞胶条系列,铁链、锯片、叉车、小工具系列 / 岩板抬板器与保护配件
+165,DBJ-L,ATS-SLC-SLAB-LIFTERS-LM,新编待确认,SLC,Slab Lifter (大板夹),精品半自动大板夹 / 小板夹系列 (L / M),真空吸盘、大板夹系列
+166,XZDG-N,ATS-RHH-XZDG-N,新编待确认,RHH,Rotating Hook (旋转吊钩),360°重型旋转吊钩-N,真空吸盘、大板夹系列
+167,SLAB-CLAMPS-A-TO-KA,ATS-SCM-SLAB-CLAMPS-A-TO-KA,新编待确认,SCM,Slab Clamp (石材大板夹),石材机械自动大板夹 / 厚板夹 / 四方夹 / 定制超宽夹具系列,真空吸盘、大板夹系列 / 台下盆、铁板系列
+168,F-CLAMPS,ATS-FCL-F-CLAMPS,新编待确认,FCL,F-Clamp (F字夹),重型石材加工及木工F夹系列 (80F / 120F / 美式轻型F夹),真空吸盘、大板夹系列 / 台下盆、铁板系列
+169,G-CLAMPS-PIPE-CLAMPS,ATS-GCL-G-CLAMPS-PIPE-CLAMPS,新编待确认,GCL,G-Clamp / Pipe Clamp (G字夹/水管夹),美式重型铸钢G字夹 / 深喉G字夹 / 3/4英寸水管夹系列,真空吸盘、大板夹系列 / 台下盆、铁板系列
+170,CSP-002-9,ATS-SBS-CSP-002-003,新编待确认,SBS,Sink Bracket Steel (台面板支架),标准扁铁台面板加强暗藏支架系列 (6mm厚 CSP-002 / 12mm厚 CSP-003),台下盆、铁板系列
+171,SPECIAL-BRACKETS,ATS-BRK-SPECIAL-BRACKETS,新编待确认,BRK,Bracket (支架/托架),90度L型支架 / 悬浮墙壁支架 / 厨房中岛暗藏支架 / T型支架系列,台下盆、铁板系列
+172,SINK-SUPPORT-BRACKET,ATS-SSB-SINK-SUPPORT-BRACKET,新编待确认,SSB,Sink Support Bracket (台下盆安装支撑器),免打孔可调节台下盆安装支撑器,台下盆安装支撑器 / 货物紧绳器 / 封底企业使命
+173,RATCHET-STRAPS,ATS-RTS-RATCHET-STRAPS,新编待确认,RTS,Ratchet Straps (棘轮紧绳带),工业级双钩棘轮货物紧绳绑带系列 (1英寸 / 4英寸 10T-15T),台下盆安装支撑器 / 货物紧绳器 / 封底企业使命

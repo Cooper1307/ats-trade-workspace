@@ -1,0 +1,20 @@
+【指令 11 · 底图 11_partner-10_仓储图.jpg】
+建议输出名：ats-pa600-partner-warehouse-clean.jpg
+用法：Gemini → 上传本图 → 粘贴下面整段英文 → 发送 → 保存为「建议输出名」。
+
+------------------------------------------------------------
+Edit this image as an image-to-image retouch (Edit mode, do not regenerate).
+Remove, and only remove, the following; inpaint each removed area with the local background:
+
+1. Any supplier brand, logo, company name or Chinese text on cartons, boxes, labels, walls or vehicles
+   (for example 河北悍象起重机械有限公司 or 悍象 / HAN XIANG marks on packaging).
+2. Any watermark, shop name, URL or QR code.
+3. Blur any identifiable worker faces for privacy.
+
+Preservation: keep the warehouse / stock / shipping scene, shelves, pallets, cartons, layout and
+lighting unchanged. Present only as partner inventory, not as an ATS-owned facility. Do not add any
+new element other than the face blur.
+
+Overall quality requirements: natural photograph look, no seams, no visible artefacts, no residual
+glyphs or ghost text. Output at 790 x 1919 pixels, same aspect ratio.
+------------------------------------------------------------

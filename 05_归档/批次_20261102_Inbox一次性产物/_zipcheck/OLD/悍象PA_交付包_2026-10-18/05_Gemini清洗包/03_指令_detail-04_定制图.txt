@@ -1,0 +1,22 @@
+【指令 03 · 底图 03_detail-04_定制图.jpg】
+建议输出名：ats-pa600-detail-plugs-clean.jpg
+用法：Gemini → 上传本图 → 粘贴下面整段英文 → 发送 → 保存为「建议输出名」。
+
+------------------------------------------------------------
+Edit this image as an image-to-image retouch (Edit mode, do not regenerate).
+Remove, and only remove, the following overlay text and marks; inpaint each removed area with the
+local background so nothing remains:
+
+1. Top red header banner text: 本款产品型号齐全 and 电压、插头可定制 and the voltage line
+   电压：110V - 220V - 380V - 440V. After removing the wording, do not re-add any text.
+2. The five small Chinese badges attached to the plug photos: 国标, 澳标, 英标, 美标, 欧标.
+3. Any Chinese labels on the plug-outline diagram shapes.
+4. Any brand logo, watermark, shop name or QR code anywhere on the canvas.
+
+Preservation: keep the five plug photographs (the GB / AU / UK / US / EU plug bodies), the plug-outline
+diagram shapes, their positions, colours and the overall layout and background unchanged. Do not alter,
+reposition or remove any plug. Do not add any new text or element.
+
+Overall quality requirements: clean look, smooth edges, no residual glyphs, no ghost text, no seams,
+no invented detail. Output at 750 x 730 pixels, same aspect ratio as the source.
+------------------------------------------------------------

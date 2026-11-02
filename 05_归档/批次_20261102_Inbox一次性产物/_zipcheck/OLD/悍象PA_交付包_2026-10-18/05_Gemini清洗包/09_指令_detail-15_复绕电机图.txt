@@ -1,0 +1,24 @@
+【指令 09 · 底图 09_detail-15_复绕电机图.jpg】
+建议输出名：ats-pa600-detail-motor-clean.jpg
+用法：Gemini → 上传本图 → 粘贴下面整段英文 → 发送 → 保存为「建议输出名」。
+
+------------------------------------------------------------
+Edit this image as an image-to-image retouch (Edit mode, do not regenerate).
+This image is text-heavy. Remove, and only remove, all of the following; inpaint each removed area
+with the local background so nothing remains:
+
+1. Header 我们的产品优势.
+2. The six advantage labels around the circular hoist photo: 大功率电机, 双重散热不烧机,
+   双速调节 单吊/双吊, 航空铝壳, 强力风扇, 上升限位急停.
+3. Header 复绕电机 and its subtitle 新一代技术升级 / 复绕电机 动力更强 寿命更长久.
+4. All six exploded-view callout labels: 热处理锻钢齿轮, 航空铝扇热外壳, 硅钢精密转子, 定子绕组,
+   高强度摩擦片, 8页全尺寸散热风扇.
+5. Any brand logo, wordmark, watermark, shop name or QR code anywhere on the canvas.
+
+Preservation: keep the circular hoist photo, the exploded rewind-motor photograph and the callout
+leader lines / component parts unchanged in position and structure - only delete the Chinese text at
+the ends of the callouts and inpaint cleanly. Do not add any new text, number, logo or element.
+
+Overall quality requirements: clean look, smooth edges, no residual glyphs, no ghost text, no seams,
+no invented detail. Output at 790 x 1885 pixels, same aspect ratio.
+------------------------------------------------------------
