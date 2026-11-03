@@ -20,7 +20,7 @@
 
 ## 工程约定
 - rules：`project_rules.md`（保真红线/F1-F4 忠实分级/商务英文/审校11条/质量门禁/反幻觉三查）、`trade-doc_rules.md`（R1-R15）、`cooper_ops_persona.md`（**v2.1 终审，2026-10-26**：原件照录 + 置信度三级标注 / 底牌未锁不报价 / 防超期承诺 / 行程摸排锁客 / 供应链隔离 / 轨道 B Step 0 档案先行 / E1.2·E1.8 尾数池）；agent：trade-reviewer。框架版未确认内容用 `{{占位符}}` 禁代填；投喂外部平台前剔除 LOCAL 层。
-- skills：engineering-ops / humanize / prompt-sharpener / web-verify；`.codebuddy/CODEBUDDY.md`=自动加载入口。待建：trade-drafter、trade-term-keeper、biz-english-sop、corpus-builder、glossary.md。
+- skills：engineering-ops / humanize / prompt-sharpener / web-verify / **source-supplier-recon**（2026-11-02 新增：源头供应商联系方式侦察，逐条附URL铁律+三级寻源+脱敏红线）；`.codebuddy/CODEBUDDY.md`=自动加载入口。待建：trade-drafter、trade-term-keeper、biz-english-sop、corpus-builder、glossary.md。
 
 ## 工具链与环境坑（Windows/PowerShell）
 - 工具选型铁律：优先通用 CLI，不写一次性脚本；非管理员装工具 `winget --scope user`；工具可装 C:，数据必须落 D:。
