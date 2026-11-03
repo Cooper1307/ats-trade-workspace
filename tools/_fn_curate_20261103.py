@@ -71,7 +71,9 @@ def main():
         if not os.path.isdir(d): continue
         seq = {}
         walk_files = []
-        for cur, _dirs, files in os.walk(d):
+        for cur, wdirs, files in os.walk(d):
+            # 铁律：不碰活跃下载/网页另存目录（*_files/ 与 2/），只列不改
+            wdirs[:] = [x for x in wdirs if not x.endswith('_files') and x != '2']
             for f in sorted(files):
                 walk_files.append((cur, f))
         for cur, f in walk_files:
