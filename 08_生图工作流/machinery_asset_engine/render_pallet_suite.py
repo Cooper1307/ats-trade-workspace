@@ -274,7 +274,7 @@ def render_slot5_spec_table(output_path):
 
 if __name__ == "__main__":
     base_dir = Path(r"D:\MyData\projects\01-活跃项目\07_外贸业务")
-    raw_bottom = base_dir / "1008塑料托盘上架素材与方案" / "01_原始图片素材" / "03_同款底面仰视实拍_白底九脚中空.jpg"
+    raw_bottom = base_dir / "05_归档" / "批次_20261102_顶层收敛" / "发品专案_1008塑料托盘" / "01_原始图片素材" / "03_同款底面仰视实拍_白底九脚中空.jpg"
     hero_cutout = base_dir / "08_生图工作流" / "output_showcase" / "ATS-1008" / "ATS-1008_01_Hero.jpg"
     
     out_s3 = base_dir / "08_生图工作流" / "output_showcase" / "ATS-1008" / "ATS-1008_03_Structure_Bottom.jpg"
