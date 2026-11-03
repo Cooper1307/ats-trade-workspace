@@ -11,6 +11,11 @@
 并内置「内容预览」便于 AI 在不逐文件打开的情况下先粗判内容。
 
 用法（中文路径务必 python -X utf8 运行）:
+  # 【全工作区体检】结构/命名/索引（只读）：顶层白名单 + 索引覆盖 + 命名可读性 + 空目录 + 大文件 + 重复basename
+  python -X utf8 tools/workspace_inventory.py --audit
+  python -X utf8 tools/workspace_inventory.py --audit --json            # 机读
+  python -X utf8 tools/workspace_inventory.py --audit --report 04_审核记录/体检.md
+
   # 列出工作区所有文件名（默认排除 .git/node_modules/__pycache__/.codebuddy 等）
   python -X utf8 tools/workspace_inventory.py --root "D:\\MyData\\projects\\01-活跃项目\\07_外贸业务"
 
@@ -150,6 +155,133 @@ def do_list(args):
     return 0
 
 
+# ============ 全工作区体检（--audit）：结构 / 命名 / 索引 ============
+import re as _re
+import collections as _collections
+
+AUDIT_WHITELIST = {
+    "00_Inbox", "01_原始素材", "02_转写稿", "03_distilled", "04_审核记录", "05_归档",
+    "06_Prompt", "07_工作台", "08_生图工作流", "09_阿里后台AI知识库", "10_对外交付",
+    "11_单据", "98_外部规范存档", "AccioWork_MVP", "ats-trade-skills", "deliveries",
+    "tools", "名片", "_私密_勿入库",
+}
+AUDIT_ALLOW_FILES = {"AGENTS.md", ".gitignore"}
+AUDIT_FROZEN = {"01_原始素材", "05_归档"}
+AUDIT_NO_NEED = ('_source', '_files', '_解压', '_历史', '_qc', '_临时', 'references',
+                 'assets', 'cache', 'output_showcase', 'run_manifests', 'saved_resource',
+                 'skills', '渲染抽帧', 'CAD提取', '外传版本', '旧稿', '/js', '/css', '/backup',
+                 'tools', 'deliveries', '_网页AI交付包', 'kb_backup', 'P图', '素材\\参考')
+_CJK = _re.compile(r'[\u4e00-\u9fff]')
+_OPAQUE = [
+    _re.compile(r'^[0-9a-fA-F]{8}-[0-9a-fA-F]{4}-'), _re.compile(r'^O1CN', _re.I),
+    _re.compile(r'^H[0-9a-fA-F]{16}'), _re.compile(r'^image\s*\(\d+\)', _re.I),
+    _re.compile(r'^IMG[_ -]?\d', _re.I), _re.compile(r'^DSC[_ -]?\d', _re.I),
+    _re.compile(r'^screencapture', _re.I), _re.compile(r'^Snipaste', _re.I),
+    _re.compile(r'^Weixin Image', _re.I), _re.compile(r'^ChatGPT Image', _re.I),
+    _re.compile(r'^\d{10,}'), _re.compile(r'^[0-9a-fA-F]{20,}'),
+]
+_HASDATE = _re.compile(r'20\d{2}[-_]?\d{2}[-_]?\d{2}')
+
+
+def _opaque(fn):
+    n = os.path.splitext(fn)[0]
+    if not _CJK.search(n) and not _re.search(r'[A-Za-z]{3,}', n):
+        return True
+    return any(r.search(fn) for r in _OPAQUE)
+
+
+def do_audit(args):
+    """全工作区结构/命名/索引体检（只读）。"""
+    import json as _json
+    root = os.path.abspath(args.root)
+    if not os.path.isdir(root):
+        print("目录不存在:", root); return 1
+    res = {}
+    tops = [e for e in sorted(os.listdir(root))
+            if os.path.isdir(os.path.join(root, e)) and not e.startswith('.')]
+    files_top = [f for f in sorted(os.listdir(root))
+                 if os.path.isfile(os.path.join(root, f)) and not f.startswith('.')]
+    res["whitelist"] = {
+        "extra_dirs": [d for d in tops if d not in AUDIT_WHITELIST],
+        "extra_files": [f for f in files_top if f not in AUDIT_ALLOW_FILES],
+    }
+    # 索引覆盖 + 命名可读性
+    idx_missing_domain, gaps, readab = [], [], []
+    all_base = _collections.defaultdict(list)
+    big = []
+    empty_dirs = []
+    for t in tops:
+        base = os.path.join(root, t)
+        tot = op = 0
+        for cur, dirs, files in os.walk(base):
+            dirs[:] = [d for d in dirs if d not in DEFAULT_EXCLUDE_DIRS]
+            if not dirs and not files and cur != base:
+                empty_dirs.append(os.path.relpath(cur, root))
+            for f in files:
+                tot += 1
+                all_base[f.lower()].append(cur)
+                if t not in AUDIT_FROZEN and _opaque(f):
+                    op += 1
+                try:
+                    if os.path.getsize(os.path.join(cur, f)) > 5 * 1024 * 1024:
+                        big.append((os.path.relpath(os.path.join(cur, f), root),
+                                    os.path.getsize(os.path.join(cur, f))))
+                except OSError:
+                    pass
+            if t not in AUDIT_FROZEN and cur != base and files and not os.path.exists(os.path.join(cur, "00_索引.md")):
+                rel = os.path.relpath(cur, root)
+                if not any(k in rel.replace('\\', '/') for k in AUDIT_NO_NEED):
+                    gaps.append((rel, len(files)))
+        if not os.path.exists(os.path.join(base, "00_索引.md")) and t not in ("_私密_勿入库",):
+            idx_missing_domain.append(t)
+        readab.append((t, tot, op))
+    res["index"] = {"missing_domain": idx_missing_domain,
+                    "need_gaps": sorted(gaps, key=lambda x: -x[1])}
+    res["readability"] = [{"zone": z, "total": tt, "opaque": oo,
+                           "pct": round(oo * 100.0 / tt, 1) if tt else 0} for z, tt, oo in readab]
+    res["empty_dirs"] = sorted(empty_dirs)
+    big.sort(key=lambda x: -x[1])
+    res["big_files_gt5mb"] = [{"path": p, "mb": round(s / 1048576, 1)} for p, s in big[:20]]
+    res["big_files_count"] = len(big)
+    dup = sorted([(k, len(v)) for k, v in all_base.items() if len(v) >= 2], key=lambda x: -x[1])
+    res["dup_basename_count"] = len(dup)
+    res["dup_basename_top"] = [{"name": k, "n": n} for k, n in dup[:10]]
+
+    if args.json:
+        print(_json.dumps(res, ensure_ascii=False, indent=2))
+    else:
+        print("=== 1. 顶层白名单 ===")
+        print("  越界目录:", res["whitelist"]["extra_dirs"] or "无")
+        print("  越界文件:", res["whitelist"]["extra_files"] or "无")
+        print("\n=== 2. 索引覆盖 ===")
+        print("  域级缺索引:", res["index"]["missing_domain"] or "无")
+        print("  需补索引业务子目录:", len(res["index"]["need_gaps"]), "个")
+        for rel, n in res["index"]["need_gaps"][:10]:
+            print(f"    {n:4d}  {rel}")
+        print("\n=== 3. 命名可读性（冻结区不计 opaque）===")
+        for r in res["readability"]:
+            print(f"  {r['zone']:<22}{r['pct']:>6}%  ({r['opaque']}/{r['total']})")
+        print("\n=== 4. 空目录 ===")
+        print("  数量:", len(res["empty_dirs"]))
+        print("\n=== 5. >5MB 文件 ===")
+        print("  数量:", res["big_files_count"])
+        for b in res["big_files_gt5mb"][:8]:
+            print(f"    {b['mb']:>7}MB  {b['path']}")
+        print("\n=== 6. 重复 basename ===")
+        print("  组数:", res["dup_basename_count"])
+        for d in res["dup_basename_top"]:
+            print(f"    x{d['n']}  {d['name']}")
+    if args.report:
+        try:
+            with open(args.report, "w", encoding="utf-8") as fh:
+                fh.write("# 工作区体检报告（workspace_inventory --audit）\n\n")
+                fh.write("```json\n" + _json.dumps(res, ensure_ascii=False, indent=2) + "\n```\n")
+            print(f"[report] {args.report}", file=sys.stderr)
+        except OSError as e:
+            print("[report] 写入失败:", e, file=sys.stderr)
+    return 0
+
+
 def do_map(args):
     root = os.path.abspath(args.root)
     if not os.path.isdir(root):
@@ -247,8 +379,13 @@ def main():
     ap.add_argument("--include-hidden", action="store_true", help="包含点开头的隐藏文件/目录")
     ap.add_argument("--map", action="append", help="改名映射 CSV（可多次合并）；存在即进入改名模式")
     ap.add_argument("--go", action="store_true", help="真正落盘改名（默认干跑）")
+    ap.add_argument("--audit", action="store_true", help="全工作区体检：结构/命名/索引（只读）")
+    ap.add_argument("--json", action="store_true", help="体检结果以 JSON 输出（供 AI 机读）")
+    ap.add_argument("--report", help="把体检结果写成 Markdown 报告文件")
     args = ap.parse_args()
 
+    if args.audit:
+        return do_audit(args)
     if args.map:
         return do_map(args)
     return do_list(args)
