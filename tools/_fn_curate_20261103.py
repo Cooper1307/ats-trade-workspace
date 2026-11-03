@@ -70,8 +70,12 @@ def main():
         d = os.path.join(ROOT, rel)
         if not os.path.isdir(d): continue
         seq = {}
-        for f in sorted(os.listdir(d)):
-            p = os.path.join(d, f)
+        walk_files = []
+        for cur, _dirs, files in os.walk(d):
+            for f in sorted(files):
+                walk_files.append((cur, f))
+        for cur, f in walk_files:
+            p = os.path.join(cur, f)
             if not os.path.isfile(p): continue
             if os.path.getsize(p) == 0: continue
             ext = os.path.splitext(f)[1].lower()
@@ -123,8 +127,8 @@ def main():
     print(f"[apply] 改名 {ok}  跳过 {skip}")
     # 写执行记录
     logp = os.path.join(ROOT, r"04_审核记录\文件名体检_执行_20261103.md")
-    with open(logp, "w", encoding="utf-8") as fh:
-        fh.write("# 文件名体检执行记录（00_Inbox 安全区）20261103\n\n")
+    with open(logp, "a", encoding="utf-8") as fh:
+        fh.write("\n# 文件名体检执行记录（00_Inbox 安全区）20261103\n\n")
         fh.write(f"范围：未整理 / 电梯维保淘宝供应商产品分类参考 / Fabian_Mercado资料_20261015 / "
                  f"产品优化2026年10月22日 171104 / fabian两个pcb板物流填写信息\n"
                  f"规则：零信息垃圾名→中性名(保留日期)；有意义名只删(N)；受现役引用阻断者不改。\n"
