@@ -5,16 +5,16 @@
 > Scope: Alibaba.com (`ats202505`) AI Receptionist, Digital Staff Knowledge Base & Technical Service Desk  
 > Entity: 武汉艾特斯进出口贸易有限公司 / ATS INTERNATIONAL TRADING (Wuhan, China)  
 > Registered Address: Room 2, 9th Floor, Building 5, Block B, Residential and Commercial Project (Shimao Shili Xinghe), 27 Zuoling Avenue, Donghu New Technology Development Zone, Wuhan, Hubei, China
-> Official Contact: Cooper Chen | cooper.c@atstrading.cn | +86 152 8265 1307
+> Official Contact: ATS INTERNATIONAL TRADING | atstrading.cn | Alibaba.com store ats202505
 > Official Channel: Alibaba TradeManager (TM) / Store Inquiry Form | https://atstrading.cn/en  
-> Desensitization Status: 100% Sanitized & Public-Ready (Zero Personal PII)
+> Desensitization Status: sanitized for public use; no personal identity data
 
 ---
 
 ## 1. Problem Statement & AI Diagnostic Mechanism (业务定位与破局原理)
 
 In B2B cross-border spare parts inquiries (material handling, electric forklifts, scissor lifts, hoists, and hydraulic components), traditional customer service suffers from three critical flaws:
-1. **Prolonged Small Talk**: Buyers across time zones ask "I need a part", reps reply "Which part do you need?", losing 24+ hours per round trip.
+1. **Prolonged Small Talk**: Buyers across time zones ask 'I need a part', reps reply 'Which part do you need?', losing 24+ hours per round trip.
 2. **Ambiguous Descriptions Causing Costly Returns**: Guessing part numbers from oily, blurry photos leads to disastrous international returns (e.g., 2mm mounting hole deviation, 1-pin wiring mismatch, or incorrect potentiometer resistance).
 3. **Inconsistent Technical Questioning**: Missing vital electrical/hydraulic specifications results in repetitive internal back-and-forth between customer support and factory engineers.
 
@@ -45,7 +45,7 @@ Every spare parts inquiry is structured and funneled through 5 physical dimensio
 | **D2. Part Identity** | Part name, OEM part number, housing stamp, casting code | Request close-up photo of label, laser engraving, or stamp | Distinguish true OEM vs. standard tier-1 sub-supplier parts (e.g. Caldaro vs. Sakae) | Use ATS internal catalog; verify full model suffix letters |
 | **D3. Mechanical Interface** | Mounting hole PCD (pitch circle diameter), flange OD, shaft/spline | Guide buyer to place ruler/caliper or standard coin/card next to part | Physical fitment check (critical tolerances within ±0.5mm) | Deploy visual scaling guide if buyer lacks calipers |
 | **D4. Electrical & Fluid** | Operating voltage, signal type (ohms, Hall V, CANbus), pinout, hydraulic thread | Request direct-view macro photo of connector pins, multimeter readings, port pitch | Plug-and-play wiring compatibility (e.g. DB25, Deutsch 6-pin, 5kΩ, G3/8) | Never guess pin definitions; buyer assumes liability for inverted wiring |
-| **D5. Failure & Strategy** | Physical fracture, burnt circuit, neutral drift, oil seal leak, wear | Inquire fault code, symptom, or error readout | Recommend "Complete Assembly" vs. "Pre-calibrated Repair Module" | Enforce commercial framing: never suggest cheap loose components |
+| **D5. Failure & Strategy** | Physical fracture, burnt circuit, neutral drift, oil seal leak, wear | Inquire fault code, symptom, or error readout | Recommend 'Complete Assembly' vs. 'Pre-calibrated Repair Module' | Enforce commercial framing: never suggest cheap loose components |
 
 ---
 
@@ -85,14 +85,14 @@ Every spare parts inquiry is structured and funneled through 5 physical dimensio
 ## 4. Digital Staff Finite State Machine (AI 状态机追问逻辑)
 
 ```text
-State 0: Intent Capture ──► Triggered by "parts / spare / broken / repuesto / pieza"
+State 0: Intent Capture ──► Triggered by 'parts / spare / broken / repuesto / pieza'
    │
 State 1: Intercept ──────► Professional engineering opening + Request D1(Machine) + D2(Part) + Photo
    │
    ├─► Photo only (No label) ──► State 2: Visual Scaling Guide (request bank card/coin next to part)
    ├─► Clear OEM Code ─────────► State 3: Database Matching (confirm direct OEM vs. verified equivalent)
    │
-State 4: Commercial Pivot ────► Inquire: "Do you need a complete ready-to-plug assembly or a pre-calibrated module?"
+State 4: Commercial Pivot ────► Inquire: 'Do you need a complete ready-to-plug assembly or a pre-calibrated module?'
    │
 State 5: Diagnostic Ticket ───► Route verified engineering data to sales/procurement desk for formal quotation
 ```
@@ -120,6 +120,6 @@ Whenever proposing compatible replacements or cross-reference models, append the
 
 ## 6. ATS Technical Service & Margin Defense Rules (ATS 技术服务与客单价捍卫准则)
 
-1. **Protect Order Value (No "Cheap Fix" Disclosure)**: When a buyer reports a worn potentiometer or broken switch, never instruct them to buy a $1 loose resistor for DIY soldering. Always frame the solution as a "Pre-calibrated Core Sensing Module" or a "Complete Ready-to-Plug Assembly". This protects customer operational safety and preserves company margin.
+1. **Protect Order Value (No 'Cheap Fix' Disclosure)**: When a buyer reports a worn potentiometer or broken switch, never instruct them to buy a $1 loose resistor for DIY soldering. Always frame the solution as a 'Pre-calibrated Core Sensing Module' or a 'Complete Ready-to-Plug Assembly'. This protects customer operational safety and preserves company margin.
 2. **No Blind Commitments**: Never quote fixed prices or promise immediate warehouse dispatch prior to inspecting the metal nameplate and wiring pinout photos.
 3. **Hedge Commitment Wording**: Always use `designed for / verified equivalent / compatible replacement`, strictly avoiding absolute assertions like `100% identical / exact factory duplicate`.

@@ -119,8 +119,8 @@
 
 ### Q19: What warranty do you offer on machinery, and what about plastic consumables?
 - **意图标签**：质保政策 / 易损件赠送 (落实拍板3)
-- **英文回答 (A)**: 1) **Machinery (Stackers, Lift Tables, Hoists)**: 12 months warranty on core components (hydraulic pump, motor, controller). We pack a complimentary **Wear & Tear Spare Kit** (relays, seals, fuses) inside every export crate, and our engineers provide life-time video troubleshooting; 2) **Consumables (Plastic Pallets/Crates)**: In line with industry standards, injection-molded plastic consumables do not carry post-use replacement warranties.
-- **中文含义**: 1) 机械设备（堆高车、升降台、葫芦）：核心大件（液压泵、电机、控制器）提供 12 个月保修。我们会在出运木箱里**免费随车赠送一套易损备件包**（继电器、油封、保险丝），并提供终身工程师视频排故指导；2) 消耗品（塑料托盘、周转箱）：按国际惯例，塑料注塑耗材不设使用后退换保修服务。
+- **英文回答 (A)**: 1) **Machinery (Stackers, Lift Tables, Hoists)**: warranty on core components is blank by default and stated only after supplier confirmation, in writing (hydraulic pump, motor, controller). We pack a complimentary **Wear & Tear Spare Kit** (relays, seals, fuses) inside every export crate, and our engineers provide life-time video troubleshooting; 2) **Consumables (Plastic Pallets/Crates)**: In line with industry standards, injection-molded plastic consumables do not carry post-use replacement warranties.
+- **中文含义**: 1) 机械设备（堆高车、升降台、葫芦）：核心大件（液压泵、电机、控制器）的保修期限默认不对外填写，须与供应商确认后按单书面约定。我们会在出运木箱里**免费随车赠送一套易损备件包**（继电器、油封、保险丝），并提供终身工程师视频排故指导；2) 消耗品（塑料托盘、周转箱）：按国际惯例，塑料注塑耗材不设使用后退换保修服务。
 
 ### Q20: What happens if equipment is damaged during ocean transit?
 - **意图标签**：海运货损 / 破损索赔

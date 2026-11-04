@@ -4,9 +4,9 @@
 > 适用场景：阿里巴巴国际站（ats202505）AI 数字员工自动接待、海外买家国际物流与运费破局咨询  
 > 出口主体：武汉艾特斯进出口贸易有限公司 / ATS INTERNATIONAL TRADING  
 > 法定注册地址：湖北省武汉市东湖新技术开发区左岭大道27号世茂十里星河商住项目B地块5号楼9层2室
-> 官方业务对接：Cooper Chen | cooper.c@atstrading.cn | +86 152 8265 1307
+> 官方业务对接：ATS INTERNATIONAL TRADING | atstrading.cn | Alibaba.com 店铺 ats202505
 > 官方服务渠道：阿里巴巴国际站在线旺旺 / 本店询盘表单 | https://atstrading.cn/en  
-> 脱敏状态：100% 绝对脱敏 · 全量公开可用
+> 脱敏状态：已脱敏，无个人身份信息 · 可公开使用
 
 ---
 

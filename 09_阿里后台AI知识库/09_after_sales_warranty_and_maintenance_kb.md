@@ -5,9 +5,9 @@
 > Target System: Alibaba.com (`ats202505`) AI Digital Receptionist & Warranty Knowledge Base  
 > Entity: 武汉艾特斯进出口贸易有限公司 / ATS INTERNATIONAL TRADING (Wuhan, China)  
 > Registered Address: Room 2, 9th Floor, Building 5, Block B, Residential and Commercial Project (Shimao Shili Xinghe), 27 Zuoling Avenue, Donghu New Technology Development Zone, Wuhan, Hubei, China
-> Official Contact: Cooper Chen | cooper.c@atstrading.cn | +86 152 8265 1307
+> Official Contact: ATS INTERNATIONAL TRADING | atstrading.cn | Alibaba.com store ats202505
 > Official Channel: Alibaba TradeManager (TM) / Store Inquiry Form | https://atstrading.cn/en  
-> Desensitization Status: 100% Sanitized & Public-Ready (Zero Personal PII)
+> Desensitization Status: sanitized for public use; no personal identity data
 
 ---
 
@@ -15,7 +15,7 @@
 
 ATS INTERNATIONAL TRADING provides a structured, legally sound warranty framework designed for international buyers operating industrial machinery:
 
-### A. 12-Month Core Component Warranty (整机核心部件12个月保修)
+### A. Core Component Warranty (整机核心部件保修 · 期限默认留空)
 * **Scope**: Warranty period, starting point, covered assemblies, exclusions and remedy are model-specific and must be stated in the confirmed written quotation or contract. A 12-month term is not a universal commitment for every product in this knowledge base and is 【待核实】 unless supported by the applicable product terms.
 * **Covered Core Assemblies**: The covered parts must be listed in the applicable product warranty; the generic examples below are not a blanket promise.
 * **Remedy**: Any replacement part, labour, freight or remote-support remedy is subject to the confirmed warranty terms and case assessment.
@@ -45,7 +45,7 @@ To minimize overseas downtime, every machine shipment includes an essential spar
 [Step 4: Solution & Parts Supply] ──► Practical troubleshooting guidance or component dispatch coordinated
 ```
 
-1. **Information Submission & Case Review**: The buyer provides clear video footage showing the issue, error codes, and the machine nameplate via platform messaging or the technical desk (`cooper.c@atstrading.cn`). Our team reviews the fault against the factory schematics.
+1. **Information Submission & Case Review**: The buyer provides clear video footage showing the issue, error codes, and the machine nameplate via Alibaba.com platform messaging. Our team reviews the fault against the factory schematics.
 2. **Remote Phone & Video Diagnostics**: Depending on project requirements and time-zone coordination, remote voice calls or interactive video sessions can be arranged between our engineering specialists and the buyer's maintenance personnel to inspect test points and guide repairs.
 3. **Engineering Troubleshooting Materials**: Tailored circuit test points, targeted diagnostic videos, or relevant component drawings are provided as appropriate for the fault pattern.
 4. **Component Coordination**: When a replacement part is determined necessary under warranty terms, supply logistics are coordinated based on urgency—either dispatched via air courier or consolidated with upcoming container shipments, with shipping terms confirmed per case.

@@ -5,15 +5,15 @@
 > Scope: Alibaba.com (`ats202505`) AI Receptionist, Fast Response Snippets, WhatsApp & Export Inquiries  
 > Entity: 武汉艾特斯进出口贸易有限公司 / ATS INTERNATIONAL TRADING (Wuhan, China)  
 > Registered Address: Room 2, 9th Floor, Building 5, Block B, Residential and Commercial Project (Shimao Shili Xinghe), 27 Zuoling Avenue, Donghu New Technology Development Zone, Wuhan, Hubei, China
-> Official Contact: Cooper Chen | cooper.c@atstrading.cn | +86 152 8265 1307
+> Official Contact: ATS INTERNATIONAL TRADING | atstrading.cn | Alibaba.com store ats202505
 > Official Channel: Alibaba TradeManager (TM) / Store Inquiry Form | https://atstrading.cn/en  
-> Desensitization Status: 100% Sanitized & Public-Ready (Zero Personal PII)
+> Desensitization Status: sanitized for public use; no personal identity data
 
 ---
 
 ## 1. Quick Operating Instructions (使用规范)
 
-1. **No Aimless Small Talk**: Avoid opening with "Which part do you need, dear?". Lead with structured technical inquiries.
+1. **No Aimless Small Talk**: Avoid opening with 'Which part do you need, dear?'. Lead with structured technical inquiries.
 2. **First-Touch Response**: Send **Template 1** immediately based on the buyer's language (English for general, Spanish for LatAm).
 3. **Complex Electrical/Hydraulic Units**: Send **Template 2** to extract suffix numbers and pinout details.
 4. **No Calipers Available**: Send **Template 3** to guide visual calibration using a credit card or coin.

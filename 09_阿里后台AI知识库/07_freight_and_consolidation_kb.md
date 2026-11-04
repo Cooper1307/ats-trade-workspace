@@ -5,15 +5,15 @@
 > Target System: Alibaba.com (`ats202505`) AI Digital Receptionist & Global Logistics Knowledge Base  
 > Entity: 武汉艾特斯进出口贸易有限公司 / ATS INTERNATIONAL TRADING (Wuhan, China)  
 > Registered Address: Room 2, 9th Floor, Building 5, Block B, Residential and Commercial Project (Shimao Shili Xinghe), 27 Zuoling Avenue, Donghu New Technology Development Zone, Wuhan, Hubei, China
-> Official Contact: Cooper Chen | cooper.c@atstrading.cn | +86 152 8265 1307
+> Official Contact: ATS INTERNATIONAL TRADING | atstrading.cn | Alibaba.com store ats202505
 > Official Channel: Alibaba TradeManager (TM) / Store Inquiry Form | https://atstrading.cn/en  
-> Desensitization Status: 100% Sanitized & Public-Ready (Zero Personal PII)
+> Desensitization Status: sanitized for public use; no personal identity data
 
 ---
 
 ## 1. Executive Summary & Freight Rescue Policy (运费破局与核心服务总纲)
 
-In cross-border B2B transactions for heavy machinery, forklifts, and bulky logistics equipment, buyers frequently encounter "freight inversion" (where international freight exceeds the machine value for small LCL orders). ATS INTERNATIONAL TRADING provides structured freight solutions to resolve destination port surcharges and minimize shipping costs.
+In cross-border B2B transactions for heavy machinery, forklifts, and bulky logistics equipment, buyers frequently encounter 'freight inversion' (where international freight exceeds the machine value for small LCL orders). ATS INTERNATIONAL TRADING provides structured freight solutions to resolve destination port surcharges and minimize shipping costs.
 
 ### Core Value Policy: Free Warehouse Delivery Across China (在华集运免运费送仓政策)
 A domestic delivery-to-consolidation-warehouse option may be available for eligible consolidated commercial orders. The order threshold, eligible warehouses, free-delivery scope and any onward freight charges are 【待核实】 and must be confirmed in the current quotation:

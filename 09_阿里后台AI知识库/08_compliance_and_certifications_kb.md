@@ -5,9 +5,9 @@
 > Target System: Alibaba.com (`ats202505`) AI Digital Receptionist & Certification Knowledge Base  
 > Entity: 武汉艾特斯进出口贸易有限公司 / ATS INTERNATIONAL TRADING (Wuhan, China)  
 > Registered Address: Room 2, 9th Floor, Building 5, Block B, Residential and Commercial Project (Shimao Shili Xinghe), 27 Zuoling Avenue, Donghu New Technology Development Zone, Wuhan, Hubei, China
-> Official Contact: Cooper Chen | cooper.c@atstrading.cn | +86 152 8265 1307
+> Official Contact: ATS INTERNATIONAL TRADING | atstrading.cn | Alibaba.com store ats202505
 > Official Channel: Alibaba TradeManager (TM) / Store Inquiry Form | https://atstrading.cn/en  
-> Desensitization Status: 100% Sanitized & Public-Ready (Zero Personal PII)
+> Desensitization Status: sanitized for public use; no personal identity data
 
 ---
 
@@ -42,7 +42,7 @@ The following HS code examples are reference categories only. The correct code d
 
 ## 3. Pre-Shipment Quality Control Checklist (出厂检验与品控SOP)
 
-Every machine leaves contracted partner assembly lines subject to a standardized pre-shipment checklist:
+Every machine leaves contracted partner final assembly stations subject to a standardized pre-shipment checklist:
 
 1. **Dimensional & Visual Verification**: Paint thickness check (ISO 2808), weld seam uniformity, frame alignment, mast verticality.
 2. **Load and hydraulic testing**: Test method, load percentage, duration, acceptance criteria and test records are model-specific and 【待核实】. Do not publish fixed 125% or 110% test ratios without the applicable test report.

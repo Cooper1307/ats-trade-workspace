@@ -4,9 +4,9 @@
 > 适用场景：阿里巴巴国际站（ats202505）AI 数字员工自动接待知识库、全球买家重工机械与配件技术诊断、业务员对客跟进  
 > 出口主体：武汉艾特斯进出口贸易有限公司 / ATS INTERNATIONAL TRADING  
 > 法定注册地址：湖北省武汉市东湖新技术开发区左岭大道27号世茂十里星河商住项目B地块5号楼9层2室
-> 官方业务对接：Cooper Chen | cooper.c@atstrading.cn | +86 152 8265 1307
+> 官方业务对接：ATS INTERNATIONAL TRADING | atstrading.cn | Alibaba.com 店铺 ats202505
 > 官方服务渠道：阿里巴巴国际站在线旺旺 / 本店询盘表单 | https://atstrading.cn/en  
-> 脱敏状态：100% 绝对脱敏 · 发布就绪（零个人隐私与内部人员姓名）
+> 脱敏状态：已脱敏，无个人身份信息 · 发布就绪（零个人隐私与内部人员姓名）
 
 ---
 
@@ -83,7 +83,7 @@
 ## 4. AI 数字员工状态机追问逻辑链 (Finite State Machine)
 
 ```text
-State 0: 意图捕捉 ──► 买家提到 "parts / spare / broken / repuesto / 替换 / 配件"
+State 0: 意图捕捉 ──► 买家提到 'parts / spare / broken / repuesto / 替换 / 配件'
    │
 State 1: 第一轮拦截 ──► 专业工程开场 + 索取 D1(整机铭牌) + D2(配件本体) + 破损全景照
    │
