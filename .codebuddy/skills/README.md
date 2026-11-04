@@ -1,7 +1,7 @@
 # 工作区 Skill 索引与调用说明
 
 > 本文件是 `.codebuddy/skills/` 的**总目录**，回答三个问题：有哪些技能、什么场景用哪个、怎么引用。
-> 建档：2026-10-16 ｜ 最近更新：2026-11-02（新增 `asset-desensitization-preflight` 外发脱敏与反跳单门禁；补建空目录 `ats-b2b-memory` 路由技能）
+> 建档：2026-10-16 ｜ 最近更新：2026-11-03（新增 `folder-structure-guard` 目录结构与命名门禁并标常驻；新增 `human-texture` 真人质感门禁并标常驻；`humanize` 升为常驻）
 
 ## 一、技能是怎么被调用的
 
@@ -37,6 +37,8 @@
 | `supplier-anonymity-guard` | **对外文件「源头厂家信息隔离」门禁**：七条红线（文件名/拼音厂名、"our supplier/factory price"措辞、厂址电话、源表行号、PDF与Excel元数据、页眉水印、把贸易商写成工厂）；标准替换写法对照；外发五步与 ATS 命名规范；附红线扫描脚本 `scripts/anonymity_lint.py`（扫文件名+正文+PDF元数据+Excel属性） | 用户说「不要体现厂家」「不要出现供应商」「脱敏」「隔离」「外发文件」「封装成 skill」；任何 PDF/Excel/图片/报价表要发给买家前 |
 | `asset-desensitization-preflight` | **外发资产脱敏与反跳单前置门禁（Priority #1）**：A/B/C 三级处置（A 国际大牌保留 Logo 但**物理切除封底联系方式与二维码** / B 同行代工厂水印 100% 抹除 / C 自研中立件冠名 `ATS`）；转国内厂家前必裁买家实拍图的姓名·设备·时间戳；**三级寻源顺序**（产业带原厂或总代 → 产地本地源头厂 → 贸易商仅套件号）；附自检脚本 `scripts/desensitization_lint.py`（EXIF / 带上下文电话 / 非白名单邮箱 / 海外人名 / 设备水印 / 时间戳 / 关系措辞，err 即不得外发） | 用户说「脱敏」「裁图」「水印」「外发」「发给工厂」「买家照片实拍图」「询价」「找厂家寻源」「防跳单」「防坐地起价」；任何图纸、画册、参数图、视频、照片、报价表对外或转厂前 |
 | `verified-spec-delivery` | **对外规格书「只输出已确认数据」闸门**：五级归类（verified/derived/inferred/unconfirmed/fabricated）、来源编号规范 S1–S4/D1、未确认项一律不渲染、多语种一页一语、单页与目检断言；附闸门脚本 `scripts/spec_fact_gate.py`（manifest → 校验 → 多语种 HTML → PDF）+ 三语术语表 + 两种 manifest 范例 | 用户说「不要输出没有确认过的东西」「这条数据哪来的」「参数来源何在」「重新出一版干净的」「翻成客户母语」；发任何规格书 / 型号总表 / 报价 PDF 前 |
+| `source-supplier-recon` | **源头供应商（货源）联系方式侦察**：复述产品+寻源理解 → 主供应商全渠道深挖（官网/英文站/1688/企百科/展会）与档案私人值对账 → 替代厂三级寻源广撒网 → 落盘「照录+复核」报告；每条联系必附可核验直链，查不到标【待核实】 | 用户说「找源头供应商」「找厂家联系方式」「给货源信息」「对公电话/私人微信/邮箱/官方店铺」「寻源」「哪家工厂能做这个」「比价备份」「封装货源侦察」 |
+| `folder-structure-guard` | **目录结构与命名守卫 · 常驻**：把 `AGENTS.md` §六 落成门禁，补 00_Inbox 专用分层（`YYYYMMDD_主题` / `客户_姓名_日期` / `待分拣/` / `_临时/` / `_历史/`）；五条铁律（只移不删、存量只登记、不动进行中目录、内容不明不臆造、改名必留 `rename_map.csv`）；新建前四问 + 收尾三查；附只读体检脚本 `scripts/audit_naming.py`（P0/P1/P2 分级） | 新建目录或业务文件、整理文件夹、文件名体检、00_Inbox 分拣、不知道文件放哪、索引缺失 |
 
 ### B. 上架与素材链路
 
@@ -61,7 +63,8 @@
 | `b2b-email-composer` | 对外商务邮件：签名档、多端排版、反垃圾网闸、语域调频 | 写/改给海外买家的**邮件** |
 | `b2b-casual-mobile-texting` | 跨境 B2B 移动端网聊随手体（单气泡、全小写） | WhatsApp / 阿里卖家 App **即时消息** |
 | `casual-social-texting` | 跨文化社交/私聊随手体 | 非外贸的社交破冰 |
-| `humanize` | 去 AI 写作痕迹（中英文） | 定稿前扫残留 |
+| `humanize` | **去 AI 写作痕迹（中英文）· 常驻** | 定稿前扫残留（任何对外文本收尾默认过一遍） |
+| `human-texture` | **对外交流「真人质感」门禁 · 常驻**：手打痕迹（句末无句号/小写/拆条/极轻手误与自我更正）、篇幅预算（IM ≤30 词/条、邮件 ≤120 词、一段 ≤2 行）、去空洞（砍 professional / win-win / hope this finds you well 类零信息句）、有观点有情绪（给判断、承认不确定、一句一锚点）、不画饼（不空口承诺未来支持与无限售后）；含数字/型号/日期/联系方式零错禁区与 A–D 语域分档 | 写 WhatsApp / 阿里 IM / 邮件 / 社媒 / 跟进话术；用户说「别啰嗦」「太像 AI」「像人打的」「字数少点」「说点真的」「别画饼」 |
 | `plain-idiomatic-copy` | **对外文案「简明地道」门禁**：字数与句长预算（PI ≤500 词、条款 ≤4 条 ≤25 词）、三语术语对照、生僻词/翻译腔禁用清单（写进断言）、一份单证一种语言、金额不写装饰零尾、防风格突变自检表；附可复跑体检脚本 `scripts/copy_lint.py`（词数/长句/禁用词/零尾/术语混用/双语混排） | 写或改 PI、报价单、条款、邮件、IM、商详；用户说「用词简单精确但要地道」「减少生僻词」「减少整页字数/尽量精简」「别像机翻/合同腔」「风格别突变」「术语统一」 |
 | `chat-voice-mirror` | **对客话术「语气镜像」前置**：写 WhatsApp/IM/邮件前必须读客户历史聊天，提 8 维语气指纹（称呼·开头·大小写·句长·标点·金额写法·结构·emoji）再照着重写；A/B/C/D 四档语域（涉金额与条款降级为标准商务体但保持短气泡）；含 CO01 正反例与反例库；输出气泡组 + 中文对照 + 语气对齐说明 | 写任何对客话术；用户说「风格畸变了」「不像我们说话」「看看之前的聊天记录」「怎么回这个客户」 |
 | `match-my-writing-style` | **写作风格总入口**：按场景路由到上述文体规范 + 维护个人风格卡 | 任何写作请求，或「按我的风格写」 |
@@ -130,7 +133,8 @@
 | 新产品上架全流程 | `listing-ops-workflow` |
 | 把工厂图改成主图 | `image-edit-brief` |
 | 买家发来 .dwg 图纸，要读里面的文字/坐标/翻译 | `dwg-cad-read` |
-| 起草一份对外方案，要求不像 AI 写的 | `match-my-writing-style` + `humanize` |
+| 起草一份对外方案，要求不像 AI 写的 | `match-my-writing-style` + `humanize` + `human-texture` |
+| 客户回复太啰嗦/太空洞，要短、要像人打的、别画饼 | `human-texture`（篇幅预算 + 去空洞 + 不画饼）→ 涉承诺再走 `commitment-guard` |
 | PI / 报价单要「简单地道、字数少、别像合同翻译腔」 | `plain-idiomatic-copy`（改完跑 `scripts/copy_lint.py`） |
 | 接线图/图纸要三语化、要交 CAD 或要脱敏 | `wiring-diagram-i18n`（素材三件套缺一即先要路径；实拍定顺序、原图定措辞） |
 | 要一份素材路径，但我不确定它在哪 | `evidence-first-no-guess`（只报实测路径与"缺什么、放哪里"） |
@@ -138,6 +142,7 @@
 | 图纸/画册/照片要外发，或要把买家实拍图发给工厂询价 | `asset-desensitization-preflight`（先判 A/B/C 级，裁姓名·设备·时间戳水印）→ 再跑 `scripts/desensitization_lint.py` |
 | 找厂家、问底价、问件号 | `asset-desensitization-preflight` §5 三级寻源（不跳级）→ 报价前先锁底价 |
 | 单据目录太乱、不知道哪份是现行版 | `deal-folder-hygiene`（`00_索引_README.md` + `_历史/` 归档） |
+| 新建文件夹/文件不知道叫什么、放哪；00_Inbox 太乱要分拣 | `folder-structure-guard`（先跑 `scripts/audit_naming.py`，再按 P0/P1/P2 处置）→ 素材乱名再叠 `asset-filename-guard` |
 | 核实某个 HS Code / 汇率 / 平台费率 | `web-verify`；**汇率固定走** `fx-chinamoney` |
 | 把长文蒸馏成 SOP | `distill` |
 | 提交推送前检查 | `engineering-ops` + `repo-sync` |

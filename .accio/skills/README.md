@@ -77,7 +77,7 @@
 
 | 原包 | 内容 | 处置 | 落位 |
 | :--- | :--- | :--- | :--- |
-| `ats-b2b-memory-1~4.zip` | 4 份会话交接档案（共 76KB） | **归档 + 建索引技能**。正文逐字照录、零改写，按业务线与日期重命名 | 数据 → `03_distilled/ATS业务交接档案/`（含 `00_索引_README.md`）；入口 → `.codebuddy/skills/ats-b2b-memory/` |
+| `ats-b2b-memory-1~4.zip` | 4 份会话交接档案（共 76KB） | **归档 + 建索引技能**。正文逐字照录、零改写，按业务线与日期重命名 | 数据 → `03_distilled/ATS业务交接档案/`（含 `00_索引.md`）；入口 → `.codebuddy/skills/ats-b2b-memory/` |
 | `ats-alibaba-kb.zip` | SKILL.md + 7 个 references（含 2 份 PDF） | **建路由技能，不复制副本**。经逐字节比对，包内 references 与工作区 `implementation/` 完全一致，故技能只指路径 | `.codebuddy/skills/ats-alibaba-kb/` |
 | `match-my-writing-style.zip` | 749 字节纯描述型技能 | **改造后安装**。原设定风格卡存 Google Drive，改为本地 `style_card.md`，并复用工作区既有文体规范 | `.codebuddy/skills/match-my-writing-style/`（含 `style_card.md`） |
 | `swiss-style-design.zip` | 2,537 字节旧版 | **不覆盖，归档**。工作区已有 6,624 字节 v2，是其严格超集 | `05_归档/skill导入_20261016/`（含取代关系核验） |

@@ -485,3 +485,11 @@
 - **新增技能**：`.codebuddy/skills/context-compaction/`（SKILL.md + references/），三模式（全量压缩 / 轻量 checkpoint / 落盘快照），并强制携带工作区硬约束。
 - **不重复落盘**：Prompt 正文不复制，正本仍在 `06_Prompt/`；`references/prompts_verbatim.md` 只做取用对照，`references/workspace_redlines.md` 为压缩必带红线速查（30 条）。
 - **联动**：`.codebuddy/skills/README.md` A 组登记 + 更新日期；空命令文件填为路由指令；未跑 git（等主轨统一提交）。
+
+## 2026-11-03 · Accio Work 侧：知识库扩库 10→22 与三工作区兼容性核查
+
+- Accio 会话完成的实际动作：`09_阿里后台AI知识库/` 新增模块 11~22（EN/CN 24 份正本 + `_扩展编写契约_20261103.md`）、`04_审核记录/` 两份报告（知识库扩库与交叉验证、Accio Work 兼容性核查）、`09/00_索引.md` 与 `09/README.md` 同步、`05_归档/批次_20261103_Git工作树缺失件安全恢复/` 恢复件 1 份。
+- 为 `中英剧本MTPE`、`02_独立站` 各**新建** `.accio/ACCIO.md`（纯新增）。
+- Accio 侧差异结论沿用本目录 `ACCIO.md` 的「单一真源 + 只写差异层」原则；实测补充：Accio **不会自动加载**工作区 `AGENTS.md`/`.accio/ACCIO.md`，需会话显式读取；`.accio/hooks|rules|commands` 为 CodeBuddy 约定，Accio 不执行；`.accio/skills` 与 agent-core 技能已双向分叉（各 6 个独有）。详见 `04_审核记录/报告_AccioWork工程性文件兼容性核查_三工作区_20261103.md`。
+- 本目录 `ACCIO.md` §0/§5 的 `ats-workspace-router` 与「按工作区加载」两处表述**已过期**，**[待批准]** 未改。
+- 未做：后台录入、docx 派生件、git 提交推送。
