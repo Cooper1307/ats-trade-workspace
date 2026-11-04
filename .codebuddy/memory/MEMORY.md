@@ -7,7 +7,7 @@
 - 协作铁律：①术语附一句人话定义，机械/流程先讲是什么、为什么重要；②复杂判断=结论+依据+下一步；③回复说人话少格式，写文件可结构化（humanize 只约束对外英文）；④填写值必溯源（`文件:行号` 或 图内位置），口头指示先逐字照录存档再引用；⑤时间只取系统时间（`Get-Date`），禁止 AI 推断；⑥一次性/存档文件名带 YYYYMMDD；⑦外贸=零度忠实，结论一律 `[建议]`，终裁权在用户。
 
 ## 目录与数据流
-- 目录：00_Inbox(唯一入口) / 01_原始素材(只读) / 02_转写稿 / 03_distilled(唯一真源，编号01~22) / 04_审核记录(命名 `[类型]_[对象]_[YYYYMMDD]_审核.md`) / 05_归档(批次_YYYYMMDD_主题 + rename_map.csv) / 06_Prompt / 07_工作台 / 08_生图工作流 / 09_阿里后台AI知识库 / 10_对外交付 / 11_单据 / 98_外部规范存档 / tools / .codebuddy。**索引统一 `00_索引.md`**；文件名治理见 `04_审核记录/方案_工作区结构治理_20261103.md`。
+- 目录：00_Inbox(唯一入口) / 01_原始素材(只读) / 02_转写稿 / 03_distilled(唯一真源，编号01~22) / **04_审核记录**(命名 `[类型]_[对象]_[YYYYMMDD]_审核.md`；2026-11-03 分包为 `01_体检/02_审核/03_报告与方案/04_悍象PA/05_经营与发品`，根层 85→43 只留被跨域引用件，映射见 `04_审核记录/_分包_20261103_rename_map.csv`) / 05_归档(批次_YYYYMMDD_主题 + rename_map.csv) / 06_Prompt / 07_工作台 / 08_生图工作流 / 09_阿里后台AI知识库 / 10_对外交付 / 11_单据 / 98_外部规范存档 / tools / 名片 / .codebuddy。**索引统一 `00_索引.md`**（18 域全覆盖）；治理方案见 `04_审核记录/方案_工作区结构治理_20261103.md`；体检工具 `tools/workspace_inventory.py --audit`。
 - 03_distilled：README=索引；`data/ats_master.json`=机器可读主数据；新素材→更新编号文件+JSON。18=定向征品发品实盘；19=AI Studio 上传硬门槛；20=破零开单作战方案（三武器 RFQ/访客营销/数字人直播截流）；21=供应链与货代SOP（来源为幕布网页存档，数量断言 `[待核]`）；22=工位接待直播SOP（用户提供、生成方未标明；算法/时段/阈值等 8 条平台规则断言 `[待核]`，与 20 号武器3互补）。
 - `prompts/P3_AIStudio_总控SOP`=SI v4 快照，升级只追加不删 v4。02号§六=在谈线索（Murat/Jocelyn/Wasuphon/Stefano/ToroToro/Hussein/FellSaeed/Janez/Eugenio/David/直播Max）。
 - AI Studio 上传硬门槛：图片仅 PNG/JPEG/WEBP/HEIC/HEIF（AVIF 不行，淘宝素材常伪装扩展名须魔数归一）；≤10MB/文件；音频先切片 mono 24kHz 64kbps；文本直接粘贴；历史导出 JSON 永不回传。
@@ -66,4 +66,4 @@
 - **三级寻源顺序（高置信度）**：① 产业带原厂/授权总代（上海 Semperit 李良、苏州新达 Miya）→ ② 产地本地源头厂（武汉金圣电气）→ ③ 贸易商（四川容百川 郭帅，仅套原厂件号不得成交）。
 - **Fabián 语感铁律与三步翻译（高置信度）**：全小写、零标点（禁 `:` `()` `/` `¿¡` 及句号）、2–5 条短气泡、单条 ≤20 词、熟词 hermano/listo/claro/de una/afan/muchachos；用户要求转述时走「中文→英文→西语」三步；意大利客户一律用意大利语（Patrick 已验证）。
 - **CO01 账目链（高置信度）**：首单实收 **USD 813.50**（PI `PI-ATS-20261013-CO01`；4PX `4PX3003293406822CN` + FedEx `879157594027`；差额 76.00 已并入第二单）；第二单 `PI-ATS-20261026-CO01-R2` **USD 1,807.07 定稿但对外尚未发送**；图纸包 `10_对外交付/ATS-EC500_FSZ6_Wiring_Diagram_20261029/07_打包/ATS-EC500_FSZ6_Wiring_Delivery_20261030.zip` 实测 14 MB 已发在途；防呆口径＝**带防尘盖 ec500（别墅梯）/ 无盖 fsz**。
-- **断链登记（实测）**：`.codebuddy/skills/ats-b2b-memory/` 与 `.codebuddy/skills/ats-alibaba-kb/` 原为空目录——前者已于 2026-11-02 补建路由技能；后者正文原指「正本在 `implementation/`」，而工作区根**无该目录**（只有 `.codebuddy/implementation.md`），调用前须与用户确认语料位置。
+- **断链登记（实测）**：`.codebuddy/skills/ats-b2b-memory/` 与 `.codebuddy/skills/ats-alibaba-kb/` 原为空目录——前者已于 2026-11-02 补建路由技能；后者正文原指「正本在 `implementation/`」，而工作区根**无该目录**（只有 `.codebuddy/implementation.md`）。**2026-11-03 空目录清理中 `ats-alibaba-kb/` 已删除**（0 文件空壳），如需该技能须先确认语料位置再重建。
