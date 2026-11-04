@@ -184,3 +184,10 @@ deliveries/
 # ---------- 2026-11-04 根层收敛批次运行态（保留批次 README / rename_map） ----------
 05_归档/批次_20261104_根层散件收敛/根目录运行产物/
 
+# ---------- 2026-11-04 用户裁定：DS_CarWash 大型 PDF 只留本地/同步盘 ----------
+/11_单据/DS_CarWash/05_原始素材/上海博盛企业介绍.pdf
+/11_单据/DS_CarWash/05_原始素材/中文图纸/16WHL001_中文图纸_20261102.pdf
+/11_单据/DS_CarWash/05_原始素材/中文图纸/ATS-DW100-280_Carriage_Drive_Wheel_Specification_中文.pdf
+/11_单据/DS_CarWash/05_原始素材/中文图纸/ATS_Formal_Quote_Drive_Wheel_DS_中文.pdf
+/11_单据/DS_CarWash/05_原始素材/中文图纸/ATS_PI_20261019_DS01_中文.pdf
+
