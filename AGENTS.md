@@ -28,7 +28,7 @@
                + 子集：语雀发品蒸馏/ · JOY离职蒸馏/ · AIStudio对话蒸馏/ · ATS业务交接档案/），索引 00_索引.md
 04_审核记录/   审核报告（命名 [类型]_[对象]_[YYYYMMDD]_审核.md）；2026-11-03 分包为 01_体检/02_审核/03_报告与方案/04_悍象PA/05_经营与发品（根层 85→43，映射见 _分包_20261103_rename_map.csv），索引 00_索引.md
 05_归档/       完结批次 + 待归属容器（含 批次_20261102_顶层收敛/），索引 00_索引.md
-06_Prompt/     提示词、交接胶囊、方案稿，索引 00_索引.md
+06_Prompt/     提示词、交接胶囊、方案稿（2026-11-04 按「≤10」拆 01_交接胶囊/并行轨、02_上架与发品、03_Prompt与图片、04_知识总纲与行业、05_方法论与笔记；根层仅索引），索引 00_索引.md
 07_工作台/     ATS 外贸工作台（单页应用），索引 00_索引.md
 08_生图工作流/ 生图工作流资产与配置，索引 00_索引.md
 09_阿里后台AI知识库/ 阿里知识库正本（implementation 联接已解除，09_ 为唯一真源），索引 00_索引.md
@@ -40,7 +40,7 @@ ats-trade-skills/ Gemini 技能上传合集包（保留），索引 00_索引.md
 deliveries/   外部工具产物落盘区（在用，gitignore），索引 00_索引.md
 名片/         ATS 对外电子名片套件（被 tools/export_card_pdf.py 引用，不可移动），索引 00_索引.md
 .codebuddy/skills/  技能库，总索引见 README.md
-tools/         自研 CLI 工具（_archive/ 存归档脚本），索引 00_索引.md
+tools/         自研 CLI 工具（2026-11-04 拆 01_一次性脚本 … 10_通用工具 共 10 个语义组；根层 61 件为被现役文档按 `tools/<名>` 硬引用的稳定入口层，不拆），索引 00_索引.md
 _私密_勿入库/  脱敏前原件，永不入库（已 gitignore）
 （隐藏运行态：.accio/.codebuddy/.git/.git_old_20260921/.obsidian/.bgcheck_runs/.buyer-execution-hooks/.scheduled-workflows/.workbuddy/.workbuddy-ai/.workctl_tmp —— 工具/平台运行态，保留原位并 gitignore，不计入业务白名单）
 ```
