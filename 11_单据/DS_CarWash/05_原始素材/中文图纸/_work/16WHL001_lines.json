@@ -1,0 +1,4892 @@
+{
+ "src": "D:\\MyData\\projects\\01-活跃项目\\07_外贸业务\\11_单据\\DS_CarWash\\05_原始素材\\16WHL001_CARRIAGE_DRIVE_WHEEL_原图_2sheets.pdf",
+ "pages": [
+  {
+   "page": 1,
+   "rotation": 270,
+   "rect": [
+    0.0,
+    0.0,
+    792.0,
+    612.0
+   ],
+   "n_raw": 139,
+   "n_merged": 139,
+   "lines": [
+    {
+     "text": "A",
+     "raw": "A",
+     "bbox": [
+      169.98,
+      2.52,
+      180.3,
+      9.4
+     ],
+     "size": 10.32,
+     "origin": [
+      172.29,
+      2.52
+     ],
+     "dir": [
+      0.0,
+      1.0
+     ],
+     "color": "#000000",
+     "i": 0,
+     "zone": "图面标注",
+     "untranslated": false
+    },
+    {
+     "text": "B",
+     "raw": "B",
+     "bbox": [
+      430.02,
+      2.52,
+      440.34,
+      9.4
+     ],
+     "size": 10.32,
+     "origin": [
+      432.33,
+      2.52
+     ],
+     "dir": [
+      0.0,
+      1.0
+     ],
+     "color": "#000000",
+     "i": 1,
+     "zone": "其他",
+     "untranslated": false
+    },
+    {
+     "text": "REV",
+     "raw": "REV",
+     "bbox": [
+      71.0,
+      20.25,
+      76.41,
+      31.39
+     ],
+     "size": 5.42,
+     "origin": [
+      72.21,
+      20.25
+     ],
+     "dir": [
+      0.0,
+      1.0
+     ],
+     "color": "#000000",
+     "i": 2,
+     "zone": "图面标注",
+     "untranslated": false
+    },
+    {
+     "text": "A",
+     "raw": "A",
+     "bbox": [
+      80.16,
+      24.0,
+      86.19,
+      27.6
+     ],
+     "size": 5.4,
+     "origin": [
+      81.3,
+      24.0
+     ],
+     "dir": [
+      0.0,
+      1.0
+     ],
+     "color": "#000000",
+     "i": 3,
+     "zone": "图面标注",
+     "untranslated": false
+    },
+    {
+     "text": "OD RUNOUT TO DATUM A",
+     "raw": "OD RUNOUT TO DATUM A",
+     "bbox": [
+      385.92,
+      26.0,
+      391.96,
+      92.5
+     ],
+     "size": 5.4,
+     "origin": [
+      387.07,
+      26.0
+     ],
+     "dir": [
+      0.0,
+      1.0
+     ],
+     "color": "#000000",
+     "i": 4,
+     "zone": "其他",
+     "untranslated": false
+    },
+    {
+     "text": "11. QUOTE: (a) COMPLETE WHEEL AT REQUESTED QTY, (b) LEAD TIME, (c) COMPOUND + ADHESIVE USED, (d) CORE MATERIAL GRADE/STANDARD USED.",
+     "raw": "11. QUOTE: (a) COMPLETE WHEEL AT REQUESTED QTY, (b) LEAD TIME, (c) COMPOUND + ADHESIVE USED, (d) CORE MATERIAL GRADE/STANDARD USED.",
+     "bbox": [
+      107.92,
+      28.0,
+      113.96,
+      428.26
+     ],
+     "size": 5.4,
+     "origin": [
+      109.07,
+      28.0
+     ],
+     "dir": [
+      0.0,
+      1.0
+     ],
+     "color": "#000000",
+     "i": 5,
+     "zone": "图面标注",
+     "untranslated": false
+    },
+    {
+     "text": "10. MARK DWG NO. AND BATCH/DATE CODE ON PU OUTER FACE IF PRACTICAL. COLOR: SUPPLIER STANDARD UNLESS SPECIFIED.",
+     "raw": "10. MARK DWG NO. AND BATCH/DATE CODE ON PU OUTER FACE IF PRACTICAL. COLOR: SUPPLIER STANDARD UNLESS SPECIFIED.",
+     "bbox": [
+      115.02,
+      28.0,
+      121.06,
+      372.98
+     ],
+     "size": 5.4,
+     "origin": [
+      116.17,
+      28.0
+     ],
+     "dir": [
+      0.0,
+      1.0
+     ],
+     "color": "#000000",
+     "i": 6,
+     "zone": "图面标注",
+     "untranslated": false
+    },
+    {
+     "text": "9.",
+     "raw": "9.",
+     "bbox": [
+      128.22,
+      28.0,
+      134.26,
+      32.51
+     ],
+     "size": 5.4,
+     "origin": [
+      129.37,
+      28.0
+     ],
+     "dir": [
+      0.0,
+      1.0
+     ],
+     "color": "#000000",
+     "i": 7,
+     "zone": "图面标注",
+     "untranslated": true
+    },
+    {
+     "text": "8.",
+     "raw": "8.",
+     "bbox": [
+      141.42,
+      28.0,
+      147.46,
+      32.51
+     ],
+     "size": 5.4,
+     "origin": [
+      142.57,
+      28.0
+     ],
+     "dir": [
+      0.0,
+      1.0
+     ],
+     "color": "#000000",
+     "i": 8,
+     "zone": "图面标注",
+     "untranslated": true
+    },
+    {
+     "text": "7.",
+     "raw": "7.",
+     "bbox": [
+      154.62,
+      28.0,
+      160.66,
+      32.51
+     ],
+     "size": 5.4,
+     "origin": [
+      155.77,
+      28.0
+     ],
+     "dir": [
+      0.0,
+      1.0
+     ],
+     "color": "#000000",
+     "i": 9,
+     "zone": "图面标注",
+     "untranslated": true
+    },
+    {
+     "text": "6.",
+     "raw": "6.",
+     "bbox": [
+      167.82,
+      28.0,
+      173.86,
+      32.51
+     ],
+     "size": 5.4,
+     "origin": [
+      168.97,
+      28.0
+     ],
+     "dir": [
+      0.0,
+      1.0
+     ],
+     "color": "#000000",
+     "i": 10,
+     "zone": "图面标注",
+     "untranslated": true
+    },
+    {
+     "text": "5.",
+     "raw": "5.",
+     "bbox": [
+      181.02,
+      28.0,
+      187.06,
+      32.51
+     ],
+     "size": 5.4,
+     "origin": [
+      182.17,
+      28.0
+     ],
+     "dir": [
+      0.0,
+      1.0
+     ],
+     "color": "#000000",
+     "i": 11,
+     "zone": "图面标注",
+     "untranslated": true
+    },
+    {
+     "text": "4.",
+     "raw": "4.",
+     "bbox": [
+      200.32,
+      28.0,
+      206.36,
+      32.51
+     ],
+     "size": 5.4,
+     "origin": [
+      201.47,
+      28.0
+     ],
+     "dir": [
+      0.0,
+      1.0
+     ],
+     "color": "#000000",
+     "i": 12,
+     "zone": "图面标注",
+     "untranslated": true
+    },
+    {
+     "text": "3.",
+     "raw": "3.",
+     "bbox": [
+      213.52,
+      28.0,
+      219.56,
+      32.51
+     ],
+     "size": 5.4,
+     "origin": [
+      214.67,
+      28.0
+     ],
+     "dir": [
+      0.0,
+      1.0
+     ],
+     "color": "#000000",
+     "i": 13,
+     "zone": "图面标注",
+     "untranslated": true
+    },
+    {
+     "text": "2.",
+     "raw": "2.",
+     "bbox": [
+      226.72,
+      28.0,
+      232.76,
+      32.51
+     ],
+     "size": 5.4,
+     "origin": [
+      227.87,
+      28.0
+     ],
+     "dir": [
+      0.0,
+      1.0
+     ],
+     "color": "#000000",
+     "i": 14,
+     "zone": "图面标注",
+     "untranslated": true
+    },
+    {
+     "text": "1.",
+     "raw": "1.",
+     "bbox": [
+      239.92,
+      28.0,
+      245.96,
+      32.51
+     ],
+     "size": 5.4,
+     "origin": [
+      241.07,
+      28.0
+     ],
+     "dir": [
+      0.0,
+      1.0
+     ],
+     "color": "#000000",
+     "i": 15,
+     "zone": "图面标注",
+     "untranslated": true
+    },
+    {
+     "text": "NOTES:",
+     "raw": "NOTES:",
+     "bbox": [
+      250.23,
+      28.0,
+      258.28,
+      54.81
+     ],
+     "size": 7.2,
+     "origin": [
+      251.76,
+      28.0
+     ],
+     "dir": [
+      0.0,
+      1.0
+     ],
+     "color": "#000000",
+     "i": 16,
+     "zone": "图面标注",
+     "untranslated": false
+    },
+    {
+     "text": "↗",
+     "raw": "↗",
+     "bbox": [
+      396.78,
+      28.27,
+      404.36,
+      33.72
+     ],
+     "size": 6.5,
+     "origin": [
+      398.32,
+      28.27
+     ],
+     "dir": [
+      0.0,
+      1.0
+     ],
+     "color": "#000000",
+     "i": 17,
+     "zone": "其他",
+     "untranslated": false
+    },
+    {
+     "text": "REL.",
+     "raw": "REL.",
+     "bbox": [
+      71.0,
+      35.85,
+      76.41,
+      47.89
+     ],
+     "size": 5.42,
+     "origin": [
+      72.21,
+      35.85
+     ],
+     "dir": [
+      0.0,
+      1.0
+     ],
+     "color": "#000000",
+     "i": 18,
+     "zone": "图面标注",
+     "untranslated": false
+    },
+    {
+     "text": "SLEEVED; PACK WHEELS INDIVIDUALLY.",
+     "raw": "SLEEVED; PACK WHEELS INDIVIDUALLY.",
+     "bbox": [
+      122.12,
+      37.0,
+      128.16,
+      142.32
+     ],
+     "size": 5.4,
+     "origin": [
+      123.27,
+      37.0
+     ],
+     "dir": [
+      0.0,
+      1.0
+     ],
+     "color": "#000000",
+     "i": 19,
+     "zone": "图面标注",
+     "untranslated": false
+    },
+    {
+     "text": "STUB MUST BE MASKED THROUGH BLAST, PRIME AND CAST: NO PRIMER, URETHANE, BLAST MARKS OR SCRATCHES (COUPLER CLAMPING SURFACE). SHIP WITH STUB",
+     "raw": "STUB MUST BE MASKED THROUGH BLAST, PRIME AND CAST: NO PRIMER, URETHANE, BLAST MARKS OR SCRATCHES (COUPLER CLAMPING SURFACE). SHIP WITH STUB",
+     "bbox": [
+      128.22,
+      37.0,
+      134.26,
+      481.41
+     ],
+     "size": 5.4,
+     "origin": [
+      129.37,
+      37.0
+     ],
+     "dir": [
+      0.0,
+      1.0
+     ],
+     "color": "#000000",
+     "i": 20,
+     "zone": "图面标注",
+     "untranslated": false
+    },
+    {
+     "text": "TRIMMED; REMOVE ALL FLASH.",
+     "raw": "TRIMMED; REMOVE ALL FLASH.",
+     "bbox": [
+      135.32,
+      37.0,
+      141.36,
+      119.6
+     ],
+     "size": 5.4,
+     "origin": [
+      136.47,
+      37.0
+     ],
+     "dir": [
+      0.0,
+      1.0
+     ],
+     "color": "#000000",
+     "i": 21,
+     "zone": "图面标注",
+     "untranslated": false
+    },
+    {
+     "text": "OD: CAST OVERSIZE, POST-CURE, THEN GRIND/TURN TO SIZE LOCATING ON STUB (DATUM A). FINISH Ra 3.2 µm MAX, NO CHATTER. PU FACES MOLDED OR",
+     "raw": "OD: CAST OVERSIZE, POST-CURE, THEN GRIND/TURN TO SIZE LOCATING ON STUB (DATUM A). FINISH Ra 3.2 µm MAX, NO CHATTER. PU FACES MOLDED OR",
+     "bbox": [
+      141.42,
+      37.0,
+      147.46,
+      445.94
+     ],
+     "size": 5.4,
+     "origin": [
+      142.57,
+      37.0
+     ],
+     "dir": [
+      0.0,
+      1.0
+     ],
+     "color": "#000000",
+     "i": 22,
+     "zone": "图面标注",
+     "untranslated": false
+    },
+    {
+     "text": "REPORT. PRODUCTION: ONE BOND COUPON PER BATCH, RETAINED 1 YEAR.",
+     "raw": "REPORT. PRODUCTION: ONE BOND COUPON PER BATCH, RETAINED 1 YEAR.",
+     "bbox": [
+      148.52,
+      37.0,
+      154.56,
+      239.08
+     ],
+     "size": 5.4,
+     "origin": [
+      149.67,
+      37.0
+     ],
+     "dir": [
+      0.0,
+      1.0
+     ],
+     "color": "#000000",
+     "i": 23,
+     "zone": "图面标注",
+     "untranslated": false
+    },
+    {
+     "text": "FIRST ARTICLE: SUPPLY BOND-TEST COUPON (SAME STEEL, PREP, ADHESIVE AND POUR) OR SECTIONED SAMPLE, WITH DUROMETER READING AND DIMENSIONAL",
+     "raw": "FIRST ARTICLE: SUPPLY BOND-TEST COUPON (SAME STEEL, PREP, ADHESIVE AND POUR) OR SECTIONED SAMPLE, WITH DUROMETER READING AND DIMENSIONAL",
+     "bbox": [
+      154.62,
+      37.0,
+      160.66,
+      470.22
+     ],
+     "size": 5.4,
+     "origin": [
+      155.77,
+      37.0
+     ],
+     "dir": [
+      0.0,
+      1.0
+     ],
+     "color": "#000000",
+     "i": 24,
+     "zone": "图面标注",
+     "untranslated": false
+    },
+    {
+     "text": "FAILURE AT METAL/PRIMER INTERFACE IS REJECTABLE.",
+     "raw": "FAILURE AT METAL/PRIMER INTERFACE IS REJECTABLE.",
+     "bbox": [
+      161.72,
+      37.0,
+      167.76,
+      184.53
+     ],
+     "size": 5.4,
+     "origin": [
+      162.87,
+      37.0
+     ],
+     "dir": [
+      0.0,
+      1.0
+     ],
+     "color": "#000000",
+     "i": 25,
+     "zone": "图面标注",
+     "untranslated": false
+    },
+    {
+     "text": "BOND STRENGTH: FAILURE SHALL BE COHESIVE IN THE URETHANE (100% RUBBER RETENTION, 'R' FAILURE PER ASTM D429 METHOD B OR EQUIV.). ADHESIVE",
+     "raw": "BOND STRENGTH: FAILURE SHALL BE COHESIVE IN THE URETHANE (100% RUBBER RETENTION, 'R' FAILURE PER ASTM D429 METHOD B OR EQUIV.). ADHESIVE",
+     "bbox": [
+      167.82,
+      37.0,
+      173.86,
+      456.82
+     ],
+     "size": 5.4,
+     "origin": [
+      168.97,
+      37.0
+     ],
+     "dir": [
+      0.0,
+      1.0
+     ],
+     "color": "#000000",
+     "i": 26,
+     "zone": "图面标注",
+     "untranslated": false
+    },
+    {
+     "text": "LINE. BONDED JOINT SHALL NOT SLIP AXIALLY OR ROTATIONALLY IN SERVICE.",
+     "raw": "LINE. BONDED JOINT SHALL NOT SLIP AXIALLY OR ROTATIONALLY IN SERVICE.",
+     "bbox": [
+      174.92,
+      37.0,
+      180.96,
+      243.46
+     ],
+     "size": 5.4,
+     "origin": [
+      176.07,
+      37.0
+     ],
+     "dir": [
+      0.0,
+      1.0
+     ],
+     "color": "#000000",
+     "i": 27,
+     "zone": "图面标注",
+     "untranslated": false
+    },
+    {
+     "text": "MECHANICAL LOCK: URETHANE SHALL COMPLETELY FILL BOTH CROSS HOLES AND BOTH GROOVES. NO VOIDS, AIR ENTRAPMENT OR UNBONDED AREAS AT THE BOND",
+     "raw": "MECHANICAL LOCK: URETHANE SHALL COMPLETELY FILL BOTH CROSS HOLES AND BOTH GROOVES. NO VOIDS, AIR ENTRAPMENT OR UNBONDED AREAS AT THE BOND",
+     "bbox": [
+      181.02,
+      37.0,
+      187.06,
+      481.88
+     ],
+     "size": 5.4,
+     "origin": [
+      182.17,
+      37.0
+     ],
+     "dir": [
+      0.0,
+      1.0
+     ],
+     "color": "#000000",
+     "i": 28,
+     "zone": "图面标注",
+     "untranslated": false
+    },
+    {
+     "text": "EQUAL APPROVED BY PU SUPPLIER).",
+     "raw": "EQUAL APPROVED BY PU SUPPLIER).",
+     "bbox": [
+      188.12,
+      37.0,
+      194.16,
+      135.4
+     ],
+     "size": 5.4,
+     "origin": [
+      189.27,
+      37.0
+     ],
+     "dir": [
+      0.0,
+      1.0
+     ],
+     "color": "#000000",
+     "i": 29,
+     "zone": "图面标注",
+     "untranslated": false
+    },
+    {
+     "text": "µm. STEEL SHOT/GRIT NOT PERMITTED. RE-DEGREASE AND PRIME WITHIN 4 HRS WITH URETHANE-TO-METAL ADHESIVE (CHEMLOK 213/219, CILBOND 49SF OR",
+     "raw": "µm. STEEL SHOT/GRIT NOT PERMITTED. RE-DEGREASE AND PRIME WITHIN 4 HRS WITH URETHANE-TO-METAL ADHESIVE (CHEMLOK 213/219, CILBOND 49SF OR",
+     "bbox": [
+      194.22,
+      37.0,
+      200.26,
+      457.87
+     ],
+     "size": 5.4,
+     "origin": [
+      195.37,
+      37.0
+     ],
+     "dir": [
+      0.0,
+      1.0
+     ],
+     "color": "#000000",
+     "i": 30,
+     "zone": "图面标注",
+     "untranslated": false
+    },
+    {
+     "text": "BOND PREP (EMBEDDED ZONE ONLY, SHT 2): DEGREASE; GRIT BLAST WITH CLEAN NON-FERROUS MEDIA (ALUMINUM OXIDE 36–60 GRIT), ANGULAR PROFILE Ra 3–6",
+     "raw": "BOND PREP (EMBEDDED ZONE ONLY, SHT 2): DEGREASE; GRIT BLAST WITH CLEAN NON-FERROUS MEDIA (ALUMINUM OXIDE 36–60 GRIT), ANGULAR PROFILE Ra 3–6",
+     "bbox": [
+      200.32,
+      37.0,
+      206.36,
+      471.0
+     ],
+     "size": 5.4,
+     "origin": [
+      201.47,
+      37.0
+     ],
+     "dir": [
+      0.0,
+      1.0
+     ],
+     "color": "#000000",
+     "i": 31,
+     "zone": "图面标注",
+     "untranslated": false
+    },
+    {
+     "text": "AGENTS; 35–100°F. LOW TORQUE. SUPPLIER TO CONFIRM COMPOUND AND ADHESIVE SUITABILITY.",
+     "raw": "AGENTS; 35–100°F. LOW TORQUE. SUPPLIER TO CONFIRM COMPOUND AND ADHESIVE SUITABILITY.",
+     "bbox": [
+      207.42,
+      37.0,
+      213.46,
+      298.97
+     ],
+     "size": 5.4,
+     "origin": [
+      208.57,
+      37.0
+     ],
+     "dir": [
+      0.0,
+      1.0
+     ],
+     "color": "#000000",
+     "i": 32,
+     "zone": "图面标注",
+     "untranslated": false
+    },
+    {
+     "text": "SERVICE: CAR WASH CARRIAGE DRIVE. CONTINUOUSLY WET; EXPOSED TO ACIDIC AND ALKALINE PRESOAKS/DETERGENTS (APPROX. pH 2–13), WAX AND DRYING",
+     "raw": "SERVICE: CAR WASH CARRIAGE DRIVE. CONTINUOUSLY WET; EXPOSED TO ACIDIC AND ALKALINE PRESOAKS/DETERGENTS (APPROX. pH 2–13), WAX AND DRYING",
+     "bbox": [
+      213.52,
+      37.0,
+      219.56,
+      465.61
+     ],
+     "size": 5.4,
+     "origin": [
+      214.67,
+      37.0
+     ],
+     "dir": [
+      0.0,
+      1.0
+     ],
+     "color": "#000000",
+     "i": 33,
+     "zone": "图面标注",
+     "untranslated": false
+    },
+    {
+     "text": "(HYDROLYSIS). POST-CURE PER MATERIAL SUPPLIER. STATE COMPOUND/GRADE ON QUOTE.",
+     "raw": "(HYDROLYSIS). POST-CURE PER MATERIAL SUPPLIER. STATE COMPOUND/GRADE ON QUOTE.",
+     "bbox": [
+      220.62,
+      37.0,
+      226.66,
+      283.84
+     ],
+     "size": 5.4,
+     "origin": [
+      221.77,
+      37.0
+     ],
+     "dir": [
+      0.0,
+      1.0
+     ],
+     "color": "#000000",
+     "i": 34,
+     "zone": "图面标注",
+     "untranslated": false
+    },
+    {
+     "text": "ELASTOMER: HOT-CAST POLYETHER-BASED POLYURETHANE (MDI OR TDI PREPOLYMER), 70 ±5 SHORE A. POLYESTER-BASED URETHANE NOT ACCEPTABLE",
+     "raw": "ELASTOMER: HOT-CAST POLYETHER-BASED POLYURETHANE (MDI OR TDI PREPOLYMER), 70 ±5 SHORE A. POLYESTER-BASED URETHANE NOT ACCEPTABLE",
+     "bbox": [
+      226.72,
+      37.0,
+      232.76,
+      450.36
+     ],
+     "size": 5.4,
+     "origin": [
+      227.87,
+      37.0
+     ],
+     "dir": [
+      0.0,
+      1.0
+     ],
+     "color": "#000000",
+     "i": 35,
+     "zone": "图面标注",
+     "untranslated": false
+    },
+    {
+     "text": "QUOTE COMPLETE WHEEL DELIVERED.",
+     "raw": "QUOTE COMPLETE WHEEL DELIVERED.",
+     "bbox": [
+      233.82,
+      37.0,
+      239.86,
+      141.49
+     ],
+     "size": 5.4,
+     "origin": [
+      234.97,
+      37.0
+     ],
+     "dir": [
+      0.0,
+      1.0
+     ],
+     "color": "#000000",
+     "i": 36,
+     "zone": "图面标注",
+     "untranslated": false
+    },
+    {
+     "text": "SOURCE LOCALLY: SUPPLIER TO SOURCE ALL MATERIAL AND MACHINE THE 316/316L SS CORE (SHEET 2). NO MATERIAL OR PARTS WILL BE FREE-ISSUED BY D&S.",
+     "raw": "SOURCE LOCALLY: SUPPLIER TO SOURCE ALL MATERIAL AND MACHINE THE 316/316L SS CORE (SHEET 2). NO MATERIAL OR PARTS WILL BE FREE-ISSUED BY D&S.",
+     "bbox": [
+      239.92,
+      37.0,
+      245.96,
+      465.88
+     ],
+     "size": 5.4,
+     "origin": [
+      241.07,
+      37.0
+     ],
+     "dir": [
+      0.0,
+      1.0
+     ],
+     "color": "#000000",
+     "i": 37,
+     "zone": "图面标注",
+     "untranslated": false
+    },
+    {
+     "text": "01",
+     "raw": "01",
+     "bbox": [
+      80.16,
+      38.9,
+      86.19,
+      44.91
+     ],
+     "size": 5.4,
+     "origin": [
+      81.3,
+      38.9
+     ],
+     "dir": [
+      0.0,
+      1.0
+     ],
+     "color": "#000000",
+     "i": 38,
+     "zone": "图面标注",
+     "untranslated": true
+    },
+    {
+     "text": "0.15",
+     "raw": "0.15",
+     "bbox": [
+      396.94,
+      39.38,
+      404.21,
+      52.02
+     ],
+     "size": 6.5,
+     "origin": [
+      398.32,
+      39.38
+     ],
+     "dir": [
+      0.0,
+      1.0
+     ],
+     "color": "#000000",
+     "i": 39,
+     "zone": "其他",
+     "untranslated": true
+    },
+    {
+     "text": "A",
+     "raw": "A",
+     "bbox": [
+      396.94,
+      58.24,
+      404.21,
+      62.57
+     ],
+     "size": 6.5,
+     "origin": [
+      398.32,
+      58.24
+     ],
+     "dir": [
+      0.0,
+      1.0
+     ],
+     "color": "#000000",
+     "i": 40,
+     "zone": "其他",
+     "untranslated": false
+    },
+    {
+     "text": "5 PU COVER",
+     "raw": "5 PU COVER",
+     "bbox": [
+      316.53,
+      84.93,
+      323.58,
+      123.09
+     ],
+     "size": 6.3,
+     "origin": [
+      317.87,
+      84.93
+     ],
+     "dir": [
+      0.0,
+      1.0
+     ],
+     "color": "#000000",
+     "i": 41,
+     "zone": "图面标注",
+     "untranslated": false
+    },
+    {
+     "text": "4",
+     "raw": "4",
+     "bbox": [
+      51.78,
+      91.74,
+      62.1,
+      97.48
+     ],
+     "size": 10.32,
+     "origin": [
+      54.09,
+      91.74
+     ],
+     "dir": [
+      0.0,
+      1.0
+     ],
+     "color": "#000000",
+     "i": 42,
+     "zone": "图面标注",
+     "untranslated": true
+    },
+    {
+     "text": "4",
+     "raw": "4",
+     "bbox": [
+      548.19,
+      91.74,
+      558.51,
+      97.48
+     ],
+     "size": 10.32,
+     "origin": [
+      550.5,
+      91.74
+     ],
+     "dir": [
+      0.0,
+      1.0
+     ],
+     "color": "#000000",
+     "i": 43,
+     "zone": "其他",
+     "untranslated": true
+    },
+    {
+     "text": "PROTOTYPE – RFQ",
+     "raw": "PROTOTYPE – RFQ",
+     "bbox": [
+      80.16,
+      98.04,
+      86.19,
+      148.59
+     ],
+     "size": 5.4,
+     "origin": [
+      81.3,
+      98.04
+     ],
+     "dir": [
+      0.0,
+      1.0
+     ],
+     "color": "#000000",
+     "i": 44,
+     "zone": "图面标注",
+     "untranslated": false
+    },
+    {
+     "text": "REVISIONS",
+     "raw": "REVISIONS",
+     "bbox": [
+      71.0,
+      108.57,
+      76.41,
+      138.08
+     ],
+     "size": 5.42,
+     "origin": [
+      72.21,
+      108.57
+     ],
+     "dir": [
+      0.0,
+      1.0
+     ],
+     "color": "#000000",
+     "i": 45,
+     "zone": "图面标注",
+     "untranslated": false
+    },
+    {
+     "text": "Ø100 ±0.25 GROUND",
+     "raw": "Ø100 ±0.25 GROUND",
+     "bbox": [
+      368.72,
+      111.92,
+      431.31,
+      118.97
+     ],
+     "size": 6.3,
+     "origin": [
+      368.72,
+      117.63
+     ],
+     "dir": [
+      1.0,
+      0.0
+     ],
+     "color": "#000000",
+     "i": 46,
+     "zone": "其他",
+     "untranslated": false
+    },
+    {
+     "text": "100 ±0.5",
+     "raw": "100 ±0.5",
+     "bbox": [
+      477.53,
+      185.27,
+      484.58,
+      209.74
+     ],
+     "size": 6.3,
+     "origin": [
+      478.87,
+      185.27
+     ],
+     "dir": [
+      0.0,
+      1.0
+     ],
+     "color": "#000000",
+     "i": 47,
+     "zone": "其他",
+     "untranslated": true
+    },
+    {
+     "text": "PU FILLS 2X Ø8 CROSS HOLES + 2X GROOVES (MECHANICAL LOCK)",
+     "raw": "PU FILLS 2X Ø8 CROSS HOLES + 2X GROOVES (MECHANICAL LOCK)",
+     "bbox": [
+      301.53,
+      199.75,
+      308.58,
+      408.33
+     ],
+     "size": 6.3,
+     "origin": [
+      302.87,
+      199.75
+     ],
+     "dir": [
+      0.0,
+      1.0
+     ],
+     "color": "#000000",
+     "i": 48,
+     "zone": "图面标注",
+     "untranslated": false
+    },
+    {
+     "text": "ZONE",
+     "raw": "ZONE",
+     "bbox": [
+      71.0,
+      202.17,
+      76.41,
+      217.22
+     ],
+     "size": 5.42,
+     "origin": [
+      72.21,
+      202.17
+     ],
+     "dir": [
+      0.0,
+      1.0
+     ],
+     "color": "#000000",
+     "i": 49,
+     "zone": "其他",
+     "untranslated": false
+    },
+    {
+     "text": "---",
+     "raw": "---",
+     "bbox": [
+      80.16,
+      207.0,
+      86.19,
+      212.4
+     ],
+     "size": 5.4,
+     "origin": [
+      81.3,
+      207.0
+     ],
+     "dir": [
+      0.0,
+      1.0
+     ],
+     "color": "#000000",
+     "i": 50,
+     "zone": "其他",
+     "untranslated": true
+    },
+    {
+     "text": "SECTION – URETHANE SECTIONED, SHAFT SHOWN WHOLE",
+     "raw": "SECTION – URETHANE SECTIONED, SHAFT SHOWN WHOLE",
+     "bbox": [
+      273.2,
+      216.68,
+      281.03,
+      421.32
+     ],
+     "size": 7.0,
+     "origin": [
+      274.69,
+      216.68
+     ],
+     "dir": [
+      0.0,
+      1.0
+     ],
+     "color": "#000000",
+     "i": 51,
+     "zone": "技术说明",
+     "untranslated": false
+    },
+    {
+     "text": "10/12/26",
+     "raw": "10/12/26",
+     "bbox": [
+      80.16,
+      225.0,
+      86.19,
+      246.03
+     ],
+     "size": 5.4,
+     "origin": [
+      81.3,
+      225.0
+     ],
+     "dir": [
+      0.0,
+      1.0
+     ],
+     "color": "#000000",
+     "i": 52,
+     "zone": "其他",
+     "untranslated": true
+    },
+    {
+     "text": "⊥",
+     "raw": "⊥",
+     "bbox": [
+      288.28,
+      226.67,
+      295.86,
+      232.33
+     ],
+     "size": 6.5,
+     "origin": [
+      289.82,
+      226.67
+     ],
+     "dir": [
+      0.0,
+      1.0
+     ],
+     "color": "#000000",
+     "i": 53,
+     "zone": "技术说明",
+     "untranslated": false
+    },
+    {
+     "text": "DATE",
+     "raw": "DATE",
+     "bbox": [
+      71.0,
+      228.3,
+      76.41,
+      242.75
+     ],
+     "size": 5.42,
+     "origin": [
+      72.21,
+      228.3
+     ],
+     "dir": [
+      0.0,
+      1.0
+     ],
+     "color": "#000000",
+     "i": 54,
+     "zone": "其他",
+     "untranslated": false
+    },
+    {
+     "text": "0.5",
+     "raw": "0.5",
+     "bbox": [
+      288.44,
+      237.88,
+      295.71,
+      246.92
+     ],
+     "size": 6.5,
+     "origin": [
+      289.82,
+      237.88
+     ],
+     "dir": [
+      0.0,
+      1.0
+     ],
+     "color": "#000000",
+     "i": 55,
+     "zone": "技术说明",
+     "untranslated": true
+    },
+    {
+     "text": "A",
+     "raw": "A",
+     "bbox": [
+      288.44,
+      253.14,
+      295.71,
+      257.47
+     ],
+     "size": 6.5,
+     "origin": [
+      289.82,
+      253.14
+     ],
+     "dir": [
+      0.0,
+      1.0
+     ],
+     "color": "#000000",
+     "i": 56,
+     "zone": "技术说明",
+     "untranslated": false
+    },
+    {
+     "text": "BY",
+     "raw": "BY",
+     "bbox": [
+      71.0,
+      257.79,
+      76.41,
+      265.02
+     ],
+     "size": 5.42,
+     "origin": [
+      72.21,
+      257.79
+     ],
+     "dir": [
+      0.0,
+      1.0
+     ],
+     "color": "#000000",
+     "i": 57,
+     "zone": "其他",
+     "untranslated": false
+    },
+    {
+     "text": "JC",
+     "raw": "JC",
+     "bbox": [
+      80.16,
+      258.0,
+      86.19,
+      264.61
+     ],
+     "size": 5.4,
+     "origin": [
+      81.3,
+      258.0
+     ],
+     "dir": [
+      0.0,
+      1.0
+     ],
+     "color": "#000000",
+     "i": 58,
+     "zone": "其他",
+     "untranslated": false
+    },
+    {
+     "text": "BOTH PU FACES TO DATUM A",
+     "raw": "BOTH PU FACES TO DATUM A",
+     "bbox": [
+      288.96,
+      264.3,
+      294.99,
+      341.41
+     ],
+     "size": 5.4,
+     "origin": [
+      290.1,
+      264.3
+     ],
+     "dir": [
+      0.0,
+      1.0
+     ],
+     "color": "#000000",
+     "i": 59,
+     "zone": "技术说明",
+     "untranslated": false
+    },
+    {
+     "text": "261001",
+     "raw": "261001",
+     "bbox": [
+      80.16,
+      278.2,
+      86.19,
+      296.22
+     ],
+     "size": 5.4,
+     "origin": [
+      81.3,
+      278.2
+     ],
+     "dir": [
+      0.0,
+      1.0
+     ],
+     "color": "#000000",
+     "i": 60,
+     "zone": "其他",
+     "untranslated": true
+    },
+    {
+     "text": "ECN",
+     "raw": "ECN",
+     "bbox": [
+      71.0,
+      281.52,
+      76.41,
+      292.96
+     ],
+     "size": 5.42,
+     "origin": [
+      72.21,
+      281.52
+     ],
+     "dir": [
+      0.0,
+      1.0
+     ],
+     "color": "#000000",
+     "i": 61,
+     "zone": "其他",
+     "untranslated": false
+    },
+    {
+     "text": "3",
+     "raw": "3",
+     "bbox": [
+      51.78,
+      292.65,
+      62.1,
+      298.39
+     ],
+     "size": 10.32,
+     "origin": [
+      54.09,
+      292.65
+     ],
+     "dir": [
+      0.0,
+      1.0
+     ],
+     "color": "#000000",
+     "i": 62,
+     "zone": "其他",
+     "untranslated": true
+    },
+    {
+     "text": "3",
+     "raw": "3",
+     "bbox": [
+      548.19,
+      292.65,
+      558.51,
+      298.39
+     ],
+     "size": 10.32,
+     "origin": [
+      550.5,
+      292.65
+     ],
+     "dir": [
+      0.0,
+      1.0
+     ],
+     "color": "#000000",
+     "i": 63,
+     "zone": "技术说明",
+     "untranslated": true
+    },
+    {
+     "text": "PU / 316 SS BOND LINE – CRITICAL, SEE NOTES 4–7",
+     "raw": "PU / 316 SS BOND LINE – CRITICAL, SEE NOTES 4–7",
+     "bbox": [
+      448.33,
+      296.0,
+      455.38,
+      453.83
+     ],
+     "size": 6.3,
+     "origin": [
+      449.67,
+      296.0
+     ],
+     "dir": [
+      0.0,
+      1.0
+     ],
+     "color": "#000000",
+     "i": 64,
+     "zone": "技术说明",
+     "untranslated": false
+    },
+    {
+     "text": "2 X 45° CHAMFER, OD EDGES BOTH FACES (OR R2)",
+     "raw": "2 X 45° CHAMFER, OD EDGES BOTH FACES (OR R2)",
+     "bbox": [
+      466.53,
+      296.0,
+      473.58,
+      453.24
+     ],
+     "size": 6.3,
+     "origin": [
+      467.87,
+      296.0
+     ],
+     "dir": [
+      0.0,
+      1.0
+     ],
+     "color": "#000000",
+     "i": 65,
+     "zone": "技术说明",
+     "untranslated": false
+    },
+    {
+     "text": "(280)",
+     "raw": "(280)",
+     "bbox": [
+      490.53,
+      311.66,
+      497.58,
+      326.35
+     ],
+     "size": 6.3,
+     "origin": [
+      491.87,
+      311.66
+     ],
+     "dir": [
+      0.0,
+      1.0
+     ],
+     "color": "#000000",
+     "i": 66,
+     "zone": "技术说明",
+     "untranslated": true
+    },
+    {
+     "text": "180 ±0.5",
+     "raw": "180 ±0.5",
+     "bbox": [
+      316.53,
+      374.27,
+      323.58,
+      398.74
+     ],
+     "size": 6.3,
+     "origin": [
+      317.87,
+      374.27
+     ],
+     "dir": [
+      0.0,
+      1.0
+     ],
+     "color": "#000000",
+     "i": 67,
+     "zone": "技术说明",
+     "untranslated": true
+    },
+    {
+     "text": "A",
+     "raw": "A",
+     "bbox": [
+      367.33,
+      410.97,
+      375.16,
+      416.02
+     ],
+     "size": 7.0,
+     "origin": [
+      368.81,
+      410.97
+     ],
+     "dir": [
+      0.0,
+      1.0
+     ],
+     "color": "#000000",
+     "i": 68,
+     "zone": "技术说明",
+     "untranslated": false
+    },
+    {
+     "text": "Ø25 h9 STUB – COUPLER CLAMP SURFACE",
+     "raw": "Ø25 h9 STUB – COUPLER CLAMP SURFACE",
+     "bbox": [
+      422.91,
+      442.0,
+      429.95,
+      573.5
+     ],
+     "size": 6.3,
+     "origin": [
+      424.24,
+      442.0
+     ],
+     "dir": [
+      0.0,
+      1.0
+     ],
+     "color": "#000000",
+     "i": 69,
+     "zone": "标题栏/BOM",
+     "untranslated": false
+    },
+    {
+     "text": "PROPRIETARY INFORMATION",
+     "raw": "PROPRIETARY INFORMATION",
+     "bbox": [
+      105.11,
+      493.17,
+      110.52,
+      571.43
+     ],
+     "size": 5.42,
+     "origin": [
+      106.32,
+      493.17
+     ],
+     "dir": [
+      0.0,
+      1.0
+     ],
+     "color": "#000000",
+     "i": 70,
+     "zone": "技术说明",
+     "untranslated": false
+    },
+    {
+     "text": "2",
+     "raw": "2",
+     "bbox": [
+      51.78,
+      493.59,
+      62.1,
+      499.33
+     ],
+     "size": 10.32,
+     "origin": [
+      54.09,
+      493.59
+     ],
+     "dir": [
+      0.0,
+      1.0
+     ],
+     "color": "#000000",
+     "i": 71,
+     "zone": "其他",
+     "untranslated": true
+    },
+    {
+     "text": "2",
+     "raw": "2",
+     "bbox": [
+      548.19,
+      493.59,
+      558.51,
+      499.33
+     ],
+     "size": 10.32,
+     "origin": [
+      550.5,
+      493.59
+     ],
+     "dir": [
+      0.0,
+      1.0
+     ],
+     "color": "#000000",
+     "i": 72,
+     "zone": "技术说明",
+     "untranslated": true
+    },
+    {
+     "text": "EQUIPMENT COMPANY IS PROHIBITED.",
+     "raw": "EQUIPMENT COMPANY IS PROHIBITED.",
+     "bbox": [
+      71.82,
+      495.51,
+      75.43,
+      569.14
+     ],
+     "size": 3.61,
+     "origin": [
+      72.63,
+      495.51
+     ],
+     "dir": [
+      0.0,
+      1.0
+     ],
+     "color": "#000000",
+     "i": 73,
+     "zone": "其他",
+     "untranslated": false
+    },
+    {
+     "text": "P E R M I S S I O N  O F  D & S  C A R  W A S H",
+     "raw": "P E R M I S S I O N  O F  D & S  C A R  W A S H",
+     "bbox": [
+      76.2,
+      495.51,
+      79.81,
+      569.13
+     ],
+     "size": 3.61,
+     "origin": [
+      77.01,
+      495.51
+     ],
+     "dir": [
+      0.0,
+      1.0
+     ],
+     "color": "#000000",
+     "i": 74,
+     "zone": "其他",
+     "untranslated": false
+    },
+    {
+     "text": "D&S CAR WASH EQUIPMENT COMPANY.",
+     "raw": "D&S CAR WASH EQUIPMENT COMPANY.",
+     "bbox": [
+      89.25,
+      495.51,
+      92.86,
+      569.14
+     ],
+     "size": 3.61,
+     "origin": [
+      90.06,
+      495.51
+     ],
+     "dir": [
+      0.0,
+      1.0
+     ],
+     "color": "#000000",
+     "i": 75,
+     "zone": "其他",
+     "untranslated": false
+    },
+    {
+     "text": "DRAWING IS THE SOLE PROPERTY OF",
+     "raw": "DRAWING IS THE SOLE PROPERTY OF",
+     "bbox": [
+      93.6,
+      495.51,
+      97.21,
+      569.0
+     ],
+     "size": 3.61,
+     "origin": [
+      94.41,
+      495.51
+     ],
+     "dir": [
+      0.0,
+      1.0
+     ],
+     "color": "#000000",
+     "i": 76,
+     "zone": "其他",
+     "untranslated": false
+    },
+    {
+     "text": "THE INFORMATION CONTAINED IN THIS",
+     "raw": "THE INFORMATION CONTAINED IN THIS",
+     "bbox": [
+      97.95,
+      495.72,
+      101.56,
+      569.02
+     ],
+     "size": 3.61,
+     "origin": [
+      98.76,
+      495.72
+     ],
+     "dir": [
+      0.0,
+      1.0
+     ],
+     "color": "#000000",
+     "i": 77,
+     "zone": "其他",
+     "untranslated": false
+    },
+    {
+     "text": "W H O L E  W I T H O U T  T H E  W R I T T E N",
+     "raw": "W H O L E  W I T H O U T  T H E  W R I T T E N",
+     "bbox": [
+      80.55,
+      495.75,
+      84.16,
+      569.13
+     ],
+     "size": 3.61,
+     "origin": [
+      81.36,
+      495.75
+     ],
+     "dir": [
+      0.0,
+      1.0
+     ],
+     "color": "#000000",
+     "i": 78,
+     "zone": "其他",
+     "untranslated": false
+    },
+    {
+     "text": "ANY REPRODUCTION IN PART OR AS A",
+     "raw": "ANY REPRODUCTION IN PART OR AS A",
+     "bbox": [
+      84.9,
+      495.81,
+      88.51,
+      568.84
+     ],
+     "size": 3.61,
+     "origin": [
+      85.71,
+      495.81
+     ],
+     "dir": [
+      0.0,
+      1.0
+     ],
+     "color": "#000000",
+     "i": 79,
+     "zone": "其他",
+     "untranslated": false
+    },
+    {
+     "text": "MATERIAL",
+     "raw": "MATERIAL",
+     "bbox": [
+      535.31,
+      502.53,
+      541.34,
+      529.12
+     ],
+     "size": 5.4,
+     "origin": [
+      536.45,
+      502.53
+     ],
+     "dir": [
+      0.0,
+      1.0
+     ],
+     "color": "#000000",
+     "i": 80,
+     "zone": "技术说明",
+     "untranslated": false
+    },
+    {
+     "text": "TBD",
+     "raw": "TBD",
+     "bbox": [
+      517.11,
+      510.41,
+      523.14,
+      521.21
+     ],
+     "size": 5.4,
+     "origin": [
+      518.25,
+      510.41
+     ],
+     "dir": [
+      0.0,
+      1.0
+     ],
+     "color": "#000000",
+     "i": 81,
+     "zone": "技术说明",
+     "untranslated": false
+    },
+    {
+     "text": "TBD",
+     "raw": "TBD",
+     "bbox": [
+      526.21,
+      510.41,
+      532.24,
+      521.21
+     ],
+     "size": 5.4,
+     "origin": [
+      527.35,
+      510.41
+     ],
+     "dir": [
+      0.0,
+      1.0
+     ],
+     "color": "#000000",
+     "i": 82,
+     "zone": "技术说明",
+     "untranslated": false
+    },
+    {
+     "text": "CAST POLYURETHANE, POLYETHER, 70A ±5 SHORE A",
+     "raw": "CAST POLYURETHANE, POLYETHER, 70A ±5 SHORE A",
+     "bbox": [
+      517.11,
+      542.8,
+      523.14,
+      682.88
+     ],
+     "size": 5.4,
+     "origin": [
+      518.25,
+      542.8
+     ],
+     "dir": [
+      0.0,
+      1.0
+     ],
+     "color": "#000000",
+     "i": 83,
+     "zone": "标题栏/BOM",
+     "untranslated": false
+    },
+    {
+     "text": "BAR, 316/316L SS, Ø25mm h9 COLD FINISHED (CORE)",
+     "raw": "BAR, 316/316L SS, Ø25mm h9 COLD FINISHED (CORE)",
+     "bbox": [
+      526.21,
+      542.8,
+      532.24,
+      681.54
+     ],
+     "size": 5.4,
+     "origin": [
+      527.35,
+      542.8
+     ],
+     "dir": [
+      0.0,
+      1.0
+     ],
+     "color": "#000000",
+     "i": 84,
+     "zone": "标题栏/BOM",
+     "untranslated": false
+    },
+    {
+     "text": "MFG APPR.",
+     "raw": "MFG APPR.",
+     "bbox": [
+      125.99,
+      577.2,
+      128.7,
+      592.1
+     ],
+     "size": 2.71,
+     "origin": [
+      126.6,
+      577.2
+     ],
+     "dir": [
+      0.0,
+      1.0
+     ],
+     "color": "#000000",
+     "i": 85,
+     "zone": "其他",
+     "untranslated": false
+    },
+    {
+     "text": "ENG APPR.",
+     "raw": "ENG APPR.",
+     "bbox": [
+      133.76,
+      577.2,
+      136.47,
+      591.95
+     ],
+     "size": 2.71,
+     "origin": [
+      134.37,
+      577.2
+     ],
+     "dir": [
+      0.0,
+      1.0
+     ],
+     "color": "#000000",
+     "i": 86,
+     "zone": "其他",
+     "untranslated": false
+    },
+    {
+     "text": "DRAWN",
+     "raw": "DRAWN",
+     "bbox": [
+      141.5,
+      577.2,
+      144.21,
+      587.43
+     ],
+     "size": 2.71,
+     "origin": [
+      142.11,
+      577.2
+     ],
+     "dir": [
+      0.0,
+      1.0
+     ],
+     "color": "#000000",
+     "i": 87,
+     "zone": "其他",
+     "untranslated": false
+    },
+    {
+     "text": "ANGLES",
+     "raw": "ANGLES",
+     "bbox": [
+      108.14,
+      577.62,
+      110.85,
+      588.61
+     ],
+     "size": 2.71,
+     "origin": [
+      108.75,
+      577.62
+     ],
+     "dir": [
+      0.0,
+      1.0
+     ],
+     "color": "#000000",
+     "i": 88,
+     "zone": "其他",
+     "untranslated": false
+    },
+    {
+     "text": "± 2°",
+     "raw": "± 2°",
+     "bbox": [
+      100.22,
+      578.28,
+      105.63,
+      587.94
+     ],
+     "size": 5.42,
+     "origin": [
+      101.43,
+      578.28
+     ],
+     "dir": [
+      0.0,
+      1.0
+     ],
+     "color": "#000000",
+     "i": 89,
+     "zone": "其他",
+     "untranslated": true
+    },
+    {
+     "text": "DIMENSIONS ARE IN MILLIMETERS",
+     "raw": "DIMENSIONS ARE IN MILLIMETERS",
+     "bbox": [
+      113.91,
+      579.37,
+      117.93,
+      639.95
+     ],
+     "size": 3.6,
+     "origin": [
+      114.67,
+      579.37
+     ],
+     "dir": [
+      0.0,
+      1.0
+     ],
+     "color": "#000000",
+     "i": 90,
+     "zone": "其他",
+     "untranslated": false
+    },
+    {
+     "text": "UNLESS OTHERWISE SPECIFIED",
+     "raw": "UNLESS OTHERWISE SPECIFIED",
+     "bbox": [
+      117.99,
+      580.92,
+      121.6,
+      638.32
+     ],
+     "size": 3.61,
+     "origin": [
+      118.8,
+      580.92
+     ],
+     "dir": [
+      0.0,
+      1.0
+     ],
+     "color": "#000000",
+     "i": 91,
+     "zone": "其他",
+     "untranslated": false
+    },
+    {
+     "text": "THIRD ANGLE PROJECTION",
+     "raw": "THIRD ANGLE PROJECTION",
+     "bbox": [
+      71.01,
+      585.33,
+      74.62,
+      633.89
+     ],
+     "size": 3.61,
+     "origin": [
+      71.82,
+      585.33
+     ],
+     "dir": [
+      0.0,
+      1.0
+     ],
+     "color": "#000000",
+     "i": 92,
+     "zone": "其他",
+     "untranslated": false
+    },
+    {
+     "text": "± 0.5",
+     "raw": "± 0.5",
+     "bbox": [
+      100.73,
+      595.0,
+      105.88,
+      605.21
+     ],
+     "size": 4.6,
+     "origin": [
+      101.71,
+      595.0
+     ],
+     "dir": [
+      0.0,
+      1.0
+     ],
+     "color": "#000000",
+     "i": 93,
+     "zone": "其他",
+     "untranslated": true
+    },
+    {
+     "text": "X",
+     "raw": "X",
+     "bbox": [
+      108.23,
+      599.2,
+      111.25,
+      601.0
+     ],
+     "size": 2.7,
+     "origin": [
+      108.8,
+      599.2
+     ],
+     "dir": [
+      0.0,
+      1.0
+     ],
+     "color": "#000000",
+     "i": 94,
+     "zone": "其他",
+     "untranslated": true
+    },
+    {
+     "text": "NAME",
+     "raw": "NAME",
+     "bbox": [
+      149.27,
+      603.03,
+      151.98,
+      610.86
+     ],
+     "size": 2.71,
+     "origin": [
+      149.88,
+      603.03
+     ],
+     "dir": [
+      0.0,
+      1.0
+     ],
+     "color": "#000000",
+     "i": 95,
+     "zone": "其他",
+     "untranslated": false
+    },
+    {
+     "text": "JC",
+     "raw": "JC",
+     "bbox": [
+      139.96,
+      603.7,
+      145.99,
+      610.31
+     ],
+     "size": 5.4,
+     "origin": [
+      141.1,
+      603.7
+     ],
+     "dir": [
+      0.0,
+      1.0
+     ],
+     "color": "#000000",
+     "i": 96,
+     "zone": "其他",
+     "untranslated": false
+    },
+    {
+     "text": "---",
+     "raw": "---",
+     "bbox": [
+      124.43,
+      604.23,
+      129.84,
+      609.64
+     ],
+     "size": 5.42,
+     "origin": [
+      125.64,
+      604.23
+     ],
+     "dir": [
+      0.0,
+      1.0
+     ],
+     "color": "#000000",
+     "i": 97,
+     "zone": "其他",
+     "untranslated": true
+    },
+    {
+     "text": "---",
+     "raw": "---",
+     "bbox": [
+      132.2,
+      604.23,
+      137.61,
+      609.64
+     ],
+     "size": 5.42,
+     "origin": [
+      133.41,
+      604.23
+     ],
+     "dir": [
+      0.0,
+      1.0
+     ],
+     "color": "#000000",
+     "i": 98,
+     "zone": "其他",
+     "untranslated": true
+    },
+    {
+     "text": "DESCRIPTION",
+     "raw": "DESCRIPTION",
+     "bbox": [
+      535.31,
+      608.89,
+      541.34,
+      645.78
+     ],
+     "size": 5.4,
+     "origin": [
+      536.45,
+      608.89
+     ],
+     "dir": [
+      0.0,
+      1.0
+     ],
+     "color": "#000000",
+     "i": 99,
+     "zone": "标题栏/BOM",
+     "untranslated": false
+    },
+    {
+     "text": "± 0.2",
+     "raw": "± 0.2",
+     "bbox": [
+      100.73,
+      613.4,
+      105.88,
+      623.61
+     ],
+     "size": 4.6,
+     "origin": [
+      101.71,
+      613.4
+     ],
+     "dir": [
+      0.0,
+      1.0
+     ],
+     "color": "#000000",
+     "i": 100,
+     "zone": "其他",
+     "untranslated": true
+    },
+    {
+     "text": "X.X",
+     "raw": "X.X",
+     "bbox": [
+      108.23,
+      616.33,
+      111.25,
+      620.69
+     ],
+     "size": 2.7,
+     "origin": [
+      108.8,
+      616.33
+     ],
+     "dir": [
+      0.0,
+      1.0
+     ],
+     "color": "#000000",
+     "i": 101,
+     "zone": "其他",
+     "untranslated": true
+    },
+    {
+     "text": "10/12/26",
+     "raw": "10/12/26",
+     "bbox": [
+      139.96,
+      621.7,
+      145.99,
+      642.73
+     ],
+     "size": 5.4,
+     "origin": [
+      141.1,
+      621.7
+     ],
+     "dir": [
+      0.0,
+      1.0
+     ],
+     "color": "#000000",
+     "i": 102,
+     "zone": "其他",
+     "untranslated": true
+    },
+    {
+     "text": "DATE",
+     "raw": "DATE",
+     "bbox": [
+      149.27,
+      628.53,
+      151.98,
+      635.75
+     ],
+     "size": 2.71,
+     "origin": [
+      149.88,
+      628.53
+     ],
+     "dir": [
+      0.0,
+      1.0
+     ],
+     "color": "#000000",
+     "i": 103,
+     "zone": "其他",
+     "untranslated": false
+    },
+    {
+     "text": "---",
+     "raw": "---",
+     "bbox": [
+      124.43,
+      629.43,
+      129.84,
+      634.84
+     ],
+     "size": 5.42,
+     "origin": [
+      125.64,
+      629.43
+     ],
+     "dir": [
+      0.0,
+      1.0
+     ],
+     "color": "#000000",
+     "i": 104,
+     "zone": "其他",
+     "untranslated": true
+    },
+    {
+     "text": "---",
+     "raw": "---",
+     "bbox": [
+      132.2,
+      629.43,
+      137.61,
+      634.84
+     ],
+     "size": 5.42,
+     "origin": [
+      133.41,
+      629.43
+     ],
+     "dir": [
+      0.0,
+      1.0
+     ],
+     "color": "#000000",
+     "i": 105,
+     "zone": "其他",
+     "untranslated": true
+    },
+    {
+     "text": "± 0.05",
+     "raw": "± 0.05",
+     "bbox": [
+      100.73,
+      629.72,
+      105.88,
+      642.49
+     ],
+     "size": 4.6,
+     "origin": [
+      101.71,
+      629.72
+     ],
+     "dir": [
+      0.0,
+      1.0
+     ],
+     "color": "#000000",
+     "i": 106,
+     "zone": "其他",
+     "untranslated": true
+    },
+    {
+     "text": "VIEW FROM STUB END (REDUCED)",
+     "raw": "VIEW FROM STUB END (REDUCED)",
+     "bbox": [
+      330.7,
+      632.28,
+      338.53,
+      751.72
+     ],
+     "size": 7.0,
+     "origin": [
+      332.19,
+      632.28
+     ],
+     "dir": [
+      0.0,
+      1.0
+     ],
+     "color": "#000000",
+     "i": 107,
+     "zone": "标题栏/BOM",
+     "untranslated": false
+    },
+    {
+     "text": "X.XX",
+     "raw": "X.XX",
+     "bbox": [
+      108.23,
+      633.03,
+      111.25,
+      639.19
+     ],
+     "size": 2.7,
+     "origin": [
+      108.8,
+      633.03
+     ],
+     "dir": [
+      0.0,
+      1.0
+     ],
+     "color": "#000000",
+     "i": 108,
+     "zone": "其他",
+     "untranslated": true
+    },
+    {
+     "text": "SCALE:",
+     "raw": "SCALE:",
+     "bbox": [
+      71.6,
+      647.19,
+      74.31,
+      656.83
+     ],
+     "size": 2.71,
+     "origin": [
+      72.21,
+      647.19
+     ],
+     "dir": [
+      0.0,
+      1.0
+     ],
+     "color": "#000000",
+     "i": 109,
+     "zone": "其他",
+     "untranslated": false
+    },
+    {
+     "text": "DESCRIPTION:",
+     "raw": "DESCRIPTION:",
+     "bbox": [
+      126.32,
+      647.19,
+      129.03,
+      666.46
+     ],
+     "size": 2.71,
+     "origin": [
+      126.93,
+      647.19
+     ],
+     "dir": [
+      0.0,
+      1.0
+     ],
+     "color": "#000000",
+     "i": 110,
+     "zone": "其他",
+     "untranslated": false
+    },
+    {
+     "text": "B",
+     "raw": "B",
+     "bbox": [
+      80.21,
+      650.19,
+      89.24,
+      656.21
+     ],
+     "size": 9.03,
+     "origin": [
+      82.23,
+      650.19
+     ],
+     "dir": [
+      0.0,
+      1.0
+     ],
+     "color": "#000000",
+     "i": 111,
+     "zone": "其他",
+     "untranslated": false
+    },
+    {
+     "text": "SIZE",
+     "raw": "SIZE",
+     "bbox": [
+      94.46,
+      650.19,
+      97.17,
+      656.21
+     ],
+     "size": 2.71,
+     "origin": [
+      95.07,
+      650.19
+     ],
+     "dir": [
+      0.0,
+      1.0
+     ],
+     "color": "#000000",
+     "i": 112,
+     "zone": "其他",
+     "untranslated": false
+    },
+    {
+     "text": "CARRIAGE DRIVE WHEEL",
+     "raw": "CARRIAGE DRIVE WHEEL",
+     "bbox": [
+      109.26,
+      653.55,
+      119.32,
+      765.05
+     ],
+     "size": 9.0,
+     "origin": [
+      111.17,
+      653.55
+     ],
+     "dir": [
+      0.0,
+      1.0
+     ],
+     "color": "#000000",
+     "i": 113,
+     "zone": "其他",
+     "untranslated": false
+    },
+    {
+     "text": "www.dscarwash.com  e-mail: techsupport@dscarwash.com",
+     "raw": "www.dscarwash.com  e-mail: techsupport@dscarwash.com",
+     "bbox": [
+      133.07,
+      653.49,
+      137.3,
+      765.27
+     ],
+     "size": 4.23,
+     "origin": [
+      134.01,
+      653.49
+     ],
+     "dir": [
+      0.0,
+      1.0
+     ],
+     "color": "#000000",
+     "i": 114,
+     "zone": "其他",
+     "untranslated": false
+    },
+    {
+     "text": "Voice: (636) 677-3442 • Fax: (636) 677-4105",
+     "raw": "Voice: (636) 677-3442 • Fax: (636) 677-4105",
+     "bbox": [
+      137.13,
+      658.95,
+      142.21,
+      759.82
+     ],
+     "size": 5.08,
+     "origin": [
+      138.27,
+      658.95
+     ],
+     "dir": [
+      0.0,
+      1.0
+     ],
+     "color": "#000000",
+     "i": 115,
+     "zone": "其他",
+     "untranslated": false
+    },
+    {
+     "text": "4200 Brandi Lane • High Ridge, MO 63049",
+     "raw": "4200 Brandi Lane • High Ridge, MO 63049",
+     "bbox": [
+      141.96,
+      661.23,
+      147.04,
+      757.59
+     ],
+     "size": 5.08,
+     "origin": [
+      143.1,
+      661.23
+     ],
+     "dir": [
+      0.0,
+      1.0
+     ],
+     "color": "#000000",
+     "i": 116,
+     "zone": "其他",
+     "untranslated": false
+    },
+    {
+     "text": "D&S CAR WASH SUPPLY",
+     "raw": "D&S CAR WASH SUPPLY",
+     "bbox": [
+      146.41,
+      663.69,
+      153.19,
+      755.11
+     ],
+     "size": 6.77,
+     "origin": [
+      147.96,
+      663.69
+     ],
+     "dir": [
+      0.0,
+      1.0
+     ],
+     "color": "#000000",
+     "i": 117,
+     "zone": "其他",
+     "untranslated": false
+    },
+    {
+     "text": "DWG.  NO.",
+     "raw": "DWG.  NO.",
+     "bbox": [
+      94.46,
+      664.41,
+      97.17,
+      678.11
+     ],
+     "size": 2.71,
+     "origin": [
+      95.07,
+      664.41
+     ],
+     "dir": [
+      0.0,
+      1.0
+     ],
+     "color": "#000000",
+     "i": 118,
+     "zone": "其他",
+     "untranslated": false
+    },
+    {
+     "text": "NONE",
+     "raw": "NONE",
+     "bbox": [
+      71.16,
+      669.62,
+      77.19,
+      685.21
+     ],
+     "size": 5.4,
+     "origin": [
+      72.3,
+      669.62
+     ],
+     "dir": [
+      0.0,
+      1.0
+     ],
+     "color": "#000000",
+     "i": 119,
+     "zone": "其他",
+     "untranslated": false
+    },
+    {
+     "text": "16WHL001",
+     "raw": "16WHL001",
+     "bbox": [
+      80.46,
+      683.7,
+      90.52,
+      728.7
+     ],
+     "size": 9.0,
+     "origin": [
+      82.37,
+      683.7
+     ],
+     "dir": [
+      0.0,
+      1.0
+     ],
+     "color": "#000000",
+     "i": 120,
+     "zone": "其他",
+     "untranslated": false
+    },
+    {
+     "text": "WEIGHT:",
+     "raw": "WEIGHT:",
+     "bbox": [
+      71.6,
+      690.33,
+      74.31,
+      701.92
+     ],
+     "size": 2.71,
+     "origin": [
+      72.21,
+      690.33
+     ],
+     "dir": [
+      0.0,
+      1.0
+     ],
+     "color": "#000000",
+     "i": 121,
+     "zone": "其他",
+     "untranslated": false
+    },
+    {
+     "text": "1",
+     "raw": "1",
+     "bbox": [
+      51.78,
+      694.5,
+      62.1,
+      700.24
+     ],
+     "size": 10.32,
+     "origin": [
+      54.09,
+      694.5
+     ],
+     "dir": [
+      0.0,
+      1.0
+     ],
+     "color": "#000000",
+     "i": 122,
+     "zone": "其他",
+     "untranslated": true
+    },
+    {
+     "text": "1",
+     "raw": "1",
+     "bbox": [
+      548.19,
+      694.5,
+      558.51,
+      700.24
+     ],
+     "size": 10.32,
+     "origin": [
+      550.5,
+      694.5
+     ],
+     "dir": [
+      0.0,
+      1.0
+     ],
+     "color": "#000000",
+     "i": 123,
+     "zone": "标题栏/BOM",
+     "untranslated": true
+    },
+    {
+     "text": "4.1LBS",
+     "raw": "4.1LBS",
+     "bbox": [
+      71.16,
+      716.06,
+      77.19,
+      733.77
+     ],
+     "size": 5.4,
+     "origin": [
+      72.3,
+      716.06
+     ],
+     "dir": [
+      0.0,
+      1.0
+     ],
+     "color": "#000000",
+     "i": 124,
+     "zone": "其他",
+     "untranslated": false
+    },
+    {
+     "text": "PRODUCT",
+     "raw": "PRODUCT",
+     "bbox": [
+      535.31,
+      718.23,
+      541.34,
+      744.91
+     ],
+     "size": 5.4,
+     "origin": [
+      536.45,
+      718.23
+     ],
+     "dir": [
+      0.0,
+      1.0
+     ],
+     "color": "#000000",
+     "i": 125,
+     "zone": "标题栏/BOM",
+     "untranslated": false
+    },
+    {
+     "text": "---",
+     "raw": "---",
+     "bbox": [
+      517.11,
+      728.85,
+      523.14,
+      734.25
+     ],
+     "size": 5.4,
+     "origin": [
+      518.25,
+      728.85
+     ],
+     "dir": [
+      0.0,
+      1.0
+     ],
+     "color": "#000000",
+     "i": 126,
+     "zone": "标题栏/BOM",
+     "untranslated": true
+    },
+    {
+     "text": "---",
+     "raw": "---",
+     "bbox": [
+      526.21,
+      728.85,
+      532.24,
+      734.25
+     ],
+     "size": 5.4,
+     "origin": [
+      527.35,
+      728.85
+     ],
+     "dir": [
+      0.0,
+      1.0
+     ],
+     "color": "#000000",
+     "i": 127,
+     "zone": "标题栏/BOM",
+     "untranslated": true
+    },
+    {
+     "text": "SHEET",
+     "raw": "SHEET",
+     "bbox": [
+      71.66,
+      742.35,
+      74.37,
+      751.38
+     ],
+     "size": 2.71,
+     "origin": [
+      72.27,
+      742.35
+     ],
+     "dir": [
+      0.0,
+      1.0
+     ],
+     "color": "#000000",
+     "i": 128,
+     "zone": "其他",
+     "untranslated": false
+    },
+    {
+     "text": "PASSIVATE",
+     "raw": "PASSIVATE",
+     "bbox": [
+      526.77,
+      750.17,
+      531.47,
+      772.6
+     ],
+     "size": 4.2,
+     "origin": [
+      527.66,
+      750.17
+     ],
+     "dir": [
+      0.0,
+      1.0
+     ],
+     "color": "#000000",
+     "i": 129,
+     "zone": "标题栏/BOM",
+     "untranslated": false
+    },
+    {
+     "text": "GROUND",
+     "raw": "GROUND",
+     "bbox": [
+      517.67,
+      752.04,
+      522.37,
+      770.71
+     ],
+     "size": 4.2,
+     "origin": [
+      518.56,
+      752.04
+     ],
+     "dir": [
+      0.0,
+      1.0
+     ],
+     "color": "#000000",
+     "i": 130,
+     "zone": "标题栏/BOM",
+     "untranslated": false
+    },
+    {
+     "text": "01",
+     "raw": "01",
+     "bbox": [
+      71.06,
+      752.9,
+      77.09,
+      758.91
+     ],
+     "size": 5.4,
+     "origin": [
+      72.2,
+      752.9
+     ],
+     "dir": [
+      0.0,
+      1.0
+     ],
+     "color": "#000000",
+     "i": 131,
+     "zone": "其他",
+     "untranslated": true
+    },
+    {
+     "text": "FINISH",
+     "raw": "FINISH",
+     "bbox": [
+      535.87,
+      754.48,
+      540.57,
+      768.25
+     ],
+     "size": 4.2,
+     "origin": [
+      536.76,
+      754.48
+     ],
+     "dir": [
+      0.0,
+      1.0
+     ],
+     "color": "#000000",
+     "i": 132,
+     "zone": "标题栏/BOM",
+     "untranslated": false
+    },
+    {
+     "text": "PROD. REV.",
+     "raw": "PROD. REV.",
+     "bbox": [
+      94.46,
+      754.56,
+      97.17,
+      770.21
+     ],
+     "size": 2.71,
+     "origin": [
+      95.07,
+      754.56
+     ],
+     "dir": [
+      0.0,
+      1.0
+     ],
+     "color": "#000000",
+     "i": 133,
+     "zone": "其他",
+     "untranslated": false
+    },
+    {
+     "text": "001",
+     "raw": "001",
+     "bbox": [
+      80.46,
+      754.8,
+      90.52,
+      769.8
+     ],
+     "size": 9.0,
+     "origin": [
+      82.37,
+      754.8
+     ],
+     "dir": [
+      0.0,
+      1.0
+     ],
+     "color": "#000000",
+     "i": 134,
+     "zone": "其他",
+     "untranslated": true
+    },
+    {
+     "text": "OF",
+     "raw": "OF",
+     "bbox": [
+      71.66,
+      760.41,
+      74.37,
+      764.17
+     ],
+     "size": 2.71,
+     "origin": [
+      72.27,
+      760.41
+     ],
+     "dir": [
+      0.0,
+      1.0
+     ],
+     "color": "#000000",
+     "i": 135,
+     "zone": "其他",
+     "untranslated": false
+    },
+    {
+     "text": "02",
+     "raw": "02",
+     "bbox": [
+      71.06,
+      765.7,
+      77.09,
+      771.71
+     ],
+     "size": 5.4,
+     "origin": [
+      72.2,
+      765.7
+     ],
+     "dir": [
+      0.0,
+      1.0
+     ],
+     "color": "#000000",
+     "i": 136,
+     "zone": "其他",
+     "untranslated": true
+    },
+    {
+     "text": "A",
+     "raw": "A",
+     "bbox": [
+      169.98,
+      782.58,
+      180.3,
+      789.46
+     ],
+     "size": 10.32,
+     "origin": [
+      172.29,
+      782.58
+     ],
+     "dir": [
+      0.0,
+      1.0
+     ],
+     "color": "#000000",
+     "i": 137,
+     "zone": "其他",
+     "untranslated": false
+    },
+    {
+     "text": "B",
+     "raw": "B",
+     "bbox": [
+      430.02,
+      782.58,
+      440.34,
+      789.46
+     ],
+     "size": 10.32,
+     "origin": [
+      432.33,
+      782.58
+     ],
+     "dir": [
+      0.0,
+      1.0
+     ],
+     "color": "#000000",
+     "i": 138,
+     "zone": "标题栏/BOM",
+     "untranslated": false
+    }
+   ]
+  },
+  {
+   "page": 2,
+   "rotation": 270,
+   "rect": [
+    0.0,
+    0.0,
+    792.0,
+    612.0
+   ],
+   "n_raw": 72,
+   "n_merged": 72,
+   "lines": [
+    {
+     "text": "A",
+     "raw": "A",
+     "bbox": [
+      169.98,
+      2.61,
+      180.3,
+      9.49
+     ],
+     "size": 10.32,
+     "origin": [
+      172.29,
+      2.61
+     ],
+     "dir": [
+      0.0,
+      1.0
+     ],
+     "color": "#000000",
+     "i": 0,
+     "zone": "图面标注",
+     "untranslated": false
+    },
+    {
+     "text": "B",
+     "raw": "B",
+     "bbox": [
+      430.02,
+      2.61,
+      440.34,
+      9.49
+     ],
+     "size": 10.32,
+     "origin": [
+      432.33,
+      2.61
+     ],
+     "dir": [
+      0.0,
+      1.0
+     ],
+     "color": "#000000",
+     "i": 1,
+     "zone": "图面标注",
+     "untranslated": false
+    },
+    {
+     "text": "1 X 45°",
+     "raw": "1 X 45°",
+     "bbox": [
+      341.41,
+      62.28,
+      348.45,
+      83.01
+     ],
+     "size": 6.3,
+     "origin": [
+      342.74,
+      62.28
+     ],
+     "dir": [
+      0.0,
+      1.0
+     ],
+     "color": "#000000",
+     "i": 2,
+     "zone": "图面标注",
+     "untranslated": true
+    },
+    {
+     "text": "4",
+     "raw": "4",
+     "bbox": [
+      51.81,
+      91.83,
+      62.13,
+      97.57
+     ],
+     "size": 10.32,
+     "origin": [
+      54.12,
+      91.83
+     ],
+     "dir": [
+      0.0,
+      1.0
+     ],
+     "color": "#000000",
+     "i": 3,
+     "zone": "图面标注",
+     "untranslated": true
+    },
+    {
+     "text": "4",
+     "raw": "4",
+     "bbox": [
+      548.19,
+      91.83,
+      558.51,
+      97.57
+     ],
+     "size": 10.32,
+     "origin": [
+      550.5,
+      91.83
+     ],
+     "dir": [
+      0.0,
+      1.0
+     ],
+     "color": "#000000",
+     "i": 4,
+     "zone": "图面标注",
+     "untranslated": true
+    },
+    {
+     "text": "SECTION A-A",
+     "raw": "SECTION A-A",
+     "bbox": [
+      141.2,
+      97.38,
+      149.03,
+      142.62
+     ],
+     "size": 7.0,
+     "origin": [
+      142.69,
+      97.38
+     ],
+     "dir": [
+      0.0,
+      1.0
+     ],
+     "color": "#000000",
+     "i": 5,
+     "zone": "图面标注",
+     "untranslated": false
+    },
+    {
+     "text": "10",
+     "raw": "10",
+     "bbox": [
+      422.66,
+      105.0,
+      429.7,
+      112.0
+     ],
+     "size": 6.3,
+     "origin": [
+      423.99,
+      105.0
+     ],
+     "dir": [
+      0.0,
+      1.0
+     ],
+     "color": "#000000",
+     "i": 6,
+     "zone": "图面标注",
+     "untranslated": true
+    },
+    {
+     "text": "HOLES A AND B ARE 90° APART ABOUT SHAFT AXIS",
+     "raw": "HOLES A AND B ARE 90° APART ABOUT SHAFT AXIS",
+     "bbox": [
+      119.46,
+      123.41,
+      125.49,
+      256.84
+     ],
+     "size": 5.4,
+     "origin": [
+      120.6,
+      123.41
+     ],
+     "dir": [
+      0.0,
+      1.0
+     ],
+     "color": "#000000",
+     "i": 7,
+     "zone": "图面标注",
+     "untranslated": false
+    },
+    {
+     "text": "95 BOND ZONE – BLAST + PRIME BY MOLDER",
+     "raw": "95 BOND ZONE – BLAST + PRIME BY MOLDER",
+     "bbox": [
+      333.41,
+      127.94,
+      340.45,
+      266.86
+     ],
+     "size": 6.3,
+     "origin": [
+      334.74,
+      127.94
+     ],
+     "dir": [
+      0.0,
+      1.0
+     ],
+     "color": "#000000",
+     "i": 8,
+     "zone": "图面标注",
+     "untranslated": false
+    },
+    {
+     "text": "30",
+     "raw": "30",
+     "bbox": [
+      434.66,
+      146.0,
+      441.7,
+      153.0
+     ],
+     "size": 6.3,
+     "origin": [
+      435.99,
+      146.0
+     ],
+     "dir": [
+      0.0,
+      1.0
+     ],
+     "color": "#000000",
+     "i": 9,
+     "zone": "图面标注",
+     "untranslated": true
+    },
+    {
+     "text": "A",
+     "raw": "A",
+     "bbox": [
+      346.37,
+      164.5,
+      354.19,
+      169.55
+     ],
+     "size": 7.0,
+     "origin": [
+      347.85,
+      164.5
+     ],
+     "dir": [
+      0.0,
+      1.0
+     ],
+     "color": "#000000",
+     "i": 10,
+     "zone": "图面标注",
+     "untranslated": false
+    },
+    {
+     "text": "A",
+     "raw": "A",
+     "bbox": [
+      415.04,
+      164.5,
+      422.87,
+      169.55
+     ],
+     "size": 7.0,
+     "origin": [
+      416.53,
+      164.5
+     ],
+     "dir": [
+      0.0,
+      1.0
+     ],
+     "color": "#000000",
+     "i": 11,
+     "zone": "图面标注",
+     "untranslated": false
+    },
+    {
+     "text": "2X Ø8.0 THRU ON CENTER, 90° APART (SEE SECTIONS), 0.5 X 45° BOTH ENDS",
+     "raw": "2X Ø8.0 THRU ON CENTER, 90° APART (SEE SECTIONS), 0.5 X 45° BOTH ENDS",
+     "bbox": [
+      301.41,
+      207.4,
+      308.45,
+      443.74
+     ],
+     "size": 6.3,
+     "origin": [
+      302.74,
+      207.4
+     ],
+     "dir": [
+      0.0,
+      1.0
+     ],
+     "color": "#000000",
+     "i": 12,
+     "zone": "技术说明",
+     "untranslated": false
+    },
+    {
+     "text": "60",
+     "raw": "60",
+     "bbox": [
+      446.66,
+      207.5,
+      453.7,
+      214.5
+     ],
+     "size": 6.3,
+     "origin": [
+      447.99,
+      207.5
+     ],
+     "dir": [
+      0.0,
+      1.0
+     ],
+     "color": "#000000",
+     "i": 13,
+     "zone": "技术说明",
+     "untranslated": true
+    },
+    {
+     "text": "B",
+     "raw": "B",
+     "bbox": [
+      346.37,
+      226.0,
+      354.19,
+      231.05
+     ],
+     "size": 7.0,
+     "origin": [
+      347.85,
+      226.0
+     ],
+     "dir": [
+      0.0,
+      1.0
+     ],
+     "color": "#000000",
+     "i": 14,
+     "zone": "技术说明",
+     "untranslated": false
+    },
+    {
+     "text": "B",
+     "raw": "B",
+     "bbox": [
+      415.04,
+      226.0,
+      422.87,
+      231.05
+     ],
+     "size": 7.0,
+     "origin": [
+      416.53,
+      226.0
+     ],
+     "dir": [
+      0.0,
+      1.0
+     ],
+     "color": "#000000",
+     "i": 15,
+     "zone": "技术说明",
+     "untranslated": false
+    },
+    {
+     "text": "SECTION B-B",
+     "raw": "SECTION B-B",
+     "bbox": [
+      141.2,
+      237.24,
+      149.03,
+      282.75
+     ],
+     "size": 7.0,
+     "origin": [
+      142.69,
+      237.24
+     ],
+     "dir": [
+      0.0,
+      1.0
+     ],
+     "color": "#000000",
+     "i": 16,
+     "zone": "技术说明",
+     "untranslated": false
+    },
+    {
+     "text": "80",
+     "raw": "80",
+     "bbox": [
+      458.66,
+      248.5,
+      465.7,
+      255.5
+     ],
+     "size": 6.3,
+     "origin": [
+      459.99,
+      248.5
+     ],
+     "dir": [
+      0.0,
+      1.0
+     ],
+     "color": "#000000",
+     "i": 17,
+     "zone": "技术说明",
+     "untranslated": true
+    },
+    {
+     "text": "95",
+     "raw": "95",
+     "bbox": [
+      470.66,
+      279.25,
+      477.7,
+      286.25
+     ],
+     "size": 6.3,
+     "origin": [
+      471.99,
+      279.25
+     ],
+     "dir": [
+      0.0,
+      1.0
+     ],
+     "color": "#000000",
+     "i": 18,
+     "zone": "技术说明",
+     "untranslated": true
+    },
+    {
+     "text": "3",
+     "raw": "3",
+     "bbox": [
+      51.81,
+      292.74,
+      62.13,
+      298.48
+     ],
+     "size": 10.32,
+     "origin": [
+      54.12,
+      292.74
+     ],
+     "dir": [
+      0.0,
+      1.0
+     ],
+     "color": "#000000",
+     "i": 19,
+     "zone": "技术说明",
+     "untranslated": true
+    },
+    {
+     "text": "3",
+     "raw": "3",
+     "bbox": [
+      548.19,
+      292.74,
+      558.51,
+      298.48
+     ],
+     "size": 10.32,
+     "origin": [
+      550.5,
+      292.74
+     ],
+     "dir": [
+      0.0,
+      1.0
+     ],
+     "color": "#000000",
+     "i": 20,
+     "zone": "技术说明",
+     "untranslated": true
+    },
+    {
+     "text": "PU DRIVE FACE / BOND LINE",
+     "raw": "PU DRIVE FACE / BOND LINE",
+     "bbox": [
+      416.08,
+      297.75,
+      422.12,
+      372.46
+     ],
+     "size": 5.4,
+     "origin": [
+      417.23,
+      297.75
+     ],
+     "dir": [
+      0.0,
+      1.0
+     ],
+     "color": "#bb0000",
+     "i": 21,
+     "zone": "技术说明",
+     "untranslated": false
+    },
+    {
+     "text": "2X GROOVE 3.0 WIDE X Ø22.0 ROOT, R0.4 ROOT CORNERS, BREAK EDGES",
+     "raw": "2X GROOVE 3.0 WIDE X Ø22.0 ROOT, R0.4 ROOT CORNERS, BREAK EDGES",
+     "bbox": [
+      470.66,
+      355.0,
+      477.7,
+      583.45
+     ],
+     "size": 6.3,
+     "origin": [
+      471.99,
+      355.0
+     ],
+     "dir": [
+      0.0,
+      1.0
+     ],
+     "color": "#000000",
+     "i": 22,
+     "zone": "技术说明",
+     "untranslated": false
+    },
+    {
+     "text": "CORE SHAFT",
+     "raw": "CORE SHAFT",
+     "bbox": [
+      281.08,
+      358.08,
+      288.91,
+      403.61
+     ],
+     "size": 7.0,
+     "origin": [
+      282.56,
+      358.08
+     ],
+     "dir": [
+      0.0,
+      1.0
+     ],
+     "color": "#000000",
+     "i": 23,
+     "zone": "技术说明",
+     "untranslated": false
+    },
+    {
+     "text": "275 ±0.5",
+     "raw": "275 ±0.5",
+     "bbox": [
+      317.41,
+      369.65,
+      324.45,
+      394.11
+     ],
+     "size": 6.3,
+     "origin": [
+      318.74,
+      369.65
+     ],
+     "dir": [
+      0.0,
+      1.0
+     ],
+     "color": "#000000",
+     "i": 24,
+     "zone": "技术说明",
+     "untranslated": true
+    },
+    {
+     "text": "7.",
+     "raw": "7.",
+     "bbox": [
+      151.12,
+      382.0,
+      157.16,
+      386.51
+     ],
+     "size": 5.4,
+     "origin": [
+      152.27,
+      382.0
+     ],
+     "dir": [
+      0.0,
+      1.0
+     ],
+     "color": "#000000",
+     "i": 25,
+     "zone": "技术说明",
+     "untranslated": true
+    },
+    {
+     "text": "6.",
+     "raw": "6.",
+     "bbox": [
+      165.22,
+      382.0,
+      171.26,
+      386.51
+     ],
+     "size": 5.4,
+     "origin": [
+      166.37,
+      382.0
+     ],
+     "dir": [
+      0.0,
+      1.0
+     ],
+     "color": "#000000",
+     "i": 26,
+     "zone": "技术说明",
+     "untranslated": true
+    },
+    {
+     "text": "5.",
+     "raw": "5.",
+     "bbox": [
+      172.92,
+      382.0,
+      178.96,
+      386.51
+     ],
+     "size": 5.4,
+     "origin": [
+      174.07,
+      382.0
+     ],
+     "dir": [
+      0.0,
+      1.0
+     ],
+     "color": "#000000",
+     "i": 27,
+     "zone": "技术说明",
+     "untranslated": true
+    },
+    {
+     "text": "4.",
+     "raw": "4.",
+     "bbox": [
+      180.62,
+      382.0,
+      186.66,
+      386.51
+     ],
+     "size": 5.4,
+     "origin": [
+      181.77,
+      382.0
+     ],
+     "dir": [
+      0.0,
+      1.0
+     ],
+     "color": "#000000",
+     "i": 28,
+     "zone": "技术说明",
+     "untranslated": true
+    },
+    {
+     "text": "3.",
+     "raw": "3.",
+     "bbox": [
+      194.72,
+      382.0,
+      200.76,
+      386.51
+     ],
+     "size": 5.4,
+     "origin": [
+      195.87,
+      382.0
+     ],
+     "dir": [
+      0.0,
+      1.0
+     ],
+     "color": "#000000",
+     "i": 29,
+     "zone": "技术说明",
+     "untranslated": true
+    },
+    {
+     "text": "2.",
+     "raw": "2.",
+     "bbox": [
+      202.42,
+      382.0,
+      208.46,
+      386.51
+     ],
+     "size": 5.4,
+     "origin": [
+      203.57,
+      382.0
+     ],
+     "dir": [
+      0.0,
+      1.0
+     ],
+     "color": "#000000",
+     "i": 30,
+     "zone": "技术说明",
+     "untranslated": true
+    },
+    {
+     "text": "1.",
+     "raw": "1.",
+     "bbox": [
+      222.92,
+      382.0,
+      228.96,
+      386.51
+     ],
+     "size": 5.4,
+     "origin": [
+      224.07,
+      382.0
+     ],
+     "dir": [
+      0.0,
+      1.0
+     ],
+     "color": "#000000",
+     "i": 31,
+     "zone": "技术说明",
+     "untranslated": true
+    },
+    {
+     "text": "NOTES:",
+     "raw": "NOTES:",
+     "bbox": [
+      233.23,
+      382.0,
+      241.28,
+      408.81
+     ],
+     "size": 7.2,
+     "origin": [
+      234.76,
+      382.0
+     ],
+     "dir": [
+      0.0,
+      1.0
+     ],
+     "color": "#000000",
+     "i": 32,
+     "zone": "技术说明",
+     "untranslated": false
+    },
+    {
+     "text": "A",
+     "raw": "A",
+     "bbox": [
+      418.83,
+      384.47,
+      426.66,
+      389.52
+     ],
+     "size": 7.0,
+     "origin": [
+      420.31,
+      384.47
+     ],
+     "dir": [
+      0.0,
+      1.0
+     ],
+     "color": "#000000",
+     "i": 33,
+     "zone": "技术说明",
+     "untranslated": false
+    },
+    {
+     "text": "BASELINE DIMENSIONS FROM EMBEDDED (NON-STUB) END.",
+     "raw": "BASELINE DIMENSIONS FROM EMBEDDED (NON-STUB) END.",
+     "bbox": [
+      151.12,
+      391.0,
+      157.16,
+      550.26
+     ],
+     "size": 5.4,
+     "origin": [
+      152.27,
+      391.0
+     ],
+     "dir": [
+      0.0,
+      1.0
+     ],
+     "color": "#000000",
+     "i": 34,
+     "zone": "技术说明",
+     "untranslated": false
+    },
+    {
+     "text": "BAG PARTS INDIVIDUALLY.",
+     "raw": "BAG PARTS INDIVIDUALLY.",
+     "bbox": [
+      158.82,
+      391.0,
+      164.86,
+      460.22
+     ],
+     "size": 5.4,
+     "origin": [
+      159.97,
+      391.0
+     ],
+     "dir": [
+      0.0,
+      1.0
+     ],
+     "color": "#000000",
+     "i": 35,
+     "zone": "技术说明",
+     "untranslated": false
+    },
+    {
+     "text": "STUB: Ra 1.6 µm MAX, FREE OF DINGS AND SCRATCHES (COUPLER CLAMPING SURFACE). SLEEVE STUB AND",
+     "raw": "STUB: Ra 1.6 µm MAX, FREE OF DINGS AND SCRATCHES (COUPLER CLAMPING SURFACE). SLEEVE STUB AND",
+     "bbox": [
+      165.22,
+      391.0,
+      171.26,
+      679.02
+     ],
+     "size": 5.4,
+     "origin": [
+      166.37,
+      391.0
+     ],
+     "dir": [
+      0.0,
+      1.0
+     ],
+     "color": "#000000",
+     "i": 36,
+     "zone": "技术说明",
+     "untranslated": false
+    },
+    {
+     "text": "REMOVE ALL CUTTING FLUID BEFORE BOND PREP. BLAST AND PRIME EMBEDDED ZONE ONLY, PER SHEET 1.",
+     "raw": "REMOVE ALL CUTTING FLUID BEFORE BOND PREP. BLAST AND PRIME EMBEDDED ZONE ONLY, PER SHEET 1.",
+     "bbox": [
+      172.92,
+      391.0,
+      178.96,
+      678.34
+     ],
+     "size": 5.4,
+     "origin": [
+      174.07,
+      391.0
+     ],
+     "dir": [
+      0.0,
+      1.0
+     ],
+     "color": "#000000",
+     "i": 37,
+     "zone": "技术说明",
+     "untranslated": false
+    },
+    {
+     "text": "PASSIVATE PER ASTM A967 AFTER MACHINING.",
+     "raw": "PASSIVATE PER ASTM A967 AFTER MACHINING.",
+     "bbox": [
+      180.62,
+      391.0,
+      186.66,
+      515.21
+     ],
+     "size": 5.4,
+     "origin": [
+      181.77,
+      391.0
+     ],
+     "dir": [
+      0.0,
+      1.0
+     ],
+     "color": "#000000",
+     "i": 38,
+     "zone": "技术说明",
+     "untranslated": false
+    },
+    {
+     "text": "BROKEN (PREVENTS CUTTING THE URETHANE).",
+     "raw": "BROKEN (PREVENTS CUTTING THE URETHANE).",
+     "bbox": [
+      188.32,
+      391.0,
+      194.36,
+      518.39
+     ],
+     "size": 5.4,
+     "origin": [
+      189.47,
+      391.0
+     ],
+     "dir": [
+      0.0,
+      1.0
+     ],
+     "color": "#000000",
+     "i": 39,
+     "zone": "技术说明",
+     "untranslated": false
+    },
+    {
+     "text": "REMOVE ALL BURRS, BREAK SHARP EDGES 0.3 MAX UNLESS NOTED. GROOVE AND CROSS-HOLE EDGES MUST BE",
+     "raw": "REMOVE ALL BURRS, BREAK SHARP EDGES 0.3 MAX UNLESS NOTED. GROOVE AND CROSS-HOLE EDGES MUST BE",
+     "bbox": [
+      194.72,
+      391.0,
+      200.76,
+      695.08
+     ],
+     "size": 5.4,
+     "origin": [
+      195.87,
+      391.0
+     ],
+     "dir": [
+      0.0,
+      1.0
+     ],
+     "color": "#000000",
+     "i": 40,
+     "zone": "技术说明",
+     "untranslated": false
+    },
+    {
+     "text": "NO WELDING ON THIS PART.",
+     "raw": "NO WELDING ON THIS PART.",
+     "bbox": [
+      202.42,
+      391.0,
+      208.46,
+      465.42
+     ],
+     "size": 5.4,
+     "origin": [
+      203.57,
+      391.0
+     ],
+     "dir": [
+      0.0,
+      1.0
+     ],
+     "color": "#000000",
+     "i": 41,
+     "zone": "技术说明",
+     "untranslated": false
+    },
+    {
+     "text": "MATERIAL CERTS REQUIRED.",
+     "raw": "MATERIAL CERTS REQUIRED.",
+     "bbox": [
+      210.12,
+      391.0,
+      216.16,
+      468.59
+     ],
+     "size": 5.4,
+     "origin": [
+      211.27,
+      391.0
+     ],
+     "dir": [
+      0.0,
+      1.0
+     ],
+     "color": "#000000",
+     "i": 42,
+     "zone": "技术说明",
+     "untranslated": false
+    },
+    {
+     "text": "(e.g. GB/T 1220 06Cr17Ni12Mo2 / 022Cr17Ni12Mo2, EN 1.4401/1.4404). SOURCED LOCALLY BY SUPPLIER.",
+     "raw": "(e.g. GB/T 1220 06Cr17Ni12Mo2 / 022Cr17Ni12Mo2, EN 1.4401/1.4404). SOURCED LOCALLY BY SUPPLIER.",
+     "bbox": [
+      216.52,
+      391.0,
+      222.56,
+      658.99
+     ],
+     "size": 5.4,
+     "origin": [
+      217.67,
+      391.0
+     ],
+     "dir": [
+      0.0,
+      1.0
+     ],
+     "color": "#000000",
+     "i": 43,
+     "zone": "技术说明",
+     "untranslated": false
+    },
+    {
+     "text": "MATERIAL: 316 OR 316L SS, COLD-FINISHED ROUND BAR Ø25mm h9, ASTM A276/A479 OR LOCAL EQUIVALENT",
+     "raw": "MATERIAL: 316 OR 316L SS, COLD-FINISHED ROUND BAR Ø25mm h9, ASTM A276/A479 OR LOCAL EQUIVALENT",
+     "bbox": [
+      222.92,
+      391.0,
+      228.96,
+      677.85
+     ],
+     "size": 5.4,
+     "origin": [
+      224.07,
+      391.0
+     ],
+     "dir": [
+      0.0,
+      1.0
+     ],
+     "color": "#000000",
+     "i": 44,
+     "zone": "技术说明",
+     "untranslated": false
+    },
+    {
+     "text": "180 ±0.3 STUB – MASK: NO BLAST / PRIME / URETHANE",
+     "raw": "180 ±0.3 STUB – MASK: NO BLAST / PRIME / URETHANE",
+     "bbox": [
+      333.41,
+      395.51,
+      340.45,
+      563.05
+     ],
+     "size": 6.3,
+     "origin": [
+      334.74,
+      395.51
+     ],
+     "dir": [
+      0.0,
+      1.0
+     ],
+     "color": "#000000",
+     "i": 45,
+     "zone": "技术说明",
+     "untranslated": false
+    },
+    {
+     "text": "— 0.05",
+     "raw": "— 0.05",
+     "bbox": [
+      419.56,
+      419.5,
+      426.83,
+      443.77
+     ],
+     "size": 6.5,
+     "origin": [
+      420.94,
+      419.5
+     ],
+     "dir": [
+      0.0,
+      1.0
+     ],
+     "color": "#000000",
+     "i": 46,
+     "zone": "技术说明",
+     "untranslated": true
+    },
+    {
+     "text": "STRAIGHTNESS, STUB",
+     "raw": "STRAIGHTNESS, STUB",
+     "bbox": [
+      420.08,
+      451.15,
+      426.12,
+      510.55
+     ],
+     "size": 5.4,
+     "origin": [
+      421.23,
+      451.15
+     ],
+     "dir": [
+      0.0,
+      1.0
+     ],
+     "color": "#000000",
+     "i": 47,
+     "zone": "技术说明",
+     "untranslated": false
+    },
+    {
+     "text": "2",
+     "raw": "2",
+     "bbox": [
+      51.81,
+      493.65,
+      62.13,
+      499.39
+     ],
+     "size": 10.32,
+     "origin": [
+      54.12,
+      493.65
+     ],
+     "dir": [
+      0.0,
+      1.0
+     ],
+     "color": "#000000",
+     "i": 48,
+     "zone": "技术说明",
+     "untranslated": true
+    },
+    {
+     "text": "2",
+     "raw": "2",
+     "bbox": [
+      548.19,
+      493.65,
+      558.51,
+      499.39
+     ],
+     "size": 10.32,
+     "origin": [
+      550.5,
+      493.65
+     ],
+     "dir": [
+      0.0,
+      1.0
+     ],
+     "color": "#000000",
+     "i": 49,
+     "zone": "技术说明",
+     "untranslated": true
+    },
+    {
+     "text": "1.5 X 45°",
+     "raw": "1.5 X 45°",
+     "bbox": [
+      430.66,
+      624.78,
+      437.7,
+      650.77
+     ],
+     "size": 6.3,
+     "origin": [
+      431.99,
+      624.78
+     ],
+     "dir": [
+      0.0,
+      1.0
+     ],
+     "color": "#000000",
+     "i": 50,
+     "zone": "图面标注",
+     "untranslated": true
+    },
+    {
+     "text": "SCALE:",
+     "raw": "SCALE:",
+     "bbox": [
+      71.6,
+      647.25,
+      74.31,
+      656.89
+     ],
+     "size": 2.71,
+     "origin": [
+      72.21,
+      647.25
+     ],
+     "dir": [
+      0.0,
+      1.0
+     ],
+     "color": "#000000",
+     "i": 51,
+     "zone": "图面标注",
+     "untranslated": false
+    },
+    {
+     "text": "B",
+     "raw": "B",
+     "bbox": [
+      80.21,
+      650.28,
+      89.24,
+      656.3
+     ],
+     "size": 9.03,
+     "origin": [
+      82.23,
+      650.28
+     ],
+     "dir": [
+      0.0,
+      1.0
+     ],
+     "color": "#000000",
+     "i": 52,
+     "zone": "图面标注",
+     "untranslated": false
+    },
+    {
+     "text": "SIZE",
+     "raw": "SIZE",
+     "bbox": [
+      94.46,
+      650.28,
+      97.17,
+      656.3
+     ],
+     "size": 2.71,
+     "origin": [
+      95.07,
+      650.28
+     ],
+     "dir": [
+      0.0,
+      1.0
+     ],
+     "color": "#000000",
+     "i": 53,
+     "zone": "图面标注",
+     "untranslated": false
+    },
+    {
+     "text": "DWG.  NO.",
+     "raw": "DWG.  NO.",
+     "bbox": [
+      94.46,
+      664.47,
+      97.17,
+      678.17
+     ],
+     "size": 2.71,
+     "origin": [
+      95.07,
+      664.47
+     ],
+     "dir": [
+      0.0,
+      1.0
+     ],
+     "color": "#000000",
+     "i": 54,
+     "zone": "图面标注",
+     "untranslated": false
+    },
+    {
+     "text": "NONE",
+     "raw": "NONE",
+     "bbox": [
+      71.16,
+      669.62,
+      77.19,
+      685.21
+     ],
+     "size": 5.4,
+     "origin": [
+      72.3,
+      669.62
+     ],
+     "dir": [
+      0.0,
+      1.0
+     ],
+     "color": "#000000",
+     "i": 55,
+     "zone": "图面标注",
+     "untranslated": false
+    },
+    {
+     "text": "Ø25 h9",
+     "raw": "Ø25 h9",
+     "bbox": [
+      373.68,
+      675.67,
+      394.33,
+      682.72
+     ],
+     "size": 6.3,
+     "origin": [
+      373.68,
+      681.38
+     ],
+     "dir": [
+      1.0,
+      0.0
+     ],
+     "color": "#000000",
+     "i": 56,
+     "zone": "图面标注",
+     "untranslated": false
+    },
+    {
+     "text": "16WHL001",
+     "raw": "16WHL001",
+     "bbox": [
+      80.46,
+      683.7,
+      90.52,
+      728.7
+     ],
+     "size": 9.0,
+     "origin": [
+      82.37,
+      683.7
+     ],
+     "dir": [
+      0.0,
+      1.0
+     ],
+     "color": "#000000",
+     "i": 57,
+     "zone": "标题栏",
+     "untranslated": false
+    },
+    {
+     "text": "24.948",
+     "raw": "24.948",
+     "bbox": [
+      378.52,
+      687.75,
+      384.56,
+      704.27
+     ],
+     "size": 5.4,
+     "origin": [
+      379.66,
+      687.75
+     ],
+     "dir": [
+      0.0,
+      1.0
+     ],
+     "color": "#000000",
+     "i": 58,
+     "zone": "标题栏",
+     "untranslated": true
+    },
+    {
+     "text": "25.000",
+     "raw": "25.000",
+     "bbox": [
+      384.4,
+      687.75,
+      390.43,
+      704.27
+     ],
+     "size": 5.4,
+     "origin": [
+      385.54,
+      687.75
+     ],
+     "dir": [
+      0.0,
+      1.0
+     ],
+     "color": "#000000",
+     "i": 59,
+     "zone": "标题栏",
+     "untranslated": true
+    },
+    {
+     "text": "WEIGHT:",
+     "raw": "WEIGHT:",
+     "bbox": [
+      71.6,
+      690.39,
+      74.31,
+      701.98
+     ],
+     "size": 2.71,
+     "origin": [
+      72.21,
+      690.39
+     ],
+     "dir": [
+      0.0,
+      1.0
+     ],
+     "color": "#000000",
+     "i": 60,
+     "zone": "标题栏",
+     "untranslated": false
+    },
+    {
+     "text": "1",
+     "raw": "1",
+     "bbox": [
+      51.81,
+      694.59,
+      62.13,
+      700.33
+     ],
+     "size": 10.32,
+     "origin": [
+      54.12,
+      694.59
+     ],
+     "dir": [
+      0.0,
+      1.0
+     ],
+     "color": "#000000",
+     "i": 61,
+     "zone": "标题栏",
+     "untranslated": true
+    },
+    {
+     "text": "1",
+     "raw": "1",
+     "bbox": [
+      548.19,
+      694.59,
+      558.51,
+      700.33
+     ],
+     "size": 10.32,
+     "origin": [
+      550.5,
+      694.59
+     ],
+     "dir": [
+      0.0,
+      1.0
+     ],
+     "color": "#000000",
+     "i": 62,
+     "zone": "标题栏",
+     "untranslated": true
+    },
+    {
+     "text": "4.1LBS",
+     "raw": "4.1LBS",
+     "bbox": [
+      71.16,
+      716.06,
+      77.19,
+      733.77
+     ],
+     "size": 5.4,
+     "origin": [
+      72.3,
+      716.06
+     ],
+     "dir": [
+      0.0,
+      1.0
+     ],
+     "color": "#000000",
+     "i": 63,
+     "zone": "标题栏",
+     "untranslated": false
+    },
+    {
+     "text": "SHEET",
+     "raw": "SHEET",
+     "bbox": [
+      71.66,
+      742.41,
+      74.37,
+      751.44
+     ],
+     "size": 2.71,
+     "origin": [
+      72.27,
+      742.41
+     ],
+     "dir": [
+      0.0,
+      1.0
+     ],
+     "color": "#000000",
+     "i": 64,
+     "zone": "标题栏",
+     "untranslated": false
+    },
+    {
+     "text": "02",
+     "raw": "02",
+     "bbox": [
+      71.06,
+      752.9,
+      77.09,
+      758.91
+     ],
+     "size": 5.4,
+     "origin": [
+      72.2,
+      752.9
+     ],
+     "dir": [
+      0.0,
+      1.0
+     ],
+     "color": "#000000",
+     "i": 65,
+     "zone": "标题栏",
+     "untranslated": true
+    },
+    {
+     "text": "PROD. REV.",
+     "raw": "PROD. REV.",
+     "bbox": [
+      94.46,
+      754.62,
+      97.17,
+      770.27
+     ],
+     "size": 2.71,
+     "origin": [
+      95.07,
+      754.62
+     ],
+     "dir": [
+      0.0,
+      1.0
+     ],
+     "color": "#000000",
+     "i": 66,
+     "zone": "标题栏",
+     "untranslated": false
+    },
+    {
+     "text": "001",
+     "raw": "001",
+     "bbox": [
+      80.46,
+      754.8,
+      90.52,
+      769.8
+     ],
+     "size": 9.0,
+     "origin": [
+      82.37,
+      754.8
+     ],
+     "dir": [
+      0.0,
+      1.0
+     ],
+     "color": "#000000",
+     "i": 67,
+     "zone": "标题栏",
+     "untranslated": true
+    },
+    {
+     "text": "OF",
+     "raw": "OF",
+     "bbox": [
+      71.66,
+      760.5,
+      74.37,
+      764.26
+     ],
+     "size": 2.71,
+     "origin": [
+      72.27,
+      760.5
+     ],
+     "dir": [
+      0.0,
+      1.0
+     ],
+     "color": "#000000",
+     "i": 68,
+     "zone": "标题栏",
+     "untranslated": false
+    },
+    {
+     "text": "02",
+     "raw": "02",
+     "bbox": [
+      71.06,
+      765.7,
+      77.09,
+      771.71
+     ],
+     "size": 5.4,
+     "origin": [
+      72.2,
+      765.7
+     ],
+     "dir": [
+      0.0,
+      1.0
+     ],
+     "color": "#000000",
+     "i": 69,
+     "zone": "标题栏",
+     "untranslated": true
+    },
+    {
+     "text": "A",
+     "raw": "A",
+     "bbox": [
+      169.98,
+      782.64,
+      180.3,
+      789.52
+     ],
+     "size": 10.32,
+     "origin": [
+      172.29,
+      782.64
+     ],
+     "dir": [
+      0.0,
+      1.0
+     ],
+     "color": "#000000",
+     "i": 70,
+     "zone": "标题栏",
+     "untranslated": false
+    },
+    {
+     "text": "B",
+     "raw": "B",
+     "bbox": [
+      430.02,
+      782.64,
+      440.34,
+      789.52
+     ],
+     "size": 10.32,
+     "origin": [
+      432.33,
+      782.64
+     ],
+     "dir": [
+      0.0,
+      1.0
+     ],
+     "color": "#000000",
+     "i": 71,
+     "zone": "标题栏",
+     "untranslated": false
+    }
+   ]
+  }
+ ],
+ "merges": [],
+ "stats": {
+  "raw": 211,
+  "merged": 211,
+  "folded": 0
+ }
+}

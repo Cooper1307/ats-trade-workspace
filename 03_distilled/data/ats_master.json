@@ -21844,7 +21844,7 @@
         "batch_100pcs_cny_pc": 240,
         "tooling_cny_set": 1800,
         "negotiated_by": "Max（电话，对厂自称「谭」）",
-        "evidence": "00_Inbox/20261019_D&S驱动轮价格谈判录音Part01~04 + 01_原始素材/D&S驱动轮_16WHL001图纸与模型/议价证据_20261019/",
+        "evidence": "11_单据/DS_CarWash/07_过程记录/20261019_D&S驱动轮价格谈判录音Part01~04 + 11_单据/DS_CarWash/05_原始素材/议价证据_20261019/",
         "open": [
           "工厂拒绝模具费按批次抵扣（专属模具，不摊入产品利润）",
           "模具费 ¥1,800 一次性先付，ATS 侧无质量与账期抓手",
@@ -21954,7 +21954,44 @@
         "validity": "15 calendar days (expires 2026-11-03)",
         "fx_band": "1 USD = 6.7208 CNY (CFETS 2026-10-19 09:15)；±2.0% 带 6.5864–6.8552，超出可书面复议",
         "tier2_usd_pc": { "100pcs": 36.98, "300pcs_plus": 34.85 },
-        "tooling_terms_conflict": "Tier2 写 300 pcs 退 100 美元；Tooling 栏写累计 500 pcs 抵扣 —— 两处并存，待用户二选一定稿"
+        "tooling_terms_final": "2026-11-02 定稿（19:20 二次校正）：不做二选一，订单备注逐字照抄 PI 两条——Tooling 栏「credited back once cumulative production reaches 500 pcs, subject to mutual written confirmation」+ Tier2「300 pcs 退 100」；对客表述按 PI 原文，300 件退 100、累计 500 件经双方书面确认后抵扣 285；禁用「一定会退」「余下 185」；内部按 100 + 185 两笔记账",
+        "tooling_terms_conflict_legacy": "Tier2 写 300 pcs 退 100 美元；Tooling 栏写累计 500 pcs 抵扣 —— 2026-11-02 前为未决状态，已由 tooling_terms_final 取代",
+        "price_hold_until": "2026-11-10（回信承诺：订单改好后 7 天；PI 原书面有效期 2026-11-03 由该邮件延期覆盖）"
+      },
+      "cost_program": {
+        "version": "2026-11-02",
+        "margin_target_net": 0.30,
+        "margin_floor_net": 0.20,
+        "note": "Max 口径：至少 30% 才有意义；20% 为可接受下限，需低毛利特批；首单例外",
+        "fx_precision_cny_per_usd": 6.6,
+        "fx_note": "用户 2026-11-02 17:40 定：内部精算一律按 6.6；实盘 CFETS 当日 6.7146，报价单 FX Base 仍为 6.7208，已发件不追溯",
+        "formula": "净利率 = (P × R × 0.97 − 厂价/1.13) / (P × R)，R=6.6；30% → 开票价 ≤ 0.67×P×R×1.13；20% → ≤ 0.77×P×R×1.13",
+        "required_plant_price_cny": {
+          "for_20pct_at_36.98": 212.4,
+          "for_30pct_at_36.98": 184.8,
+          "for_20pct_at_39.31": 225.7,
+          "for_30pct_at_39.31": 196.4,
+          "legacy_67146": { "for_20pct_at_36.98": 216.1, "for_30pct_at_36.98": 188.0 }
+        },
+        "ladder": [
+          { "stage": "首单8件", "plant_cny": 270, "sell_usd": 42.65, "net_margin": "约5%（低毛利特批）", "action": "不动，照成交价走" },
+          { "stage": "第2单100件", "plant_cny": 210, "sell_usd": 36.98, "net_margin": 0.209, "fallback_plant_cny": 225 },
+          { "stage": "第3单300件", "plant_cny": 195, "sell_usd": 39.35, "net_margin": 0.305, "fallback_plant_cny": 210 },
+          { "stage": "年框500-1000", "plant_cny": 185, "sell_usd": "39.35-41.09", "net_margin": "约0.34", "fallback_plant_cny": 195 }
+        ],
+        "levers": ["压厂价", "13%专票（成本÷1.13，等效降27.6元/件）", "拆BOM（自购316L棒料+机加工，估再降20-40元/件，待只包胶报价验证）", "对客300件档改回公式值39.35"],
+        "timing_ruling": "用户2026-11-02：双线并行，首单照270不压价；同步向4家备选厂询实价；首件验收后再拿比价压博盛；拆BOM只询价不落地",
+        "alt_suppliers": {
+          "L1_backing": ["苏州希倍优辊轮（Vulkollan，航天/新松麦轮供应商）"],
+          "L2_benchmark": ["溧阳普立森", "江苏久耐智造", "浙江柏力优"],
+          "low_end_anchor": ["河北隆驹 公开80-95元/件，工艺不可直接套"],
+          "pending": ["上海瑞尔 是否接PU包胶外协"]
+        },
+        "docs": [
+          "11_单据/DS_CarWash/03_成本测算/三边作战方案_成本利润与压价_20261102.md",
+          "11_单据/DS_CarWash/03_成本测算/询价压价话术包_20261102.md",
+          "11_单据/DS_CarWash/03_成本测算/ATS-DW100-280_成本收入利润_20261102.xlsx（压价矩阵页）"
+        ]
       },
       "customer_side_quotes": {
         "prototype_8pcs": { "usd_pc": 42.65, "incoterm": "FOB", "note": "模具费另计 $285，口头说明单独另算" },
@@ -21988,13 +22025,13 @@
       "lessons_applied": "RFQ 阶段以 AI 市调直报、未先锁供应商底价，导致报价低于成本约 50%；教训=报价来源必须可追溯、选行业要量入为出（Max 2026-10-19 复盘）",
       "archive_ref": "03_distilled/ATS业务交接档案/05_业务交接_20261019_美国DS驱动轮议价成交与供应商归档.md",
       "evidence_ref": [
-        "00_Inbox/20261019_D&S驱动轮价格谈判录音Part01_照录与复核.md",
-        "00_Inbox/20261019_D&S驱动轮价格谈判录音Part02_照录与复核.md",
-        "00_Inbox/20261019_D&S驱动轮价格谈判录音Part03_照录与复核.md",
-        "00_Inbox/20261019_D&S驱动轮价格谈判录音Part04_照录与复核.md"
+        "11_单据/DS_CarWash/07_过程记录/20261019_D&S驱动轮价格谈判录音Part01_照录与复核.md",
+        "11_单据/DS_CarWash/07_过程记录/20261019_D&S驱动轮价格谈判录音Part02_照录与复核.md",
+        "11_单据/DS_CarWash/07_过程记录/20261019_D&S驱动轮价格谈判录音Part03_照录与复核.md",
+        "11_单据/DS_CarWash/07_过程记录/20261019_D&S驱动轮价格谈判录音Part04_照录与复核.md"
       ],
       "evidence_images_ref": "01_原始素材/D&S驱动轮_16WHL001图纸与模型/议价证据_20261019/（报价单页1／页2 含条款签章 + 微信价格确认 270-240-1800 + 微信确认与业绩资料 + 微信报价单接收与通话；报价单 PDF 原件仍在微信会话、未落地工作区）",
-      "supplier_evidence_ref": "01_原始素材/D&S驱动轮_16WHL001图纸与模型/汽车行业业绩.pdf（🔒 含商密标与奇瑞/江淮/云度客户名，严禁外传）；上海博盛企业介绍.pdf（204MB）",
+      "supplier_evidence_ref": "11_单据/DS_CarWash/05_原始素材/汽车行业业绩.pdf（🔒 含商密标与奇瑞/江淮/云度客户名，严禁外传）；上海博盛企业介绍.pdf",
       "sensitivity": "🔒 内部底牌：客户身份、供应商底价、成本结构严禁对外披露"
     },
     {
