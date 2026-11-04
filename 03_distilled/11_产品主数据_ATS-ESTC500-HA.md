@@ -131,7 +131,7 @@ Absolutely NO modification to steel joints, bolt positions, or actuator shafts.
 | D8 | 车间实拍 · 正面立放 | `FBYS-HA/货源图04`（2250×3000） | ✅ |
 | D9 | 大跨度车间全景 | `FBYS-HA/货源图05`（3000×2250） | ✅ |
 
-> 执行指令真源：`06_Prompt/全套改图指令_ATS-ESTC500-HA_定稿_20261002.md`（覆盖全目录 29 个文件，含 mask 局部重绘英文 prompt 与中文对照表）。
+> 执行指令真源：`06_Prompt/03_Prompt与图片/全套改图指令_ATS-ESTC500-HA_定稿_20261002.md`（覆盖全目录 29 个文件，含 mask 局部重绘英文 prompt 与中文对照表）。
 
 ### 6.1 平台图片硬约束（官方，2026-10-02 核）
 

@@ -784,7 +784,7 @@
         "detail_d9_hall": "大跨度车间全景 · 底图 FBYS-HA/货源图05（3000x2250）· 仅调色不重绘"
       },
       "execution_method": "mask 局部重绘（POST /v1/images/edits，gpt-image-2.5-sunburst）· 禁止生成式重绘 · 生成后必须回贴蒙版外原始像素",
-      "instruction_file": "06_Prompt/全套改图指令_ATS-ESTC500-HA_定稿_20261002.md（覆盖全目录 29 个文件）",
+      "instruction_file": "06_Prompt/03_Prompt与图片/全套改图指令_ATS-ESTC500-HA_定稿_20261002.md（覆盖全目录 29 个文件）",
       "material_inventory_20261002": {
         "root": "01_原始素材/产品发布素材/2026年10月2日/",
         "measured_by": "ffprobe 2026-10-02",
@@ -21721,7 +21721,7 @@
           "ATS-ECH2000"
         ],
         "status": "已发",
-        "detail_file": "06_Prompt/202609161021.md"
+        "detail_file": "06_Prompt/02_上架与发品/阿里国际站_电葫芦_逐项录入总纲_20260916.md"
       },
       {
         "theme_id": null,
