@@ -25,3 +25,11 @@
 - 仍需对全工作区执行引用断链复核。
 - 仍需逐项裁定超过 10MB 的文件是否进入 Git。
 - 本批不处理商务口径、质保口径、后台录入和对外交付决策。
+
+## 追加段 · 20261104 收尾（Accio Work 主 Agent）
+
+- 复核本批结果：根层散件由 24 件降至 7 件（保留 `AGENTS.md`、`.gitignore`、`.ai-memory.toml`、`.gitignore.bak-20261102`、`.skills-sync.log` 等既有在册/已忽略件）；`media-output/`、`/analysis_publish_*/`、`/tmp_*.txt` 已进 `.gitignore`。
+- 引用复核发现 **5 份现役文件仍指旧路径**，已修链：`.codebuddy/skills/chat-voice-mirror/SKILL.md`、`11_单据/Ascender/06_情报梳理/01_客户需求与言外之意_Fabian_20261103.md`、`03_distilled/data/ats_master.json`（4 条 sources 路径）、`00_Inbox/202610281554…/\_分类产出/核验表_三线素材_参数与证据_20261028.md`（2 处）、`00_Inbox/00_索引.md`（迁移注记）。历史审核件与 `_历史/` 快照按 §6.3/§D8 不改。
+- 新增忽略 1 件：`11_单据/DS_CarWash/08_会话导出/Branch of RFQ开发3＆Caio-…`（12.9MB 会话导出原件，按「原始导出留本地同步盘」口径不入库）。
+- 本批补档：`.gitignore.bak-20261104`（改动前备份，6512B）归入 `根目录运行产物/`。
+- 复核后未跟踪文件中 **>10MB 归零**；`ats_master.json` 改后 `json.load` 通过（16 个顶层键）。

@@ -1,0 +1,148 @@
+[
+ {
+  "module": "11_commercial_terms_and_payment",
+  "en_tokens": 12,
+  "cn_tokens": 12,
+  "only_en": [
+   "30 percent",
+   "70 percent"
+  ],
+  "only_cn": [
+   "30%",
+   "70%"
+  ],
+  "exact_multiset_match": false
+ },
+ {
+  "module": "12_export_packaging_and_marking",
+  "en_tokens": 6,
+  "cn_tokens": 6,
+  "only_en": [],
+  "only_cn": [],
+  "exact_multiset_match": true
+ },
+ {
+  "module": "13_lead_time_and_order_management",
+  "en_tokens": 17,
+  "cn_tokens": 14,
+  "only_en": [
+   "15 t",
+   "15 t",
+   "15 t",
+   "25 day",
+   "7 t",
+   "7 t",
+   "7 t",
+   "8 day"
+  ],
+  "only_cn": [
+   "15",
+   "15",
+   "15",
+   "25 days",
+   "8 days"
+  ],
+  "exact_multiset_match": false
+ },
+ {
+  "module": "14_quality_control_and_inspection",
+  "en_tokens": 7,
+  "cn_tokens": 7,
+  "only_en": [],
+  "only_cn": [],
+  "exact_multiset_match": true
+ },
+ {
+  "module": "15_anonymized_case_archive",
+  "en_tokens": 29,
+  "cn_tokens": 29,
+  "only_en": [
+   "001 t"
+  ],
+  "only_cn": [
+   "001"
+  ],
+  "exact_multiset_match": false
+ },
+ {
+  "module": "17_buyer_reply_playbook",
+  "en_tokens": 23,
+  "cn_tokens": 22,
+  "only_en": [
+   "1 t",
+   "100 percent",
+   "3 year"
+  ],
+  "only_cn": [
+   "100%",
+   "3 years"
+  ],
+  "exact_multiset_match": false
+ },
+ {
+  "module": "18_objection_handling_and_value_defense",
+  "en_tokens": 9,
+  "cn_tokens": 9,
+  "only_en": [
+   "18"
+  ],
+  "only_cn": [
+   "15"
+  ],
+  "exact_multiset_match": false
+ },
+ {
+  "module": "19_regional_communication_and_localization",
+  "en_tokens": 12,
+  "cn_tokens": 12,
+  "only_en": [],
+  "only_cn": [],
+  "exact_multiset_match": true
+ },
+ {
+  "module": "20_after_sales_support_and_parts_replenishment",
+  "en_tokens": 4,
+  "cn_tokens": 7,
+  "only_en": [
+   "12 m",
+   "12 m"
+  ],
+  "only_cn": [
+   "12 months",
+   "12 months",
+   "12 months",
+   "12 months",
+   "12 months"
+  ],
+  "exact_multiset_match": false
+ },
+ {
+  "module": "21_export_documents_certificates_and_customs",
+  "en_tokens": 10,
+  "cn_tokens": 10,
+  "only_en": [],
+  "only_cn": [],
+  "exact_multiset_match": true
+ },
+ {
+  "module": "22_prohibited_claims_and_disclaimer_register",
+  "en_tokens": 21,
+  "cn_tokens": 20,
+  "only_en": [
+   "10 years",
+   "100 percent",
+   "12 m",
+   "12 m",
+   "2.1 m",
+   "3 years"
+  ],
+  "only_cn": [
+   "100%",
+   "12 months",
+   "12 months",
+   "2.1",
+   "7 days"
+  ],
+  "exact_multiset_match": false
+ }
+]

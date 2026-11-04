@@ -1,0 +1,683 @@
+{
+ "files": [
+  {
+   "file": "11_commercial_terms_and_payment_kb.md",
+   "bytes": 10232,
+   "headings": 10,
+   "qa": 8,
+   "table_rows": 6,
+   "lint": {},
+   "exempt_quote": {},
+   "proper_name_hits": 0,
+   "proper_detail": []
+  },
+  {
+   "file": "11_commercial_terms_and_payment_kb_CN.md",
+   "bytes": 8247,
+   "headings": 10,
+   "qa": 8,
+   "table_rows": 6,
+   "lint": {},
+   "exempt_quote": {},
+   "proper_name_hits": 0,
+   "proper_detail": []
+  },
+  {
+   "file": "12_export_packaging_and_marking_kb.md",
+   "bytes": 10744,
+   "headings": 9,
+   "qa": 9,
+   "table_rows": 0,
+   "lint": {},
+   "exempt_quote": {},
+   "proper_name_hits": 0,
+   "proper_detail": []
+  },
+  {
+   "file": "12_export_packaging_and_marking_kb_CN.md",
+   "bytes": 8846,
+   "headings": 9,
+   "qa": 9,
+   "table_rows": 0,
+   "lint": {},
+   "exempt_quote": {},
+   "proper_name_hits": 0,
+   "proper_detail": []
+  },
+  {
+   "file": "13_lead_time_and_order_management_kb.md",
+   "bytes": 8227,
+   "headings": 9,
+   "qa": 8,
+   "table_rows": 10,
+   "lint": {},
+   "exempt_quote": {},
+   "proper_name_hits": 0,
+   "proper_detail": []
+  },
+  {
+   "file": "13_lead_time_and_order_management_kb_CN.md",
+   "bytes": 6394,
+   "headings": 9,
+   "qa": 8,
+   "table_rows": 10,
+   "lint": {},
+   "exempt_quote": {},
+   "proper_name_hits": 0,
+   "proper_detail": []
+  },
+  {
+   "file": "14_quality_control_and_inspection_kb.md",
+   "bytes": 8760,
+   "headings": 10,
+   "qa": 7,
+   "table_rows": 0,
+   "lint": {},
+   "exempt_quote": {},
+   "proper_name_hits": 0,
+   "proper_detail": []
+  },
+  {
+   "file": "14_quality_control_and_inspection_kb_CN.md",
+   "bytes": 7142,
+   "headings": 10,
+   "qa": 7,
+   "table_rows": 0,
+   "lint": {},
+   "exempt_quote": {},
+   "proper_name_hits": 0,
+   "proper_detail": []
+  },
+  {
+   "file": "15_anonymized_case_archive_kb.md",
+   "bytes": 10880,
+   "headings": 14,
+   "qa": 0,
+   "table_rows": 0,
+   "lint": {},
+   "exempt_quote": {},
+   "proper_name_hits": 0,
+   "proper_detail": []
+  },
+  {
+   "file": "15_anonymized_case_archive_kb_CN.md",
+   "bytes": 9185,
+   "headings": 14,
+   "qa": 0,
+   "table_rows": 0,
+   "lint": {},
+   "exempt_quote": {},
+   "proper_name_hits": 0,
+   "proper_detail": []
+  },
+  {
+   "file": "17_buyer_reply_playbook_kb.md",
+   "bytes": 13138,
+   "headings": 23,
+   "qa": 0,
+   "table_rows": 5,
+   "lint": {},
+   "exempt_quote": {
+    "abs_claim": [
+     74,
+     138
+    ],
+    "own_factory": [
+     44
+    ],
+    "ai_tell": [
+     10
+    ]
+   },
+   "proper_name_hits": 0,
+   "proper_detail": []
+  },
+  {
+   "file": "17_buyer_reply_playbook_kb_CN.md",
+   "bytes": 12900,
+   "headings": 23,
+   "qa": 0,
+   "table_rows": 5,
+   "lint": {},
+   "exempt_quote": {
+    "abs_claim": [
+     74,
+     138
+    ],
+    "own_factory": [
+     44
+    ],
+    "ai_tell": [
+     10
+    ]
+   },
+   "proper_name_hits": 0,
+   "proper_detail": []
+  },
+  {
+   "file": "18_objection_handling_and_value_defense_kb.md",
+   "bytes": 17303,
+   "headings": 15,
+   "qa": 16,
+   "table_rows": 0,
+   "lint": {},
+   "exempt_quote": {},
+   "proper_name_hits": 0,
+   "proper_detail": []
+  },
+  {
+   "file": "18_objection_handling_and_value_defense_kb_CN.md",
+   "bytes": 17108,
+   "headings": 15,
+   "qa": 5,
+   "table_rows": 0,
+   "lint": {},
+   "exempt_quote": {},
+   "proper_name_hits": 0,
+   "proper_detail": []
+  },
+  {
+   "file": "19_regional_communication_and_localization_kb.md",
+   "bytes": 6812,
+   "headings": 13,
+   "qa": 3,
+   "table_rows": 5,
+   "lint": {},
+   "exempt_quote": {},
+   "proper_name_hits": 0,
+   "proper_detail": []
+  },
+  {
+   "file": "19_regional_communication_and_localization_kb_CN.md",
+   "bytes": 5986,
+   "headings": 13,
+   "qa": 3,
+   "table_rows": 5,
+   "lint": {},
+   "exempt_quote": {},
+   "proper_name_hits": 0,
+   "proper_detail": []
+  },
+  {
+   "file": "20_after_sales_support_and_parts_replenishment_kb.md",
+   "bytes": 9579,
+   "headings": 10,
+   "qa": 8,
+   "table_rows": 8,
+   "lint": {},
+   "exempt_quote": {},
+   "proper_name_hits": 0,
+   "proper_detail": []
+  },
+  {
+   "file": "20_after_sales_support_and_parts_replenishment_kb_CN.md",
+   "bytes": 7789,
+   "headings": 10,
+   "qa": 8,
+   "table_rows": 8,
+   "lint": {},
+   "exempt_quote": {},
+   "proper_name_hits": 0,
+   "proper_detail": []
+  },
+  {
+   "file": "21_export_documents_certificates_and_customs_kb.md",
+   "bytes": 12004,
+   "headings": 11,
+   "qa": 10,
+   "table_rows": 0,
+   "lint": {},
+   "exempt_quote": {},
+   "proper_name_hits": 0,
+   "proper_detail": []
+  },
+  {
+   "file": "21_export_documents_certificates_and_customs_kb_CN.md",
+   "bytes": 10084,
+   "headings": 11,
+   "qa": 10,
+   "table_rows": 0,
+   "lint": {},
+   "exempt_quote": {},
+   "proper_name_hits": 0,
+   "proper_detail": []
+  },
+  {
+   "file": "22_prohibited_claims_and_disclaimer_register_kb.md",
+   "bytes": 7831,
+   "headings": 8,
+   "qa": 3,
+   "table_rows": 27,
+   "lint": {},
+   "exempt_quote": {
+    "abs_claim": [
+     19,
+     23
+    ],
+    "own_factory": [
+     17
+    ]
+   },
+   "proper_name_hits": 0,
+   "proper_detail": []
+  },
+  {
+   "file": "22_prohibited_claims_and_disclaimer_register_kb_CN.md",
+   "bytes": 6676,
+   "headings": 8,
+   "qa": 3,
+   "table_rows": 27,
+   "lint": {},
+   "exempt_quote": {
+    "abs_claim": [
+     18
+    ]
+   },
+   "proper_name_hits": 0,
+   "proper_detail": []
+  },
+  {
+   "file": "16_bilingual_glossary_kb.md",
+   "bytes": 41134,
+   "headings": 9,
+   "qa": 0,
+   "table_rows": 216,
+   "lint": {},
+   "exempt_quote": {
+    "abs_claim": [
+     192
+    ]
+   },
+   "proper_name_hits": 1,
+   "proper_detail": [
+    {
+     "word_masked": "Mi***",
+     "line": 164,
+     "category": "oem_brand_term"
+    }
+   ]
+  },
+  {
+   "file": "16a_translation_accuracy_rules_kb.md",
+   "bytes": 5689,
+   "headings": 6,
+   "qa": 0,
+   "table_rows": 0,
+   "lint": {},
+   "exempt_quote": {},
+   "proper_name_hits": 0,
+   "proper_detail": []
+  }
+ ],
+ "parity": [
+  {
+   "module": "11_commercial_terms_and_payment",
+   "en": {
+    "H": 10,
+    "QA": 8,
+    "rows": 6
+   },
+   "cn": {
+    "H": 10,
+    "QA": 8,
+    "rows": 6
+   },
+   "headings_match": true,
+   "rows_match": true
+  },
+  {
+   "module": "12_export_packaging_and_marking",
+   "en": {
+    "H": 9,
+    "QA": 9,
+    "rows": 0
+   },
+   "cn": {
+    "H": 9,
+    "QA": 9,
+    "rows": 0
+   },
+   "headings_match": true,
+   "rows_match": true
+  },
+  {
+   "module": "13_lead_time_and_order_management",
+   "en": {
+    "H": 9,
+    "QA": 8,
+    "rows": 10
+   },
+   "cn": {
+    "H": 9,
+    "QA": 8,
+    "rows": 10
+   },
+   "headings_match": true,
+   "rows_match": true
+  },
+  {
+   "module": "14_quality_control_and_inspection",
+   "en": {
+    "H": 10,
+    "QA": 7,
+    "rows": 0
+   },
+   "cn": {
+    "H": 10,
+    "QA": 7,
+    "rows": 0
+   },
+   "headings_match": true,
+   "rows_match": true
+  },
+  {
+   "module": "15_anonymized_case_archive",
+   "en": {
+    "H": 14,
+    "QA": 0,
+    "rows": 0
+   },
+   "cn": {
+    "H": 14,
+    "QA": 0,
+    "rows": 0
+   },
+   "headings_match": true,
+   "rows_match": true
+  },
+  {
+   "module": "17_buyer_reply_playbook",
+   "en": {
+    "H": 23,
+    "QA": 0,
+    "rows": 5
+   },
+   "cn": {
+    "H": 23,
+    "QA": 0,
+    "rows": 5
+   },
+   "headings_match": true,
+   "rows_match": true
+  },
+  {
+   "module": "18_objection_handling_and_value_defense",
+   "en": {
+    "H": 15,
+    "QA": 16,
+    "rows": 0
+   },
+   "cn": {
+    "H": 15,
+    "QA": 5,
+    "rows": 0
+   },
+   "headings_match": true,
+   "rows_match": true
+  },
+  {
+   "module": "19_regional_communication_and_localization",
+   "en": {
+    "H": 13,
+    "QA": 3,
+    "rows": 5
+   },
+   "cn": {
+    "H": 13,
+    "QA": 3,
+    "rows": 5
+   },
+   "headings_match": true,
+   "rows_match": true
+  },
+  {
+   "module": "20_after_sales_support_and_parts_replenishment",
+   "en": {
+    "H": 10,
+    "QA": 8,
+    "rows": 8
+   },
+   "cn": {
+    "H": 10,
+    "QA": 8,
+    "rows": 8
+   },
+   "headings_match": true,
+   "rows_match": true
+  },
+  {
+   "module": "21_export_documents_certificates_and_customs",
+   "en": {
+    "H": 11,
+    "QA": 10,
+    "rows": 0
+   },
+   "cn": {
+    "H": 11,
+    "QA": 10,
+    "rows": 0
+   },
+   "headings_match": true,
+   "rows_match": true
+  },
+  {
+   "module": "22_prohibited_claims_and_disclaimer_register",
+   "en": {
+    "H": 8,
+    "QA": 3,
+    "rows": 27
+   },
+   "cn": {
+    "H": 8,
+    "QA": 3,
+    "rows": 27
+   },
+   "headings_match": true,
+   "rows_match": true
+  }
+ ],
+ "summary": {
+  "new_modules": 13,
+  "total_lint_hits_new": 1,
+  "legacy_files_scanned": 16
+ },
+ "legacy_01_10": [
+  {
+   "file": "02_product_catalog_kb.md",
+   "lint": {},
+   "exempt_quote": {},
+   "proper_name_hits": 0
+  },
+  {
+   "file": "02_product_catalog_kb_CN.md",
+   "lint": {},
+   "exempt_quote": {},
+   "proper_name_hits": 0
+  },
+  {
+   "file": "03_product_selection_guide_kb.md",
+   "lint": {},
+   "exempt_quote": {},
+   "proper_name_hits": 0
+  },
+  {
+   "file": "03_product_selection_guide_kb_CN.md",
+   "lint": {
+    "abs_claim": [
+     105
+    ]
+   },
+   "exempt_quote": {},
+   "proper_name_hits": 0
+  },
+  {
+   "file": "04_product_parameters_kb.md",
+   "lint": {},
+   "exempt_quote": {},
+   "proper_name_hits": 0
+  },
+  {
+   "file": "04_product_parameters_kb_CN.md",
+   "lint": {
+    "abs_claim": [
+     99
+    ]
+   },
+   "exempt_quote": {},
+   "proper_name_hits": 0
+  },
+  {
+   "file": "05_spare_parts_diagnostic_kb.md",
+   "lint": {
+    "personal_email": [
+     8
+    ],
+    "double_quote": [
+     17,
+     48,
+     88,
+     95,
+     123
+    ],
+    "abs_claim": [
+     10,
+     125
+    ]
+   },
+   "exempt_quote": {},
+   "proper_name_hits": 0
+  },
+  {
+   "file": "05_spare_parts_diagnostic_kb_CN.md",
+   "lint": {
+    "personal_email": [
+     7
+    ],
+    "double_quote": [
+     86
+    ],
+    "abs_claim": [
+     9
+    ]
+   },
+   "exempt_quote": {},
+   "proper_name_hits": 0
+  },
+  {
+   "file": "06_spare_parts_inquiry_templates_kb.md",
+   "lint": {
+    "personal_email": [
+     8
+    ],
+    "double_quote": [
+     16
+    ],
+    "abs_claim": [
+     10
+    ]
+   },
+   "exempt_quote": {},
+   "proper_name_hits": 0
+  },
+  {
+   "file": "06_spare_parts_inquiry_templates_kb_CN.md",
+   "lint": {
+    "personal_email": [
+     7
+    ],
+    "abs_claim": [
+     9
+    ]
+   },
+   "exempt_quote": {},
+   "proper_name_hits": 0
+  },
+  {
+   "file": "07_freight_and_consolidation_kb.md",
+   "lint": {
+    "personal_email": [
+     8
+    ],
+    "double_quote": [
+     16
+    ],
+    "abs_claim": [
+     10
+    ]
+   },
+   "exempt_quote": {},
+   "proper_name_hits": 0
+  },
+  {
+   "file": "07_freight_and_consolidation_kb_CN.md",
+   "lint": {
+    "personal_email": [
+     7
+    ],
+    "abs_claim": [
+     9
+    ]
+   },
+   "exempt_quote": {},
+   "proper_name_hits": 0
+  },
+  {
+   "file": "08_compliance_and_certifications_kb.md",
+   "lint": {
+    "personal_email": [
+     8
+    ],
+    "abs_claim": [
+     10
+    ],
+    "own_factory": [
+     45
+    ]
+   },
+   "exempt_quote": {},
+   "proper_name_hits": 0
+  },
+  {
+   "file": "08_compliance_and_certifications_kb_CN.md",
+   "lint": {
+    "personal_email": [
+     7
+    ],
+    "abs_claim": [
+     9,
+     42
+    ]
+   },
+   "exempt_quote": {},
+   "proper_name_hits": 0
+  },
+  {
+   "file": "09_after_sales_warranty_and_maintenance_kb.md",
+   "lint": {
+    "personal_email": [
+     8,
+     48
+    ],
+    "abs_claim": [
+     10
+    ]
+   },
+   "exempt_quote": {},
+   "proper_name_hits": 0
+  },
+  {
+   "file": "09_after_sales_warranty_and_maintenance_kb_CN.md",
+   "lint": {
+    "personal_email": [
+     7,
+     47
+    ],
+    "abs_claim": [
+     9
+    ]
+   },
+   "exempt_quote": {},
+   "proper_name_hits": 0
+  }
+ ]
+}
