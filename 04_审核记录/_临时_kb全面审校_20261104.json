@@ -1,0 +1,437 @@
+{
+ "inventory": {
+  "root_md": 63,
+  "docx_root": 20,
+  "pdf_root": 4,
+  "final_dir": 0,
+  "subdirs": [
+   "kb_backup_for_feishu",
+   "kb_backup_for_feishu_202610271743",
+   "kb_xlsx",
+   "外传版本"
+  ]
+ },
+ "parity_mismatch": [
+  {
+   "en": "05_spare_parts_diagnostic_kb.md",
+   "cn": "05_spare_parts_diagnostic_kb_CN.md",
+   "H": [
+    14,
+    13
+   ],
+   "rows": [
+    7,
+    7
+   ]
+  },
+  {
+   "en": "06_spare_parts_inquiry_templates_kb.md",
+   "cn": "06_spare_parts_inquiry_templates_kb_CN.md",
+   "H": [
+    16,
+    13
+   ],
+   "rows": [
+    0,
+    0
+   ]
+  },
+  {
+   "en": "07_freight_and_consolidation_kb.md",
+   "cn": "07_freight_and_consolidation_kb_CN.md",
+   "H": [
+    13,
+    12
+   ],
+   "rows": [
+    5,
+    5
+   ]
+  },
+  {
+   "en": "08_compliance_and_certifications_kb.md",
+   "cn": "08_compliance_and_certifications_kb_CN.md",
+   "H": [
+    6,
+    5
+   ],
+   "rows": [
+    9,
+    9
+   ]
+  },
+  {
+   "en": "09_after_sales_warranty_and_maintenance_kb.md",
+   "cn": "09_after_sales_warranty_and_maintenance_kb_CN.md",
+   "H": [
+    9,
+    8
+   ],
+   "rows": [
+    8,
+    8
+   ]
+  },
+  {
+   "en": "10_customization_and_oem_engineering_kb.md",
+   "cn": "10_customization_and_oem_engineering_kb_CN.md",
+   "H": [
+    8,
+    7
+   ],
+   "rows": [
+    5,
+    5
+   ]
+  }
+ ],
+ "compliance": [
+  {
+   "file": "00_索引.md",
+   "hits": {
+    "own_factory": 1,
+    "dbl_quote": 1
+   },
+   "sample": {
+    "own_factory": [
+     7
+    ],
+    "dbl_quote": [
+     21
+    ]
+   }
+  },
+  {
+   "file": "05_spare_parts_diagnostic_kb.md",
+   "hits": {
+    "abs_claim": 1
+   },
+   "sample": {
+    "abs_claim": [
+     125
+    ]
+   }
+  },
+  {
+   "file": "10_customization_and_oem_engineering_kb.md",
+   "hits": {
+    "abs_claim": 1
+   },
+   "sample": {
+    "abs_claim": [
+     10
+    ]
+   }
+  },
+  {
+   "file": "10_customization_and_oem_engineering_kb_CN.md",
+   "hits": {
+    "abs_claim": 1
+   },
+   "sample": {
+    "abs_claim": [
+     9
+    ]
+   }
+  },
+  {
+   "file": "16a_translation_accuracy_rules_kb.md",
+   "hits": {
+    "own_factory": 1
+   },
+   "sample": {
+    "own_factory": [
+     47
+    ]
+   }
+  },
+  {
+   "file": "17_buyer_reply_playbook_kb.md",
+   "hits": {
+    "abs_claim": 1
+   },
+   "sample": {
+    "abs_claim": [
+     138
+    ]
+   }
+  },
+  {
+   "file": "17_buyer_reply_playbook_kb_CN.md",
+   "hits": {
+    "own_factory": 1,
+    "abs_claim": 1
+   },
+   "sample": {
+    "own_factory": [
+     11
+    ],
+    "abs_claim": [
+     138
+    ]
+   }
+  },
+  {
+   "file": "18_objection_handling_and_value_defense_kb_CN.md",
+   "hits": {
+    "own_factory": 1
+   },
+   "sample": {
+    "own_factory": [
+     19
+    ]
+   }
+  },
+  {
+   "file": "22_prohibited_claims_and_disclaimer_register_kb.md",
+   "hits": {
+    "own_factory": 1,
+    "abs_claim": 1
+   },
+   "sample": {
+    "own_factory": [
+     17
+    ],
+    "abs_claim": [
+     19
+    ]
+   }
+  },
+  {
+   "file": "22_prohibited_claims_and_disclaimer_register_kb_CN.md",
+   "hits": {
+    "own_factory": 1,
+    "abs_claim": 1
+   },
+   "sample": {
+    "own_factory": [
+     17
+    ],
+    "abs_claim": [
+     18
+    ]
+   }
+  },
+  {
+   "file": "26_onboarding_training_and_assessment_kb_CN.md",
+   "hits": {
+    "own_factory": 1
+   },
+   "sample": {
+    "own_factory": [
+     17
+    ]
+   }
+  },
+  {
+   "file": "README.md",
+   "hits": {
+    "own_factory": 1,
+    "emoji": 2
+   },
+   "sample": {
+    "own_factory": [
+     58
+    ],
+    "emoji": [
+     66,
+     71
+    ]
+   }
+  },
+  {
+   "file": "_internal_kb_fact_check.md",
+   "hits": {
+    "own_factory": 3,
+    "abs_claim": 1,
+    "emoji": 2
+   },
+   "sample": {
+    "own_factory": [
+     53,
+     75,
+     133
+    ],
+    "abs_claim": [
+     73
+    ],
+    "emoji": [
+     143,
+     145
+    ]
+   }
+  },
+  {
+   "file": "_internal_kb_optimization_roadmap.md",
+   "hits": {
+    "emoji": 6,
+    "own_factory": 1
+   },
+   "sample": {
+    "emoji": [
+     14,
+     15,
+     16
+    ],
+    "own_factory": [
+     21
+    ]
+   }
+  },
+  {
+   "file": "_扩展编写契约_20261103.md",
+   "hits": {
+    "dbl_quote": 11,
+    "abs_claim": 2,
+    "own_factory": 2
+   },
+   "sample": {
+    "dbl_quote": [
+     16,
+     33,
+     34
+    ],
+    "abs_claim": [
+     46,
+     74
+    ],
+    "own_factory": [
+     73,
+     74
+    ]
+   }
+  },
+  {
+   "file": "kb_product_titles_raw_20261015.md",
+   "hits": {
+    "dbl_quote": 4,
+    "cn_mobile": 1,
+    "own_factory": 2
+   },
+   "sample": {
+    "dbl_quote": [
+     121,
+     633,
+     801
+    ],
+    "cn_mobile": [
+     "368:1601***"
+    ],
+    "own_factory": [
+     719,
+     723
+    ]
+   }
+  },
+  {
+   "file": "knowledge_base_assets.md",
+   "hits": {
+    "dbl_quote": 2,
+    "abs_claim": 1
+   },
+   "sample": {
+    "dbl_quote": [
+     41,
+     169
+    ],
+    "abs_claim": [
+     98
+    ]
+   }
+  },
+  {
+   "file": "plan.md",
+   "hits": {
+    "own_factory": 3,
+    "abs_claim": 2,
+    "emoji": 4,
+    "dbl_quote": 4
+   },
+   "sample": {
+    "own_factory": [
+     79,
+     222,
+     223
+    ],
+    "abs_claim": [
+     118,
+     255
+    ],
+    "emoji": [
+     136,
+     145,
+     146
+    ],
+    "dbl_quote": [
+     206,
+     211,
+     220
+    ]
+   }
+  }
+ ],
+ "emails_found": {
+  "cooper.c@atstrading.cn": [
+   "10_customization_and_oem_engineering_kb.md:8",
+   "10_customization_and_oem_engineering_kb_CN.md:7"
+  ],
+  "maxtan@atstrading.cn": [
+   "_internal_kb_fact_check.md:61"
+  ]
+ },
+ "warranty_residual": [],
+ "broken_citations": [
+  {
+   "file": "README.md",
+   "cited": "08_..._kb.md"
+  },
+  {
+   "file": "_internal_kb_optimization_roadmap.md",
+   "cited": "v5.xlsx"
+  },
+  {
+   "file": "_扩展编写契约_20261103.md",
+   "cited": "NN_<english_topic>_kb_CN.md"
+  },
+  {
+   "file": "_扩展编写契约_20261103.md",
+   "cited": "NN_<english_topic>_kb.md"
+  }
+ ],
+ "broken_citation_count": 4,
+ "stale_derived": [],
+ "structure_notes": [
+  {
+   "file": "00_索引.md",
+   "issue": "缺 CN 对应正本"
+  },
+  {
+   "file": "16_bilingual_glossary_kb.md",
+   "issue": "缺 CN 对应正本"
+  },
+  {
+   "file": "16a_translation_accuracy_rules_kb.md",
+   "issue": "无两位编号前缀（非模块正本？）"
+  },
+  {
+   "file": "README.md",
+   "issue": "无两位编号前缀（非模块正本？）"
+  },
+  {
+   "file": "kb_product_titles_raw_20261015.md",
+   "issue": "无两位编号前缀（非模块正本？）"
+  },
+  {
+   "file": "kb_titles_audit_20261015.md",
+   "issue": "无两位编号前缀（非模块正本？）"
+  },
+  {
+   "file": "knowledge_base_assets.md",
+   "issue": "无两位编号前缀（非模块正本？）"
+  },
+  {
+   "file": "plan.md",
+   "issue": "无两位编号前缀（非模块正本？）"
+  }
+ ]
+}
