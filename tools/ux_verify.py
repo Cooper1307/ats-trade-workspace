@@ -124,7 +124,7 @@ def gate4():
     rec(4, "上下文体积", ok,
         f"①CODEBUDDY {cb_lines} 行{'✅' if a1 else '❌'} "
         f"②无逐字重复{'✅' if a2 else '❌' + str(dup_hits)} "
-        f"③常驻 {resident:.1f}KB{'✅' if a3 else '❌'}（≤65） "
+        f"③常驻 {resident:.1f}KB{'✅' if a3 else '❌'}（≤66） "
         f"④约束关键词{'✅' if a4 else '❌缺' + str(missing_kw)}")
 
 
@@ -167,7 +167,8 @@ def gate7():
             # 历史判定文档：把旧文件名作为「快照缺陷」证据引用，属历史留痕不改（§6.3）
             "04_审核记录/审核_知识库跨文档冲突逐条判定_20261104_v01.md",
             # 归档执行脚本自身：KEEP 集合按设计必须保留原文件名，属搬运工而非引用方
-            "tools/_root_temp_archive_20261105.py",
+            # （按文件名匹配，脚本移入 tools/_archive/ 后仍生效）
+            "_root_temp_archive_20261105.py",
             # 名录快照：内含全量文件名（AI Studio 上下文 / 待办台账），非真实路径依赖
             "00_Inbox/PI制作1-",
             "04_审核记录/01_体检/清单_待办汇总_20261104.md")
