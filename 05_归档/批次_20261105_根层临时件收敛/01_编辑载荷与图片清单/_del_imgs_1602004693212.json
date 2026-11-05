@@ -1,0 +1,27 @@
+{
+  "productId": 1602004693212,
+  "companyImage": [
+    {
+      "operationType": "DELETE",
+      "originalImageUrl": "https://sc04.alicdn.com/kf/H30e234b4e9b3440e9e0414f396542315h.jpg",
+      "imageSetId": "450"
+    },
+    {
+      "operationType": "DELETE",
+      "originalImageUrl": "https://sc04.alicdn.com/kf/H56cf07ba4e294d3988d3f0644aa26ae6I.jpg",
+      "imageSetId": "750"
+    },
+    {
+      "operationType": "DELETE",
+      "originalImageUrl": "https://sc04.alicdn.com/kf/H96d2ade6b63a49c79bcca99cdb1f6dfeD.jpg",
+      "imageSetId": "750"
+    }
+  ],
+  "detailImage": [
+    {
+      "operationType": "DELETE",
+      "originalImageUrl": "https://sc04.alicdn.com/kf/H555bc437f78a4bbf8357684078c64082a.jpg",
+      "imageSetId": "110"
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "productId": 1602004672267,
+  "companyImage": [
+    {
+      "operationType": "DELETE",
+      "originalImageUrl": "https://sc04.alicdn.com/kf/H2fa46e9680fc47378dcc556c10d018a3w.png",
+      "imageSetId": "750"
+    },
+    {
+      "operationType": "DELETE",
+      "originalImageUrl": "https://sc04.alicdn.com/kf/H6b70a98eda86497f8ca5210217cf04b2u.png",
+      "imageSetId": "750"
+    }
+  ]
+}
