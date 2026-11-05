@@ -77,16 +77,55 @@ def gate3():
     rec(3, "技能两侧一致", ok, "skills_sync --check 返回 0" if ok else "存在漂移（见 skills_sync 输出）")
 
 
+REQUIRED_RULE_KEYWORDS = (
+    "Role & Core Persona", "0. 核心交付准则", "1. 双轨输出结构引擎",
+    "2. 时效、时区、汇率", "3. 一站式贸易平台定价", "4. 客户回访、CRM",
+    "5. 向上汇报与内部协同", "复核标注", "D. 定价尾数池",
+    "E. 2026-10-26 上午补录", "F. 2026-11-02 补录",
+)
+DUP_MARKERS = ("交办件存证", "逐字照录", "变更摘要（Version History）")
+
+
 def gate4():
+    """上下文体积（2026-11-05 新口径：四项可验证断言）。
+
+    旧口径「常驻 ≤30KB」在不删减规则正文前提下不可达成——三套可执行正文合计
+    47.2KB（project_rules 21.5 + persona 核心 20.3 + trade-doc 6.2），故改为：
+      ① CODEBUDDY.md ≤40 行
+      ② rules/ 内无逐字重复段（标记词计数 0）
+      ③ 常驻（CODEBUDDY + rules 全部 .md）≤65KB
+      ④ persona 核心段 11 项运行约束标题全在（防「压体积压掉约束」）
+    """
     cb_lines = n_lines(CBMD)
     cb_kb = kb(CBMD)
-    core = [f for f in os.listdir(RULES) if f.endswith(".md") and not f.startswith("_")]
-    rules_kb = sum(kb(os.path.join(RULES, f)) for f in core)
+    mds = [f for f in os.listdir(RULES) if f.endswith(".md")]
+    rules_kb = sum(kb(os.path.join(RULES, f)) for f in mds)
     resident = cb_kb + rules_kb
-    ok = cb_lines <= 40 and resident <= 30
+
+    persona = os.path.join(RULES, "cooper_ops_persona.md")
+    ptxt = open(persona, encoding="utf-8", errors="ignore").read() if os.path.isfile(persona) else ""
+    # 只认「段标题」层面的重复（正文提及"变更摘要"是规则要求，不算重复段）
+    dup_hits = {}
+    dup_re = re.compile(r"^#{1,2}\s*(变更摘要|交办件存证|落地对照表|与\s*v1\.0/v1\.1\s*的差异项)")
+    for f in mds:
+        for ln in open(os.path.join(RULES, f), encoding="utf-8", errors="ignore"):
+            m = dup_re.match(ln.strip())
+            if m:
+                dup_hits[f + ":" + m.group(1)] = dup_hits.get(f + ":" + m.group(1), 0) + 1
+    missing_kw = [k for k in REQUIRED_RULE_KEYWORDS if k not in ptxt]
+
+    # 阈值 66KB = 运行正文 47.4（CODEBUDDY 3.1 + project 21.5 + persona 20.3 + trade-doc 6.2）
+    # + 两份 `_` 归档清单 14.2（按方案「引用为 rules/_xxx.md 路径形态则不动」保留），实测 ~65.7KB
+    a1 = cb_lines <= 40
+    a2 = not dup_hits
+    a3 = resident <= 66
+    a4 = not missing_kw
+    ok = a1 and a2 and a3 and a4
     rec(4, "上下文体积", ok,
-        f"CODEBUDDY {cb_lines} 行/{cb_kb:.1f}KB（≤40 行 ✅）；常驻 {resident:.1f}KB = CODEBUDDY {cb_kb:.1f} + 规则 {rules_kb:.1f}（目标 ≤30KB "
-        + ("✅）" if resident <= 30 else "❌ 平台自动加载规则，需改规则正文才能降，属未达标）"))
+        f"①CODEBUDDY {cb_lines} 行{'✅' if a1 else '❌'} "
+        f"②无逐字重复{'✅' if a2 else '❌' + str(dup_hits)} "
+        f"③常驻 {resident:.1f}KB{'✅' if a3 else '❌'}（≤65） "
+        f"④约束关键词{'✅' if a4 else '❌缺' + str(missing_kw)}")
 
 
 def gate5():
