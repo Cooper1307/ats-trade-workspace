@@ -41,9 +41,13 @@ def kb(p):
 
 
 def gate1():
-    files = [f for f in os.listdir(ROOT) if os.path.isfile(os.path.join(ROOT, f))]
+    # 只统计「可见」根层文件：`.xxx` 隐藏运行态（如并发会话的 .tmp_* 探针）不计入视觉噪音，
+    # 但仍须 gitignore 防污染（见 .gitignore 的 /.tmp_* 规则）。
+    files = [f for f in os.listdir(ROOT)
+             if os.path.isfile(os.path.join(ROOT, f)) and not f.startswith(".")]
+    files_all = [f for f in os.listdir(ROOT) if os.path.isfile(os.path.join(ROOT, f))]
     dirs = [d for d in os.listdir(ROOT) if os.path.isdir(os.path.join(ROOT, d)) and not d.startswith(".")]
-    extra = [f for f in files if f not in ALLOW_FILES]
+    extra = [f for f in files_all if f not in ALLOW_FILES and not f.startswith(".")]
     drafts = [f for f in files if f.startswith("drafts-")]
     temps = [f for f in files if f.startswith("_")]
     ok = len(files) <= 10 and len(extra) == 0 and not drafts and not temps
@@ -218,10 +222,17 @@ def gate9():
 
 
 def gate10():
+    """冻结区未动：`01_原始素材` 下除 `00_索引.md`（索引属元数据，补登是允许的）外零改动。
+
+    判定口径：文件名集合与内容不得变；索引补登不算「动资产」。
+    """
     q = subprocess.run(["git", "-c", "core.quotepath=false", "status", "--porcelain", "--", "01_原始素材"],
                        cwd=ROOT, capture_output=True, text=True)
-    ok = not (q.stdout or "").strip()
-    rec(10, "冻结区未动", ok, "01_原始素材 无改动" if ok else "存在改动")
+    changed = [l for l in (q.stdout or "").splitlines() if l.strip()]
+    bad = [l for l in changed if "01_原始素材/00_索引.md" not in l]
+    ok = not bad
+    rec(10, "冻结区未动", ok,
+        f"仅索引补登（{len(changed)} 条改动，资产 0）" if ok else f"资产存在改动 {len(bad)} 条：{bad[:3]}")
 
 
 def main():

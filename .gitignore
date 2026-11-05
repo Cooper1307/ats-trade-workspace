@@ -231,6 +231,9 @@ deliveries/
 /_batch*_report.py
 
 # ---------- 2026-11-05 根层白名单防复发（根锚定，不影响子目录同名业务件） ----------
+# 隐藏式临时探针（并发会话调试产物，如 .tmp_patrick_dump.py / .tmp_patrick_frames.py）
+/.tmp_*
+/.*.tmp_*
 /drafts-*.png
 /drafts-*.txt
 /drafts-*.json
