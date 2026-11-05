@@ -193,3 +193,40 @@ deliveries/
 # 2026-11-04 本地工作区优化收尾：Gmail 会话导出原件 12.9MB，按「原始导出留本地同步盘、只入库文本笔记」口径不入库
 /11_单据/DS_CarWash/08_会话导出/Branch of RFQ开发3＆Caio-Inquiry for Forklift Extension Forks
 
+# ============================================================
+# 2026-11-05 无关文件防污染（用户裁定：要么删到回收站、要么忽略停止索引污染）
+# ============================================================
+
+# ---------- 重复件（MD5 已核实同图） ----------
+**/*_重复副本.*
+**/*_副本_待确认.*
+
+# ---------- 下划线式历史备份（*.bak-* 只匹配连字符，此处补下划线） ----------
+*.bak_*
+**/*.bak_*
+
+# ---------- 预览渲染运行态 ----------
+**/_preview/
+
+# ---------- 浏览器「另存为」未完成下载（*.download 已覆盖，此处补组合后缀） ----------
+**/*.js.download
+**/*.css.download
+**/*.html.download
+
+# ---------- 会话编辑载荷与结果快照（并发会话产物，统一不污染索引） ----------
+/_edit_*.json
+/_editplan_*.json
+/_del_imgs_*.json
+/_r_imgs_*.json
+/_q_*.json
+/_r_*.json
+/_v_*.json
+/_batch*_summary.json
+/drafts-findings.txt
+/_dl_assets_*.ps1
+/_mk_del_payloads.py
+/_redact_stub.py
+/_draft_*_check.py
+/_draft_*_scan.py
+/_batch*_report.py
+
