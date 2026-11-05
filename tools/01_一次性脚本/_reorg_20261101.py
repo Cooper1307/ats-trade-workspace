@@ -45,7 +45,7 @@ FILENAME_FIX = [
     ("可用性评估报告_workspace_inventory.py.md",
      "04_审核记录/01_体检/可用性评估报告_workspace_inventory.py.md"),
     ("WhatsApp全量导出方案_20261026.md",
-     "04_审核记录/05_经营与发品/WhatsApp全量导出方案_20261026.md"),
+     "04_审核记录/05_经营与发品/04_工具与方案/WhatsApp全量导出方案_20261026.md"),
     ("20261008_Patrick_车间升级DDP交付方案_双轨执行.md",
      "10_对外交付/Patrick_ATS-SC50_crusher_IT_20261012/20261008_Patrick_车间升级DDP交付方案_双轨执行.md"),
     ("ATS商品列表_价格合规版_20260929",
