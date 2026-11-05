@@ -230,3 +230,11 @@ deliveries/
 /_draft_*_scan.py
 /_batch*_report.py
 
+# ---------- 2026-11-05 根层白名单防复发（根锚定，不影响子目录同名业务件） ----------
+/drafts-*.png
+/drafts-*.txt
+/drafts-*.json
+/_dl_assets_*.ps1
+/_editplan_*.json
+/media-output/
+

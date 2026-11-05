@@ -47,6 +47,8 @@ _私密_勿入库/  脱敏前原件，永不入库（已 gitignore）
 
 **根目录散件状态（2026-11-02 收敛后）**：业务/资产域目录与工具运行态目录保留；根层散件中 `.codebuddy (2).zip`、3 份 `.gitignore.bak`、2 份日志、FEDEX/中领模板共 7 件已按 `05_归档/批次_20261102_顶层收敛/根目录散件/` 归档；保留原位的有：ATS商品列表 6 件（活跃定价数据集，被技能文档裸名引用，红线禁动）、FBYS-HA 在途材料 2 件（红线禁动）、Patrick 双轨执行文件 1 件（被 `.codebuddy/plans/` 引用）、隐藏工具运行态目录（`.accio/.codebuddy/.workctl_tmp` 等，gitignore）。详见 `05_归档/批次_20261102_顶层收敛/README.md`。
 
+**根层白名单（2026-11-05 生效，文件 ≤10）**：`AGENTS.md`、`00_工作区导航.md`（**唯一总入口**，新会话先读）、`.gitignore`、`.ai-memory.toml`。其余根层散件一律按 `05_归档/批次_YYYYMMDD_主题/` 归档（配 `rename_map.csv` + README 归因），运行产物归位到所属域（如生图产物 → `08_生图工作流/_产物/`）。`.gitignore` 已加根锚定规则 `/drafts-*.png`、`/_dl_assets_*.ps1`、`/media-output/` 等防复发。
+
 **真源优先级**：`03_distilled/*.md` > `data/ats_master.json` > 其他。冲突时以 md 为准并标待同步。
 **技能调用**：见 `.codebuddy/skills/README.md`（技能靠 frontmatter 的 `description` 触发词自动命中，无需点名）。
 
