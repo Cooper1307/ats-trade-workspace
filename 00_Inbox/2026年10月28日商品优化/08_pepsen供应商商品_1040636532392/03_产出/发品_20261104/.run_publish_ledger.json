@@ -1,0 +1,12 @@
+{
+  "version": 1,
+  "mode": "url-direct",
+  "publishType": "draft",
+  "urlDirect": {
+    "taskId": "258605045",
+    "publishType": "draft",
+    "urlCount": 1,
+    "startedAt": "2026-11-04T08:12:37.999Z",
+    "settled": true
+  }
+}

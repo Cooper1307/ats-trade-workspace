@@ -10,7 +10,7 @@
 
 ## 1. Twelve-Month Remote Parts Support Boundary
 
-For applicable industrial machinery, the confirmed support concept is 12 months of remote parts support. It means remote review, information exchange, troubleshooting guidance and coordination of relevant parts under the confirmed product terms. It does not mean free replacement of the complete machine, free replacement of every part, or on-site attendance. Covered scope, starting point, remedy, freight and labour treatment must follow the applicable written quotation, warranty clause or contract.
+For applicable industrial machinery, the confirmed support concept is remote parts support under a period that is blank by default and filled only after supplier confirmation in writing. It means remote review, information exchange, troubleshooting guidance and coordination of relevant parts under the confirmed product terms. It does not mean free replacement of the complete machine, free replacement of every part, or on-site attendance. Covered scope, starting point, remedy, freight and labour treatment must follow the applicable written quotation, warranty clause or contract.
 
 A support request should identify the product, order or PI reference, machine nameplate, serial information, fault description and operating context. If the case involves a replacement part, the team should verify the part identity, interface and electrical or fluid details before a formal recommendation. A remote review is not a substitute for a qualified local technician where safety or energized testing is involved.
 

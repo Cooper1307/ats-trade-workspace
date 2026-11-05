@@ -5,9 +5,9 @@
 > Target System: Alibaba.com (`ats202505`) AI Digital Receptionist & Engineering Knowledge Base  
 > Entity: 武汉艾特斯进出口贸易有限公司 / ATS INTERNATIONAL TRADING (Wuhan, China)  
 > Registered Address: Room 2, 9th Floor, Building 5, Block B, Residential and Commercial Project (Shimao Shili Xinghe), 27 Zuoling Avenue, Donghu New Technology Development Zone, Wuhan, Hubei, China
-> Official Contact: Cooper Chen | cooper.c@atstrading.cn | +86 152 8265 1307
+> Official Contact: ATS INTERNATIONAL TRADING | atstrading.cn | Alibaba.com store ats202505
 > Official Channel: Alibaba TradeManager (TM) / Store Inquiry Form | https://atstrading.cn/en  
-> Desensitization Status: 100% Sanitized & Public-Ready (Zero Personal PII)
+> Desensitization Status: sanitized for public use; no personal identity data
 
 ---
 

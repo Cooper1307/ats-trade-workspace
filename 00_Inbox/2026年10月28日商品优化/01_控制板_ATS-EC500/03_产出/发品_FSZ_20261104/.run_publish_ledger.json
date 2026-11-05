@@ -1,0 +1,45 @@
+{
+  "version": 1,
+  "mode": "material",
+  "publishType": "draft",
+  "decorationPlan": "standard",
+  "materialFetch": {
+    "done": true,
+    "urlsHash": "dace0dee01bdf2f69ba31e1fd24172c8b2c699901b706faa576478d10d7a6ae8",
+    "files": [
+      "material_01.png",
+      "material_02.jpg"
+    ],
+    "count": 2
+  },
+  "extract": {
+    "done": true,
+    "imageCount": 2,
+    "textCount": 2,
+    "pdfCount": 0,
+    "fingerprint": "d2377ded55a1ca62b29fcf23ff23bc4d3dd0b916647249b13730781f7bf0ecc7"
+  },
+  "cdn": {
+    "done": true
+  },
+  "userQueryHash": "1053064733dfd506e4ffd94703c1a74bd328ba6314e78b97b9dc74fa337f5055",
+  "submit": {
+    "done": true,
+    "uniqueRequestId": "e9a7f69b21204d609998874ab364fb48"
+  },
+  "materialize": {
+    "done": true
+  },
+  "render": {
+    "done": true,
+    "rendered": [
+      {
+        "index": 1,
+        "productId": "1602004500721",
+        "excel_path": "D:\\MyData\\projects\\01-活跃项目\\07_外贸业务\\00_Inbox\\2026年10月28日商品优化\\01_控制板_ATS-EC500\\03_产出\\发品_FSZ_20261104\\1602004500721.xlsx",
+        "file_name": "1602004500721.xlsx"
+      }
+    ],
+    "missing": []
+  }
+}

@@ -1,0 +1,418 @@
+[
+  {
+    "product": {
+      "trade": {
+        "priceUnit": 4,
+        "saleType": "normal",
+        "sku": [],
+        "moq": 2
+      },
+      "catDesc": "Material Handling >> Lifting, Pulling & Positioning >> Lift  Tables >> Cargo lift",
+      "specialService": {
+        "dropshippingEnabled": false,
+        "designEnabled": false,
+        "privateProductEnabled": false,
+        "semiManagedEnabled": false,
+        "afterSaleEnabled": false,
+        "showroomEnabled": false,
+        "sampleEnabled": false,
+        "warrantyEnabled": false
+      },
+      "fulfillment": {
+        "pkgLength": 75.0,
+        "pkgWeight": 80.0,
+        "shippingTemplateId": 2111763007,
+        "logisticsProperty": [
+          "general_cargo_0"
+        ],
+        "pkgWidth": 65.0,
+        "ladderPeriod": [
+          {
+            "period": 15,
+            "quantity": 10,
+            "ladderIndex": 0
+          }
+        ],
+        "pkgHeight": 58.0
+      },
+      "detail": {
+        "faqs": [
+          {
+            "question": "Who are we?",
+            "answer": "We are a professional supplier and exporter focusing on stainless steel material handling equipment.",
+            "sortOrder": 1
+          },
+          {
+            "question": "Are you a trading company or a manufacturer?",
+            "answer": "We are a manufacturer.",
+            "sortOrder": 2
+          },
+          {
+            "question": "Why should you buy from us not from other suppliers?",
+            "answer": "We support OEM & ODM customization, have stable quality, complete CE certification and professional service, and have exported to Europe, Middle East, Southeast Asia and other regions.",
+            "sortOrder": 3
+          },
+          {
+            "question": "What services can we provide?",
+            "answer": "We provide customized handling solutions, OEM & ODM customization, and support for different working environments.",
+            "sortOrder": 4
+          }
+        ],
+        "companyDesc": "ATS International Trading, established in 2015, specializes in stainless steel material handling equipment. We offer manual and electric pallet trucks, stackers, and customized solutions made from food grade 304 or 316 stainless steel, ensuring rust-proof, anti-corrosion, and hygienic performance. Products are CE certified and exported to Europe, Middle East, and Southeast Asia, supporting OEM/ODM customization.",
+        "isAiEdit": true,
+        "productDescType": 5,
+        "agentEditAiDetailDTO": {
+          "extend": [
+            {
+              "value": [
+                {
+                  "componentList": [
+                    {
+                      "componentType": "ThemeConfig",
+                      "isNew": "true",
+                      "themeConfig": {
+                        "navigationStyle": {
+                          "fontFamily": "Roboto",
+                          "color": "#1E3A8A",
+                          "fontStyle": "normal",
+                          "fontWeight": "bold"
+                        },
+                        "background": "#F1F5F9",
+                        "textStyle": {
+                          "fontFamily": "Roboto",
+                          "color": "#334155",
+                          "fontStyle": "normal",
+                          "fontWeight": "normal"
+                        }
+                      }
+                    }
+                  ]
+                }
+              ],
+              "key": "ThemeConfig"
+            },
+            {
+              "value": [
+                {
+                  "componentList": [
+                    {
+                      "componentType": "Highlights",
+                      "isNew": "true",
+                      "text": "Microcomputer Panel: Advanced control for precise elevator operation.\nAC220V Compatibility: Works seamlessly with standard household power.\nPlug-and-Play Design: Easy installation with minimal setup required.\n2 to 9 Stop Control: Manage up to nine stop positions effortlessly.\nDurable Construction: Robust build ensures long-lasting reliability."
+                    }
+                  ]
+                }
+              ],
+              "key": "highlights"
+            },
+            {
+              "value": [
+                {
+                  "times": 3,
+                  "enName": "Scene image",
+                  "componentList": [
+                    {
+                      "componentType": "SingleImg",
+                      "imageUrls": [
+                        {
+                          "size": {
+                            "cropperWidth": 750,
+                            "width": 750,
+                            "cropperHeight": 750,
+                            "height": 750
+                          },
+                          "src": "https://sc04.alicdn.com/kf/He128ec159d25425b80eac09a2719dcad7.png"
+                        }
+                      ],
+                      "isNew": "true"
+                    }
+                  ],
+                  "isCompany": "N",
+                  "id": "900"
+                },
+                {
+                  "times": 3,
+                  "enName": "Specifications",
+                  "componentList": [
+                    {
+                      "componentType": "SingleImg",
+                      "imageUrls": [
+                        {
+                          "size": {
+                            "cropperWidth": 750,
+                            "width": 750,
+                            "cropperHeight": 750,
+                            "height": 750
+                          },
+                          "src": "https://sc04.alicdn.com/kf/Hd6ef00562a724e32970a8b0b73f69646P.png"
+                        }
+                      ],
+                      "isNew": "true"
+                    },
+                    {
+                      "componentType": "SingleImg",
+                      "imageUrls": [
+                        {
+                          "size": {
+                            "cropperWidth": 750,
+                            "width": 750,
+                            "cropperHeight": 750,
+                            "height": 750
+                          },
+                          "src": "https://sc04.alicdn.com/kf/Hb44ab77544864b39832cbb017ab8ae3fG.png"
+                        }
+                      ],
+                      "isNew": "true"
+                    }
+                  ],
+                  "isCompany": "N",
+                  "id": "900"
+                },
+                {
+                  "times": 3,
+                  "enName": "Detail shot",
+                  "componentList": [
+                    {
+                      "componentType": "SingleImg",
+                      "imageUrls": [
+                        {
+                          "size": {
+                            "cropperWidth": 750,
+                            "width": 750,
+                            "cropperHeight": 750,
+                            "height": 750
+                          },
+                          "src": "https://sc04.alicdn.com/kf/H66d7cb48d7fe442bb49ab20a4c8988a5e.png"
+                        }
+                      ],
+                      "isNew": "true"
+                    },
+                    {
+                      "componentType": "SingleImg",
+                      "imageUrls": [
+                        {
+                          "size": {
+                            "cropperWidth": 750,
+                            "width": 750,
+                            "cropperHeight": 750,
+                            "height": 750
+                          },
+                          "src": "https://sc04.alicdn.com/kf/H8653c6c349e5474ead8ef986a4a0b8aai.png"
+                        }
+                      ],
+                      "isNew": "true"
+                    }
+                  ],
+                  "isCompany": "N",
+                  "id": "900"
+                }
+              ],
+              "key": "detailImage"
+            },
+            {
+              "value": [
+                {
+                  "enName": "ABOUT THE SUPPLIER",
+                  "componentList": [
+                    {
+                      "componentType": "SingleText",
+                      "isNew": "true",
+                      "text": "Founded in 2025, ATS International Trading is a Wuhan, Hubei, China-based international supplier and exporter serving industrial equipment and material handling needs. With 11–50 employees, the company provides one-stop sourcing solutions backed by seasoned international trade professionals and overseas Chinese with nearly two decades of experience. Its range includes stainless steel manual and electric pallet trucks, stackers, reach trucks, trolleys, shelves, pallets, customized handling solutions, and the FSZ Universal Freight Elevator Control Board. Design services are available for customized requirements. Products are made of food-grade 304 or 316 stainless steel, offering corrosion resistance and easy cleaning, with complete CE certification. ATS International Trading serves Southern, Western, Northern, and Eastern Europe, Africa, and the Middle East, supporting customers with professional sourcing and customized project solutions."
+                    }
+                  ]
+                }
+              ],
+              "key": "company_desc"
+            },
+            {
+              "value": [
+                {
+                  "componentList": [
+                    {
+                      "componentType": "FAQ",
+                      "faqList": [
+                        {
+                          "question": "1. Who are we?",
+                          "answers": "We are ATS International Trading, a China-based supplier and exporter registered in 2025 and located in Wuhan, Hubei. We focus on material handling equipment, industrial sourcing solutions, and related products such as freight elevator control boards."
+                        },
+                        {
+                          "question": "2. How can we guarantee quality?",
+                          "answers": "Quality assurance is supported by 5–10 quality inspectors and complete CE certification for the relevant products. Our products include food-grade 304 or 316 stainless steel options designed for corrosion resistance, easy cleaning, and long service life."
+                        },
+                        {
+                          "question": "3. Do you offer OEM/ODM or design support?",
+                          "answers": "Yes. We offer design services and support customized requirements such as size, load capacity, structure, and function for suitable handling projects."
+                        },
+                        {
+                          "question": "4. What are your payment methods?",
+                          "answers": "We accept T/T, L/C, credit card, and PayPal."
+                        },
+                        {
+                          "question": "5. How long does production take?",
+                          "answers": "The preparation time is approximately 35 days, depending on the product and project requirements."
+                        }
+                      ],
+                      "isNew": "true"
+                    }
+                  ]
+                }
+              ],
+              "key": "faq"
+            }
+          ]
+        },
+        "productSellingPoint": "Multi Floor Control: Designed for freight elevator, dumbwaiter and hydraulic platform systems, this controller supports 2 to 9 stop configurations to match different building transport layouts and installation needs\nClear Wiring Design: Pluggable green terminal blocks help simplify wiring and inspection work, making circuit connection more organized and convenient for assembly, maintenance and replacement tasks\nFunctional Indication: Built in floor display and button light support clear operational status indication, helping operators and technicians monitor running floors and control responses more easily\nIndustrial Board Structure: Compact microcomputer control panel integrates multiple electronic components on one board, suitable for elevator control cabinets where stable signal distribution and structured installation are required\nApplication Flexibility: Suitable for industrial lifting projects, office buildings, warehouses and facility service areas that require controlled cargo transport with practical floor selection from 2 to 9 floors."
+      },
+      "categoryId": "202221802",
+      "basicInfo": {
+        "productTitle": "FSZ Universal Freight Elevator Control Board 2 to 9 Stop Dumbwaiter Lift Controller Microcomputer Panel AC220V Pluggable",
+        "images": [
+          {
+            "imageIndex": 0,
+            "newImageUrl": "https://sc02.alicdn.com/kf/H32f0197dcd7948c785861c28559b9f2f9.png"
+          },
+          {
+            "imageIndex": 1,
+            "newImageUrl": "https://sc02.alicdn.com/kf/H415f39b5bab14068b38ff33ad0bbff9a8.png"
+          }
+        ],
+        "attr": [
+          {
+            "attrValueId": 11583,
+            "attrValue": "New",
+            "attrName": "Condition",
+            "attrNameId": 100005642
+          },
+          {
+            "attrValueId": -1,
+            "attrValue": "Freight Elevator",
+            "attrName": "Lift Drive / Actuation",
+            "attrNameId": 191286486
+          },
+          {
+            "attrValueId": -1,
+            "attrValue": "Microcomputer Control",
+            "attrName": "Control",
+            "attrNameId": 191286833
+          },
+          {
+            "attrValueId": -1,
+            "attrValue": "none",
+            "attrName": "Place of Origin",
+            "attrNameId": 1
+          },
+          {
+            "attrValueId": -1,
+            "attrValue": "Freight Elevator",
+            "attrName": "Applicable Industries",
+            "attrNameId": 224439040
+          },
+          {
+            "attrValueId": -1,
+            "attrValue": "Dumbwaiter",
+            "attrName": "Applicable Industries",
+            "attrNameId": 224439040
+          },
+          {
+            "attrValueId": -1,
+            "attrValue": "Hydraulic Platform",
+            "attrName": "Applicable Industries",
+            "attrNameId": 224439040
+          },
+          {
+            "attrValueId": -1,
+            "attrValue": "FSZ Series",
+            "attrName": "Model Number",
+            "attrNameId": 3
+          },
+          {
+            "attrValueId": -1,
+            "attrValue": "2 Floors,3 Floors,4 Floors,5 Floors,6 Floors,7 Flo",
+            "attrName": "Min. Lifting Height",
+            "attrNameId": 191284600
+          },
+          {
+            "attrValueId": -1,
+            "attrValue": "FSZ Universal Freight Elevator Control Board",
+            "attrName": "Product Name",
+            "attrNameId": -1
+          },
+          {
+            "attrValueId": -1,
+            "attrValue": "Freight Elevator Controller",
+            "attrName": "Product Type",
+            "attrNameId": -2
+          },
+          {
+            "attrValueId": -1,
+            "attrValue": "Freight Elevator / Dumbwaiter / Hydraulic Platform",
+            "attrName": "Application",
+            "attrNameId": -3
+          },
+          {
+            "attrValueId": -1,
+            "attrValue": "Freight Elevator, Dumbwaiter, Hydraulic Platform",
+            "attrName": "Supported Elevator Types",
+            "attrNameId": -4
+          },
+          {
+            "attrValueId": -1,
+            "attrValue": "2 to 9 stop",
+            "attrName": "Number Of Stops",
+            "attrNameId": -5
+          },
+          {
+            "attrValueId": -1,
+            "attrValue": "2 Floors, 3 Floors, 4 Floors, 5 Floors, 6 Floors, 7 Floors, 8 Floors,",
+            "attrName": "Supported Floor Options",
+            "attrNameId": -6
+          },
+          {
+            "attrValueId": -1,
+            "attrValue": "2 to 9 stop",
+            "attrName": "Selected Floor Configuration",
+            "attrNameId": -7
+          },
+          {
+            "attrValueId": -1,
+            "attrValue": "AC 200-240V",
+            "attrName": "Input Voltage",
+            "attrNameId": -8
+          },
+          {
+            "attrValueId": -1,
+            "attrValue": "Pluggable Green Terminal Blocks",
+            "attrName": "Terminal Type",
+            "attrNameId": -9
+          },
+          {
+            "attrValueId": -1,
+            "attrValue": "Yes",
+            "attrName": "Floor Display",
+            "attrNameId": -10
+          }
+        ]
+      }
+    },
+    "publish_result": {
+      "model": {
+        "finalScore": 4.4,
+        "deductReasons": [
+          "image_num"
+        ],
+        "productId": 1602004500721,
+        "publishType": "draft",
+        "class": "com.alibaba.intl.app.service.mcp.dto.ProductPublishMcpOutput",
+        "lowScore": true,
+        "productType": "草稿品"
+      },
+      "class": "com.alibaba.intl.app.service.mcp.core.McpToolResult",
+      "success": true,
+      "first_time_publish_error": {
+        "errorCode": "",
+        "errorMsg": ""
+      }
+    },
+    "publish_mode": "draft"
+  }
+]

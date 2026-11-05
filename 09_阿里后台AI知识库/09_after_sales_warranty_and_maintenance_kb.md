@@ -16,7 +16,7 @@
 ATS INTERNATIONAL TRADING provides a structured, legally sound warranty framework designed for international buyers operating industrial machinery:
 
 ### A. Core Component Warranty (整机核心部件保修 · 期限默认留空)
-* **Scope**: Warranty period, starting point, covered assemblies, exclusions and remedy are model-specific and must be stated in the confirmed written quotation or contract. A 12-month term is not a universal commitment for every product in this knowledge base and is 【待核实】 unless supported by the applicable product terms.
+* **Scope**: Warranty period, starting point, covered assemblies, exclusions and remedy are model-specific and must be stated in the confirmed written quotation or contract. No fixed term is stated by default; any warranty period is confirmed with the supply side and then written into the quotation or contract for that order.
 * **Covered Core Assemblies**: The covered parts must be listed in the applicable product warranty; the generic examples below are not a blanket promise.
 * **Remedy**: Any replacement part, labour, freight or remote-support remedy is subject to the confirmed warranty terms and case assessment.
 
@@ -28,7 +28,7 @@ To minimize overseas downtime, every machine shipment includes an essential spar
 - Standard touch-up paint canister.
 
 ### C. Consumables & Non-Warranty Items (耗材与非质保类目说明)
-* **Consumable Wear Items**: Polyurethane wheels, drive tires, friction brake pads, contactor carbon contacts, hydraulic oil, and light bulbs are natural wear items subject to operational abrasion and are excluded from the 12-month free replacement warranty.
+* **Consumable Wear Items**: Polyurethane wheels, drive tires, friction brake pads, contactor carbon contacts, hydraulic oil, and light bulbs are natural wear items subject to operational abrasion and are excluded from any free replacement warranty coverage.
 * **Static Storage Goods**: Plastic pallets, turnover crates, and storage bins are passive industrial consumables; they carry no mechanical warranty once inspected and signed upon delivery.
 
 ---

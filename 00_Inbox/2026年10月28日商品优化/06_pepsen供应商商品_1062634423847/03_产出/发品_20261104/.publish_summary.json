@@ -1,0 +1,61 @@
+{
+  "success": true,
+  "stage": "run-publish",
+  "mode": "url-direct",
+  "work_dir": "D:\\MyData\\projects\\01-活跃项目\\07_外贸业务\\00_Inbox\\2026年10月28日商品优化\\06_pepsen供应商商品_1062634423847\\03_产出\\发品_20261104",
+  "decoration_plan": null,
+  "stages": [
+    {
+      "name": "url-validate",
+      "status": "done",
+      "took_ms": 0,
+      "note": "合法 1 / 剔除 0"
+    },
+    {
+      "name": "precheck-url-product-generate",
+      "status": "done",
+      "took_ms": 3484,
+      "note": "预检通过"
+    },
+    {
+      "name": "start-url-product-generate",
+      "status": "done",
+      "took_ms": 1856,
+      "note": "taskId=257914359"
+    },
+    {
+      "name": "list-task-list",
+      "status": "done",
+      "took_ms": 60245,
+      "note": "子任务 1 个均已结束"
+    }
+  ],
+  "next_step": "流程完成：按 reference/url-direct-publish.md present 规则汇总输出。① 发布状态逐 item 只认 publish_results[].publishType（总数见 publish_type_counts）——product 告知已正式发布上架并统一透出卖家后台「商品管理」链接 https://hz-productposting.alibaba.com/product/manage_products.htm#/product/all（【禁止】给正式品拼 pubAction=draft）；draft 逐个透出 https://post.alibaba.com/product/publish.htm?itemId=<productId>&pubAction=draft，有标题时把链接挂在标题上，多个品逐条都要挂、不得丢超链接。② url_invalid[] 非空时必须如实告知被剔除的链接与原因。③ 失败 item 展示 publish_results[].error 原文（不翻译、不改写）；这些品云端已定夺，【禁止】本地重发。④ 本链路无 Product.xlsx 产物，【禁止】输出文件清单或提示保存 Excel。",
+  "url_total": 1,
+  "url_valid": 1,
+  "url_invalid": [],
+  "publish_type": "draft",
+  "task_id": "257914359",
+  "total": 1,
+  "succeeded": 1,
+  "failed": 0,
+  "publish_results": [
+    {
+      "index": 1,
+      "status": 2,
+      "success": true,
+      "productId": "1602004676006",
+      "productTitle": "",
+      "publishType": "draft",
+      "publish_type_source": "url_save_draft",
+      "result_source": "url_direct_task"
+    }
+  ],
+  "publish_type_counts": {
+    "product": 0,
+    "draft": 1
+  },
+  "status": "done",
+  "summary_path": "D:\\MyData\\projects\\01-活跃项目\\07_外贸业务\\00_Inbox\\2026年10月28日商品优化\\06_pepsen供应商商品_1062634423847\\03_产出\\发品_20261104\\.publish_summary.json",
+  "summary_hint": "stdout 汇总是单行 JSON，被工具截断时【原样复制本 summary_path 字段值】优先读一次 summary_path（同一份汇总的缩进多行副本）；取不到时才退而读一次工具当次回显的完整输出文件（如 bash_call_*.txt）。勿凭记忆重建路径，【禁止】凭残缺内容汇报，也【禁止】为抽汇总而重跑本脚本（发品非幂等）。"
+}
