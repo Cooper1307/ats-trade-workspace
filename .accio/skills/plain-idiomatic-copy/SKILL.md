@@ -35,14 +35,16 @@ description: >-
 
 ---
 
-## 2. 六条硬规则
+## 2. 七条硬规则
 
 1. **一句一件事**：英文单句 ≤ 25 词，西语单句 ≤ 30 词，中文单句 ≤ 45 字。超了就拆句或删从句。
 2. **一份单证一种语言**：英文件只放英文、西语件只放西语；只有**标题行**与**签署行**允许双语（`PROFORMA INVOICE / FACTURA PROFORMA`、`Authorized Signature / Firma Autorizada`）——这是既有风格锚点，不是双语堆叠的通行证。
 3. **先删再加**：改稿顺序＝删重复 → 压措辞 → 换常用词 → 调版式；不允许为了"精简"先动字号。
 4. **术语三语一一对应**：同一份文件内同一概念只用一个词；DAP / FOB / CIF / DDP 不得混用（见 `references/term_glossary.md`）。
 5. **量词短语化**：并列参数用 `·` 分隔成短语而非整句（`J619001A201B · die-cast aluminum · yellow border, 3 sides · 30°`）。
-6. **改完必须体检**：跑 `scripts/copy_lint.py` + 目检渲染图；只看"替换成功"不算完成。
+6. **金额不写装饰尾数**（2026-10-28 用户定，对外对内都适用）：`420.00` → `420`、`76.00` → `76`；本身有实小数的照写（`1,288.49`、`98.58`、`1,807.07`、`450.50`）；同一份文件内行项与合计风格必须统一；已发给买家/已上传平台/已收款的老单证**不回头改**。整元金额的大写行可写 `AND NO CENTS`。Excel 等计算文件保留两位小数格，不算交流文本。
+7. **改完必须体检**：跑 `scripts/copy_lint.py` + 目检渲染图；只看"替换成功"不算完成。
+8. **工程图/图纸标注的例外与补充**（2026-10-30）：图纸格位文字**不受**"整页 ≤500 词、单句 ≤25 词"约束——一个格位就是一句标签（如 `LEVEL SENSORS` / `LÍMITE FINAL SUP. (NC)`）；但 **①同一图内同一概念只用一个词**（不许 EN 用 `DOOR INTERLOCK`、ES 用 `ENCLAVAMIENTO PUERTA` 而别处又出现 `DOOR LOCK`）；**②三语术语与工程规范一致**（限位=limit/límite final、检修=inspection/inspección、光幕=light curtain/cortina de luz、平层=leveling/nivelación、到站=arrival/llegada）；**③金额不写装饰零尾**；**④窄格放不下时自动降字号或改短版，但不许换词义**。图纸改版流程见 `wiring-diagram-i18n`。
 
 ---
 

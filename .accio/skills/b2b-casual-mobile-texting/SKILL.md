@@ -94,6 +94,21 @@ metadata:
 
 ---
 
+## 4.5 先取语气指纹（2026-10-28 增补，硬前置）
+
+**写任何对客气泡之前，先读该客户的历史聊天记录，抄我们自己过去的原话，再写。** 没有样本就先要样本，不许凭"商务规范"直接落笔。
+细则见 `.codebuddy/skills/chat-voice-mirror/SKILL.md`。
+
+- **语气指纹 8 维**：称呼（hermano/usted）· 开头句 · 大小写 · 句长与分段 · 标点（打不打句号、用不用感叹号）· 金额写法（`420 usd` 小写、不写装饰零尾）· 结构（内联 `1) 2) 3)` 还是 markdown 列表）· emoji 数量
+- **C 档（涉金额 / 单据 / 条款 / 承诺）**：语域降级为标准商务体，但**节奏仍是短气泡**；数字必须与单证逐字一致
+- **反例（2026-10-28 真实翻车）**：`Total 1,807.07 USD, ya con el seguro y el saldo de la orden 1 incluidos.` —— 大写 USD + 句号 + 书面语 `incluidos`，被用户打回"风格畸变了"
+- **正例**（同一单，照原话改写）：
+  ```text
+  hermano, ya está lista la orden del segundo pedido
+  total 1,807.07 usd, ya con el seguro y el saldo de la orden 1 adentro, flete cerrado
+  te paso la proforma. si está ok te genero el link y sale de una
+  ```
+
 ## 5. Agent 执行模板与输出校验
 
 当系统判定为【快速网聊】时，直接输出如下格式：
