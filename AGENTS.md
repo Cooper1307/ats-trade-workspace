@@ -71,7 +71,7 @@ _私密_勿入库/  脱敏前原件，永不入库（已 gitignore）
 node tools/wb_audit.js "07_工作台" --baseline "07_工作台/index.html.bak-20260922"
 
 # 命令白名单（hook 自动判定：白名单放行 / 红线拒绝 / 其余转人工）
-# 注：原 `.codebuddy/skills/safe-command-guard/scripts/scctl.py` 已不存在，改用下方工具
+# 注：原 safe-command-guard 技能的 scctl.py 已随技能移除，改用下方 tools/safe_cmd_ctl.py
 python -X utf8 tools/safe_cmd_ctl.py --list
 python -X utf8 tools/safe_cmd_ctl.py --check
 python -X utf8 tools/safe_cmd_ctl.py --add --id W-0xx --match exact --cmd "<只读命令>" --note "<用途>"

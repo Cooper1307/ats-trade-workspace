@@ -1,0 +1,246 @@
+# -*- coding: utf-8 -*-
+"""全仓「数据污染源」扫描与安全处置（常驻工具）。
+
+污染分类（与 2026-11-05 报告 D1–D7 判定标准一致，扩展为全仓口径）：
+
+  P1 临时探针       `.tmp_*` / `_tmp_*` / `*.tmp` / `*.bak-*` / `*.bak_*`
+  P2 零字节文件      size==0（`__init__.py` 除外）
+  P3 同目录重复      MD5 相同 ≥2（只标记，不删）
+  P4 下载/网盘残渣   `*.download` / `*.crdownload` / `*.part` / `*.baiduyun.uploading.cfg`
+  P5 副本命名        `*- 副本*` / `*(1).*` / `*_副本_待确认*`（不含已标 `_重复副本`）
+  P6 缓存与系统垃圾  `__pycache__/` / `*.pyc` / `.DS_Store` / `Thumbs.db` / `desktop.ini`
+  P7 失效引用        md 中「工作区顶层域开头」的路径在磁盘不存在
+
+处置策略（分级，绝不误伤业务件）：
+  - `--fix-safe`  仅处置 P4 + P6（纯垃圾，无业务价值）→ 送 Windows 回收站
+  - `--archive`   P1 + P5 → 移入 `05_归档/批次_YYYYMMDD_污染清理/`（只移不删，留 rename_map）
+  - P2/P3       **只报告**（零字节可能有语义占位；重复件需人工确认）
+  - P7          **只报告**（改引用需逐条判断）
+
+排除（永不处置）：`01_原始素材/`（冻结）、`05_归档/`、`.git/`、`.accio/`、`.codebuddy/`
+以及红线区 `00_Inbox/whatsapp聊天记录/`、`00_Inbox/_网页AI交付包_FBYS-HA_*`、`00_Inbox/焊象*`
+
+用法：
+    python -X utf8 tools/pollution_scan.py                # 只扫描
+    python -X utf8 tools/pollution_scan.py --json         # 机读
+    python -X utf8 tools/pollution_scan.py --fix-safe     # 处置 P4+P6（回收站）
+    python -X utf8 tools/pollution_scan.py --archive      # 归档 P1+P5
+"""
+import argparse
+import csv
+import ctypes
+import hashlib
+import json
+import os
+import re
+import sys
+import time
+from ctypes import wintypes
+
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+
+SKIP_DIRS = {".git", ".git_old_20260921", "node_modules", "__pycache__"}
+EXCLUDE_PREFIX = (
+    "01_原始素材", "05_归档", ".accio", ".codebuddy",
+    "00_Inbox/whatsapp聊天记录", "00_Inbox/_网页AI交付包_FBYS-HA", "00_Inbox/焊象",
+)
+
+P1 = re.compile(r"(^\.?tmp_|_tmp_|\.tmp$|\.bak-|\.bak_)", re.I)
+P4 = re.compile(r"(\.download$|\.crdownload$|\.part$|\.baidubun\.uploading\.cfg$|\.baiduyun\.uploading\.cfg$)", re.I)
+# 仅按命名判副本会误伤（如 `X (1).zip` 可能是另一份更大的导出，MD5 不同）。
+# 故 P5 只认明确标记；`(N)` 类命名交由 P3（同目录同 MD5）判定。
+P5 = re.compile(r"(- 副本|_副本_待确认|copy \d+|- Copy)", re.I)
+P6 = re.compile(r"(^\.DS_Store$|^Thumbs\.db$|^desktop\.ini$|\.pyc$)", re.I)
+
+# 【故意保留】按既有决策必须留原地的备份件——不算污染，永不处置
+#   ats_master.json.bak_*   主数据历史回滚点（2026-10-07 起的 v1~v4）
+#   index.html.bak-*        工作台审校基线，tools/wb_audit.js 依赖
+#   .gitignore.bak-*        忽略规则改前证据（已另有批次归档，残留亦不处置）
+KEEP = re.compile(
+    r"(ats_master\.json\.bak_|index\.html\.bak-|\.gitignore\.bak-)", re.I)
+
+# 并发会话在写：只报告、不处置（避免改动他人正在运行的工具/产物）
+CONCURRENT = ("00_Inbox/2026年10月28日商品优化/", ".tmp_patrick")
+
+# 文档里的 glob / 占位符示例，不是真实路径
+PLACEHOLDER = re.compile(r"(\*|YYYY|MM-DD|批次_YYYYMMDD|NN_|[<>{}])", re.I)
+
+FO_DELETE = 3
+FOF_ALLOWUNDO = 0x0040
+FOF_NOCONFIRMATION = 0x0010
+FOF_NOERRORUI = 0x0400
+FOF_SILENT = 0x0004
+
+
+class SHFILEOPSTRUCTW(ctypes.Structure):
+    _fields_ = [("hwnd", wintypes.HWND), ("wFunc", wintypes.UINT),
+                ("pFrom", wintypes.LPCWSTR), ("pTo", wintypes.LPCWSTR),
+                ("fFlags", ctypes.c_uint16), ("fAnyOperationsAborted", wintypes.BOOL),
+                ("hNameMappings", wintypes.LPVOID), ("lpszProgressTitle", wintypes.LPCWSTR)]
+
+
+def to_recycle(paths):
+    if not paths:
+        return 0
+    op = SHFILEOPSTRUCTW()
+    op.hwnd = None
+    op.wFunc = FO_DELETE
+    op.pFrom = "\0".join(paths) + "\0\0"
+    op.pTo = None
+    op.fFlags = FOF_ALLOWUNDO | FOF_NOCONFIRMATION | FOF_NOERRORUI | FOF_SILENT
+    res = ctypes.windll.shell32.SHFileOperationW(ctypes.byref(op))
+    return 0 if (res != 0 or op.fAnyOperationsAborted) else len(paths)
+
+
+def excluded(rel):
+    r = rel.replace("\\", "/")
+    return any(r == e or r.startswith(e + "/") for e in EXCLUDE_PREFIX)
+
+
+def md5_of(p):
+    h = hashlib.md5()
+    try:
+        with open(p, "rb") as fh:
+            for chunk in iter(lambda: fh.read(1 << 20), b""):
+                h.update(chunk)
+        return h.hexdigest()
+    except OSError:
+        return ""
+
+
+def walk():
+    for cur, dirs, files in os.walk(ROOT):
+        rel_dir = os.path.relpath(cur, ROOT)
+        rel_dir = "" if rel_dir == "." else rel_dir.replace("\\", "/")
+        dirs[:] = [d for d in dirs if d not in SKIP_DIRS and not excluded(f"{rel_dir}/{d}" if rel_dir else d)]
+        if rel_dir and excluded(rel_dir):
+            dirs[:] = []
+            continue
+        yield rel_dir, dirs, files, cur
+
+
+def scan():
+    buckets = {k: [] for k in ("P1", "P2", "P3", "P4", "P5", "P6", "P7")}
+    by_dir_hash = {}
+    for rel_dir, dirs, files, cur in walk():
+        for d in list(dirs):
+            if d == "__pycache__":
+                buckets["P6"].append(f"{rel_dir}/{d}" if rel_dir else d)
+        for f in files:
+            rel = f"{rel_dir}/{f}" if rel_dir else f
+            p = os.path.join(cur, f)
+            try:
+                sz = os.path.getsize(p)
+            except OSError:
+                continue
+            if KEEP.search(f) or any(rel.startswith(c) for c in CONCURRENT):
+                continue  # 故意保留的备份 / 并发在写 → 不归类为污染
+            if P6.search(f):
+                buckets["P6"].append(rel)
+            elif P4.search(f):
+                buckets["P4"].append(rel)
+            elif P1.search(f):
+                buckets["P1"].append(rel)
+            elif P5.search(f):
+                buckets["P5"].append(rel)
+            if sz == 0 and f != "__init__.py":
+                buckets["P2"].append(rel)
+            if 0 < sz <= 20 * 1024 * 1024 and not rel.startswith(("05_归档", "01_原始素材")):
+                by_dir_hash.setdefault((rel_dir, md5_of(p)), []).append(rel)
+    for (_d, h), v in by_dir_hash.items():
+        if len(v) >= 2 and h:
+            buckets["P3"].append(" | ".join(os.path.basename(x) for x in v))
+    # P7 失效引用
+    TOPS = ("00_Inbox/", "02_转写稿/", "03_distilled/", "04_审核记录/", "05_归档/", "06_Prompt/",
+            "07_工作台/", "08_生图工作流/", "09_阿里后台AI知识库/", "10_对外交付/", "11_单据/",
+            "98_外部规范存档/", "tools/", ".codebuddy/", "名片/")
+    # P7 只查「现役文档」：排除历史记忆、计划、治理报告、备份快照、隐藏运行态
+    P7_EXCL = (
+        ".workbuddy/", ".workbuddy-ai/", ".bgcheck_runs/", ".scheduled-workflows/",
+        ".obsidian/", ".git_old_20260921/", ".codebuddy/plans/", ".codebuddy/audit/",
+        ".codebuddy/memory/", "04_审核记录/01_体检/", "07_工作台/backup/",
+        ".codebuddy/CHANGELOG.md", "05_归档/",
+    )
+    for rel_dir, dirs, files, cur in walk():
+        if any((rel_dir + "/").startswith(e) or rel_dir == e.rstrip("/") for e in P7_EXCL):
+            continue
+        for f in files:
+            if not f.endswith(".md"):
+                continue
+            rel = f"{rel_dir}/{f}" if rel_dir else f
+            if any(rel.startswith(e) for e in P7_EXCL):
+                continue
+            try:
+                txt = open(os.path.join(cur, f), encoding="utf-8", errors="ignore").read()
+            except OSError:
+                continue
+            for m in re.finditer(r"`([^`\n]{6,200})`", txt):
+                c = m.group(1).strip()
+                if ("…" in c or "..." in c) or not c.startswith(TOPS):
+                    continue
+                if PLACEHOLDER.search(c):
+                    continue  # 文档里的 glob / 占位符示例（如 `03_distilled/*.md`、`批次_YYYYMMDD_主题`）
+                if not re.search(r"\.(md|json|xlsx|csv|pdf|png|jpg|jpeg|mp4|zip|txt|py|ps1|docx|html)$", c, re.I):
+                    continue
+                if not os.path.exists(os.path.join(ROOT, c.replace("/", os.sep))):
+                    buckets["P7"].append(f"{rel} -> {c}")
+    return buckets
+
+
+def main():
+    ap = argparse.ArgumentParser(description="全仓数据污染扫描与安全处置")
+    ap.add_argument("--json", action="store_true")
+    ap.add_argument("--fix-safe", action="store_true", help="处置 P4+P6（送回收站）")
+    ap.add_argument("--archive", action="store_true", help="归档 P1+P5 到 05_归档 批次")
+    args = ap.parse_args()
+
+    b = scan()
+    if args.json:
+        print(json.dumps({k: v[:500] for k, v in b.items()}, ensure_ascii=False, indent=2))
+        return
+
+    label = {"P1": "临时探针", "P2": "零字节", "P3": "同目录重复", "P4": "下载/网盘残渣",
+             "P5": "副本命名", "P6": "缓存与系统垃圾", "P7": "失效引用"}
+    for k in ("P6", "P4", "P1", "P5", "P2", "P3", "P7"):
+        print(f"{k} {label[k]}：{len(b[k])}")
+        for x in b[k][:6]:
+            print(f"    {x}")
+        if len(b[k]) > 6:
+            print(f"    … 共 {len(b[k])} 项")
+        print()
+
+    if args.fix_safe:
+        targets = [os.path.join(ROOT, x.replace("/", os.sep)) for x in b["P6"] + b["P4"]]
+        n = to_recycle(targets)
+        print(f"[fix-safe] 送回收站 {n}/{len(targets)} 项（P6+P4；回收站未清空，可恢复）")
+
+    if args.archive:
+        batch = os.path.join(ROOT, "05_归档", "批次_" + time.strftime("%Y%m%d") + "_污染清理")
+        rows = []
+        for k, sub in (("P1", "01_临时探针"), ("P5", "02_副本命名")):
+            for rel in b[k]:
+                src = os.path.join(ROOT, rel.replace("/", os.sep))
+                if not os.path.isfile(src):
+                    continue
+                dst_dir = os.path.join(batch, sub)
+                os.makedirs(dst_dir, exist_ok=True)
+                dst = os.path.join(dst_dir, os.path.basename(rel))
+                if os.path.exists(dst):
+                    continue
+                try:
+                    os.rename(src, dst)
+                    rows.append([rel, f"05_归档/批次_{time.strftime('%Y%m%d')}_污染清理/{sub}/{os.path.basename(rel)}",
+                                 sub, time.strftime("%Y-%m-%d %H:%M:%S")])
+                except OSError as e:
+                    print(f"    SKIP {rel}: {e}")
+        if rows:
+            os.makedirs(batch, exist_ok=True)
+            with open(os.path.join(batch, "rename_map.csv"), "w", encoding="utf-8-sig", newline="") as fh:
+                w = csv.writer(fh)
+                w.writerow(["原路径", "新路径", "分组", "执行时间"])
+                w.writerows(rows)
+        print(f"[archive] 归档 {len(rows)} 项 → {os.path.relpath(batch, ROOT)}")
+
+
+if __name__ == "__main__":
+    main()

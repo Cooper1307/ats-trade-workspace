@@ -230,6 +230,14 @@ deliveries/
 /_draft_*_scan.py
 /_batch*_report.py
 
+# ---------- 2026-11-05 污染源防复发（全仓；配合 tools/pollution_scan.py） ----------
+# 副本与草稿命名（`.tmp_*` / 下载残渣 已有上方规则覆盖）
+**/*- 副本*
+**/*_副本_待确认*
+**/*.crdownload
+**/*.part
+# 注意：**不**忽略 `*(1).*` —— 实测 `Fabian Mercado (1).zip` 与原件 MD5 不同，是另一份导出而非副本
+
 # ---------- 2026-11-05 根层白名单防复发（根锚定，不影响子目录同名业务件） ----------
 # 隐藏式临时探针（并发会话调试产物，如 .tmp_patrick_dump.py / .tmp_patrick_frames.py）
 /.tmp_*
