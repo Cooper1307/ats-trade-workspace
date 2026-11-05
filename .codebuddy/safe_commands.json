@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "_comment": "安全命令白名单正本。修改请优先用 scctl.py（会自动备份+校验 JSON）。redlines 为不可被白名单覆盖的硬红线层；rules 为 allow 层。",
+  "_comment": "安全命令白名单正本。修改请优先用 python -X utf8 tools/safe_cmd_ctl.py（--add/--repoint，会自动备份+校验 JSON+拒绝写操作）。redlines 为不可被白名单覆盖的硬红线层；rules 为 allow 层。原 scctl.py 已不存在。",
   "policy": {
     "enabled": true,
     "default_decision": "ask",
@@ -301,9 +301,9 @@
     },
     {
       "id": "W-027",
-      "match": "prefix",
-      "cmd": "python -X utf8 .codebuddy/skills/safe-command-guard/scripts/scctl.py *",
-      "note": "白名单自身的管理 CLI（check/explain/list/log/selftest）",
+      "match": "exact",
+      "cmd": "python -X utf8 tools/safe_cmd_ctl.py --check",
+      "note": "白名单自检（只读）；原 scctl.py 已不存在，改指向",
       "added": "2026-10-24",
       "enabled": true
     },
@@ -345,6 +345,150 @@
       "cmd": "python -X utf8 tools/audit_ds_docs.py --dump *",
       "note": "同上，显式固定 --dump 调试口径",
       "added": "2026-10-24",
+      "enabled": true
+    },
+    {
+      "id": "W-033",
+      "match": "exact",
+      "cmd": "git rev-parse --show-toplevel",
+      "note": "仓库根路径，只读",
+      "added": "2026-11-05",
+      "enabled": true
+    },
+    {
+      "id": "W-034",
+      "match": "prefix",
+      "cmd": "git grep *",
+      "note": "全仓文本检索，只读",
+      "added": "2026-11-05",
+      "enabled": true
+    },
+    {
+      "id": "W-035",
+      "match": "prefix",
+      "cmd": "git -c core.quotepath=false grep *",
+      "note": "中文路径检索，只读",
+      "added": "2026-11-05",
+      "enabled": true
+    },
+    {
+      "id": "W-036",
+      "match": "prefix",
+      "cmd": "git rev-list --count *",
+      "note": "领先/落后提交数，只读",
+      "added": "2026-11-05",
+      "enabled": true
+    },
+    {
+      "id": "W-037",
+      "match": "exact",
+      "cmd": "git remote -v",
+      "note": "远端核对，只读",
+      "added": "2026-11-05",
+      "enabled": true
+    },
+    {
+      "id": "W-038",
+      "match": "prefix",
+      "cmd": "git check-ignore *",
+      "note": "忽略规则核对，只读",
+      "added": "2026-11-05",
+      "enabled": true
+    },
+    {
+      "id": "W-039",
+      "match": "prefix",
+      "cmd": "git cat-file *",
+      "note": "对象查看，只读",
+      "added": "2026-11-05",
+      "enabled": true
+    },
+    {
+      "id": "W-040",
+      "match": "prefix",
+      "cmd": "git rev-parse *",
+      "note": "引用解析，只读",
+      "added": "2026-11-05",
+      "enabled": true
+    },
+    {
+      "id": "W-041",
+      "match": "exact",
+      "cmd": "git branch --show-current",
+      "note": "当前分支，只读",
+      "added": "2026-11-05",
+      "enabled": true
+    },
+    {
+      "id": "W-042",
+      "match": "exact",
+      "cmd": "python -X utf8 tools/workspace_inventory.py --audit",
+      "note": "全仓体检，只读",
+      "added": "2026-11-05",
+      "enabled": true
+    },
+    {
+      "id": "W-043",
+      "match": "prefix",
+      "cmd": "python -X utf8 tools/refcheck_20261018.py *",
+      "note": "引用断链体检，只读",
+      "added": "2026-11-05",
+      "enabled": true
+    },
+    {
+      "id": "W-044",
+      "match": "prefix",
+      "cmd": "Get-ChildItem *",
+      "note": "列目录，只读",
+      "added": "2026-11-05",
+      "enabled": true
+    },
+    {
+      "id": "W-045",
+      "match": "prefix",
+      "cmd": "Get-Content *",
+      "note": "读文件，只读",
+      "added": "2026-11-05",
+      "enabled": true
+    },
+    {
+      "id": "W-046",
+      "match": "prefix",
+      "cmd": "Test-Path *",
+      "note": "存在性判断，只读",
+      "added": "2026-11-05",
+      "enabled": true
+    },
+    {
+      "id": "W-047",
+      "match": "prefix",
+      "cmd": "Select-String *",
+      "note": "文本匹配，只读",
+      "added": "2026-11-05",
+      "enabled": true
+    },
+    {
+      "id": "W-048",
+      "match": "prefix",
+      "cmd": "Get-FileHash *",
+      "note": "哈希去重，只读",
+      "added": "2026-11-05",
+      "enabled": true
+    },
+    {
+      "id": "W-049",
+      "match": "prefix",
+      "cmd": "Resolve-Path *",
+      "note": "路径解析，只读",
+      "added": "2026-11-05",
+      "enabled": true
+    },
+    {
+      "id": "W-050",
+      "match": "exact",
+      "cmd": "python -X utf8 tools/skills_sync.py --check",
+      "note": "技能漂移检测，只读",
+      "added": "2026-11-05",
       "enabled": true
     }
   ]
