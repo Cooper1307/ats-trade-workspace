@@ -20,11 +20,10 @@
 | 发品 / 上架 / 标题 / 属性 / 国别价 | `skills/listing-ops-workflow/` → `skills/alibaba-listing-guard/` |
 | 改图 / 生图 / 参数图 / 视觉规范 / 接线图 | `skills/image-prompt-guide/`、`image-edit-brief/`、`canvas-parameter-generator/`、`swiss-style-design/`、`wiring-diagram-i18n/` |
 | 对外发图 / 发厂家 / 防跳单 / 找货源 | `skills/asset-desensitization-preflight/`、`supplier-anonymity-guard/`、`source-supplier-recon/` |
-| 目录 / 命名 / 索引 / 工作区体检 | `skills/workspace-governance/` + `skills/folder-structure-guard/` |
-| 工程操作（git / 命令 / 文件） | `skills/engineering-ops/` |
-| 联网核实 / 需求含糊 | `skills/web-verify/`、`skills/prompt-sharpener/` |
+| 工程操作 / 目录命名 / 索引 / 工作区体检 | `skills/engineering-ops/` + `skills/workspace-governance/` + `skills/folder-structure-guard/` |
+| 审核单据 / 联网核实 / 需求含糊 / 拿不准的事实 | `agents/trade-reviewer.md` + `skills/evidence-first-no-guess/` + `skills/web-verify/` + `skills/prompt-sharpener/` |
 | 客户线与在谈项目状态 | `skills/ats-b2b-memory/`（路由到 `03_distilled/ATS业务交接档案/`） |
-| 审核单据 / 拿不准的事实路径 | `agents/trade-reviewer.md` + `skills/evidence-first-no-guess/` |
+| 整理客户档案 / 建档 / 跟进状态 / 客户标签 | `skills/customer-profile-standard/`（四类必含 + 十一节骨架 + 索引同步 + `scripts/profile_lint.py`） |
 
 ## 红线（任何任务都生效）
 
@@ -35,9 +34,6 @@
 5. 定向 `git add` + `git commit --only`；禁 `git add -A`、禁 force push
 6. Markdown 只用手写工具改，禁脚本编辑
 
-## 常用命令与正本
-
-- 全仓体检 `python -X utf8 tools/workspace_inventory.py --audit`｜技能漂移 `python -X utf8 tools/skills_sync.py --check`｜引用扫描 `python -X utf8 tools/refs_scan.py`
-- 白名单正本 `.codebuddy/safe_commands.json`（`redlines` 硬红线 + `rules` allow 层）｜技能总览 `skills/README.md`｜改动记录 `.codebuddy/CHANGELOG.md`
-
-> 维护：本文件只放「路由 + 红线 + 命令」，**篇幅 ≤40 行**；细则一律写进对应规则/技能原文，避免两处抄写产生漂移。
+> 常用：验收 `python -X utf8 tools/ux_verify.py`｜配置双侧 `config_sync.py --check`｜技能双侧 `skills_sync.py --check`｜全仓体检 `workspace_inventory.py --audit`｜**数据落盘 / CLI 清单 / img_1x1 用法见 `AGENTS.md` §4.1–4.2**
+> 正本：白名单 `.codebuddy/safe_commands.json`（用 `tools/safe_cmd_ctl.py` 改）｜技能总览 `skills/README.md`｜改动记录 `.codebuddy/CHANGELOG.md`
+> 维护：本文件只放「路由 + 红线 + 命令」，**≤40 行**；细则一律写进对应规则/技能原文。

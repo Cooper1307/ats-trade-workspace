@@ -71,9 +71,15 @@ _私密_勿入库/  脱敏前原件，永不入库（已 gitignore）
 node tools/wb_audit.js "07_工作台" --baseline "07_工作台/index.html.bak-20260922"
 
 # 命令白名单（hook 自动判定：白名单放行 / 红线拒绝 / 其余转人工）
-python -X utf8 .codebuddy/skills/safe-command-guard/scripts/scctl.py list
-python -X utf8 .codebuddy/skills/safe-command-guard/scripts/scctl.py explain "<命令>"
-python -X utf8 .codebuddy/skills/safe-command-guard/scripts/scctl.py log --last 20
+# 注：原 `.codebuddy/skills/safe-command-guard/scripts/scctl.py` 已不存在，改用下方工具
+python -X utf8 tools/safe_cmd_ctl.py --list
+python -X utf8 tools/safe_cmd_ctl.py --check
+python -X utf8 tools/safe_cmd_ctl.py --add --id W-0xx --match exact --cmd "<只读命令>" --note "<用途>"
+
+# 结构与配置体检（结构变更后必跑，返回码 0 = 通过）
+python -X utf8 tools/ux_verify.py                 # 工作区十项验收
+python -X utf8 tools/config_sync.py --check       # .codebuddy ↔ .accio 配置双侧一致
+python -X utf8 tools/skills_sync.py --check       # 技能双侧集合一致
 
 # 云同步（提交前三查 → 单行提交 → 推送）
 cd "d:\MyData\projects\01-活跃项目\07_外贸业务"
@@ -81,6 +87,29 @@ git -c core.quotepath=false status --porcelain
 git grep --cached -I -n -E "(^|[^0-9.])[0-9]{17}[0-9Xx]([^0-9]|$)|1[3-9][0-9]{9}|[0-9]{4} [0-9]{4} [0-9]{4} [0-9]{4}"
 git add -- <指定路径>; git diff --cached --stat; git commit -m "sync: YYYYMMDD 简述"; git push
 ```
+
+### 4.1 数据落盘（用户硬性要求）
+
+全部数据尽量留 **D 盘**：OneDrive Personal=`D:\MyData\OneDrive`；工作区=`D:\MyData\projects\...`；
+OneDrive Business1=`D:\MyData\OneDriveBusiness1`；坚果云登录时同步目录指向 D 盘。
+C 盘只放程序与系统缓存，不放大件业务数据（安装路径规范另见 `app-installation-path-guard` 技能）。
+
+### 4.2 工具选型铁律
+
+**优先用通用 CLI，不写一次性脚本**（可复用 / 可批处理 / 不重复造轮子）。
+
+| 用途 | 工具 |
+|---|---|
+| 图片处理 | `ffmpeg` / `magick`（ImageMagick） |
+| 元数据 | `exiftool` |
+| PDF 取字 | `fitz`（PyMuPDF） |
+| 文档转换 | `pandoc` |
+| JSON 处理 | `jq` |
+
+- 图片批量转 1:1：`tools/img_1x1.ps1 -In "<目录>" -Size 1000 -Bg 0xFFFFFF`（封装 ffmpeg，输出到独立目录，**原图不覆盖**）
+- 装 CLI 工具（非管理员）：`winget install --id <id> --scope user --accept-source-agreements --accept-package-agreements --disable-interactivity`（装完需刷新 PATH）
+- 安装 Python 包统一用 `python -m pip`
+- 删除文件用 `os.remove` + `os.rmdir`，**勿用 `shutil.rmtree`**（CodeBuddy shim 转回收站会失败）
 
 ## 五、接手时的标准动作
 
@@ -110,6 +139,7 @@ git add -- <指定路径>; git diff --cached --stat; git commit -m "sync: YYYYMM
 - **允许字符**：中文、字母、数字、`_` `-` `.`；**禁**空格 `()（）` `[]【】` `：:、,` `/` `#` emoji 连续 `__`
 - **长度**：不含扩展名 ≤60 字符；扩展名必填（现存 196 件无扩展名）
 - **大小写**：型号/品牌/客户名保官方写法，其余英文小写；禁全大写文件名
+- **分域补充 · 客户档案**：`00_Inbox/客户档案/` 新建件用 `档案_<客户名>_<限定>_<YYYYMMDD>.md`（类型=档案，对象=客户名，限定=国家+主题）；结构、字段、索引同步与状态机见 `.codebuddy/skills/customer-profile-standard/SKILL.md`。存量 `<客户名>_<国家>_<内容类型>.md` 按 §6.4 只登记不改名
 
 ### 6.2 目录规则
 

@@ -96,6 +96,40 @@ description: 外贸业务通用规则（框架版）- 主数据源、保真红�
 7. **权限边界**：超出既有白名单（skill §8.2）的任何让利，一律标注「需 Max 审批」，不得在未获批前对客表述为既定条件。
 8. **与文体规则的关系**：去 AI 味、口语化、短气泡等文体处理**不得软化或绕开拦截结论**——先定能不能承诺，再定怎么说。
 
+## 去 AI 腔门禁（Humanize · 常驻，2026-11-03 用户交办）
+
+> 执行细则见 `.codebuddy/skills/humanize/SKILL.md`（按语言取 `humanizer-zh.md` / `humanizer-en.md`）。本节为**常驻硬条款**。
+
+1. **适用范围**：所有对外叙述性文本——邮件正文、商详卖点、FAQ、SOP、社媒稿、跟进话术。定稿前默认过一遍，不等人提醒。
+2. **五类必扫**：夸大意义升华（"in today's fast-paced world" 类）、宣传腔与形容词堆砌、三段式排比、破折号与加粗滥用、空洞正能量结尾。
+3. **改写原则**：保留原意与事实，只换说法；长句拆短、被动改主动、抽象改具体。
+4. **不改的东西**：字段级数据（PI/CI/合同/型号/参数/金额/日期/地址）属零度忠实区，一个字不改；引述客户原话不改。
+5. **与相邻技能分工**：`plain-idiomatic-copy` 管字数、句长、术语、金额尾数；`humanize` 管 AI 腔残留；`human-texture` 管真人质感。三层顺序执行，互不替代。
+
+## 真人质感门禁（Human-Texture · 对外交流常驻，2026-11-03 用户交办）
+
+> 执行细则见 `.codebuddy/skills/human-texture/SKILL.md`。本节为**常驻硬条款**，覆盖邮件 / IM / 社媒 / 跟进话术；不覆盖单证与字段级数据。
+
+1. **五层要求**：①手打痕迹（句末常不带句号、小写开头、拆 2–3 条补发、每段对话 ≤1 处极轻手误与自我更正）②篇幅预算（IM 单气泡 ≤30 词、邮件正文 ≤120 词、附件说明 ≤60 词，一段只说一件事）③去空洞（黑名单句一律删：professional / reliable / win-win / mutual benefit / hope this email finds you well / looking forward to your early reply / please be advised / quality is our culture / one-stop solution）④有观点有情绪（给判断不只给选项、承认不确定、该急说急、一句至少一个具体锚点：尺寸/日期/单据号/照片）⑤不画饼。
+2. **手误禁区（硬）**：数字、金额、单位、型号、尺寸、日期、人名、公司名、邮箱、电话、链接、银行账户一处不许错；PI/CI/合同/报价单/规格书/参数表/条款句/承诺句/索赔沟通/首封开发信/政府与大机构买家，一律关闭手误层。宁可少一处手误，也不许伤专业信任。
+3. **不画饼（硬）**：禁 `we will always support you`、`any problem contact me anytime`、`price will stay the same`、`no risk at all`、`guaranteed delivery` 及任何无期限免费售后暗示。允许有边界的承诺：`quote holds until 30 Nov` / `if the bore does not match, send a photo and we will check the drawing`。判断标准：这句话三个月后对方能不能拿来找我兑现——能才说。
+4. **语域分档**：A 档单证（本门禁不介入）｜B 档正式邮件（关手误层，≤120 词）｜C 档 IM/WhatsApp（≤1 处手误，≤30 词/条）｜D 档社媒破冰（同样上限，可自嘲不端着）。
+5. **与承诺闸门的关系**：真人质感**只能改语气，不能改承诺边界**；涉及钱/货/税/期/责/权的句子，先过 `commitment-guard`，再用本门禁润色，顺序不得颠倒。
+6. **自检**：每条对外消息发出前，逐条打勾——只说一件事 / 删过至少一句空话 / 有一个具体锚点 / 有判断句 / 无无边承诺 / 数字与专名逐字未改 / 手误 ≤1 处且不在禁区场景。
+
+## 目录结构与命名门禁（Folder-Structure-Guard · 常驻，2026-11-03 用户交办）
+
+> 执行细则见 `.codebuddy/skills/folder-structure-guard/SKILL.md`；规范正本 `AGENTS.md` §六。本节为**常驻硬条款**，每次新建目录或落盘文件前生效。
+
+1. **目录公式**：顶层批次 `YYYYMMDD_主题`；**一对象一目录**（`NN_对象/` 内含 `01_快照 / 02_素材 / 03_产出`）；客户素材 `客户_姓名_日期`；交付包 `交付包_产品_YYYYMMDD`；临时件进 `_临时/`（7 天 TTL）；历史件进 `_历史/`；归档走 `05_归档/批次_YYYYMMDD_主题/`。
+1b. **单目录直接文件 ≤20**（AGENTS 硬上限 50）。**禁止在批次根层建公共 `03_产出/`**——产出跟对象走；超过 20 件按 `快照 / 素材 / 产出` 拆子目录。
+2. **文件公式**：`类型_对象_限定_YYYYMMDD[_vN].ext`；类型仅限 12 个受控词；日期只用真实 `YYYYMMDD` 且整名一次；版本只 `_v1/_v2`。
+3. **禁字符**：空格、`（）()【】[]`、`：:、，,；;`、`/`、`#`、`%`、`&`、`+`、emoji、连续 `__`、`新建文件夹`、`New folder`。名字里出现即 P0，当场改。
+4. **00_Inbox 分层**：根层只允许 `00_索引.md`、日期批次目录、`客户档案/`、`待分拣/`、`_临时/`、`_历史/`；新件当天必须进批次或 `待分拣/`，不许躺根层。
+5. **五条铁律**：只移不删｜存量只登记不改名（治理分批 ≤30 件）｜不动 `*_files/` 与含 `.download` 的进行中目录｜内容不明不臆造文件名｜改名必留 `rename_map.csv` 并同步索引。
+6. **收尾三查**：新落盘文件进索引了吗（没进=没完成）｜有没有留下 `_tmp_*` 与中间件｜旧版是否已进 `_历史/`。
+7. **体检命令**：`python -X utf8 .codebuddy/skills/folder-structure-guard/scripts/audit_naming.py --root <目录> --out <报告>`；引用断链查 `tools/struct_audit.py refs`。
+
 <!-- LAYER:LOCAL_END -->
 
 <!-- LAYER:UNIVERSAL_START —— 通用内核：自包含，可安全投喂任何平台 -->

@@ -1,5 +1,15 @@
 # 07_外贸业务 · 工程变更日志
 
+## 2026-11-05 · 配置双侧一致性与规则漂移修复
+
+- **修掉 3 处 `.accio` 侧配置漂移**：`rules/cooper_ops_persona.md` 37.1KB→**20.3KB**（旧版仍含已去重的 188 行）、`rules/project_rules.md` 16.5KB→**21.8KB**（补齐 `Humanize` / `Human-Texture` / `Folder-Structure-Guard` **3 条 2026-11-03 常驻门禁**）、`CODEBUDDY.md` 52 行→**39 行**。若 Accio 读自身目录，此前**一直少执行这 3 条门禁**。
+- **关键发现：镜像里有一部分是「源侧丢失」而非「Accio 专属」**。`.accio/CODEBUDDY.md` 独有的 4 项（`数据落盘（全 D 盘）`、`img_1x1.ps1` 用法、CLI 清单 + `winget --scope user` + `python -m pip`、禁用 `shutil.rmtree`）中，前 3 项在 `.codebuddy` 及全仓**已无备份**（上一轮 CODEBUDDY 瘦身时删掉的）。处置：**先回补到 `AGENTS.md` §4.1–4.2（单份无镜像，不产生第二副本），再执行覆盖**，避免「同步」变成「永久删除」。
+- **顺带修悬空命令**：`AGENTS.md` §四 原写 `scctl.py list/explain/log`，该脚本与 `safe-command-guard` 技能均已不存在 → 改为 `tools/safe_cmd_ctl.py --list/--check/--add`，并补 `ux_verify.py` / `config_sync.py` / `skills_sync.py` 三条门禁命令。
+- **新增 `tools/config_sync.py`**：六类配置（skills / rules / CODEBUDDY / agents / hooks / safe_commands）双侧比对与单向同步；`--check` 有漂移返回 1；覆盖前自动备份（微秒时间戳）、覆盖后复验 md5；**专属白名单 8 项永不覆盖**（`ACCIO.md`、两侧 `README.md`、`rules/accio_deltas.md`、`agents/listing-ops-operator.md`、两侧 `todo`/`CHANGELOG`）；方向未明者列 **DEFER** 不自动覆盖；**只 copy 不删除**（遵守 RD-004）。
+- **门禁升级**：`ux_verify.py` Gate 3 由「仅技能集合一致」扩为「**配置双侧一致**」，改调 `config_sync --check` 并回报「漂移 N / 待裁决 N」；十项 **10/10 PASS**，`config_sync --check` 返回 0。
+- **零删除核验**：`.accio` 侧 rules 7 / agents 3 / hooks 3 / skills 55 / 根层 7，同步前后完全一致；3 份覆盖均有备份可回滚。
+- **待裁决**：`agents/trade-reviewer.md` 两侧同 10 章、仅正文不同（5.2KB vs 4.9KB），方向未明，未覆盖。
+
 ## 2026-11-05 · 常驻上下文去重与门禁转正（体验优化二次收口）
 
 - **规则去重**：`rules/cooper_ops_persona.md` 原 L130–317（**188 行 / 19.9KB**）原样移出至 `.codebuddy/rules_archive/cooper_ops_persona_存证与变更史.md`——含与正文**逐字重复**的 v2.1 交办稿存证（12.4KB）、变更史（3.6KB）、B 落地对照表（1.9KB）、C 版本差异（1.3KB）；原位置留 6 行指针段。`rules/` **80.6 → 62.5KB**，常驻 **70.3 → 65.7KB**。

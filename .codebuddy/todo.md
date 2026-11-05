@@ -219,6 +219,21 @@
 | 7 | push 本地 13 个 commit | ⛔ | 等用户确认 |
 | 8 | 待决项登记（大文件去向 / `DS_CarWash/05_原始素材` 是否整目录 ignore / `_tmp` TTL） | 🔵 | 写回待办汇总，避免散落 |
 | 9 | **目录「≤10 件」重构** | 🟢 | 批1 `06_Prompt`42→1；批2 `tools`121→61（62 件分 10 组）；批3 `04_审核记录`57→47、`00_Inbox` 按证据回滚并列豁免；批4 Deal 3 目录 36/14/14→各 1；批5 09 与渲染引擎按实测豁免。方案 `04_审核记录/方案_目录10件上限重构_20261104.md`、报告 `01_体检/报告_目录10件上限执行_20261104.md` |
+## 阶段九：配置双侧一致性（2026-11-05）
+
+> 门禁：`python -X utf8 tools/config_sync.py --check`（返回 0 = 两侧一致）；台账/报告见 `04_审核记录/01_体检/清单_配置双侧漂移_20261105.md`、`报告_配置镜像一致性_20261105.md`
+
+| # | 任务 | 状态 | 备注 |
+| :-: | :--- | :-: | :--- |
+| 1 | 六类配置漂移实测 | 🟢 | skills 55=55 ✅；rules 2 项陈旧、CODEBUDDY 陈旧；hooks/safe_commands/implementation 已一致 |
+| 2 | `tools/config_sync.py` | 🟢 | `--check/--apply/--force/--json`；专属白名单 8 项；备份带微秒戳；覆盖后复验 md5 |
+| 3 | 回补源侧丢失内容 | 🟢 | `.accio/CODEBUDDY.md` 独有 4 项（数据落盘/img_1x1/CLI清单/winget）实为**源侧丢失**，已回补 `AGENTS.md` §4.1–4.2；顺带修掉 `scctl.py` 悬空命令 |
+| 4 | 执行同步 | 🟢 | 覆盖 3 项（persona 37.1→20.3KB、project_rules 16.5→21.8KB 补齐 3 条门禁、CODEBUDDY 52→39 行）；0 失败、0 剩余漂移 |
+| 5 | 门禁升级 | 🟢 | `ux_verify.py` Gate 3 改调 `config_sync --check`；十项 **10/10 PASS** |
+| 6 | 零删除核验 | 🟢 | rules 7 / agents 3 / hooks 3 / skills 55 / 根层 7，同步前后一致 |
+| 7 | 待裁决 1 项 | ⛔ | `agents/trade-reviewer.md` 两侧同 10 章仅正文不同，方向未明；需人工比对或 `--apply --force` |
+| 8 | 删除 `.accio/rules` 业务正文副本 | 🔵 | 更贴合 `.accio/rules/README.md` 的既定设计，但**未验证 Accio 规则加载边界**，误删会失去全部业务规则 → 需先确认 |
+
 ## 阶段八：工作区体验优化（2026-11-05）
 
 > 验收脚本：`python -X utf8 tools/_verify_ux_20261105.py`（返回码 0=全过）；报告 `04_审核记录/01_体检/报告_工作区体验优化_20261105.md`

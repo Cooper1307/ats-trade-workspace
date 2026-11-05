@@ -71,10 +71,24 @@ def gate2():
 
 
 def gate3():
-    p = subprocess.run([sys.executable, "-X", "utf8", os.path.join(ROOT, "tools", "skills_sync.py"), "--check"],
+    """配置双侧一致：技能目录集合 + rules + CODEBUDDY + hooks + safe_commands（一条命令覆盖）。
+
+    2026-11-05 升级：原仅校验 `.accio/skills` 集合，现交由 `config_sync.py --check` 统一校验；
+    后者对「方向未明的 DEFER 项」（如 agents/trade-reviewer.md）不阻断，但会在输出中列出。
+    """
+    p = subprocess.run([sys.executable, "-X", "utf8", os.path.join(ROOT, "tools", "config_sync.py"), "--check"],
                        cwd=ROOT, capture_output=True, text=True)
+    out = (p.stdout or "")
     ok = p.returncode == 0
-    rec(3, "技能两侧一致", ok, "skills_sync --check 返回 0" if ok else "存在漂移（见 skills_sync 输出）")
+    # 提取可同步漂移条数用于读数展示
+    import re as _re
+    m = _re.search(r"可同步漂移 (\d+) 项", out)
+    n = m.group(1) if m else "?"
+    defer = _re.search(r"待裁决（DEFER，不自动覆盖）(\d+) 项", out)
+    d = defer.group(1) if defer else "0"
+    rec(3, "配置双侧一致", ok,
+        f"config_sync --check 返回 {p.returncode}；可同步漂移 {n} 项、待裁决 {d} 项"
+        + ("" if ok else "（见 config_sync 输出）"))
 
 
 REQUIRED_RULE_KEYWORDS = (
