@@ -53,7 +53,7 @@ def scan():
 
 
 def main():
-    ap = argparse.ArgumentParser(description="技能单向镜像与漂移检测")
+    ap = argparse.ArgumentParser(description="把 .codebuddy/skills 里缺的技能补到 .accio/skills（只补不删）")
     ap.add_argument("--check", action="store_true", help="只校验；集合不等或存在内容差异则返回 1")
     ap.add_argument("--apply", action="store_true", help="补齐 .accio 侧缺失技能目录")
     ap.add_argument("--force", action="store_true", help="配合 --apply，覆盖 SKILL.md 内容不一致的已存在技能")
@@ -64,25 +64,33 @@ def main():
         return 2
 
     r = scan()
-    print(f"真源 .codebuddy/skills = {len(r['src'])}")
-    print(f"镜像 .accio/skills    = {len(r['dst'])}")
-    print(f"仅真源有（待补齐）= {len(r['only_src'])}")
-    for x in r["only_src"]:
-        print(f"    + {x}")
-    print(f"仅镜像有（不删，需人工判断）= {len(r['only_dst'])}")
-    for x in r["only_dst"]:
-        print(f"    ? {x}")
-    print(f"SKILL.md 内容不一致 = {len(r['differ'])}")
-    for x in r["differ"]:
-        print(f"    ~ {x}")
+    print("对照两边的技能文件夹：\n")
+    print(f"  主本 .codebuddy/skills：{len(r['src'])} 个")
+    print(f"  另一份 .accio/skills  ：{len(r['dst'])} 个")
+    if r["only_src"]:
+        print(f"\n  主本有、另一份没有（可以补过去）：{len(r['only_src'])} 个")
+        for x in r["only_src"]:
+            print(f"      · {x}")
+    if r["only_dst"]:
+        print(f"\n  另一份有、主本没有（不删，要人看一眼）：{len(r['only_dst'])} 个")
+        for x in r["only_dst"]:
+            print(f"      · {x}")
+    if r["differ"]:
+        print(f"\n  两边都有但内容不一样：{len(r['differ'])} 个")
+        for x in r["differ"]:
+            print(f"      · {x}")
 
     if args.check:
         ok = not r["only_src"] and not r["only_dst"] and not r["differ"]
-        print("\n[check] " + ("PASS（双侧一致）" if ok else "FAIL（存在漂移）"))
+        if ok:
+            print("\n两边的技能一样，不用动。")
+        else:
+            print("\n两边的技能对不上。")
+            print("下一步：python -X utf8 tools/skills_sync.py --apply（只补缺的，不删东西）")
         return 0 if ok else 1
 
     if not args.apply:
-        print("\n[dry-run] 加 --apply 补齐缺失；加 --force 同时覆盖内容不一致者")
+        print("\n上面只是看，没动文件。要补就加 --apply；内容不一样的要人工确认后再加 --force。")
         return 0
 
     os.makedirs(DST, exist_ok=True)

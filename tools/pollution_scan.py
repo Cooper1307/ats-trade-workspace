@@ -199,20 +199,38 @@ def main():
         print(json.dumps({k: v[:500] for k, v in b.items()}, ensure_ascii=False, indent=2))
         return
 
-    label = {"P1": "临时探针", "P2": "零字节", "P3": "同目录重复", "P4": "下载/网盘残渣",
-             "P5": "副本命名", "P6": "缓存与系统垃圾", "P7": "失效引用"}
+    # 每一类都用普通话说明：查的是什么 / 要不要紧 / 该怎么做
+    label = {
+        "P6": ("缓存和系统临时文件", "多个程序留下的垃圾，删了没有任何影响"),
+        "P4": ("没下完的网盘文件", "网盘同步中断留下的半成品，占地方但没用"),
+        "P1": ("自己留的临时件", "调试时顺手写的，多半可以收进仓库；少数是故意留的备份"),
+        "P5": ("带「副本」字样的文件", "可能是重复件，也可能只是命名带了个尾巴，要看内容再定"),
+        "P2": ("空文件", "可能是占位，也可能本来就没写；先看有没有别处引用它"),
+        "P3": ("同一个目录里内容一模一样的文件", "占地方，但删之前要确认没人按名字找它"),
+        "P7": ("文档里指错路的路径", "照着找会扑空；多数是搬过家的旧路径，少数是历史记录本来就该指旧地址"),
+    }
+    print("工作区里翻了一遍，看到这些：\n")
     for k in ("P6", "P4", "P1", "P5", "P2", "P3", "P7"):
-        print(f"{k} {label[k]}：{len(b[k])}")
+        name, why = label[k]
+        n = len(b[k])
+        if n == 0:
+            print(f"  {name}：没有（{why}）")
+            continue
+        print(f"  {name}：{n} 处")
+        print(f"      {why}")
         for x in b[k][:6]:
-            print(f"    {x}")
-        if len(b[k]) > 6:
-            print(f"    … 共 {len(b[k])} 项")
-        print()
+            print(f"      · {x}")
+        if n > 6:
+            print(f"      … 还有 {n - 6} 处")
+    print("\n看清楚了再动手。下面两种情况可以自动处理：")
+    print("  · 缓存和没下完的网盘文件 → 加 --fix-safe（放进回收站，随时能还原）")
+    print("  · 自己留的临时件和重复副本 → 加 --archive（收进 05_归档，不删）")
+    print("  其余几类要不要动，得看过内容再定。")
 
     if args.fix_safe:
         targets = [os.path.join(ROOT, x.replace("/", os.sep)) for x in b["P6"] + b["P4"]]
         n = to_recycle(targets)
-        print(f"[fix-safe] 送回收站 {n}/{len(targets)} 项（P6+P4；回收站未清空，可恢复）")
+        print(f"\n已把 {n} 个垃圾文件放进回收站（共 {len(targets)} 个待处理）。回收站没清空，想找回随时可以。")
 
     if args.archive:
         batch = os.path.join(ROOT, "05_归档", "批次_" + time.strftime("%Y%m%d") + "_污染清理")
@@ -239,7 +257,8 @@ def main():
                 w = csv.writer(fh)
                 w.writerow(["原路径", "新路径", "分组", "执行时间"])
                 w.writerows(rows)
-        print(f"[archive] 归档 {len(rows)} 项 → {os.path.relpath(batch, ROOT)}")
+        print(f"\n已把 {len(rows)} 个文件收进 {os.path.relpath(batch, ROOT)}，原位置空了。"
+              f"谁搬到哪，记在同目录 rename_map.csv，想退回照表移回即可。")
 
 
 if __name__ == "__main__":

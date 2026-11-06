@@ -171,8 +171,8 @@ def do_copy_dirs(name, only_src):
 
 
 def main():
-    ap = argparse.ArgumentParser(description="配置双侧一致性（.codebuddy → .accio 单向）")
-    ap.add_argument("--check", action="store_true", help="只校验；有可同步漂移返回 1")
+    ap = argparse.ArgumentParser(description="把 .codebuddy 里的设置对照着补到 .accio（只朝一个方向补）")
+    ap.add_argument("--check", action="store_true", help="只看看两边有没有不一样；有就返回 1，没有返回 0")
     ap.add_argument("--apply", action="store_true", help="执行覆盖（DEFER 不动）")
     ap.add_argument("--force", action="store_true", help="配合 --apply，连 DEFER 一起覆盖")
     ap.add_argument("--json", action="store_true", help="机读输出")
@@ -193,29 +193,34 @@ def main():
                           "missing_src": missing, "protected": sorted(PROTECTED)},
                          ensure_ascii=False, indent=2))
     else:
-        print(f"真源 {os.path.relpath(SRC, ROOT)}  →  镜像 {os.path.relpath(DST, ROOT)}")
-        print(f"\n已一致 {len(same)} 项：")
-        for rel, _, d in same:
-            print(f"    = {rel:<34}{d}")
-        print(f"\n可同步漂移 {len(drift)} 项：")
-        for rel, st, d in drift:
-            print(f"    ! {rel:<34}{d}")
-        print(f"\n待裁决（DEFER，不自动覆盖）{len(defer)} 项：")
-        for rel, _, d in defer:
-            print(f"    ? {rel:<34}{d}")
+        print("对照两套 AI 设置：左边是主本，右边是它的另一份。\n")
+        print(f"两边一样：{len(same)} 处")
+        if drift:
+            print(f"\n有 {len(drift)} 处内容对不上，可以补齐：")
+            for rel, st, d in drift:
+                print(f"    {rel:<34}{d}")
+        if defer:
+            print(f"\n有 {len(defer)} 处拿不准哪边更新，先不动：")
+            for rel, _, d in defer:
+                print(f"    {rel:<34}{d}")
         if missing:
-            print(f"\n真源缺失 {len(missing)} 项：")
+            print(f"\n主本里也找不到的 {len(missing)} 处（不用管）：")
             for rel, _, d in missing:
-                print(f"    - {rel:<34}{d}")
-        print(f"\n专属白名单（永不覆盖）{len(PROTECTED)} 项：{', '.join(sorted(PROTECTED))}")
+                print(f"    {rel:<34}{d}")
+        print(f"\nAccio 自己的 {len(PROTECTED)} 份文件，任何时候都不碰。")
 
     if args.check:
-        ok = not drift
-        print("\n[check] " + ("PASS（无未处理漂移）" if ok else f"FAIL（{len(drift)} 项可同步漂移）"))
-        return 0 if ok else 1
+        # --json 时不打人话，保证输出是纯 JSON，方便别的脚本直接读
+        if not args.json:
+            if not drift:
+                print("\n两边一样，没有要补的。")
+            else:
+                print(f"\n有 {len(drift)} 处要补齐。")
+                print("下一步：python -X utf8 tools/config_sync.py --apply（会先备份，随时能退回）")
+        return 0 if not drift else 1
 
     if not args.apply:
-        print("\n[dry-run] 加 --apply 同步「可同步漂移」；DEFER 需 --force")
+        print("\n上面只是看，没动文件。要补齐就加 --apply；拿不准的那几处要人工看过才加 --force。")
         return 0
 
     todo = list(drift)
@@ -237,18 +242,19 @@ def main():
         ok, msg = do_copy(rel)
         if ok:
             copied += 1
-            print(f"    OK {rel:<34}{msg}")
+            print(f"    已补齐 {rel:<34}{msg}")
         else:
             failed.append((rel, msg))
-            print(f"    FAIL {rel:<34}{msg}")
+            print(f"    没成功 {rel:<34}{msg}")
 
     # 覆盖后复验
     rows2 = scan()
     drift2 = [r for r in rows2 if r[1] in ("DRIFT", "DIRDIFF")]
-    print(f"\n[apply] 覆盖 {copied} 项；失败 {len(failed)} 项；复验剩余可同步漂移 {len(drift2)}")
+    print(f"\n补齐了 {copied} 处，失败 {len(failed)} 处；再查一遍，还剩 {len(drift2)} 处对不上。")
     if failed:
-        for rel, msg in failed:
-            print(f"    回滚参考：{rel} → 使用 .codebuddy/audit/config_sync/ 下对应备份")
+        print("失败的这几处，可以拿备份退回去（备份在 .codebuddy/audit/config_sync/）：")
+        for rel, _ in failed:
+            print(f"    {rel}")
     return 0 if (not drift2 and not failed) else 1
 
 

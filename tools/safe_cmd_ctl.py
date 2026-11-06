@@ -122,14 +122,22 @@ def main():
     if args.check:
         errs = validate(d)
         dang = dangling_scripts(d)
-        print(f"结构校验：{'PASS' if not errs else 'FAIL'}")
-        for e in errs:
-            print("  - " + e)
-        print(f"悬挂脚本引用：{len(dang)}")
+        print("检查「哪些命令不用每次点确认」这份清单：\n")
+        print(f"  格式对不对：{'没问题' if not errs else '有问题'}")
+        for e in errs[:8]:
+            print(f"      · {e}")
+        print(f"  有没有指向不存在的脚本：{'没有' if not dang else str(len(dang)) + ' 处'}")
         for i, p in dang:
-            print(f"  - {i} -> {p}（文件不存在）")
-        print(f"规则条数：redlines {len(d.get('redlines', []))} / rules {len(d.get('rules', []))}")
-        return 0 if (not errs and not dang) else 1
+            print(f"      · {i} 指向 {p}，但这个文件已经没了")
+        print(f"  清单条数：不用确认的 {len(d.get('rules', []))} 条，"
+              f"无论如何都拦住的 {len(d.get('redlines', []))} 条")
+        ok = not errs and not dang
+        if ok:
+            print("\n这份清单没问题。")
+        else:
+            print("\n这份清单有地方不对。改法：用 --add 加一条、--repoint 改一条的指向；"
+                  "改之前会自动备份。")
+        return 0 if ok else 1
 
     if args.add:
         if not (args.id and args.match and args.cmd):

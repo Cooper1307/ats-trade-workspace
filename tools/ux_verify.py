@@ -81,19 +81,20 @@ def gate3():
     2026-11-05 升级：原仅校验 `.accio/skills` 集合，现交由 `config_sync.py --check` 统一校验；
     后者对「方向未明的 DEFER 项」（如 agents/trade-reviewer.md）不阻断，但会在输出中列出。
     """
-    p = subprocess.run([sys.executable, "-X", "utf8", os.path.join(ROOT, "tools", "config_sync.py"), "--check"],
-                       cwd=ROOT, capture_output=True, text=True)
-    out = (p.stdout or "")
+    p = subprocess.run([sys.executable, "-X", "utf8", os.path.join(ROOT, "tools", "config_sync.py"),
+                        "--check", "--json"], cwd=ROOT, capture_output=True, text=True)
     ok = p.returncode == 0
-    # 提取可同步漂移条数用于读数展示
-    import re as _re
-    m = _re.search(r"可同步漂移 (\d+) 项", out)
-    n = m.group(1) if m else "?"
-    defer = _re.search(r"待裁决（DEFER，不自动覆盖）(\d+) 项", out)
-    d = defer.group(1) if defer else "0"
+    # 读 JSON 而不是读人话，这样 config_sync 的提示文案怎么改都不会影响这里
+    n, d = "?", "0"
+    try:
+        data = json.loads(p.stdout or "{}")
+        n = len(data.get("drift", []))
+        d = len(data.get("defer", []))
+    except (ValueError, TypeError):
+        pass
     rec(3, "配置双侧一致", ok,
-        f"config_sync --check 返回 {p.returncode}；可同步漂移 {n} 项、待裁决 {d} 项"
-        + ("" if ok else "（见 config_sync 输出）"))
+        f"两边对不上的 {n} 处、拿不准先不动的 {d} 处"
+        + ("" if ok else "；跑 python -X utf8 tools/config_sync.py --apply 可补齐"))
 
 
 REQUIRED_RULE_KEYWORDS = (
