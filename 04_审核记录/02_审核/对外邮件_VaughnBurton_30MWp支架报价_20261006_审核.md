@@ -2,7 +2,7 @@
 
 审核时间：2026-10-06　对象：待发邮件（Cooper 署名，$0.0415/W 固定 + $0.0825/W 跟踪版）
 审核性质：**内容可靠性与真实性核验**（反幻觉三查 + F1~F4 保真分级 + 联网核查）
-前置文件：`00_Inbox/20261004_BiTechnologies_VaughnBurton_30MWp光伏支架直采破冰方案_照录与复核.md`（v1）、`00_Inbox/20261004_BiTechnologies_VaughnBurton_邮件v2与10.05三线作战时刻表_照录与复核.md`（v2）
+前置文件：`00_Inbox/02_主题照录/BiTech_VaughnBurton/20261004_BiTechnologies_VaughnBurton_30MWp光伏支架直采破冰方案_照录与复核.md`（v1）、`00_Inbox/02_主题照录/BiTech_VaughnBurton/20261004_BiTechnologies_VaughnBurton_邮件v2与10.05三线作战时刻表_照录与复核.md`（v2）
 > 全部结论为 `[建议]`，终裁权在用户。本报告不直接改原文。
 
 ---
