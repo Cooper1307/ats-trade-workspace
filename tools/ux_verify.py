@@ -59,7 +59,8 @@ def gate2():
         rec(2, "导航可用性", False, "00_工作区导航.md 不存在"); return
     txt = open(NAV, encoding="utf-8").read()
     lines = txt.count("\n") + 1
-    scenarios = len(re.findall(r"### S\d", txt))
+    # 只数「一级场景小标题」，不要求写成 S1/S2 —— 文档该怎么说话由文档决定
+    scenarios = len(re.findall(r"^### ", txt, flags=re.M))
     paths = set(re.findall(r"`([^`\n]+)`", txt))
     # 只校验「含目录分隔符」的可执行路径；裸文件名（如 `00_索引.md`）在散文里泛指，不构成路径声明
     cand = [p for p in paths if "/" in p and not p.startswith(("python", "git", "node"))]
@@ -235,20 +236,80 @@ def gate10():
         f"仅索引补登（{len(changed)} 条改动，资产 0）" if ok else f"资产存在改动 {len(bad)} 条：{bad[:3]}")
 
 
+# 给人看的说法：查的是什么 / 正常时是什么样 / 出问题该做什么
+# 技术读数仍保留在 rec() 里，用 --detail 查看，不影响自动化退出码。
+PLAIN = {
+    1: ("根目录", "只放了该放的 4 个文件，没有临时件散在外面",
+        "把多出来的文件移到 05_归档/ 里，或在 .gitignore 里加一条忽略规则"),
+    2: ("导航页", "00_工作区导航.md 里写的路径都能打开",
+        "打开 00_工作区导航.md，按提示里那个找不到的路径补齐文件或改正写法"),
+    3: ("两套 AI 配置", ".codebuddy 与 .accio 里的规则、技能、白名单都一样",
+        "跑 python -X utf8 tools/config_sync.py --apply（会先自动备份）"),
+    4: ("自动读到的内容", "每次开局自动读的文件不重复、也不超长",
+        "看 .codebuddy/CODEBUDDY.md 是否超过 40 行，或 .codebuddy/rules/ 里是否又出现了重复的整段"),
+    5: ("常用命令", "常用的只读命令不用每次点确认，危险命令照旧拦着",
+        "跑 python -X utf8 tools/safe_cmd_ctl.py --check 看是哪条配置不对"),
+    6: ("工作台页面", "07_工作台 的页面和它引用的图片、样式都在",
+        "检查 07_工作台/ 里页面引用的文件名，把缺的文件补回来"),
+    7: ("旧路径", "没有文档还指着已经搬走的文件",
+        "用 git grep -F '<提示里那条旧路径>' 找到是谁在引用，改成新路径"),
+    8: ("归档件数", "上次归档的 11 件都能在登记表里找到，一件没丢",
+        "对照 05_归档/批次_20261105_根层散件收敛/rename_map.csv 找缺的那件"),
+    9: ("提交内容", "最近几次提交没带上别人正在写的文件",
+        "只挑自己改过的文件重新提交，别用 git add -A"),
+    10: ("原件仓库", "01_原始素材 里的原件一个都没被改",
+         "把该目录里被改动的文件恢复；那里只允许改 00_索引.md"),
+}
+
+
+# 出问题时的普通话说明（不带术语）；具体数字仍放在「具体情况」里，方便排查
+REASON = {
+    1: "根目录多出了不该放在这里的文件。",
+    2: "导航页里写的某个路径已经找不到对应文件了。",
+    3: "两套 AI 配置里，同一份文件内容不一样了。",
+    4: "开局自动读的内容里有重复段落，或变得太长。",
+    5: "常用命令清单或危险命令拦截规则被改动了。",
+    6: "工作台页面引用的图片、样式文件少了。",
+    7: "还有文档指着已经搬走的文件，照它找会扑空。",
+    8: "归档的文件数和登记表对不上，可能有文件没归到位。",
+    9: "最近一次提交里混进了别人正在写的文件。",
+    10: "只读原件仓库里有文件被改动了。",
+}
+
+
 def main():
+    show_detail = "--detail" in sys.argv
     for fn in (gate1, gate2, gate3, gate4, gate5, gate6, gate7, gate8, gate9, gate10):
         try:
             fn()
         except Exception as e:
-            rec(0, fn.__name__, False, f"EXCEPTION {e}")
-    bad = 0
-    print(f"{'#':>3} {'验收项':<14}{'结果':<6}读数")
-    for n, name, ok, detail in results:
-        if not ok:
-            bad += 1
-        print(f"{n:>3} {name:<14}{'PASS' if ok else 'FAIL':<6}{detail}")
-    print(f"\n合计 PASS {len(results) - bad} / {len(results)}")
-    return 0 if bad == 0 else 1
+            rec(0, fn.__name__, False, f"检查本身出错：{e}")
+
+    bad = [r for r in results if not r[2]]
+    if show_detail:
+        print(f"{'#':>3} {'检查项':<14}{'结果':<6}技术读数")
+        for n, name, ok, detail in results:
+            print(f"{n:>3} {name:<14}{'正常' if ok else '要处理':<6}{detail}")
+        print(f"\n共 {len(results)} 项，{len(bad)} 项要处理")
+    else:
+        print("工作区自检\n")
+        for n, name, ok, detail in results:
+            label, ok_text, hint = PLAIN.get(n, (name, "符合约定", "看 --detail 里的具体读数"))
+            if ok:
+                print(f"  正常   {label}：{ok_text}。")
+            else:
+                print(f"  要处理  {label}：和约定不一致。")
+                print(f"          发生了什么：{REASON.get(n, '该项检查结果与约定不符。')}")
+                print(f"          具体情况：{detail}")
+                print(f"          下一步：{hint}")
+        print()
+        if bad:
+            print(f"有 {len(bad)} 处要处理：照上面每项的「下一步」做，做完再跑一次本命令。")
+            print("想看完整技术读数，加 --detail。")
+        else:
+            print("10 项都正常。退出码 0（可以接进自动化流程）。")
+
+    return 0 if not bad else 1
 
 
 if __name__ == "__main__":
