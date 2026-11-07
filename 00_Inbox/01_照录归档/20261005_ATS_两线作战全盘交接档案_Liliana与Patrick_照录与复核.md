@@ -1,7 +1,7 @@
 # ATS · 跨境外贸全盘交接压缩档案（Liliana / Patrick 双线）· 照录 + 复核
 
 交办时间：2026-10-05（第三轮，实际基准时间 10-04 23:10 北京）。状态：照录 + 复核。
-关联：`20261004_BiTechnologies_VaughnBurton_30MWp光伏支架直采破冰方案_照录与复核.md`（Deal 3 光伏线）、`20261004_..._邮件v2与10.05三线作战时刻表_照录与复核.md`
+关联：`00_Inbox/02_主题照录/BiTech_VaughnBurton/20261004_BiTechnologies_VaughnBurton_30MWp光伏支架直采破冰方案_照录与复核.md`（Deal 3 光伏线）、`00_Inbox/02_主题照录/BiTech_VaughnBurton/20261004_BiTechnologies_VaughnBurton_邮件v2与10.05三线作战时刻表_照录与复核.md`
 
 ---
 

@@ -154,13 +154,8 @@ def scan():
     TOPS = ("00_Inbox/", "02_转写稿/", "03_distilled/", "04_审核记录/", "05_归档/", "06_Prompt/",
             "07_工作台/", "08_生图工作流/", "09_阿里后台AI知识库/", "10_对外交付/", "11_单据/",
             "98_外部规范存档/", "tools/", ".codebuddy/", "名片/")
-    # P7 只查「现役文档」：排除历史记忆、计划、治理报告、备份快照、隐藏运行态
-    P7_EXCL = (
-        ".workbuddy/", ".workbuddy-ai/", ".bgcheck_runs/", ".scheduled-workflows/",
-        ".obsidian/", ".git_old_20260921/", ".codebuddy/plans/", ".codebuddy/audit/",
-        ".codebuddy/memory/", "04_审核记录/01_体检/", "07_工作台/backup/",
-        ".codebuddy/CHANGELOG.md", "05_归档/",
-    )
+    # P7 只查「现役文档」。哪些算「当时的记录」，统一看 scope_common.py，别在这里抄一份
+    from scope_common import HISTORY_PREFIXES as P7_EXCL
     for rel_dir, dirs, files, cur in walk():
         if any((rel_dir + "/").startswith(e) or rel_dir == e.rstrip("/") for e in P7_EXCL):
             continue

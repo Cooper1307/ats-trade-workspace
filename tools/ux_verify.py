@@ -184,25 +184,15 @@ def gate7():
             # 只校验「文件」行（有扩展名）；目录行的迁移不产生文件级路径断链
             if "." in base:
                 moved.append(row[0])
-    # 治理文档本身会「列举旧文件名作为证据」，属名录快照，不算断链（与 11-03 分包同口径）
-    EXCL = (".accio/", "CHANGELOG", "memory/", "plans/", "05_归档/", "automations/",
-            "04_审核记录/01_体检/清单_工具体验基线_20261105.md",
-            "04_审核记录/01_体检/报告_工作区体验优化_20261105.md",
-            # 历史判定文档：把旧文件名作为「快照缺陷」证据引用，属历史留痕不改（§6.3）
-            "04_审核记录/审核_知识库跨文档冲突逐条判定_20261104_v01.md",
-            # 归档执行脚本自身：KEEP 集合按设计必须保留原文件名，属搬运工而非引用方
-            # （按文件名匹配，脚本移入 tools/_archive/ 后仍生效）
-            "_root_temp_archive_20261105.py",
-            # 名录快照：内含全量文件名（AI Studio 上下文 / 待办台账），非真实路径依赖
-            "00_Inbox/PI制作1-",
-            "04_审核记录/01_体检/清单_待办汇总_20261104.md")
+    # 「哪些文件不算数」统一放在 scope_common.py，别在这里再抄一份
+    from scope_common import is_history
     hits = []
     for old in moved:
         q = subprocess.run(["git", "-c", "core.quotepath=false", "grep", "-I", "-n", "--fixed-strings", "--",
                             old, "--", "*.md", "*.py", "*.json", "*.js"], cwd=ROOT, capture_output=True, text=True)
         for line in (q.stdout or "").splitlines():
             src = line.split(":", 1)[0]
-            if any(e in src.replace("\\", "/") for e in EXCL):
+            if is_history(src):
                 continue
             hits.append(line[:120])
     ok = not hits

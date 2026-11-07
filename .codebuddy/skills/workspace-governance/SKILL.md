@@ -55,6 +55,7 @@ python -X utf8 tools/workspace_inventory.py --root "<区>" --map rename_map.csv 
 |---|---|
 | 全工作区体检 | `workspace_inventory.py --audit` |
 | 文件名审计（图片坏名） | `skills/asset-filename-guard/scripts/audit_filenames.py --root <区>` |
-| 引用体检 | `tools/refcheck_20261018.py` / `tools/refs_scan.py` |
+| 搬文件 / 改名之前：查谁提到了它 | `python -X utf8 tools/who_mentions.py 文件名`（分出要跟着改的、当时的记录、红线清单禁改的） |
+| 批量改名之后：整体引用体检 | `tools/refs_scan.py --map <映射表> --out <报告>` / `tools/refcheck_20261018.py` |
 | 结构审计（重号/红线） | `tools/struct_audit.py` |
 | 单目录一屏化 | `skills/deal-folder-hygiene` |
