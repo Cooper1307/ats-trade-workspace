@@ -6,10 +6,12 @@
     python -X utf8 tools/who_mentions.py 文件名 另一个文件名
     python -X utf8 tools/who_mentions.py 文件名 --json
 
-只查已经入库的文件（git grep）。输出分三组：
+给多个名字时**只跑一次全仓搜索**，结果按名字分开（2026-11-08 改）。
+输出分四组：
   · 已经对上 —— 写的是这个文件现在的路径，不用动
   · 要跟着改 —— 还写着裸名或旧路径，搬走前得改
   · 当时的记录 —— 整理报告、日志、快照、搬动对照表里提到旧名字，按约定不改
+  · 红线清单里的引用 —— 禁改
 
 退出码：0 = 查完了（有没有引用都算查完），2 = 没给文件名。
 """
@@ -30,27 +32,40 @@ MOVE_RECORDS = ("rename_map", "_inbox_tidy_", "_roots_split_", "_tools_split_",
                 "_root_temp_archive_", "tools/_archive/")
 
 
-def current_paths(name):
-    """按文件名找它现在在哪。图片和表格没入库，所以除了 Git 还得翻一遍磁盘。"""
-    found = set()
-    q = subprocess.run(["git", "-c", "core.quotepath=false", "ls-files", "--", f"*{name}*"],
+def all_paths(names):
+    """一次遍历把每个名字现在在哪都找出来。图片和表格没入库，所以 Git + 磁盘都翻。"""
+    wanted = set(names)
+    found = {n: set() for n in wanted}
+    q = subprocess.run(["git", "-c", "core.quotepath=false", "ls-files"],
                        cwd=ROOT, capture_output=True, text=True)
     for l in (q.stdout or "").splitlines():
-        if l.strip() and os.path.basename(l.strip()) == name:
-            found.add(l.strip().replace("\\", "/"))
+        l = l.strip().replace("\\", "/")
+        b = os.path.basename(l)
+        if b in found:
+            found[b].add(l)
     for cur, dirs, files in os.walk(ROOT):
         dirs[:] = [d for d in dirs if d not in (".git", "node_modules", "__pycache__")]
-        if name in files:
-            found.add(os.path.relpath(os.path.join(cur, name), ROOT).replace("\\", "/"))
-    return sorted(found)
+        for f in files:
+            if f in found:
+                found[f].add(os.path.relpath(os.path.join(cur, f), ROOT).replace("\\", "/"))
+    return {n: sorted(v) for n, v in found.items()}
 
 
-def find(name):
-    q = subprocess.run(
-        ["git", "-c", "core.quotepath=false", "grep", "-I", "-n", "--fixed-strings",
-         "--", name, "--", *TEXT_GLOBS],
-        cwd=ROOT, capture_output=True, text=True)
-    return [l for l in (q.stdout or "").splitlines() if l.strip()]
+def grep_once(names):
+    """一次 git grep 查完所有名字，再按行里出现的名字分组。"""
+    hits = {n: [] for n in names}
+    cmd = ["git", "-c", "core.quotepath=false", "grep", "-I", "-n", "--fixed-strings"]
+    for n in names:
+        cmd += ["-e", n]
+    cmd += ["--", *TEXT_GLOBS]
+    q = subprocess.run(cmd, cwd=ROOT, capture_output=True, text=True)
+    for l in (q.stdout or "").splitlines():
+        if not l.strip():
+            continue
+        for n in names:
+            if n in l:
+                hits[n].append(l)
+    return hits
 
 
 def classify(line, name, paths):
@@ -59,10 +74,12 @@ def classify(line, name, paths):
         return "redline"
     if is_history(src) or is_governance(src) or any(m in src for m in MOVE_RECORDS):
         return "history"
-    # 已经写全了现在的路径 → 不用动
     src_dir = os.path.dirname(src)
     for p in paths:
-        if p.replace("\\", "/") in line:
+        pn = p.replace("\\", "/")
+        if pn in line:
+            return "ok"
+        if src_dir and pn.startswith(src_dir + "/") and pn[len(src_dir) + 1:] in line:
             return "ok"
         # 同一个目录里写裸名互相指，搬走后仍找得到 → 不用动
         if os.path.dirname(p) == src_dir:
@@ -71,6 +88,26 @@ def classify(line, name, paths):
     if src.endswith("00_索引.md") and any(w in line for w in ("如 ", "例如", "包括")):
         return "history"
     return "active"
+
+
+def scan(names):
+    """给多个文件名，一次搜索出全部结果。供别的脚本直接 import，不另起进程。"""
+    names = [os.path.basename(n.replace("\\", "/")) for n in names]
+    names = list(dict.fromkeys(names))
+    if not names:
+        return {}
+    paths_map = all_paths(names)
+    hits = grep_once(names)
+    out = {}
+    for name in names:
+        paths = paths_map.get(name, [])
+        groups = {"ok": [], "active": [], "history": [], "redline": []}
+        for l in hits.get(name, []):
+            groups[classify(l, name, paths)].append(l)
+        locked = any(is_redline(p) for p in paths) or any(
+            "00_README_引用清单" in l for l in groups["redline"])
+        out[name] = {"now": paths, "groups": groups, "locked": locked}
+    return out
 
 
 def main():
@@ -82,18 +119,7 @@ def main():
         print("要给一个文件名。例：python -X utf8 tools/who_mentions.py 00_索引.md")
         return 2
 
-    out = {}
-    for name in args.names:
-        base = os.path.basename(name.replace("\\", "/"))
-        paths = current_paths(base)
-        groups = {"ok": [], "active": [], "history": [], "redline": []}
-        for l in find(base):
-            groups[classify(l, base, paths)].append(l)
-        # 红线清单里提到它，或它本身在红线区 → 别搬
-        locked = any(is_redline(p) for p in paths) or any(
-            "00_README_引用清单" in l for l in groups["redline"])
-        out[name] = {"now": paths, "groups": groups, "locked": locked}
-
+    out = scan(args.names)
     if args.json:
         print(json.dumps(out, ensure_ascii=False, indent=2))
         return 0

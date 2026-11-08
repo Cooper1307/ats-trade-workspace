@@ -107,14 +107,19 @@ DUP_MARKERS = ("交办件存证", "逐字照录", "变更摘要（Version Histor
 
 
 def gate4():
-    """上下文体积（2026-11-05 新口径：四项可验证断言）。
+    """开局自动读进来的内容：六项断言（2026-11-08 扩为预算制）。
 
-    旧口径「常驻 ≤30KB」在不删减规则正文前提下不可达成——三套可执行正文合计
-    47.2KB（project_rules 21.5 + persona 核心 20.3 + trade-doc 6.2），故改为：
+    原来的「常驻 ≤30KB」在不删规则正文的前提下做不到——三份正文就是 50KB。
+    2026-11-08 把两份归档清单搬出 rules/ 后实测 53.6KB，这是硬底：
+      project_rules 23.8 + persona 20.3 + trade-doc 6.2 + CODEBUDDY 3.4。
+    再往下压就得删约束，不干。所以改为六条，重点从「压到多小」变成「不许反弹」：
       ① CODEBUDDY.md ≤40 行
-      ② rules/ 内无逐字重复段（标记词计数 0）
-      ③ 常驻（CODEBUDDY + rules 全部 .md）≤70KB
-      ④ persona 核心段 11 项运行约束标题全在（防「压体积压掉约束」）
+      ② rules/ 内无逐字重复段
+      ③ 常驻 ≤55KB（53.6 实测，留一点余量）
+      ④ persona 核心段 11 项运行约束标题全在
+      ⑤ rules/ 里不出现归档清单（`_` 开头的 .md）
+      ⑥ 工具默认输出 ≤12 行（防明细又长回来）
+    第 6 条在批四把 pollution_scan 改成默认摘要后接入。
     """
     cb_lines = n_lines(CBMD)
     cb_kb = kb(CBMD)
@@ -134,22 +139,39 @@ def gate4():
                 dup_hits[f + ":" + m.group(1)] = dup_hits.get(f + ":" + m.group(1), 0) + 1
     missing_kw = [k for k in REQUIRED_RULE_KEYWORDS if k not in ptxt]
 
-    # 阈值 70KB（2026-11-07 由 66 上调，如实记录原因）：
-    # 旧值 66 = 运行正文 47.4（CODEBUDDY 3.1 + project 21.5 + persona 20.3 + trade-doc 6.2）
-    #          + 两份 `_` 归档清单 14.2（按路径形态被引用，不动），实测 65.7KB。
-    # 本次在 project_rules.md 本地层新增「平时怎么说话、怎么动手」一节（30 行约 1.7KB），
-    # 同时收短投喂指引、省 Token 段与三节重复说明，净增约 1.7KB，实测 67.5KB。
-    # 内容属常驻硬要求，压缩会丢条款；故上调而不是删。若后续再涨，先查是否又抄了重复段。
+    # 阈值 55KB（2026-11-08 由 70 下调，如实记录原因）：
+    # 70 是 2026-11-07 因新增「平时怎么说话、怎么动手」一节上调的值。
+    # 本轮把两份归档清单（14.2KB）搬出 rules/，实测 53.56KB；
+    # 剩三份正文 50.19KB 是硬底，再压就得删约束 → 阈值定 55，留一点余量。
+    # 若以后又超，先查是不是把归档件或重复段放回 rules/ 了。
+    archive_left = [f for f in mds if f.startswith("_")]
+    # 第 6 条：工具默认输出不能又长回来。
+    # 不另起子进程跑一遍（那样自检要多花近 2 秒，反而变慢），改成静态看源码：
+    # 默认分支必须是「一行结论」，逐条打印只能待在 --detail 分支里。
+    ps = os.path.join(ROOT, "tools", "pollution_scan.py")
+    try:
+        psrc = open(ps, encoding="utf-8").read()
+        brief = "if not args.detail:" in psrc and "工作区翻了一遍" in psrc
+        # 逐条循环只允许出现在 detail 分支之后
+        detail_i = psrc.find("if not args.detail:")
+        loop_i = psrc.find("for x in b[k][:6]")
+        brief = brief and (loop_i == -1 or loop_i > detail_i)
+    except OSError:
+        brief = False
     a1 = cb_lines <= 40
     a2 = not dup_hits
-    a3 = resident <= 70
+    a3 = resident <= 55
     a4 = not missing_kw
-    ok = a1 and a2 and a3 and a4
+    a5 = not archive_left
+    a6 = brief
+    ok = a1 and a2 and a3 and a4 and a5 and a6
     rec(4, "上下文体积", ok,
         f"①CODEBUDDY {cb_lines} 行{'✅' if a1 else '❌'} "
         f"②无逐字重复{'✅' if a2 else '❌' + str(dup_hits)} "
-        f"③常驻 {resident:.1f}KB{'✅' if a3 else '❌'}（≤70） "
-        f"④约束关键词{'✅' if a4 else '❌缺' + str(missing_kw)}")
+        f"③常驻 {resident:.1f}KB{'✅' if a3 else '❌'}（≤55） "
+        f"④约束关键词{'✅' if a4 else '❌缺' + str(missing_kw)} "
+        f"⑤归档件已搬出{'✅' if a5 else '❌ ' + str(archive_left)} "
+        f"⑥工具默认给结论{'✅' if a6 else '❌ 明细又被默认打印了'}")
 
 
 def gate5():
@@ -240,8 +262,8 @@ PLAIN = {
         "打开 00_工作区导航.md：若提示里写「太长」就精简几行；若有找不到的路径，补齐文件或改正写法"),
     3: ("两套 AI 配置", ".codebuddy 与 .accio 里的规则、技能、白名单都一样",
         "跑 python -X utf8 tools/config_sync.py --apply（会先自动备份）"),
-    4: ("自动读到的内容", "每次开局自动读的文件不重复、也不超长",
-        "看 .codebuddy/CODEBUDDY.md 是否超过 40 行，或 .codebuddy/rules/ 里是否又出现了重复的整段"),
+    4: ("自动读到的内容", "每次开局自动读的文件不重复、不超长，也没夹着归档清单",
+        "看 .codebuddy/rules/ 里是不是又放回了归档清单（下划线开头的文件），或正文里又抄了重复段"),
     5: ("常用命令", "常用的只读命令不用每次点确认，危险命令照旧拦着",
         "跑 python -X utf8 tools/safe_cmd_ctl.py --check 看是哪条配置不对"),
     6: ("工作台页面", "07_工作台 的页面和它引用的图片、样式都在",

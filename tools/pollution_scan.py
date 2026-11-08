@@ -119,9 +119,13 @@ def walk():
         yield rel_dir, dirs, files, cur
 
 
-def scan():
+def scan(with_p7=True):
+    """with_p7=False 时跳过最贵的「文档里指错路的路径」检查，只看文件类污染。
+
+    2026-11-08：默认摘要模式不需要 P7，跳过它能省掉一次全仓遍历和逐文件读全文。
+    """
     buckets = {k: [] for k in ("P1", "P2", "P3", "P4", "P5", "P6", "P7")}
-    by_dir_hash = {}
+    by_dir_size = {}
     for rel_dir, dirs, files, cur in walk():
         for d in list(dirs):
             if d == "__pycache__":
@@ -145,12 +149,23 @@ def scan():
                 buckets["P5"].append(rel)
             if sz == 0 and f != "__init__.py":
                 buckets["P2"].append(rel)
+            # 先按「同目录 + 同大小」筛候选，只有 ≥2 个才去算指纹（省掉大量全文件 MD5）
             if 0 < sz <= 20 * 1024 * 1024 and not rel.startswith(("05_归档", "01_原始素材")):
-                by_dir_hash.setdefault((rel_dir, md5_of(p)), []).append(rel)
-    for (_d, h), v in by_dir_hash.items():
-        if len(v) >= 2 and h:
-            buckets["P3"].append(" | ".join(os.path.basename(x) for x in v))
-    # P7 失效引用
+                by_dir_size.setdefault((rel_dir, sz), []).append((rel, p))
+    for (_d, _sz), group in by_dir_size.items():
+        if len(group) < 2:
+            continue
+        by_hash = {}
+        for rel, p in group:
+            h = md5_of(p)
+            if h:
+                by_hash.setdefault(h, []).append(rel)
+        for h, v in by_hash.items():
+            if len(v) >= 2:
+                buckets["P3"].append(" | ".join(os.path.basename(x) for x in v))
+    if not with_p7:
+        return buckets
+    # P7 失效引用（默认摘要模式跳过，--detail / --json 时才跑）
     TOPS = ("00_Inbox/", "02_转写稿/", "03_distilled/", "04_审核记录/", "05_归档/", "06_Prompt/",
             "07_工作台/", "08_生图工作流/", "09_阿里后台AI知识库/", "10_对外交付/", "11_单据/",
             "98_外部规范存档/", "tools/", ".codebuddy/", "名片/")
@@ -184,43 +199,71 @@ def scan():
 
 def main():
     ap = argparse.ArgumentParser(description="全仓数据污染扫描与安全处置")
-    ap.add_argument("--json", action="store_true")
+    ap.add_argument("--json", action="store_true", help="输出完整清单，给别的脚本读")
+    ap.add_argument("--detail", action="store_true", help="默认只给结论，加这个才逐条列")
     ap.add_argument("--fix-safe", action="store_true", help="处置 P4+P6（送回收站）")
     ap.add_argument("--archive", action="store_true", help="归档 P1+P5 到 05_归档 批次")
     args = ap.parse_args()
 
-    b = scan()
+    # 默认摘要不跑最贵的 P7；要逐条看或给脚本读时才跑。
+    # 两种清理只针对 P4/P6/P1/P5，本来就用不到 P7。
+    need_p7 = args.detail or args.json
+    b = scan(with_p7=need_p7)
     if args.json:
         print(json.dumps({k: v[:500] for k, v in b.items()}, ensure_ascii=False, indent=2))
         return
 
-    # 每一类都用普通话说明：查的是什么 / 要不要紧 / 该怎么做
+    # 每一类都用普通话说明：查的是什么 / 要不要紧
     label = {
-        "P6": ("缓存和系统临时文件", "多个程序留下的垃圾，删了没有任何影响"),
-        "P4": ("没下完的网盘文件", "网盘同步中断留下的半成品，占地方但没用"),
-        "P1": ("自己留的临时件", "调试时顺手写的，多半可以收进仓库；少数是故意留的备份"),
-        "P5": ("带「副本」字样的文件", "可能是重复件，也可能只是命名带了个尾巴，要看内容再定"),
-        "P2": ("空文件", "可能是占位，也可能本来就没写；先看有没有别处引用它"),
-        "P3": ("同一个目录里内容一模一样的文件", "占地方，但删之前要确认没人按名字找它"),
-        "P7": ("文档里指错路的路径", "照着找会扑空；多数是搬过家的旧路径，少数是历史记录本来就该指旧地址"),
+        "P6": "缓存和系统临时文件",
+        "P4": "没下完的网盘文件",
+        "P1": "自己留的临时件",
+        "P5": "带「副本」字样的文件",
+        "P2": "空文件",
+        "P3": "同一目录里内容一样的文件",
+        "P7": "文档里指错路的路径",
     }
-    print("工作区里翻了一遍，看到这些：\n")
-    for k in ("P6", "P4", "P1", "P5", "P2", "P3", "P7"):
-        name, why = label[k]
-        n = len(b[k])
-        if n == 0:
-            print(f"  {name}：没有（{why}）")
-            continue
-        print(f"  {name}：{n} 处")
-        print(f"      {why}")
-        for x in b[k][:6]:
-            print(f"      · {x}")
-        if n > 6:
-            print(f"      … 还有 {n - 6} 处")
-    print("\n看清楚了再动手。下面两种情况可以自动处理：")
-    print("  · 缓存和没下完的网盘文件 → 加 --fix-safe（放进回收站，随时能还原）")
-    print("  · 自己留的临时件和重复副本 → 加 --archive（收进 05_归档，不删）")
-    print("  其余几类要不要动，得看过内容再定。")
+    order = ("P6", "P4", "P1", "P5", "P2", "P3", "P7")
+    counts = {k: len(b[k]) for k in order}
+
+    if not args.detail:
+        # 默认只给结论：一行一类，同模式的重复项合成计数，不逐条列
+        print("工作区翻了一遍：")
+        print("  " + "｜".join(f"{label[k]} {counts[k]}" for k in order if k != "P7") + "。")
+        print("  文档里指错路的路径：这步较慢，默认没查，加 --detail 才查。")
+        dirty = [k for k in ("P6", "P4") if counts[k]]
+        if dirty:
+            print(f"  要不要紧：有 {sum(counts[k] for k in dirty)} 个能直接清的垃圾。")
+            print("  下一步：python -X utf8 tools/pollution_scan.py --fix-safe（送回收站，能还原）")
+        else:
+            print("  要不要紧：没有能直接清的垃圾，其余几类要看过内容才定。")
+        print("  想逐条看，加 --detail；想给脚本读，加 --json。")
+    else:
+        why = {
+            "P6": "多个程序留下的垃圾，删了没有任何影响",
+            "P4": "网盘同步中断留下的半成品，占地方但没用",
+            "P1": "调试时顺手写的，多半可以收进仓库；少数是故意留的备份",
+            "P5": "可能是重复件，也可能只是命名带了个尾巴，要看内容再定",
+            "P2": "可能是占位，也可能本来就没写；先看有没有别处引用它",
+            "P3": "占地方，但删之前要确认没人按名字找它",
+            "P7": "照着找会扑空；多数是搬过家的旧路径，少数是历史记录本来就该指旧地址",
+        }
+        print("工作区里翻了一遍，看到这些：\n")
+        for k in order:
+            n = counts[k]
+            if n == 0:
+                print(f"  {label[k]}：没有（{why[k]}）")
+                continue
+            print(f"  {label[k]}：{n} 处")
+            print(f"      {why[k]}")
+            for x in b[k][:6]:
+                print(f"      · {x}")
+            if n > 6:
+                print(f"      … 还有 {n - 6} 处")
+        print("\n看清楚了再动手。下面两种情况可以自动处理：")
+        print("  · 缓存和没下完的网盘文件 → 加 --fix-safe（放进回收站，随时能还原）")
+        print("  · 自己留的临时件和重复副本 → 加 --archive（收进 05_归档，不删）")
+        print("  其余几类要不要动，得看过内容再定。")
 
     if args.fix_safe:
         targets = [os.path.join(ROOT, x.replace("/", os.sep)) for x in b["P6"] + b["P4"]]

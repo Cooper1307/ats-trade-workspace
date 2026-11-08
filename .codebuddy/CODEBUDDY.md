@@ -34,6 +34,6 @@
 5. 提交时只挑自己改过的文件；别用 `git add -A`，也别强推
 6. 文档用手写工具改，不让脚本替你改字
 
-> 常用：改完检查 `python -X utf8 tools/ux_verify.py`（结果说普通话）｜清点全仓 `workspace_inventory.py --audit`｜**文件都存 D 盘、常用工具清单、img_1x1 用法见 `AGENTS.md` §4.1–4.2**
+> 常用：改完检查 `python -X utf8 tools/ux_verify.py`（结果说普通话）｜看开局要读多少字 `tools/token_budget.py`｜清点全仓 `workspace_inventory.py --audit`｜**文件都存 D 盘、常用工具清单、img_1x1 用法见 `AGENTS.md` §4.1–4.2**
 > 改这些请去：常用命令清单 `.codebuddy/safe_commands.json`（用 `tools/safe_cmd_ctl.py` 改）｜技能总览 `skills/README.md`｜改动记录 `.codebuddy/CHANGELOG.md`
 > 这页只放「去哪、不能碰什么、常用命令」，保持短（不超过 40 行）；细则写进各自的文件里。

@@ -54,8 +54,9 @@ TARGETS = [
     "rules/cooper_ops_persona.md",
     "rules/project_rules.md",
     "rules/trade-doc_rules.md",
-    "rules/_占位符清单.md",
-    "rules/_填充确认清单.md",
+    # 两份占位符归档清单 2026-11-08 移出自动加载目录，改在 rules_archive/ 下比对
+    "rules_archive/_占位符清单.md",
+    "rules_archive/_填充确认清单.md",
     "CODEBUDDY.md",
     "agents/trade-reviewer.md",
     "hooks/policy.py",
