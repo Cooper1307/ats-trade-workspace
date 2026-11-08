@@ -1,7 +1,7 @@
 # BiTechnologies / Vaughn Burton · 邮件 v2 与 10.05 三线作战时刻表 · 照录 + 复核
 
 交办时间：2026-10-04（第二轮）。状态：照录 + 复核。
-关联：`00_Inbox/20261004_BiTechnologies_VaughnBurton_30MWp光伏支架直采破冰方案_照录与复核.md`（第一轮，v1 邮件 + OSINT 核验）
+关联：`00_Inbox/02_主题照录/BiTech_VaughnBurton/20261004_BiTechnologies_VaughnBurton_30MWp光伏支架直采破冰方案_照录与复核.md`（第一轮，v1 邮件 + OSINT 核验）
 
 ---
 
