@@ -47,7 +47,7 @@
     - 家族实体车间 1（Alberto Giovanni Basile）工坊手机 / WhatsApp 潜在号：`+39 347 938 6670`（**推断，待验证**）
     - 家族实体车间 2（Basile Marmi di Basile Enrico）车间座机：`+39 081 1918 0506`（**推断，待验证**）
     - 背景：Liliana 是已故创始人儿媳，负责账目与采购
-  - `00_Inbox/20261005_ATS_两线作战全盘交接档案_Liliana与Patrick_照录与复核.md` —— 锁定方案 500kg 手动翻转车 `XDT019`/`ATS-STC90`，报价 $819 CIF Napoli，10-02 邮件中 WhatsApp 号码笔误（`+86 1582651307` 应为 `+86 15282651307`），10-05 邮件发出后无回信记录
+  - `00_Inbox/01_照录归档/20261005_ATS_两线作战全盘交接档案_Liliana与Patrick_照录与复核.md` —— 锁定方案 500kg 手动翻转车 `XDT019`/`ATS-STC90`，报价 $819 CIF Napoli，10-02 邮件中 WhatsApp 号码笔误（`+86 1582651307` 应为 `+86 15282651307`），10-05 邮件发出后无回信记录
   - `03_distilled/ATS业务交接档案/02_业务交接_20261014_意大利Patrick与Liliana.md` —— 主档 v2.0，最后更新 2026-10-14
 - **已确认事实**：P.IVA 10318601217、公司名 Basile Stone S.r.l.s.、`lilianaintonaco@gmail.com` 为已验证直联通道、Nola (NA) 地址、10-05 后无回信记录。
 - **未确认信息**：Liliana 个人手机号、公司官方总机、PEC 邮箱、社媒账号、`+39 347 938 6670` 与 `+39 081 1918 0506` 的真实性。

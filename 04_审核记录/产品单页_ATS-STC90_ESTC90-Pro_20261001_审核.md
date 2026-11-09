@@ -5,7 +5,7 @@
 > 1. `01_原始素材/产品发布素材/2026年9月27日/处理后/ATS-STC90/ATS-STC90_Scheda_Prodotto_IT-EN_20261001.pdf`
 > 2. `01_原始素材/产品发布素材/2026年9月27日/处理后/ATS-ESTC90-Pro/ATS-ESTC90-Pro_Scheda_Prodotto_IT-EN_20261001.pdf`
 > 审核方式：pdftotext 全文本层提取 + pdftoppm 150dpi 全页目视 + 300dpi 局部复核 + pdfinfo 元数据检查。只审不改。
-> 审核基准：用户白名单（数值）、`04_审核记录/联网核查记录_20261001.md`（意语术语）、`rules/project_rules.md` F1~F3、`rules/trade-doc_rules.md` R6~R9。
+> 审核基准：用户白名单（数值）、`04_审核记录/05_经营与发品/01_联网核查/联网核查记录_20261001.md`（意语术语）、`rules/project_rules.md` F1~F3、`rules/trade-doc_rules.md` R6~R9。
 
 ## 一、结论
 

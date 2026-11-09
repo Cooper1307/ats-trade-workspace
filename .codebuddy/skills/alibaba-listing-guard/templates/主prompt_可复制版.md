@@ -188,7 +188,7 @@
 | 网页版 AI / 其他工具 | 复制上面 ```text 代码块整段粘贴，再上传基准图 |
 | 只要某一阶段 | 复制主 prompt 后追加一句："本次只执行 S2 素材判定" |
 | 需要规则细则 | 再补粘贴对应 `references/` 文件内容 |
-| 需要复核定价规则本身 | 跑 `scripts/validate_price_rules.py --selftest`；扫存量在架价用 `--scan "03_distilled/data/ATS商品列表_清洗版.csv" --out "04_审核记录/定价规则存量扫描_20260929.md"` |
+| 需要复核定价规则本身 | 跑 `scripts/validate_price_rules.py --selftest`；扫存量在架价用 `--scan "03_distilled/data/ATS商品列表_清洗版.csv" --out "04_审核记录/02_审核/定价规则存量扫描_20260929.md"` |
 | 需要复核 FAQ 是否达标 | 跑 `scripts/audit_faq.py --faq "04_审核记录/xxx_FAQ.md" --category battery`；自检用 `--selftest` |
 
 > 规则来源存档：`01_原始素材/运营资料/`（卖点规则 20260904、产品名称填写要求 20260922、CBD15C 定价方法论 20260904）。

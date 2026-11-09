@@ -10,7 +10,7 @@ alibaba-listing-guard / 存量在架价合规化（E1.2 形态 + E1.3 文化红�
   python update_prices.py --csv "03_distilled/data/ATS商品列表_清洗版.csv" \
       --out-csv "03_distilled/data/ATS商品列表_价格合规版_20260929.csv" \
       --out-json "03_distilled/data/ATS商品列表_价格合规版_20260929.json" \
-      --out-md "04_审核记录/价格合规化变更审计_20260929.md"
+      --out-md "04_审核记录/02_审核/价格合规化变更审计_20260929.md"
 
 口径（三条，全部显式写在输出文件与审计报告里）:
   1. 形态统一：全表统一走「美分精算价」形态（两位非零美分取自 E1.8 美分池），

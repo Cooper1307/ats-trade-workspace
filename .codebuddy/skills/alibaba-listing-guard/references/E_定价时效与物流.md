@@ -207,7 +207,7 @@ $$
 
 ```bash
 python .codebuddy/skills/alibaba-listing-guard/scripts/validate_price_rules.py --selftest
-python .codebuddy/skills/alibaba-listing-guard/scripts/validate_price_rules.py --scan "03_distilled/data/ATS商品列表_清洗版.csv" --out "04_审核记录/定价规则存量扫描_20260929.md"
+python .codebuddy/skills/alibaba-listing-guard/scripts/validate_price_rules.py --scan "03_distilled/data/ATS商品列表_清洗版.csv" --out "04_审核记录/02_审核/定价规则存量扫描_20260929.md"
 ```
 
 | 校验项 | 实测结果 |
@@ -266,7 +266,7 @@ python .codebuddy/skills/alibaba-listing-guard/scripts/validate_price_rules.py -
 
 **③ 变更约束**：任何改价须保持 E1.6 阶梯「量大价必低」不倒挂，且同一商品三档阶梯的形态（整数 / 美分）统一；**严禁为通过扫描而改动工厂成本真值**。
 
-**④ 证据文件**：`04_审核记录/定价规则存量扫描_20260929.md`（脚本自动生成，可复跑覆盖）。
+**④ 证据文件**：`04_审核记录/02_审核/定价规则存量扫描_20260929.md`（脚本自动生成，可复跑覆盖）。
 
 ## E2 · 时效核查（强制联网）
 
