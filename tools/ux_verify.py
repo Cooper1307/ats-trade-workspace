@@ -17,7 +17,9 @@ CBMD = os.path.join(ROOT, ".codebuddy", "CODEBUDDY.md")
 RULES = os.path.join(ROOT, ".codebuddy", "rules")
 ARCH = os.path.join(ROOT, "05_归档", "批次_20261105_根层散件收敛")
 
-ALLOW_FILES = {"AGENTS.md", "00_工作区导航.md", ".gitignore", ".ai-memory.toml"}
+# 白名单：根层允许放着的文件。新加 00_目录索引.md（2026-11-09）——用户要的全景索引，
+# 放根层最显眼处；gate1 仍要求根层文件必须全在白名单内，是登记不是放宽。
+ALLOW_FILES = {"AGENTS.md", "00_工作区导航.md", "00_目录索引.md", ".gitignore", ".ai-memory.toml"}
 results = []
 
 

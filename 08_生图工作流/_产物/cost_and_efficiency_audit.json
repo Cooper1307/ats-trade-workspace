@@ -1,0 +1,35 @@
+{
+  "execution_date": "2026-09-25",
+  "sample_run": {
+    "sku": "MHL-500",
+    "product_name": "Hydraulic Scissor Lift Table",
+    "duration_seconds": 0.414,
+    "tokens_consumed": 0,
+    "api_cost_usd": 0.0,
+    "images": {
+      "slot1_hero": "D:/MyData/projects/01-活跃项目/07_外贸业务/08_生图工作流/output_showcase\\MHL-500\\MHL-500_01_Hero.jpg",
+      "slot2_scene": "D:/MyData/projects/01-活跃项目/07_外贸业务/08_生图工作流/output_showcase\\MHL-500\\MHL-500_02_Scene.jpg",
+      "slot3_dimension": "D:/MyData/projects/01-活跃项目/07_外贸业务/08_生图工作流/output_showcase\\MHL-500\\MHL-500_03_Dimension.jpg",
+      "slot4_anatomy": "D:/MyData/projects/01-活跃项目/07_外贸业务/08_生图工作流/output_showcase\\MHL-500\\MHL-500_04_Anatomy.jpg",
+      "slot5_spectable": "D:/MyData/projects/01-活跃项目/07_外贸业务/08_生图工作流/output_showcase\\MHL-500\\MHL-500_05_SpecTable.jpg"
+    }
+  },
+  "single_sku_benchmark": {
+    "local_pipeline_cost_usd": 0.0,
+    "cloud_ai_api_cost_usd": 0.26,
+    "local_duration_seconds": 0.414,
+    "cloud_duration_seconds": 75.0,
+    "token_consumption": 0,
+    "text_drift_error_rate": "0.0% (Deterministic Vector Render)"
+  },
+  "full_catalog_1133_projection": {
+    "total_skus": 1133,
+    "total_images_generated": 5665,
+    "cloud_ai_total_cost_usd": 294.58,
+    "cloud_ai_total_cost_cny": 2135.7,
+    "local_pipeline_total_cost_usd": 0.0,
+    "net_cost_saved_cny": 2135.7,
+    "estimated_local_batch_time_hours": 0.13,
+    "estimated_manual_ppt_time_hours": 1416.2
+  }
+}
