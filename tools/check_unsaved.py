@@ -34,21 +34,28 @@ BUSY = (
     "03_distilled/02_客户档案.md",
     "03_distilled/ATS业务交接档案/02_",
     ".codebuddy/automations/",
-    "06_Prompt/00_索引.md",
+    "设计文件/00_索引.md",
     "11_单据/Ascender/06_情报梳理/00_索引_情报梳理.md",
     ".codebuddy/plans/",
 )
 
 
 def changed_but_not_saved():
+    """返回 (改了没存的, 删了没存的) 两组。
+
+    2026-11-09 补「删了没存」：上一批 5 个技能文件被磁盘删除后，这工具没抓到
+    （当时只认 M 态）。删除和改动一样都是「没存到云端」，漏了就是活没干完。
+    """
     q = subprocess.run(["git", "-c", "core.quotepath=false", "status", "--porcelain"],
                        cwd=ROOT, capture_output=True, text=True)
-    out = []
+    modified, deleted = [], []
     for line in (q.stdout or "").splitlines():
-        # 只取「已跟踪、工作区改过」的；?? 是新文件，不在这管
-        if line.startswith(" M") or line.startswith("M ") or line.startswith("MM"):
-            out.append(line[3:].strip().strip('"'))
-    return sorted(out)
+        code, path = line[:2], line[3:].strip().strip('"')
+        if code in (" M", "M ", "MM"):
+            modified.append(path)
+        elif code in (" D", "D ", "MD"):
+            deleted.append(path)
+    return sorted(modified), sorted(deleted)
 
 
 def split(files):
@@ -60,13 +67,16 @@ def split(files):
 
 
 def main():
-    files = changed_but_not_saved()
+    files, deleted = changed_but_not_saved()
     busy, other = split(files)
+    dbusy, dother = split(deleted)
 
     if "--json" in sys.argv:
-        print(json.dumps({"all": files, "busy": busy, "other": other},
+        print(json.dumps({"all": files, "busy": busy, "other": other,
+                          "deleted": deleted, "deleted_busy": dbusy,
+                          "deleted_other": dother},
                          ensure_ascii=False, indent=2))
-        return 1 if other else 0
+        return 1 if (other or dother) else 0
 
     print("改了还没存到云端的：%d 个" % len(files))
     if busy:
@@ -88,7 +98,18 @@ def main():
         print("  没有改了没存的文件，干净。")
     else:
         print("  除上面那些，没有别的漏存。")
-    return 1 if other else 0
+    if deleted:
+        print("\n删了还没存到云端的：%d 个（删除也要提交才算收尾）" % len(deleted))
+        for f in (dother or dbusy)[:8]:
+            print("    · " + f)
+        if len(deleted) > 8:
+            print("    … 还有 %d 个" % (len(deleted) - 8))
+        if dother:
+            print("  下一步：确认是有意删的，逐个提交删除——")
+            print("    git -c core.quotepath=false add -u -- <文件路径>")
+        else:
+            print("  （都在别的会话在写的目录里，先别动）")
+    return 1 if (other or dother) else 0
 
 
 if __name__ == "__main__":

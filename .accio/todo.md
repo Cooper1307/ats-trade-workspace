@@ -103,7 +103,7 @@
 > 依据：微信「ATS Trading max tan」与 Max（谭总）2026-10-29~30 讨论 + whois 原文（Verisign RDAP / 阿里云 RDAP 交叉核实）
 > 照录与复核原件：`00_Inbox/20261030_微信_与Max讨论独立站与AI应用_照录与复核.md`
 > 原图（只读）：`00_Inbox/20261030_微信_与Max讨论独立站与AI应用_图1_域名whois.png`、`…图2_AI与沟通边界.png`
-> 交接件基线：`00_Inbox/_历史_独立站交接件/20261029_ATS独立站_atsglobalparts_甲方交接件_v3.md`
+> 交接件基线：`00_Inbox/02_主题照录/Max_独立站与AI/_历史_独立站交接件/20261029_ATS独立站_atsglobalparts_甲方交接件_v3.md`
 
 ### 一、域名与账号归属（P0，独立站上线硬阻塞）
 
