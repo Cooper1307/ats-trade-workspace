@@ -1,6 +1,6 @@
 # ATS-SR 展示架上架方案 v1（执行草案）
 
-> 来源：Google AI Studio 历史对话导出归档包 `00_Inbox/GoogleAIStudio_20261007/Google AI Studio/三德展示架_ATS-SR上架方案_v1.md`
+> 来源：Google AI Studio 历史对话导出归档包 `01_原始素材/20261007_GoogleAIStudio导出/Google AI Studio/三德展示架_ATS-SR上架方案_v1.md`
 > 原文件日期：2026-10-04 ｜ 主体：ATS International Trading ｜ 品牌/属地：ATS / Hubei, China
 > 落盘日期：2026-10-07（从归档包提取，原文逐字照录，未改写）
 > 配套：改图指令见 `三德展示架_素材核验与改图指令_v1.md`（归档树 `ats-sr\`）——**该文件未在本次归档包中，待补**

@@ -167,7 +167,7 @@ v1.0 时代断言 E01 是「必须单页」。v1.1 内容量（3 条明细含完
 | `11_单据/_qc/DS_20261019/assertions.md` | 生成脚本断言报告（21 + 21 + 10 全过） |
 | `11_单据/_qc/DS_20261019/side_by_side_vs_FM04.md` / `.png` | 与 FM04 四轴并排比对 |
 | `11_单据/_qc/DS_20261019/{QUOTE,PI}_*.png` | 目检图（整页 + 页眉 / 明细 / 签署区） |
-| `04_审核记录/DS_DriveWheel_20261019_回归审核_自跑清单.md` | 自跑 46 项明细清单 |
+| `11_单据/DS_CarWash/06_审核记录/DS_DriveWheel_20261019_回归审核_自跑清单.md` | 自跑 46 项明细清单 |
 | `tools/{gen_ds_drivewheel_docs,audit_ds_docs,qc_side_by_side}.py` | 生成+断言 / 自跑审核 / 并排比对 |
 
 ## 十、审核纪律声明
