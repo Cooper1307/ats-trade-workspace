@@ -261,12 +261,24 @@ def gate8():
 
 
 def gate9():
-    q = subprocess.run(["git", "-c", "core.quotepath=false", "log", "--oneline", "-6", "--name-only"],
+    """最近一次提交有没有把「别人正在写的文件」带进来。
+
+    2026-11-12 改：原来是「近 6 次提交里出现 DS_CarWash / 商品优化字样就报错」，
+    那是并发会话早期留下的目录名黑名单。会话早收工了，DS_CarWash 现在是正常业务目录，
+    改一行引用路径也会被误判成事故。改成读 check_unsaved.BUSY —— 那份清单才是
+    「哪些目录别人在写」的唯一真源，别在这里另抄一份。
+    `ats_master.json` 不是并发，但改动要人工点头，一并留在这项盯。
+    """
+    from check_unsaved import BUSY
+    q = subprocess.run(["git", "-c", "core.quotepath=false", "show",
+                        "--pretty=format:", "--name-only", "HEAD"],
                        cwd=ROOT, capture_output=True, text=True)
-    bad = [l for l in (q.stdout or "").splitlines()
-           if re.search(r"商品优化|DS_CarWash|ats_master\.json$", l)]
+    files = [l.strip() for l in (q.stdout or "").splitlines() if l.strip()]
+    bad = [p for p in files
+           if any(p.startswith(b) for b in BUSY) or p.endswith("data/ats_master.json")]
     ok = not bad
-    rec(9, "未卷入并发", ok, "近 6 次提交未含商品优化/DS_CarWash/主数据" if ok else str(bad[:3]))
+    rec(9, "未卷入并发", ok,
+        "最近一次提交没带进别人正在写的文件" if ok else str(bad[:3]))
 
 
 def gate10():

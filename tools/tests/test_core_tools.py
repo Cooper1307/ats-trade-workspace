@@ -187,6 +187,34 @@ class TestGate4(unittest.TestCase):
         self.assertIn("⑧件数", src)
 
 
+class TestGate9(unittest.TestCase):
+    """「没卷入并发」不能用目录名黑名单，要读共用的 BUSY 清单。"""
+
+    def test_no_hardcoded_blacklist(self):
+        src = open(os.path.join(TOOLS, "ux_verify.py"), encoding="utf-8").read()
+        i = src.find("def gate9():")
+        j = src.find("def gate10():", i)
+        body = src[i:j]
+        # 只看可执行代码；注释里记「为什么改」提到旧目录名不算黑名单
+        import re
+        code = re.sub(r'""".*?"""', "", body, flags=re.S)
+        code = "\n".join(l for l in code.splitlines()
+                         if not l.strip().startswith("#"))
+        self.assertNotIn("DS_CarWash", code)
+        self.assertNotIn("商品优化|", code)
+
+    def test_uses_shared_busy_list(self):
+        src = open(os.path.join(TOOLS, "ux_verify.py"), encoding="utf-8").read()
+        i = src.find("def gate9():")
+        j = src.find("def gate10():", i)
+        self.assertIn("from check_unsaved import BUSY", src[i:j])
+
+    def test_busy_has_no_ds_carwash_audit_file(self):
+        # 这个目录不再属于并发范围，正常改引用不该被判成事故
+        self.assertFalse(any(
+            "11_单据/DS_CarWash/06_审核记录/" in b for b in check_unsaved.BUSY))
+
+
 class TestCheckUnsaved(unittest.TestCase):
     """查漏存：改了和删了要分开报。"""
 
