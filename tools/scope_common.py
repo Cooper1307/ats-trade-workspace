@@ -37,12 +37,41 @@ GOVERNANCE_MARKS = (
     "04_审核记录/引用存在性体检_", "04_审核记录/引用断链体检_",
     "04_审核记录/文件名体检_",
     "04_审核记录/03_报告与方案/整理_",  # 整理报告搬进 03_报告与方案 后，前缀多了中间层
+    # 2026-11-12 补：同样的报告搬进子目录后，名字前缀仍是「方案_ / 报告_」，
+    # 老规则只认根层 `04_审核记录/方案_`，漏判成「要跟着改」。
+    "04_审核记录/03_报告与方案/方案_", "04_审核记录/03_报告与方案/报告_",
 )
 
 
 def is_governance(rel):
     """是不是整理/体检类报告（只在分类提示里用，不影响检查判定）。"""
     return any(m in str(rel).replace("\\", "/") for m in GOVERNANCE_MARKS)
+
+
+# 断链分类用的排除标记（2026-11-12 收进来，不再散在各个一次性脚本里）。
+# 名录快照、照录件、状态基线里提到旧文件名是「当时的记录」。
+# 注意：这只给 P7 断链分类用，不并入 HISTORY_MARKS——
+# pollution_scan 的 P7 判定口径保持不变，别把真断链也排掉。
+REFERENCE_SKIP_MARKS = (
+    # 名录快照：整份文件就是把全部文件名列一遍
+    "目录整理_", "改名_", "16_bilingual_glossary_kb.md",
+    "ATS_KB_Publish_", "_临时_kb",
+    # 状态基线与主数据
+    "shop_status_", "data/ats_master.json",
+    # 存档与备份
+    "todo_archive.md", "CHANGELOG_archive.md", "AGENTS.full.md",
+    "00_索引_存档.md",
+    # 当年的一次性体检脚本与归档脚本
+    "tools/refcheck_", "tools/01_一次性脚本/", "tools/_archive/",
+)
+
+
+def is_reference_skip(rel):
+    """这条引用方要不要跳过（只给断链分类用，不影响 P7 判定）。"""
+    p = str(rel).replace("\\", "/")
+    return (is_history(p) or is_redline(p) or is_governance(p)
+            or any(m in p for m in REFERENCE_SKIP_MARKS))
+
 
 # 红线区：这些目录和清单里的东西一律不动，连「要不要改」都不用问
 REDLINE_MARKS = (

@@ -109,7 +109,7 @@ DUP_MARKERS = ("交办件存证", "逐字照录", "变更摘要（Version Histor
 
 
 def gate4():
-    """开局自动读进来的内容：六项断言（2026-11-08 扩为预算制）。
+    """开局自动读进来的内容：八项断言（2026-11-12 补两条防反弹）。
 
     原来的「常驻 ≤30KB」在不删规则正文的前提下做不到——三份正文就是 50KB。
     2026-11-08 把两份归档清单搬出 rules/ 后实测 53.6KB，这是硬底：
@@ -121,8 +121,11 @@ def gate4():
       ④ persona 核心段 11 项运行约束标题全在
       ⑤ rules/ 里不出现归档清单（`_` 开头的 .md）
       ⑥ 工具默认输出 ≤12 行（防明细又长回来）
-    第 6 条在批四把 pollution_scan 改成默认摘要后接入。
-    """
+      ⑦ 接手要读 ≤35KB（2026-11-12 补：原来 token_budget 报超预算、这里却全绿）
+      ⑧ 件数没回弹、tools 根层无 `_` 前缀脚本（2026-11-12 补）
+      第 6 条在批四把 pollution_scan 改成默认摘要后接入。
+      ⑦⑧ 都在进程内 import 调用，不起子进程（起一次要多花近 2 秒）。
+      """
     cb_lines = n_lines(CBMD)
     cb_kb = kb(CBMD)
     mds = [f for f in os.listdir(RULES) if f.endswith(".md")]
@@ -166,14 +169,39 @@ def gate4():
     a4 = not missing_kw
     a5 = not archive_left
     a6 = brief
-    ok = a1 and a2 and a3 and a4 and a5 and a6
+
+    # ⑦⑧ 进程内调用，不另起子进程
+    from token_budget import measure as tb_measure, LIMIT_HANDOVER_KB
+    try:
+        handover = tb_measure()["handover_kb"]
+        a7 = handover <= LIMIT_HANDOVER_KB
+    except (OSError, ValueError, KeyError):
+        handover, a7 = -1, False
+    from folder_budget import measure as fb_measure, temp_growth, load_snapshot
+    try:
+        fb = fb_measure()
+        tg = temp_growth()
+        snap = load_snapshot()
+        no_drop = (snap is None) or fb["ok_count"] >= snap.get("ok_count", 0)
+        a8 = no_drop and not tg["underscore_scripts"]
+        fb_note = f"{fb['ok_count']} 间达标"
+        if not no_drop:
+            fb_note += f"（上次 {snap.get('ok_count', '?')}，掉了）"
+        if tg["underscore_scripts"]:
+            fb_note += f"，{len(tg['underscore_scripts'])} 个 `_` 脚本待归档"
+    except (OSError, ValueError, KeyError):
+        a8, fb_note = False, "件数检查没跑起来"
+
+    ok = a1 and a2 and a3 and a4 and a5 and a6 and a7 and a8
     rec(4, "上下文体积", ok,
         f"①CODEBUDDY {cb_lines} 行{'✅' if a1 else '❌'} "
         f"②无逐字重复{'✅' if a2 else '❌' + str(dup_hits)} "
         f"③常驻 {resident:.1f}KB{'✅' if a3 else '❌'}（≤55） "
         f"④约束关键词{'✅' if a4 else '❌缺' + str(missing_kw)} "
         f"⑤归档件已搬出{'✅' if a5 else '❌ ' + str(archive_left)} "
-        f"⑥工具默认给结论{'✅' if a6 else '❌ 明细又被默认打印了'}")
+        f"⑥工具默认给结论{'✅' if a6 else '❌ 明细又被默认打印了'} "
+        f"⑦接手 {handover:.1f}KB{'✅' if a7 else '❌'}（≤{LIMIT_HANDOVER_KB}） "
+        f"⑧件数{'✅' if a8 else '❌'}（{fb_note}）")
 
 
 def gate5():

@@ -7,10 +7,13 @@ import sys
 
 sys.stdout = io.TextIOWrapper(sys.stdout.buffer, encoding="utf-8")
 
-BASE = "D:\\MyData\\projects\\01-活跃项目\\07_外贸业务"
-KB = os.path.join(BASE, "09_阿里后台AI知识库") if False else os.path.join(BASE, "09_阿里后台AI知识库")
+# 工作区路径集中放在 tools/paths_common.py，换机器不用改这里。
+sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+from paths_common import (ROOT as BASE, ARCHIVE_SUPERSEDED_DIR as ARCH,
+                          ARCHIVE_SUPERSEDED_MAP as MP_PATH)
+
+KB = os.path.join(BASE, "09_阿里后台AI知识库")
 DEST = os.path.join(KB, "单篇Word_20261104")
-ARCH = os.path.join(BASE, "05_归档", "批次_20261104_旧对外件停用归档")
 APPLY = "--apply" in sys.argv
 
 
@@ -106,7 +109,7 @@ for s, d in plan:
     log.append((s, d))
 
 after = count_files(BASE)
-mp = os.path.join(BASE, "04_审核记录", "_临时_旧对外件归档对照_20261104.tsv")
+mp = MP_PATH
 with open(mp, "w", encoding="utf-8") as fh:
     fh.write("原路径\t归档路径\n")
     for a, c in log:

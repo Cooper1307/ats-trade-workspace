@@ -71,6 +71,24 @@ def main():
     busy, other = split(files)
     dbusy, dother = split(deleted)
 
+    # 长期未收尾：只在 --stale 时看，默认输出一行不加。
+    # 天数用文件最后写入时间估（Git 不记「改动发生时间」），删除态没有磁盘文件，如实说估不了。
+    if "--stale" in sys.argv:
+        import time
+        rows = []
+        for f in files:
+            p = os.path.join(ROOT, f.replace("/", os.sep))
+            if os.path.isfile(p):
+                rows.append(((time.time() - os.path.getmtime(p)) / 86400, f))
+        rows.sort(reverse=True)
+        print("改动停得最久的（按文件最后写入时间估）：")
+        for days, f in rows[:6]:
+            print("  %3.0f 天  %s" % (days, f))
+        if deleted:
+            print("  另有 %d 个删除态文件，磁盘上已无，天数估不了" % len(deleted))
+        print("  下一步：看是不是半完成的改名；别替别的会话收尾。")
+        return 0
+
     if "--json" in sys.argv:
         print(json.dumps({"all": files, "busy": busy, "other": other,
                           "deleted": deleted, "deleted_busy": dbusy,

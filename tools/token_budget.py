@@ -63,9 +63,20 @@ def measure():
 
 def main():
     d = measure()
+    if "--check" in sys.argv:
+        over = d["startup_kb"] > LIMIT_STARTUP_KB or d["handover_kb"] > LIMIT_HANDOVER_KB
+        if over:
+            print(f"[token-guard] WARN 超预算：开局 {d['startup_kb']:.1f}/{LIMIT_STARTUP_KB}KB，"
+                  f"接手 {d['handover_kb']:.1f}/{LIMIT_HANDOVER_KB}KB")
+        else:
+            print(f"[token-guard] OK 开局 {d['startup_kb']:.1f}/{LIMIT_STARTUP_KB}KB，"
+                  f"接手 {d['handover_kb']:.1f}/{LIMIT_HANDOVER_KB}KB")
+        return 1 if over else 0
     if "--json" in sys.argv:
         print(json.dumps(d, ensure_ascii=False, indent=2))
-        return 0 if d["startup_kb"] <= LIMIT_STARTUP_KB else 1
+        # 返回码和 --check 一个口径：开局、接手任一超了都算超
+        over = d["startup_kb"] > LIMIT_STARTUP_KB or d["handover_kb"] > LIMIT_HANDOVER_KB
+        return 1 if over else 0
 
     prev = None
     if os.path.isfile(SNAPSHOT):

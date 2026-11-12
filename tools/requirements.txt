@@ -1,0 +1,34 @@
+# 工作区脚本用到的第三方库（2026-11-12 实测，Python 3.13.5）
+#
+# 用法：python -m pip install -r tools/requirements.txt
+# 说明见 tools/ENVIRONMENT.md。版本号来自本机实测，不是猜的。
+# 核心检查工具（ux_verify / who_mentions / inbox_check / config_sync /
+# skills_sync / token_budget / folder_budget / check_unsaved / scope_common）
+# 只用标准库，不装这些也能跑。
+
+# ── 图片线（tools/05_图片视频、生图工作流）──
+Pillow==12.3.0
+numpy==2.2.6
+opencv-python-headless==5.0.0.93   # 提供 cv2；本机装的是 headless 版，别写成 opencv-python
+
+# ── 表格与单据线（tools/07_知识库与表格、审计发票脚本）──
+openpyxl==3.1.5
+xlrd==2.0.2
+xlwt==1.3.0
+xlutils==2.0.0
+olefile==0.47
+
+# ── 文档与 PDF 线（手册、说明书、规格页）──
+reportlab==5.0.1
+PyMuPDF==1.26.4                    # 同时提供 fitz 与 pymupdf 两种 import
+python-docx==1.2.0
+
+# ── 图纸线（tools/06_CAD与图纸、libredwg 相关）──
+ezdxf==1.4.5
+
+# ── 抓取线 ──
+requests==2.32.4
+
+# ── 当前没装、需要时才装 ──
+# scrapling：tools/05_图片视频/source_1106_dir12.py 等 6 处引用，本机查不到。
+# 这几个抓取脚本现在跑不起来；要用先单独装，别为了它把整份清单卡住。
