@@ -67,7 +67,9 @@ function stripToggle(target,btn){
   if(i)i.className='fa-solid '+(hid?'fa-chevron-down':'fa-chevron-up');
 }
 function maybeFetchRates(){
-  const u=S.rates&&S.rates.updated;
+  const r=S.rates||{};
+  const u=r.updated;
+  if(r.official&&r.dataDate&&String(r.dataDate).slice(0,10)===todayStr())return;  // 今日官方中间价已取到，不必重复打代理
   let stale=true;
   if(u){try{stale=(Date.now()-new Date(u.replace(/-/g,'/')).getTime())>6*3600*1000}catch(e){stale=true}}
   if(stale&&navigator.onLine!==false)fetchRates();

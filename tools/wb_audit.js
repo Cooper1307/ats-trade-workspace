@@ -8,8 +8,13 @@
  *   node tools/wb_audit.js "07_工作台" --baseline "07_工作台/index.html.bak-20260922"
  *                                                                        # 与旧版文件对比（函数/处理函数/CSS 类丢失检查）
  *   node tools/wb_audit.js "07_工作台" --baseline-git "HEAD~1:07_工作台/index.html"
- *                                                                        # 换机器/无 .bak 时，从 git 历史取基线
+ *                                                                        # 从 git 历史取基线（需该版本已入库）
+ *   node tools/wb_audit.js "07_工作台" --baseline "07_工作台/index.html.bak-20260922" ^
+ *          --write-baseline "07_工作台/wb_baseline_20260922.json"
+ *                                                                        # 从基线 HTML 生成随 Git 入库的契约快照
+ *   node tools/wb_audit.js "07_工作台"                                   # 自动回退到同目录 wb_baseline_20260922.json
  *
+ * H 段基线优先级：--baseline / --baseline-git 指定的 HTML → 同目录契约快照 → 都没有则 P() 硬失败（禁止静默跳过）。
  * 检查项：
  *   A 语法      —— 每个 JS 单元单独做语法解析
  *   B 接线      —— data-act/chg/inp 是否都有处理函数；页签是否都有渲染函数
@@ -32,6 +37,8 @@ const target = argv.find(a => !a.startsWith('--'));
 const baselineArg = argv.includes('--baseline') ? argv[argv.indexOf('--baseline') + 1] : null;
 // --baseline-git <rev>:<path>：从 git 历史取基线（换机器、没有 .bak 文件时用，例 HEAD~1:07_工作台/index.html）
 const baselineGit = argv.includes('--baseline-git') ? argv[argv.indexOf('--baseline-git') + 1] : null;
+const writeBaseline = argv.includes('--write-baseline') ? argv[argv.indexOf('--write-baseline') + 1] : null;
+const baselineJsonArg = argv.includes('--baseline-json') ? argv[argv.indexOf('--baseline-json') + 1] : null;
 const full = argv.includes('--full');
 if (!target) { console.log('用法: node tools/wb_audit.js <工作台目录|index.html> [--full] [--baseline 旧版文件]'); process.exit(2); }
 
@@ -203,6 +210,44 @@ if (SEED) {
   if (usd > 7) P('  离线兜底美元汇率疑似过时（>7）');
 }
 
+/* ---------- F2 汇率主源门禁（2026-11-14 P1） ----------
+ * 只加独立硬断言，不改 D/G 启发式告警，避免动态类名误报被升级为阻断。 */
+console.log('\n=== F2 汇率主源门禁 ===');
+{
+  const fxSrc = units.filter(u => /fx\.js$/.test(u.name)).map(u => u.code).join('\n');
+  const gate = (ok, msg) => { if (ok) OK(msg); else P('  ' + msg); };
+  if (!fxSrc) P('  未找到 js/fx.js');
+  else {
+    gate(/const FX_LOCAL\s*=\s*'http:\/\/127\.0\.0\.1:8787\/fx\/latest'/.test(fxSrc),
+      '主源指向本机 CFETS 代理 127.0.0.1:8787/fx/latest');
+    const pLocal = fxSrc.indexOf('fetchJSON(FX_LOCAL');
+    const pThird = fxSrc.indexOf('https://open.er-api.com');
+    gate(pLocal >= 0 && pThird >= 0 && pLocal < pThird, '本机代理排在第三方源之前');
+    gate(/\[降级备用·非官方\]/.test(fxSrc), '第三方源显式标注「降级备用·非官方」');
+    gate(/official:true/.test(fxSrc) && /official:false/.test(fxSrc), '官方/非官方来源标志齐全');
+    gate(/\+raw\.USD>0/.test(fxSrc), '以 quotes.USD>0 判有效（不依赖 quotes.CNY）');
+    gate(/fetchJSON\(FX_LOCAL,1500\)/.test(fxSrc), '本机代理探测 1.5 秒快速失败');
+    gate(/SEED\.fxFallbackUnofficial/.test(fxSrc) || /unpublished/.test(fxSrc),
+      '官方未公布币种有「参考」标注链路');
+  }
+  if (html.indexOf('chinamoney.com.cn') < 0) P('  汇率区缺中国货币网官方入口');
+  else OK('  汇率区含中国货币网官方入口');
+  if (html.indexOf('boc.cn/sourcedb/whpj/') < 0) P('  汇率区缺中行现汇牌价口径提示');
+  else OK('  汇率区保留中行现汇牌价口径提示');
+  if (jsAll.indexOf('三套口径') < 0) P('  缺三套汇率口径不可混用的说明');
+  else OK('  含三套汇率口径不可混用的说明');
+  if (SEED) {
+    const d = SEED.fxFallbackDate || '';
+    const s = SEED.fxFallbackSource || '';
+    if (d && s.indexOf(d) >= 0) OK('  兜底日期与来源串一致（' + d + '）');
+    else P('  兜底日期与 fxFallbackSource 不一致');
+    const un = SEED.fxFallbackUnofficial || [];
+    const miss = un.filter(c => !(SEED.fxFallback || {})[c]);
+    if (miss.length) P('  官方未公布币种缺兜底值: ' + miss.join(', '));
+    else OK('  官方未公布 ' + un.length + ' 币种均保留离线兜底值');
+  }
+}
+
 /* ---------- I 跨文件重复声明（拆分结构高危项） ---------- */
 if (isSplit) {
   console.log('\n=== I 跨文件重复声明 ===');
@@ -228,8 +273,22 @@ if (isSplit) {
   if (dupWarn.length) WARN('  var/function 重复定义（后者覆盖前者，确认是否有意）: ' + dupWarn.join('; '));
 }
 
-/* ---------- 基线来源解析：本地文件 或 git 历史 ---------- */
+/* ---------- 基线契约：从 HTML 提取 / 从随 Git 入库的 JSON 快照读取 ----------
+ * 背景：index.html.bak-20260922 是 153KB 本地文件且不在 Git 里（实测 git show HEAD: 报 not in HEAD）。
+ * 换机器后 --baseline 会静默跳过 H 段、--baseline-git 失败也只是 console.log，审校仍报「全部通过」= 假绿。
+ * 解法：把「函数/处理函数/CSS 类/原本没被调用的函数」清单固化成小 JSON 随仓库走；
+ *       三级回退：显式 HTML → 契约快照 → 都没有则 P() 硬失败，绝不静默跳过。 */
+function contractFromHtml(bHtml){
+  const bJss = [...bHtml.matchAll(/<script(?![^>]*\bsrc=)[^>]*>([\s\S]*?)<\/script>/g)].map(m => m[1]).join('\n;\n');
+  const functions = [...new Set([...bJss.matchAll(/function ([A-Za-z0-9_$]+)\s*\(/g)].map(m => m[1]))];
+  const actions = [...new Set([...bJss.matchAll(/ACTIONS\['([^']+)'\]\s*=/g)].map(m => m[1]))];
+  const bCss = (bHtml.match(/<style>([\s\S]*?)<\/style>/) || [, ''])[1];
+  const cssClasses = [...new Set([...bCss.matchAll(/\.([a-zA-Z][\w-]*)/g)].map(m => m[1]))];
+  const deadFunctions = functions.filter(f => (bJss.split(f).length - 1) <= 1);
+  return {functions, actions, cssClasses, deadFunctions};
+}
 let baselineFile = baselineArg, baselineTmp = null;
+let baselineHtml = null, baselineLabel = '';
 if (baselineGit) {
   let repoRoot = baseDir;
   for (let i = 0; i < 6 && !fs.existsSync(path.join(repoRoot, '.git')); i++) repoRoot = path.dirname(repoRoot);
@@ -239,21 +298,62 @@ if (baselineGit) {
     fs.writeFileSync(baselineTmp, buf);
     baselineFile = baselineTmp;
     console.log('\n基线取自 git 历史：' + baselineGit);
-  } catch (e) { console.log('\n!! 从 git 取基线失败：' + (e.message || e)); }
+  } catch (e) { console.log('\n!! 从 git 取基线失败：' + (e.message || e)); baselineFile = null; }
+}
+if (baselineFile && fs.existsSync(baselineFile)) {
+  baselineHtml = fs.readFileSync(baselineFile, 'utf8');
+  baselineLabel = baselineGit || path.basename(baselineFile);
+}
+
+/* 生成契约快照（一次性动作；把 .bak 的契约固化成可入库的小 JSON） */
+if (writeBaseline) {
+  if (!baselineHtml) P('  --write-baseline 需要可读取的基线 HTML（--baseline / --baseline-git）');
+  else {
+    const c = contractFromHtml(baselineHtml);
+    const crypto = require('crypto');
+    const payload = {
+      schema: 'ats-wb-baseline-v1',
+      source: baselineLabel,
+      source_md5: crypto.createHash('md5').update(baselineHtml).digest('hex'),
+      generated_at: new Date().toISOString().slice(0, 10),
+      generated_by: 'tools/wb_audit.js --write-baseline',
+      note: 'Baseline contract snapshot for H check when the .bak file is absent. Generated file: do not hand-edit; regenerate when the baseline is upgraded. See 00_索引.md.',
+      ...c
+    };
+    try {
+      fs.writeFileSync(writeBaseline, JSON.stringify(payload, null, 2) + '\n', 'utf8');
+      console.log('\n[OK] 已写出基线契约快照: ' + writeBaseline
+        + '（函数 ' + c.functions.length + ' / 处理函数 ' + c.actions.length
+        + ' / CSS 类 ' + c.cssClasses.length + ' / 原死函数 ' + c.deadFunctions.length + '）');
+    } catch (e) { P('  写出基线契约快照失败: ' + e.message); }
+  }
 }
 
 /* ---------- H 基线对比 ---------- */
-if (baselineFile && fs.existsSync(baselineFile)) {
-  console.log('\n=== H 与基线版本对比（' + (baselineGit || path.basename(baselineFile)) + '） ===');
-  const bHtml = fs.readFileSync(baselineFile, 'utf8');
-  const bJss = [...bHtml.matchAll(/<script(?![^>]*\bsrc=)[^>]*>([\s\S]*?)<\/script>/g)].map(m => m[1]).join('\n;\n');
-  const bFns = new Set([...bJss.matchAll(/function ([A-Za-z0-9_$]+)\s*\(/g)].map(m => m[1]));
+const snapshotPath = baselineJsonArg || path.join(baseDir, 'wb_baseline_20260922.json');
+let contract = null, contractFrom = '';
+if (baselineHtml) { contract = contractFromHtml(baselineHtml); contractFrom = baselineLabel + '（HTML 全文）'; }
+else if (fs.existsSync(snapshotPath)) {
+  try {
+    const j = JSON.parse(fs.readFileSync(snapshotPath, 'utf8'));
+    if (j && j.schema === 'ats-wb-baseline-v1' && Array.isArray(j.functions) && Array.isArray(j.actions) && Array.isArray(j.cssClasses)) {
+      contract = j; contractFrom = path.basename(snapshotPath) + '（契约快照）';
+    } else P('  契约快照 schema 或字段不合法: ' + snapshotPath);
+  } catch (e) { P('  契约快照解析失败: ' + e.message); }
+}
+if (!contract) {
+  P('  H 段无可用基线：--baseline / --baseline-git 均不可读，且找不到契约快照 ' + snapshotPath);
+  console.log('    → 换机器后请确认 wb_baseline_20260922.json 已随 Git 入库；禁止跳过基线对比。');
+} else {
+  console.log('\n=== H 与基线版本对比（' + contractFrom + '） ===');
+  const bFns = new Set(contract.functions);
   const cFns = new Set(fns);
   const lost = [...bFns].filter(f => !cFns.has(f));
-  const lostDead = lost.filter(f => (bJss.split(f).length - 1) <= 1);           // 基线里本来就没被调用的
-  const lostReal = lost.filter(f => lostDead.indexOf(f) < 0);
+  const deadSet = new Set(contract.deadFunctions || []);
+  const lostDead = lost.filter(f => deadSet.has(f));
+  const lostReal = lost.filter(f => !deadSet.has(f));
   const added = [...cFns].filter(f => !bFns.has(f));
-  const bActs = new Set([...bJss.matchAll(/ACTIONS\['([^']+)'\]\s*=/g)].map(m => m[1]));
+  const bActs = new Set(contract.actions);
   const cActs = new Set([...jsAll.matchAll(/ACTIONS\['([^']+)'\]\s*=/g)].map(m => m[1]));
   const lostAct = [...bActs].filter(a => !cActs.has(a));
   console.log('  基线函数 ' + bFns.size + ' 个 → 当前 ' + cFns.size + ' 个');
@@ -261,14 +361,12 @@ if (baselineFile && fs.existsSync(baselineFile)) {
   else OK('  无「在用函数」丢失' + (lostDead.length ? ('（少了 ' + lostDead.length + ' 个原本就没人调用的: ' + lostDead.join(', ') + '）') : ''));
   if (lostAct.length) P('  重构后丢失的处理函数: ' + lostAct.join(', ')); else OK('  无处理函数丢失');
   if (added.length) console.log('  新增函数 ' + added.length + ' 个: ' + (full ? added.join(', ') : added.slice(0, 15).join(', ') + (added.length > 15 ? ' …' : '')));
-  // CSS 类覆盖对比
-  const bCss = (bHtml.match(/<style>([\s\S]*?)<\/style>/) || [, ''])[1];
-  const bCssCls = new Set([...bCss.matchAll(/\.([a-zA-Z][\w-]*)/g)].map(m => m[1]));
+  const bCssCls = new Set(contract.cssClasses);
   const cCssCls = new Set([...cssAll.matchAll(/\.([a-zA-Z][\w-]*)/g)].map(m => m[1]));
   const lostCss = [...bCssCls].filter(c => !cCssCls.has(c));
   console.log('  基线 CSS 类 ' + bCssCls.size + ' 个 → 当前 ' + cCssCls.size + ' 个');
   if (lostCss.length) P('  样式表中丢失的类 ' + lostCss.length + ' 个: ' + lostCss.join(', ')); else OK('  无样式类丢失');
-} else if (baselineFile) console.log('\n（基线不存在，跳过 H：' + baselineFile + '）');
+}
 
 /* 清理 git 基线临时文件 */
 if (baselineTmp) { try { fs.unlinkSync(baselineTmp); } catch (e) {} }

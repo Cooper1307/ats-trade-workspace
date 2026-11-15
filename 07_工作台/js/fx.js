@@ -1,9 +1,14 @@
 'use strict';
 /*
- * 汇率：三源自动降级（open.er-api → jsDelivr → frankfurter），失败降级为离线参考值
-
+ * 汇率三级：① 本机代理 → 中国货币网（CFETS）人民币汇率中间价【主源·官方】
+ *           ② 第三方公开接口【显式降级·非官方，界面标注】
+ *           ③ SEED.fxFallback 内置参考值【离线兜底】
+ *
+ * 主源需先启动 SOP_本地汇率代理启动_20261114.md 里的一键脚本（仅监听 127.0.0.1:8787）；
+ * 代理未启动时 1.5 秒快速失败，双击 index.html 仍可完整离线使用。
  * 内部统一口径：rates.quotes[X] = 1 单位 X 折人民币；手动微调优先级最高
  * ============================================================ */
+const FX_LOCAL='http://127.0.0.1:8787/fx/latest';
 function effRate(c){
   if(!c)return NaN;
   if(c==='CNY')return 1;
@@ -38,8 +43,13 @@ function renderFx(){
       up.innerHTML='<span class="b b-amber">非实时</span> 内置参考值（核对于 '+esc(SEED.fxFallbackDate||'-')+'）· 报价请以 <b>中国银行外汇牌价</b> 为准'
         +(S.rates.failInfo?'<span class="xs muted">（抓取失败：'+esc(S.rates.failInfo)+'）</span>':'');
     }else if(S.rates.updated){
-      up.innerHTML='数据日期 <b>'+esc(S.rates.dataDate||'未知')+'</b> · 来源 '+esc(S.rates.src||'-')+' · 抓取于 '+esc(S.rates.updated)
-        +'<span class="xs muted">（公开接口每日更新一次，盘中波动不代表成交价；对外报价请以银行现汇价或公司核算口径为准）</span>';
+      const badge=S.rates.official
+        ?'<span class="b b-green">官方中间价</span>'
+        :'<span class="b b-amber">降级备用 · 非官方</span>';
+      const un=(S.rates.unpublished||[]).length;
+      up.innerHTML=badge+' 数据日期 <b>'+esc(S.rates.dataDate||'未知')+'</b> · 来源 '+esc(S.rates.src||'-')+' · 抓取于 '+esc(S.rates.updated)
+        +(un?'<span class="xs muted">（官方未公布 '+un+' 个币种，沿用离线参考值，卡片标「参考」）</span>':'')
+        +'<span class="xs muted">（中间价 ≠ 银行现汇买卖价，盘中波动不代表成交价；对外报价请以中行现汇价或公司核算口径为准）</span>';
     }else{
       up.innerHTML='尚未获取，点「刷新」联网获取（离线也能用手动微调）';
     }
@@ -62,8 +72,9 @@ function renderFx(){
         dev=' <span class="b b-red" title="手动核算值与联网值偏差超过 2%，请确认是不是忘记更新公司口径">偏离联网 '+(Math.abs(mn-rt)/rt*100).toFixed(1)+'%</span>';
       }
     }
+    const isRef=!S.rates.offline&&(S.rates.unpublished||[]).indexOf(c)>=0;
     return '<div class="fcard" data-act="fx.use" data-code="'+c+'" title="点击用该币种打开换算器">'
-      +'<div class="f-code">'+c+' <span class="xs muted">'+esc(SEED.fxName[c]||'')+'</span>'+(isManual(c)?' <span class="b b-amber">手</span>':'')+dev+'</div>'
+      +'<div class="f-code">'+c+' <span class="xs muted">'+esc(SEED.fxName[c]||'')+'</span>'+(isManual(c)?' <span class="b b-amber">手</span>':'')+(isRef?' <span class="b b-gray" title="中国货币网未公布该币种中间价，沿用内置参考值（核对于 '+esc(SEED.fxFallbackDate||'-')+'）">参考</span>':'')+dev+'</div>'
       +'<div class="f-val num">'+fmtRate(v)+'</div>'
       +'<div class="f-sub">1 '+c+' = '+fmtRate(v)+' '+base+' '+delta+'</div>'
       +'</div>';
@@ -80,10 +91,50 @@ async function fetchJSON(url,ms){
   }finally{clearTimeout(t)}
 }
 let fxLoading=false;
+function finishFx(ok){
+  fxLoading=false;
+  const b=$('#btnFxRefresh');if(b)b.disabled=false;
+  return ok;
+}
+function applyFx(quotes,meta){
+  S.rates={quotes:quotes,src:meta.src,updated:nowStamp(),offline:false,
+    dataDate:meta.dataDate||'',official:!!meta.official,
+    unpublished:meta.unpublished||[],failInfo:meta.failInfo||''};
+  const t=todayStr();
+  const last=S.fxHistory.length?S.fxHistory[S.fxHistory.length-1]:null;
+  const snap=Object.assign({},quotes,{CNY:1});
+  if(!last||last.date!==t){S.fxHistory.push({date:t,rates:snap});if(S.fxHistory.length>60)S.fxHistory.shift()}
+  else last.rates=snap;
+  saveState();renderFx();
+  toast(meta.toast,'ok');
+}
 async function fetchRates(){
   if(fxLoading)return;
   fxLoading=true;
   const btn=$('#btnFxRefresh');if(btn)btn.disabled=true;
+  const errs=[];
+
+  /* ① 主源：本机代理 → 中国货币网（CFETS）人民币汇率中间价
+   *    代理只监听 127.0.0.1，未启动时 1.5 秒快速失败，不拖慢双击离线打开 */
+  try{
+    const j=await fetchJSON(FX_LOCAL,1500);
+    const raw=j&&j.quotes;
+    if(!raw||!(+raw.USD>0))throw new Error('响应缺少有效 USD 中间价');
+    const quotes=Object.assign({},SEED.fxFallback),official=[];
+    Object.keys(raw).forEach(k=>{
+      const c=k.toUpperCase(),v=+raw[k];
+      if(c==='CNY'||!isFinite(v)||v<=0)return;
+      quotes[c]=v;official.push(c);
+    });
+    if(official.length<5)throw new Error('有效币种不足 5 个');
+    const unpublished=SEED.fxAll.filter(c=>official.indexOf(c)<0);
+    applyFx(quotes,{src:(j.source||'中国货币网 chinamoney.com.cn (CFETS)')+' · 本机代理',
+      dataDate:j.dataDate||'',official:true,unpublished:unpublished,
+      toast:'汇率已更新（中国货币网官方中间价）'});
+    return finishFx(true);
+  }catch(e){errs.push('本机代理：'+((e&&e.message)||e))}
+
+  /* ② 显式降级：第三方公开接口，界面会标「非官方」，不得当主源用 */
   const sources=[
     {name:'open.er-api',url:'https://open.er-api.com/v6/latest/USD',pick:j=>j&&j.rates?j.rates:null,
      date:j=>{try{return todayStr(new Date(j.time_last_update_utc))}catch(e){return ''}}},
@@ -92,7 +143,6 @@ async function fetchRates(){
     {name:'frankfurter.dev（欧洲央行）',url:'https://api.frankfurter.dev/v1/latest?base=USD',pick:j=>j&&j.rates?j.rates:null,date:j=>j&&j.date?j.date:''},
     {name:'frankfurter.app（欧洲央行）',url:'https://api.frankfurter.app/latest?from=USD',pick:j=>j&&j.rates?j.rates:null,date:j=>j&&j.date?j.date:''}
   ];
-  const errs=[];
   for(let i=0;i<sources.length;i++){
     const src=sources[i];
     try{
@@ -105,26 +155,26 @@ async function fetchRates(){
       const quotes={};
       SEED.fxAll.forEach(c=>{if(R[c]&&R[c]>0)quotes[c]=R.CNY/R[c]});
       if(Object.keys(quotes).length<5)continue;
-      S.rates={quotes:quotes,src:src.name,updated:nowStamp(),offline:false,dataDate:(src.date?src.date(j):'')||'',failInfo:''};
-      const t=todayStr();
-      const last=S.fxHistory.length?S.fxHistory[S.fxHistory.length-1]:null;
-      const snap=Object.assign({},quotes,{CNY:1});
-      if(!last||last.date!==t){S.fxHistory.push({date:t,rates:snap});if(S.fxHistory.length>60)S.fxHistory.shift()}
-      else last.rates=snap;
-      saveState();renderFx();
-      toast('汇率已更新（'+esc(src.name)+'）','ok');
-      fxLoading=false;if(btn)btn.disabled=false;return true;
+      applyFx(quotes,{src:'[降级备用·非官方] '+src.name,
+        dataDate:(src.date?src.date(j):'')||'',official:false,unpublished:[],
+        failInfo:errs.join('；'),
+        toast:'本机代理未启动，已降级到第三方备用源（非官方口径）：'+esc(src.name)});
+      return finishFx(true);
     }catch(e){errs.push(src.name+'：'+((e&&e.message)||e))}
   }
+
+  /* ③ 离线兜底：全部失败仍保证双击可用 */
   S.rates.quotes=Object.assign({},SEED.fxFallback);
   S.rates.offline=true;
   S.rates.updated='';
   S.rates.src='内置参考值（核对于 '+(SEED.fxFallbackDate||'-')+'）';
   S.rates.dataDate=SEED.fxFallbackDate||'';
+  S.rates.official=false;
+  S.rates.unpublished=SEED.fxAll.slice();
   S.rates.failInfo=errs.join('；');
   saveState();renderFx();
-  toast('汇率抓取失败，已用内置参考值兜底（核对于 '+esc(SEED.fxFallbackDate||'-')+'）。<b>请勿直接用于对外报价</b>','warn');
-  fxLoading=false;if(btn)btn.disabled=false;return false;
+  toast('官方代理与备用源均不可用，已用内置参考值兜底（核对于 '+esc(SEED.fxFallbackDate||'-')+'）。<b>请勿直接用于对外报价</b>','warn');
+  return finishFx(false);
 }
 function fxOptionsHtml(sel){
   return ['CNY'].concat(SEED.fxAll).map(c=>'<option value="'+c+'" '+(c===sel?'selected':'')+'>'+c+' · '+esc(c==='CNY'?'人民币':(SEED.fxName[c]||''))+'</option>').join('');
@@ -172,7 +222,7 @@ ACTIONS['fx.manual']=()=>{
       +'<td class="xs muted">1 '+c+' = ? 人民币</td></tr>';
   }).join('');
   openModal({title:'手动微调汇率基准',size:'lg',
-    body:'<div class="infobox mb12">用途：公司按固定汇率核算报价时，把口径写死在这里（如 USD 填 6.70），界面会显示「手」标记并优先使用；<b>留空 = 跟随联网数据</b>。<br>注意：联网数据来自公开免费接口（每日更新一次），不等于银行实时成交价；对外报价请以中行现汇价或公司核算口径为准。</div>'
+    body:'<div class="infobox mb12">用途：公司按固定汇率核算报价时，把口径写死在这里（如 USD 填 6.70），界面会显示「手」标记并优先使用；<b>留空 = 跟随汇率区当前数据</b>。<br>注意：汇率区主源是中国货币网（CFETS）人民币汇率<b>中间价</b>，每个工作日 9:15 发布一次；代理未启动时会降级到第三方接口或使用内置参考值，界面都有标注。中间价不等于银行实时成交价；对外报价请以中行现汇价或公司核算口径为准。<br><b>三套口径别混用</b>：本区是工作台参考价，店铺快照里的汇率是台账价，成本折算另有公司固定汇率；三者用途不同，不互相覆盖。</div>'
       +'<div class="scrollx" style="max-height:46vh"><table class="tbl"><thead><tr><th>币种</th><th>手动值（1 外币 = ? 人民币）</th><th></th></tr></thead><tbody>'+rows+'</tbody></table></div>',
     foot:'<button class="btn" id="mrClear">全部恢复自动</button><button class="btn" data-mclose>取消</button><button class="btn primary" id="mrSave">保存</button>',
     onOpen:root=>{

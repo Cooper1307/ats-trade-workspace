@@ -1,0 +1,65 @@
+{
+  "snapshot_version": "20261114",
+  "snapshot_timestamp": "2026-11-14T20:55:40+08:00",
+  "data_cutoff_time": null,
+  "generation_note": "工作台 P0+P1 优化批次生成。店铺后台新截图未到位，本快照【不重新采集、不复制、不推算任何店铺指标数值】；所有指标沿用 shop_status_20261018.json（其 store_metrics 又继承自 shop_status_20260925.json，禁改）。本快照的定位是「快照链连续性 + 汇率口径合规」，不得当作 2026-11-14 的实测店铺数据使用。新增的 fx_basis 为 2026-11-14 联网实测值，来源见该节点。",
+  "data_status": "inherited_not_refreshed",
+  "store_info": {
+    "source": "shop_status_20261018.json (carried forward, 主体信息未变更)",
+    "store_name": "ATS International Trading",
+    "account_id": "cn1576111446nyhz",
+    "connector_id": "8f2d29ed9bbc",
+    "data_advisory_date": "2026-09-23"
+  },
+  "store_metrics": {
+    "source": "shop_status_20261018.json (carried forward, 未重采)",
+    "data_as_of": "2026-09-25 19:50:00",
+    "status": "inherited_not_refreshed",
+    "values": "见 source 文件。本快照不复写数值，避免把 2026-09-25 的继承值误标为 11 月实测值。",
+    "note": "star_rating / 商机赛道 / 交易赛道 / top_exposure_products_20260923 均沿用，未核实是否变化。"
+  },
+  "listings": {
+    "source": "shop_status_20261018.json (6 条，未复核)",
+    "status": "inherited_not_refreshed",
+    "values": "见 source 文件。本批次未复核后台在架状态、item_id、价格与主图进度，不新增也不修改条目。",
+    "redline": "只读禁改"
+  },
+  "recruitment_catalog": {
+    "source": "shop_status_20261018.json (carried forward, 未复核)",
+    "status": "inherited_not_refreshed",
+    "values": "见 source 文件。"
+  },
+  "fx_basis": {
+    "field": "台账基准汇率（内部记账口径，非对客报价）",
+    "usd_cny": 6.7152,
+    "type": "central_parity_latest",
+    "data_date": "2026-11-13 9:15",
+    "source": "中国货币网 chinamoney.com.cn (CFETS) 人民币汇率中间价",
+    "source_url": "https://www.chinamoney.com.cn/r/cms/www/chinamoney/data/fx/ccpr.json",
+    "reference_page": "https://www.chinamoney.com.cn/chinese/bkccpr/",
+    "verified_at": "2026-11-14",
+    "verification": "两种独立方式一致：fetch_ccpr.py 联网抓取与官方 ccpr.json 直取，均得 lastDate=2026-11-13 9:15、USD/CNY 6.7152、25 个货币对。",
+    "previous_basis": "shop_status_20261018.json generation_note 记 USD/CNY 6.7220 @ 2026-10-16 09:15 CFETS（历史值，不回改）。",
+    "three_rate_rule": "① 工作台参考价=CFETS 中间价（本节点）② 店铺快照台账价=本节点 ③ 成本折算固定 6.6（用户 2026-11-03 定，不进对客件）。三套口径禁止混用；对外报价以中行现汇价或公司核算口径为准。",
+    "scope_limit": "人民币中间价 ≠ 银行现汇买入/卖出价 ≠ 实时成交价；仅作内部记账与参考。"
+  },
+  "pending": [
+    {
+      "item": "店铺后台新截图 / 新导出的星等级、商机赛道、交易赛道指标",
+      "why": "现行主本 store_metrics 的 data_as_of 仍是 2026-09-25，距本快照 50 天",
+      "where": "放到 00_Inbox 后按 shop_status_YYYYMMDD.json 另起新快照，本文件不回改"
+    },
+    {
+      "item": "6 条 listings 的后台在架状态、item_id、price_verified 复核",
+      "why": "1018 版多条为 plan_ready_not_listed / docs_ready_not_submitted，状态可能已变",
+      "where": "同上，另起新快照"
+    },
+    {
+      "item": "工作台备份断档 40 天（最后一份 20261005_1516）",
+      "why": "客户/询盘/待办只存在浏览器 localStorage",
+      "where": "用户手动点「导出备份」→ 07_工作台/backup/ATS工作台备份_20261114_HHMM.json"
+    }
+  ],
+  "ledger_path": "04_审核记录/上架台账_在架与在途商品_20261018.md",
+  "baseline_redline": "shop_status_20260925.json 与 shop_status_20261018.json 均为只读基线，禁改；本文件只新增不覆盖。"
+}

@@ -23,6 +23,7 @@ function defaultState(){
   return {
     ver:1,
     settings:{theme:'light',base:'CNY',manual:{},notify:false,backupDir:'',
+      lastBackupAt:'',lastBackupVia:'',backupWarn:'',
       my:{name:'Cooper',company:'ATS INTERNATIONAL TRADING',email:'',phone:'',myTz:''}},
     cities:SEED.cities.map(c=>Object.assign({},c)),
     templates:SEED.templates.map(x=>Object.assign({},x)),
@@ -166,12 +167,19 @@ async function ensurePerm(h){
     return p==='granted';
   }catch(e){return false}
 }
+function markBackup(via){
+  S.settings.lastBackupAt=nowStamp();
+  S.settings.lastBackupVia=via;
+  saveState(1);
+  setTimeout(refreshBackupBadge,300);
+}
 async function writeBackup(h){
   const name=backupName();
   const fh=await h.getFileHandle(name,{create:true});
   const w=await fh.createWritable();
   await w.write(JSON.stringify(S,null,2));
   await w.close();
+  markBackup('dir');
   return name;
 }
 async function pickBackupDir(){
@@ -203,7 +211,8 @@ async function exportBackup(){
   }
   if(h){
     download(name,text,'application/json');
-    toast('未获得目录写入权限，已改为下载到浏览器下载夹','warn');
+    markBackup('download');
+    toast('未获得目录写入权限，已改为下载到浏览器下载夹 —— 记得手动移到 07_工作台/backup/','warn');
     return;
   }
   openModal({title:'导出备份到哪里？',size:'sm',
@@ -217,41 +226,59 @@ async function exportBackup(){
       if(b)b.onclick=function(){root.remove();pickBackupDir()};
       root.querySelector('#__dl').onclick=function(){
         root.remove();download(backupName(),text,'application/json');
+        markBackup('download');
         toast('已下载，请手动移动到 07_工作台/backup/','ok');
       };
     }});
 }
-/* ---- 备份新鲜度：读已授权备份目录里的文件名，算距今天数（顶栏提醒用） ---- */
+/* ---- 备份新鲜度：优先读已授权备份目录里的文件名；目录未授权/换浏览器时，
+        回退到 settings.lastBackupAt 时间戳，避免「提醒整个静默」---- */
 async function backupAgeDays(){
+  let latest='',source='';
   try{
     const h=await getBackupDirHandle();
-    if(!h)return null;                                   // 未授权目录 → 不提示
-    let p=await h.queryPermission({mode:'read'});
-    if(p!=='granted'){try{p=await h.queryPermission({mode:'readwrite'})}catch(e){}}
-    if(p!=='granted')return null;
-    let latest='';
-    for await (const pair of h.entries()){
-      const name=pair[0],entry=pair[1];
-      if(!entry||entry.kind!=='file')continue;
-      const m=/^ATS工作台备份_(\d{4})(\d{2})(\d{2})_/.exec(name);
-      if(!m)continue;
-      const ds=m[1]+'-'+m[2]+'-'+m[3];
-      if(ds>latest)latest=ds;
+    if(h){
+      let p=await h.queryPermission({mode:'read'});
+      if(p!=='granted'){try{p=await h.queryPermission({mode:'readwrite'})}catch(e){}}
+      if(p==='granted'){
+        for await (const pair of h.entries()){
+          const name=pair[0],entry=pair[1];
+          if(!entry||entry.kind!=='file')continue;
+          const m=/^ATS工作台备份_(\d{4})(\d{2})(\d{2})_/.exec(name);
+          if(!m)continue;
+          const ds=m[1]+'-'+m[2]+'-'+m[3];
+          if(ds>latest){latest=ds;source='dir'}
+        }
+      }
     }
-    if(!latest)return {days:null,date:''};
-    return {days:diffDays(latest,todayStr()),date:latest};
-  }catch(e){return null}
+  }catch(e){}
+  if(!latest&&S.settings.lastBackupAt){
+    latest=String(S.settings.lastBackupAt).slice(0,10);
+    source='stamp';
+  }
+  if(!latest)return {days:null,date:'',via:S.settings.lastBackupVia||'',source:'none'};
+  return {days:diffDays(latest,todayStr()),date:latest,via:S.settings.lastBackupVia||'',source:source};
 }
 async function refreshBackupBadge(){
   const btn=$('#btnExport');if(!btn)return;
-  const r=await backupAgeDays();if(!r)return;
-  if(r.days===null){btn.title='备份目录里还没有备份文件，点此导出第一份';return}
+  const r=await backupAgeDays();
+  if(!r)return;
+  const warnOnce=()=>{
+    if(S.settings.backupWarn===todayStr())return false;
+    S.settings.backupWarn=todayStr();saveState();return true;
+  };
+  if(r.days===null){
+    btn.style.borderColor='var(--warn)';
+    btn.title='还没有任何备份记录，点此导出第一份';
+    if(warnOnce())toast('⚠ 工作台还没有备份记录。数据只存在浏览器里，清缓存或换电脑就全没了 —— 点右上角「导出备份」存一份到 07_工作台/backup/','warn');
+    return;
+  }
   const stale=r.days>=7;
+  const viaTxt=r.via==='download'?'（上次是「仅下载」，请确认已手动移入 backup/）':'';
   btn.style.borderColor=stale?'var(--warn)':'';
   btn.title='上次备份：'+r.date+'（'+r.days+' 天前）'+(stale?' —— 建议现在补一份':'');
-  if(stale&&S.settings.backupWarn!==todayStr()){
-    S.settings.backupWarn=todayStr();saveState();
-    toast('⚠ 工作台数据已 '+r.days+' 天未备份（上次 '+esc(r.date)+'）。点右上角「导出备份」补一份 —— 浏览器缓存一清就全没了','warn');
+  if(stale&&warnOnce()){
+    toast('⚠ 工作台数据已 '+r.days+' 天未备份（上次 '+esc(r.date)+'）'+viaTxt+'。点右上角「导出备份」补一份 —— 浏览器缓存一清就全没了','warn');
   }
 }
 function importBackup(file){

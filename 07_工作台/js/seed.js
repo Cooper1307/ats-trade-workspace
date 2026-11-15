@@ -40,11 +40,17 @@ cities:[
 fxShow:['USD','EUR','GBP','JPY','AED','SAR','TRY','EGP','DZD','AUD','CAD','CHF','SGD','MYR'],
 fxAll:['USD','EUR','GBP','JPY','AED','SAR','TRY','EGP','DZD','AUD','CAD','CHF','SGD','MYR','INR','THB','VND','PHP','IDR','KRW','RUB','BRL','MXN','PLN','SEK','NZD','ZAR','NGN'],
 fxName:{USD:'美元',EUR:'欧元',GBP:'英镑',JPY:'日元',AED:'迪拉姆',SAR:'里亚尔',TRY:'里拉',EGP:'埃镑',DZD:'第纳尔',AUD:'澳元',CAD:'加元',CHF:'瑞郎',SGD:'新元',MYR:'马币',INR:'卢比',THB:'泰铢',VND:'越南盾',PHP:'比索',IDR:'印尼盾',KRW:'韩元',RUB:'卢布',BRL:'雷亚尔',MXN:'墨西哥比索',PLN:'兹罗提',SEK:'瑞典克朗',NZD:'新西兰元',ZAR:'兰特',NGN:'奈拉'},
-/* 离线参考值：1 外币 = X 人民币（仅当所有接口都抓不到时兜底，界面会显著标注"非实时"）
- * 最后核对：2026-09-22（来源 open.er-api UTC 00:02 更新；同日交叉核对：人民币中间价 6.7487、在岸约 6.6955）
- * ⚠ 这是"某一天"的静态快照，不是实时价；公开免费接口本身也是每天更新一次（UTC 00:00 前后） */
-fxFallbackDate:'2026-09-22',
-fxFallback:{USD:6.7102,EUR:7.6973,GBP:8.9739,JPY:0.042644,AED:1.8271,SAR:1.7894,TRY:0.137436,EGP:0.129221,DZD:0.050151,AUD:4.7782,CAD:4.7852,CHF:8.1681,SGD:5.2589,MYR:1.6459,INR:0.069990,THB:0.201764,VND:0.00025839,PHP:0.106810,IDR:0.00037612,KRW:0.0048779,RUB:0.079911,BRL:1.3077,MXN:0.389788,PLN:1.7699,SEK:0.682360,NZD:3.8351,ZAR:0.412994,NGN:0.0050426},
+/* 离线参考值：1 外币 = X 人民币（仅当官方代理与备用源都抓不到时兜底，界面显著标"非实时"）
+ * 核对：2026-11-13 9:15 中国货币网（CFETS）人民币汇率中间价，实测 25 个货币对；
+ *       fxAll 28 币种中 20 个有官方中间价，已按官方值刷新；
+ *       余 8 个（fxFallbackUnofficial）中国货币网未公布，沿用 2026-09-22 的 open.er-api 离线参考值，
+ *       界面在官方模式下会标「参考」，不得当成官方中间价用于对外报价。
+ * 三套口径别混用：① 工作台=官方中间价参考 ② shop_status 快照=台账基准 ③ 成本折算=公司固定汇率 6.6
+ * ⚠ 这是"某一天"的静态快照，不是实时价；人民币中间价 ≠ 银行现汇买卖价。 */
+fxFallbackDate:'2026-11-13',
+fxFallbackSource:'中国货币网 chinamoney.com.cn (CFETS) 人民币汇率中间价 2026-11-13 9:15',
+fxFallbackUnofficial:['EGP','DZD','INR','VND','PHP','IDR','BRL','NGN'],
+fxFallback:{USD:6.7152,EUR:7.4023,GBP:8.8641,JPY:0.041952,AED:1.822722,SAR:1.783803,TRY:0.133147,EGP:0.129221,DZD:0.050151,AUD:4.5575,CAD:4.6947,CHF:8.0195,SGD:5.2064,MYR:1.643277,INR:0.069990,THB:0.197402,VND:0.00025839,PHP:0.106810,IDR:0.00037612,KRW:0.005002,RUB:0.080587,BRL:1.3077,MXN:0.360088,PLN:1.68234,SEK:0.667646,NZD:3.7123,ZAR:0.399984,NGN:0.0050426},
 /* 集装箱参考内尺寸（cm）与常用限重（kg）[参考值，以船司/货代实测为准] */
 containers:[
  {id:'20GP',name:'20GP 小柜',L:589.8,W:235.2,H:239.3,vol:33.2,maxLoad:28000,note:'实际配载常用 21~25 吨'},
@@ -225,7 +231,8 @@ links:[
 {cat:'政策与合规',name:'自贸区服务网（FTA 税率）',url:'https://fta.mofcom.gov.cn/',desc:'协定关税查询'},
 {cat:'政策与合规',name:'中国国际贸易单一窗口',url:'https://www.singlewindow.cn/',desc:'报关/HS 与申报'},
 {cat:'政策与合规',name:'EUR-Lex 欧盟法规',url:'https://eur-lex.europa.eu/',desc:'CE/机械法规原文'},
-{cat:'汇率与金融',name:'中国银行外汇牌价',url:'https://www.boc.cn/sourcedb/whpj/',desc:'官方牌价（财务口径）'},
+{cat:'汇率与金融',name:'中国货币网 · 人民币汇率中间价',url:'https://www.chinamoney.com.cn/chinese/bkccpr/',desc:'CFETS 官方中间价（工作台汇率主源，每日 9:15 发布）'},
+{cat:'汇率与金融',name:'中国银行外汇牌价',url:'https://www.boc.cn/sourcedb/whpj/',desc:'现汇买入/卖出价（对外报价财务口径）'},
 {cat:'汇率与金融',name:'XE 汇率',url:'https://www.xe.com/',desc:'参考汇率与走势'},
 {cat:'客户与市调',name:'阿里国际站',url:'https://www.alibaba.com/',desc:'前台比价与竞品'},
 {cat:'客户与市调',name:'阿里卖家工作台',url:'https://seller.alibaba.com/',desc:'询盘/RFQ 处理'},
