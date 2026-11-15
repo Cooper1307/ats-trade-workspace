@@ -24,6 +24,7 @@ function openSettings(){
       +'<button class="btn sm" id="stWrite">立即备份一份</button>'
       +'<button class="btn sm danger" id="stClearDir">清除</button></div>'
       +'<div class="xs muted mt8">建议选 <code>D:\\...\\07_工作台\\backup</code>（工作台目录里的 backup 文件夹）。授权一次后，顶栏「导出备份」会直接写入该文件夹，并随 Git 自动上云。换浏览器或清理浏览器数据后需重新授权一次。</div>'
+      +'<label class="row nb mt8"><input type="checkbox" id="stAuto" '+(S.settings.autoBackup?'checked':'')+'> <span class="sm">改动后自动存一份到备份目录（自动落盘，需先授权目录）</span></label>'
       +'<div class="sec-tt">数据管理</div>'
       +'<div class="row"><button class="btn" id="stExport">导出备份 JSON</button>'
       +'<button class="btn" id="stImport">从备份导入</button>'
@@ -43,6 +44,7 @@ function openSettings(){
         const g=s=>{const el=root.querySelector(s);return el?el.value.trim():''};
         S.settings.my={name:g('#stName'),company:g('#stCompany'),email:g('#stEmail'),phone:g('#stPhone'),myTz:g('#stTz')};
         S.settings.notify=root.querySelector('#stNotify').checked;
+        S.settings.autoBackup=root.querySelector('#stAuto').checked;
         saveState();applyTheme();renderClock();renderFx();root.remove();toast('设置已保存','ok');
       };
       root.querySelector('#stExport').onclick=exportBackup;

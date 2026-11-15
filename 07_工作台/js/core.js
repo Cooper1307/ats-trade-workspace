@@ -22,7 +22,7 @@ function defaultState(){
   const t=todayStr();
   return {
     ver:1,
-    settings:{theme:'light',base:'CNY',manual:{},notify:false,backupDir:'',
+    settings:{theme:'light',base:'CNY',manual:{},notify:false,backupDir:'',autoBackup:true,
       lastBackupAt:'',lastBackupVia:'',backupWarn:'',
       my:{name:'Cooper',company:'ATS INTERNATIONAL TRADING',email:'',phone:'',myTz:''}},
     cities:SEED.cities.map(c=>Object.assign({},c)),
@@ -82,8 +82,8 @@ ACTIONS['data.rollback']=()=>{
     ()=>{clearTimeout(saveT);localStorage.setItem(KEY,prev);location.reload()},'用快照恢复');
 };
 function saveState(now){
-  if(now){clearTimeout(saveT);localStorage.setItem(KEY,JSON.stringify(S));return}
-  clearTimeout(saveT);saveT=setTimeout(()=>localStorage.setItem(KEY,JSON.stringify(S)),250);
+  if(now){clearTimeout(saveT);localStorage.setItem(KEY,JSON.stringify(S));return}   // 内部立即写（如 markBackup）不触发自动落盘，避免循环
+  clearTimeout(saveT);saveT=setTimeout(()=>{localStorage.setItem(KEY,JSON.stringify(S));scheduleAutoBackup();},250);
 }
 
 /* ---- Toast / 弹窗 / 确认框 ---- */
@@ -181,6 +181,43 @@ async function writeBackup(h){
   await w.close();
   markBackup('dir');
   return name;
+}
+/* ---- 自动落盘：改动后静默自动写一份文件级备份（需已授权目录）----
+ * 不替代手动「导出备份」；独立前缀与手动区分；保留最近 AUTO_BK_KEEP 份自动副本。
+ * 未授权 / 句柄不可用 / API 不支持 → 静默跳过，退化到上轮已做的 badge 提醒。 */
+const AUTO_BK_PREFIX='ATS工作台自动备份_', AUTO_BK_KEEP=7;
+function autoBackupName(){const d=new Date();return AUTO_BK_PREFIX+todayStr().replace(/-/g,'')+'_'+pad(d.getHours())+pad(d.getMinutes())+'.json'}
+let autoBusy=false, autoT=null;
+function scheduleAutoBackup(){
+  if(!S.settings.autoBackup)return;
+  if(autoT||autoBusy)return;                          // 已有待执行或正在写，避免叠加
+  autoT=setTimeout(()=>{autoT=null; autoBackup();},30000);   // 末次改动后 30s 落盘一次
+}
+async function autoBackup(){
+  if(!S.settings.autoBackup||autoBusy)return;
+  if(!fsSupported())return;                           // file:// 等不支持 → 退化提醒
+  let h=null; try{h=await getBackupDirHandle();}catch(e){h=null;}
+  if(!h)return;                                       // 未授权 → 退回 badge 提醒，不吞错
+  if(!await ensurePerm(h))return;
+  autoBusy=true;
+  try{
+    const name=autoBackupName();
+    const fh=await h.getFileHandle(name,{create:true});
+    const w=await fh.createWritable();
+    await w.write(JSON.stringify(S,null,2));
+    await w.close();
+    markBackup('auto');
+    await pruneAutoBackups(h);
+  }catch(e){refreshBackupBadge();}                    // 写失败 → 触发提醒，不静默
+  finally{autoBusy=false;}
+}
+async function pruneAutoBackups(h){
+  try{
+    const names=[];
+    for await(const ent of h.values()){ if(ent.name&&ent.name.startsWith(AUTO_BK_PREFIX))names.push(ent.name); }
+    names.sort();                                     // 前缀相同 → 字典序=时间序
+    while(names.length>AUTO_BK_KEEP){ const old=names.shift(); try{await h.removeEntry(old);}catch(e){} }
+  }catch(e){}
 }
 async function pickBackupDir(){
   if(!fsSupported()){toast('当前浏览器不支持直接写入文件夹（需 Edge / Chrome）。可先用「仅下载」，再把文件移动到 07_工作台/backup/','warn');return false}
