@@ -249,3 +249,131 @@ deliveries/
 /_editplan_*.json
 /media-output/
 
+
+# ============================================================
+# 2026-11-15 补全：IDE / 编辑器 / AI 编码助手 / 系统 / 构建缓存
+# 目标：Git 与索引工具（folder_budget / workspace_inventory / ux_verify）
+#       都不追踪、不扫描这些冗余文件。详见 tools/ignore_common.py。
+# 下列规则均为「新增屏蔽」，不影响上方既有放行（如 !11_单据/**）。
+# ============================================================
+
+# ---------- 编辑器 / IDE 工程配置（个人本地，不入仓） ----------
+.vscode/
+.vscode-test/
+.idea/
+*.iml
+*.ipr
+*.iws
+.vs/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# ---------- Vim / Neovim ----------
+*.swp
+*.swo
+*.swn
+*~
+*.un~
+.netrwhist
+Session.vim
+.vim/
+
+# ---------- Emacs ----------
+\#*\#
+*#
+.emacs.desktop
+.projectile
+.dir-locals.el
+
+# ---------- Sublime Text ----------
+*.sublime-project
+*.sublime-workspace
+
+# ---------- Eclipse / Aptana ----------
+.metadata/
+.project
+.classpath
+.settings/
+.factorypath
+.springBeans
+
+# ---------- AI 编码助手缓存目录（用户授权：全部纳入） ----------
+.cursor/
+.cursorrules
+.claude/
+.windsurf/
+.windsurf.*
+.trae/
+.augment/
+.augment.json
+.codeium/
+.continue/
+.cline/
+.roo/
+.aider/
+.goose/
+.opencode/
+.gemini/
+.qwen/
+
+# ---------- Windows 系统缓存（基础项 .DS_Store/Thumbs.db/Desktop.ini 已在上方） ----------
+$RECYCLE.BIN/
+ehthumbs_vista.db
+*.lnk
+
+# ---------- macOS 系统缓存 ----------
+.AppleDouble/
+.LSOverride
+.Spotlight-V100/
+.Trashes/
+.fseventsd/
+.DocumentRevisions-V100/
+.VolumeIcon.icns
+.com.apple.timemachine.donotpresent
+._*
+.Network.trash/
+
+# ---------- Linux 系统缓存 ----------
+.directory
+.Trash-*/
+
+# ---------- 依赖 / 构建缓存（用户授权：一并纳入） ----------
+node_modules/
+.pnp/
+.pnp.js
+.yarn/
+.pnpm-store/
+vendor/
+.venv/
+venv/
+env/
+.tox/
+.nox/
+.cache/
+.mypy_cache/
+.pytest_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+dist/
+build/
+out/
+target/
+.bin/
+.obj/
+.swiftpm/
+.dart_tool/
+.gradle/
+.next/
+.nuxt/
+.svelte-kit/
+.vuepress/dist/
+.output/
+.parcel-cache/
+.turbo/
+.eslintcache
+.stylelintcache
+.prettiercache
+*.tsbuildinfo
+*.class

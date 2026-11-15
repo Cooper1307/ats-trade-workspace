@@ -1,0 +1,137 @@
+# ============================================================
+# 07_外贸业务 工作区 .ignore
+# 供 ripgrep / fd / ag 及本工作区索引脚本（tools/ignore_common.py）使用。
+# 语法同 .gitignore；与 .gitignore 互补，两者合并即完整屏蔽集。
+#   - Git 只认 .gitignore（含 11_单据 等仓库特有反忽略放行）
+#   - ripgrep 默认同时读 .gitignore 与 .ignore
+#   - 本工作区 Python 脚本经 ignore_common 合并两者
+# 本文件只放「通用冗余」屏蔽（IDE 缓存 / 系统缓存 / 构建依赖 / AI 助手目录），
+# 不重复 .gitignore 的媒体 / Office / 临时段——否则会覆盖其反忽略放行（如 !11_单据）。
+# 媒体与临时文件的忽略由 .gitignore 负责，ripgrep 同样会读到，不会遗漏。
+# 2026-11-15 新建。
+# ============================================================
+
+# ---------- 编辑器 / IDE 工程配置（个人本地，不入仓） ----------
+.vscode/
+.vscode-test/
+.idea/
+*.iml
+*.ipr
+*.iws
+.vs/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# ---------- Vim / Neovim ----------
+*.swp
+*.swo
+*.swn
+*~
+*.un~
+.netrwhist
+Session.vim
+.vim/
+
+# ---------- Emacs ----------
+\#*\#
+*#
+.emacs.desktop
+.projectile
+.dir-locals.el
+
+# ---------- Sublime Text ----------
+*.sublime-project
+*.sublime-workspace
+
+# ---------- Eclipse / Aptana ----------
+.metadata/
+.project
+.classpath
+.settings/
+.factorypath
+.springBeans
+
+# ---------- AI 编码助手缓存目录（用户授权：全部纳入） ----------
+.cursor/
+.cursorrules
+.claude/
+.windsurf/
+.windsurf.*
+.trae/
+.augment/
+.augment.json
+.codeium/
+.continue/
+.cline/
+.roo/
+.aider/
+.goose/
+.opencode/
+.gemini/
+.qwen/
+
+# ---------- Windows 系统缓存 ----------
+$RECYCLE.BIN/
+ehthumbs_vista.db
+*.lnk
+
+# ---------- macOS 系统缓存 ----------
+.AppleDouble/
+.LSOverride
+.Spotlight-V100/
+.Trashes/
+.fseventsd/
+.DocumentRevisions-V100/
+.VolumeIcon.icns
+.com.apple.timemachine.donotpresent
+._*
+.Network.trash/
+
+# ---------- Linux 系统缓存 ----------
+.directory
+.Trash-*/
+
+# ---------- 依赖 / 构建缓存（用户授权：一并纳入） ----------
+node_modules/
+.pnp/
+.pnp.js
+.yarn/
+.pnpm-store/
+vendor/
+.venv/
+venv/
+env/
+.tox/
+.nox/
+.cache/
+.mypy_cache/
+.pytest_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+dist/
+build/
+out/
+target/
+.bin/
+.obj/
+.swiftpm/
+.dart_tool/
+.gradle/
+.next/
+.nuxt/
+.svelte-kit/
+.vuepress/dist/
+.output/
+.parcel-cache/
+.turbo/
+.eslintcache
+.stylelintcache
+.prettiercache
+*.tsbuildinfo
+*.class
+**/__pycache__/
+**/*.py[cod]
+node-compile-cache/
+HeadlessEdge*/

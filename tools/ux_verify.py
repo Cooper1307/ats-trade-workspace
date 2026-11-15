@@ -20,6 +20,11 @@ ARCH = os.path.join(ROOT, "05_归档", "批次_20261105_根层散件收敛")
 # 白名单：根层允许放着的文件。新加 00_目录索引.md（2026-11-09）——用户要的全景索引，
 # 放根层最显眼处；gate1 仍要求根层文件必须全在白名单内，是登记不是放宽。
 ALLOW_FILES = {"AGENTS.md", "00_工作区导航.md", "00_目录索引.md", ".gitignore", ".ai-memory.toml"}
+
+# 2026-11-15：接入忽略规则，根层越界判定也尊重 .ignore（与 git 一致）
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from ignore_common import load, is_ignored
+load()
 results = []
 
 
@@ -49,7 +54,8 @@ def gate1():
              if os.path.isfile(os.path.join(ROOT, f)) and not f.startswith(".")]
     files_all = [f for f in os.listdir(ROOT) if os.path.isfile(os.path.join(ROOT, f))]
     dirs = [d for d in os.listdir(ROOT) if os.path.isdir(os.path.join(ROOT, d)) and not d.startswith(".")]
-    extra = [f for f in files_all if f not in ALLOW_FILES and not f.startswith(".")]
+    extra = [f for f in files_all
+              if f not in ALLOW_FILES and not f.startswith(".") and not is_ignored(f, ROOT)]
     drafts = [f for f in files if f.startswith("drafts-")]
     temps = [f for f in files if f.startswith("_")]
     ok = len(files) <= 10 and len(extra) == 0 and not drafts and not temps

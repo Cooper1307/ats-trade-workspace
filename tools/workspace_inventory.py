@@ -15,6 +15,7 @@
   python -X utf8 tools/workspace_inventory.py --audit
   python -X utf8 tools/workspace_inventory.py --audit --json            # 机读
   python -X utf8 tools/workspace_inventory.py --audit --report 04_审核记录/体检.md
+  python -X utf8 tools/workspace_inventory.py --audit --with-big        # 按需扫描 >5MB 大文件（默认跳过）
 
   # 列出工作区所有文件名（默认排除 .git/node_modules/__pycache__/.codebuddy 等）
   python -X utf8 tools/workspace_inventory.py --root "D:\\MyData\\projects\\01-活跃项目\\07_外贸业务"
@@ -44,6 +45,11 @@ import hashlib
 import os
 import sys
 
+# 2026-11-15：接入忽略规则，让全仓遍历跳过 IDE 缓存/系统冗余（与 git/ripgrep 一致）
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from ignore_common import load, is_ignored
+load()
+
 DEFAULT_EXCLUDE_DIRS = {
     ".git", "node_modules", "__pycache__", ".codebuddy",
     "$RECYCLE.BIN", "venv", ".venv", ".idea", ".vscode",
@@ -60,14 +66,15 @@ def iter_files(root, exclude_dirs, include_hidden):
     for dirpath, dirnames, filenames in os.walk(root):
         keep = []
         for d in dirnames:
-            full = os.path.join(dirpath, d)
-            if d in exclude_dirs:
+            if d in exclude_dirs or is_ignored(os.path.relpath(os.path.join(dirpath, d), root)):
                 continue
             if not include_hidden and d.startswith("."):
                 continue
             keep.append(d)
         dirnames[:] = keep
         for fn in filenames:
+            if is_ignored(os.path.relpath(os.path.join(dirpath, fn), root)):
+                continue
             if not include_hidden and fn.startswith("."):
                 continue
             yield os.path.join(dirpath, fn)
@@ -161,11 +168,11 @@ import collections as _collections
 
 AUDIT_WHITELIST = {
     "00_Inbox", "01_原始素材", "02_转写稿", "03_distilled", "04_审核记录", "05_归档",
-    "06_Prompt", "07_工作台", "08_生图工作流", "09_阿里后台AI知识库", "10_对外交付",
+    "设计文件", "07_工作台", "08_生图工作流", "09_阿里后台AI知识库", "10_对外交付",
     "11_单据", "98_外部规范存档", "AccioWork_MVP", "ats-trade-skills", "deliveries",
     "tools", "名片", "_私密_勿入库",
 }
-AUDIT_ALLOW_FILES = {"AGENTS.md", ".gitignore"}
+AUDIT_ALLOW_FILES = {"AGENTS.md", ".gitignore", "00_工作区导航.md", "00_目录索引.md"}
 AUDIT_FROZEN = {"01_原始素材", "05_归档"}
 AUDIT_NO_NEED = ('_source', '_files', '_解压', '_历史', '_qc', '_临时', 'references',
                  'assets', 'cache', 'output_showcase', 'run_manifests', 'saved_resource',
@@ -193,6 +200,7 @@ def _opaque(fn):
 def do_audit(args):
     """全工作区结构/命名/索引体检（只读）。"""
     import json as _json
+    with_big = getattr(args, "with_big", False)  # 默认跳过 >5MB 大文件扫描（提速+输出干净）
     root = os.path.abspath(args.root)
     if not os.path.isdir(root):
         print("目录不存在:", root); return 1
@@ -214,7 +222,9 @@ def do_audit(args):
         base = os.path.join(root, t)
         tot = op = 0
         for cur, dirs, files in os.walk(base):
-            dirs[:] = [d for d in dirs if d not in DEFAULT_EXCLUDE_DIRS]
+            dirs[:] = [d for d in dirs
+                       if d not in DEFAULT_EXCLUDE_DIRS
+                       and not is_ignored(os.path.relpath(os.path.join(cur, d), root))]
             if not dirs and not files and cur != base:
                 empty_dirs.append(os.path.relpath(cur, root))
             for f in files:
@@ -222,12 +232,13 @@ def do_audit(args):
                 all_base[f.lower()].append(cur)
                 if t not in AUDIT_FROZEN and _opaque(f):
                     op += 1
-                try:
-                    if os.path.getsize(os.path.join(cur, f)) > 5 * 1024 * 1024:
-                        big.append((os.path.relpath(os.path.join(cur, f), root),
-                                    os.path.getsize(os.path.join(cur, f))))
-                except OSError:
-                    pass
+                if with_big:
+                    try:
+                        sz = os.path.getsize(os.path.join(cur, f))
+                        if sz > 5 * 1024 * 1024:
+                            big.append((os.path.relpath(os.path.join(cur, f), root), sz))
+                    except OSError:
+                        pass
             if t not in AUDIT_FROZEN and cur != base and files and not os.path.exists(os.path.join(cur, "00_索引.md")):
                 rel = os.path.relpath(cur, root)
                 if not any(k in rel.replace('\\', '/') for k in AUDIT_NO_NEED):
@@ -241,8 +252,9 @@ def do_audit(args):
                            "pct": round(oo * 100.0 / tt, 1) if tt else 0} for z, tt, oo in readab]
     res["empty_dirs"] = sorted(empty_dirs)
     big.sort(key=lambda x: -x[1])
+    # 字段始终存在（schema 稳定）；默认空值，仅 --with-big 时填真实数据
     res["big_files_gt5mb"] = [{"path": p, "mb": round(s / 1048576, 1)} for p, s in big[:20]]
-    res["big_files_count"] = len(big)
+    res["big_files_count"] = len(big) if with_big else 0
     dup = sorted([(k, len(v)) for k, v in all_base.items() if len(v) >= 2], key=lambda x: -x[1])
     res["dup_basename_count"] = len(dup)
     res["dup_basename_top"] = [{"name": k, "n": n} for k, n in dup[:10]]
@@ -264,9 +276,12 @@ def do_audit(args):
         print("\n=== 4. 空目录 ===")
         print("  数量:", len(res["empty_dirs"]))
         print("\n=== 5. >5MB 文件 ===")
-        print("  数量:", res["big_files_count"])
-        for b in res["big_files_gt5mb"][:8]:
-            print(f"    {b['mb']:>7}MB  {b['path']}")
+        if with_big:
+            print("  数量:", res["big_files_count"])
+            for b in res["big_files_gt5mb"][:8]:
+                print(f"    {b['mb']:>7}MB  {b['path']}")
+        else:
+            print("  已跳过（默认不扫描大文件；加 --with-big 查看）")
         print("\n=== 6. 重复 basename ===")
         print("  组数:", res["dup_basename_count"])
         for d in res["dup_basename_top"]:
@@ -380,6 +395,7 @@ def main():
     ap.add_argument("--map", action="append", help="改名映射 CSV（可多次合并）；存在即进入改名模式")
     ap.add_argument("--go", action="store_true", help="真正落盘改名（默认干跑）")
     ap.add_argument("--audit", action="store_true", help="全工作区体检：结构/命名/索引（只读）")
+    ap.add_argument("--with-big", action="store_true", help="体检时扫描 >5MB 大文件（默认跳过以提速；仅按需开启）")
     ap.add_argument("--json", action="store_true", help="体检结果以 JSON 输出（供 AI 机读）")
     ap.add_argument("--report", help="把体检结果写成 Markdown 报告文件")
     args = ap.parse_args()
