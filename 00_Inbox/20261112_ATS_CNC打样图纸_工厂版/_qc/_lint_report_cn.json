@@ -1,0 +1,20 @@
+{
+  "checked": 1,
+  "pass": true,
+  "err": 0,
+  "warn": 2,
+  "hits": [
+    {
+      "file": "00_Inbox\\20261112_ATS_CNC打样图纸_工厂版\\ATS_CNC_销轴锥套三件_打样图纸_中文版_20261112.pdf",
+      "where": "PDF 元数据 title",
+      "value": "ATS Custom CNC Parts Drawing (CN)",
+      "level": "warn"
+    },
+    {
+      "file": "00_Inbox\\20261112_ATS_CNC打样图纸_工厂版\\ATS_CNC_销轴锥套三件_打样图纸_中文版_20261112.pdf",
+      "where": "PDF 元数据 author",
+      "value": "ATS INTERNATIONAL TRADING",
+      "level": "warn"
+    }
+  ]
+}

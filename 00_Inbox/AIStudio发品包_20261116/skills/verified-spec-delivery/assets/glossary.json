@@ -1,0 +1,28 @@
+{
+  "_meta": "升降设备三语术语表（英/罗/俄）。同一术语在三语里必须一一对应，不许一页一个说法。",
+  "product_name": {
+    "en": "Electric hydraulic scissor lift table",
+    "ro": "Masă elevatoare cu foarfecă, electric-hidraulică",
+    "ru": "Электрический гидравлический подъёмный стол ножничного типа"
+  },
+  "rated_capacity": { "en": "Rated capacity", "ro": "Capacitate nominală", "ru": "Грузоподъёмность" },
+  "max_height": { "en": "Max. platform height", "ro": "Înălțime maximă platformă", "ru": "Макс. высота платформы" },
+  "lowered_height": { "en": "Lowered height", "ro": "Înălțime coborâtă", "ru": "Высота в опущенном положении" },
+  "travel": { "en": "Usable travel", "ro": "Cursă utilă", "ru": "Ход подъёма" },
+  "platform": { "en": "Platform L × W", "ro": "Platformă L × l", "ru": "Платформа Д × Ш" },
+  "mechanism": { "en": "Lift mechanism", "ro": "Mecanism de ridicare", "ru": "Механизм подъёма" },
+  "drive": { "en": "Drive", "ro": "Acționare", "ru": "Привод" },
+  "battery": { "en": "Battery", "ro": "Baterie", "ru": "Аккумулятор" },
+  "motor": { "en": "Motor", "ro": "Motor", "ru": "Двигатель" },
+  "wheels": { "en": "Wheels", "ro": "Roți", "ru": "Колёса" },
+  "net_weight": { "en": "Net weight", "ro": "Greutate netă", "ru": "Собственный вес" },
+  "pump_integral": { "en": "Integrated pump", "ro": "Pompă integrată", "ru": "Встроенный насос" },
+  "pump_split": { "en": "Separate pump unit", "ro": "Pompă separată", "ru": "Выносной насосный блок" },
+  "price": { "en": "Price", "ro": "Preț", "ru": "Цена" },
+  "warranty": { "en": "Warranty", "ro": "Garanție", "ru": "Гарантия" },
+  "wooden_case": { "en": "Export wooden case", "ro": "Ladă de lemn pentru export", "ru": "Экспортная деревянная обрешётка" },
+  "manual": { "en": "Operation manual", "ro": "Manual de utilizare", "ru": "Руководство по эксплуатации" },
+  "charger": { "en": "Charger", "ro": "Încărcător", "ru": "Зарядное устройство" },
+  "exw": { "en": "EXW, our works in Hebei, China", "ro": "EXW, fabrica noastră, Hebei, China", "ru": "EXW, наш завод, Хэбэй, Китай" },
+  "validity": { "en": "Price valid until", "ro": "Preț valabil până la", "ru": "Цена действительна до" }
+}

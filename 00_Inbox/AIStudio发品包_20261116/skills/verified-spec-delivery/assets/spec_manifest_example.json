@@ -1,0 +1,38 @@
+{
+  "_note": "字段型规格书 manifest 范例。每个 row / price item 必须带 src 与 conf，否则闸门拦截。",
+  "layout": "fields",
+  "orientation": "portrait",
+  "brand": "ATS INTERNATIONAL TRADING",
+  "brand_sub": "INDUSTRIAL EQUIPMENT & MATERIAL HANDLING",
+  "doc_type": { "en": "Specification & Price Sheet", "ro": "Fișă tehnică și preț", "ru": "Спецификация и цена" },
+  "ref": "ATS-EXAMPLE / 2026-01-01",
+  "customer_line": { "en": "Prepared for: Example Buyer", "ro": "Pregătit pentru: Example Buyer", "ru": "Подготовлено для: Example Buyer" },
+  "locales": ["en"],
+  "title": { "en": "500 kg Electric Hydraulic Scissor Lift Table" },
+  "subtitle": { "en": "Battery-powered lift table, workshop and warehouse use." },
+  "sections": [
+    {
+      "heading": { "en": "1. Technical Data" },
+      "two_col": true,
+      "rows": [
+        { "label": { "en": "Rated capacity" }, "value": { "en": "500 kg" }, "src": "S2#52", "conf": "verified", "hl": true },
+        { "label": { "en": "Max. platform height" }, "value": { "en": "3,000 mm" }, "src": "S2#52", "conf": "verified", "hl": true },
+        { "label": { "en": "Lowered height" }, "value": { "en": "450 mm" }, "src": "S2#52", "conf": "verified" },
+        { "label": { "en": "Platform L x W" }, "value": { "en": "1,300 x 800 mm" }, "src": "S1#L80", "conf": "verified" },
+        { "label": { "en": "Net weight" }, "value": { "en": "280 kg" }, "src": "S2#52", "conf": "verified" }
+      ]
+    }
+  ],
+  "prices": {
+    "heading": { "en": "2. Price" },
+    "head": { "en": "1 unit — USD" },
+    "items": [
+      { "label": { "en": "EXW, our works in Hebei, China" }, "amount": { "en": "1,248.28" }, "src": "D1", "conf": "derived" }
+    ],
+    "note": { "en": "Freight, duties and destination charges not included." }
+  },
+  "footer": {
+    "left": { "en": "ATS INTERNATIONAL TRADING | Export sales: Cooper | <ATS_SALES_EMAIL>" },
+    "right": { "en": "Page {page}" }
+  }
+}

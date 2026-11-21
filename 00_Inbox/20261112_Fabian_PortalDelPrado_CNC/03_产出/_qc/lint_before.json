@@ -1,0 +1,50 @@
+{
+  "checked": 1,
+  "pass": false,
+  "err": 5,
+  "warn": 2,
+  "hits": [
+    {
+      "file": "00_Inbox\\20261112_Fabian_PortalDelPrado_CNC\\03_产出\\图纸_PortalDelPrado_销轴锥套三件_CNC_20261112.pdf",
+      "where": "文件名 海外人名",
+      "value": "Portal",
+      "level": "err"
+    },
+    {
+      "file": "00_Inbox\\20261112_Fabian_PortalDelPrado_CNC\\03_产出\\图纸_PortalDelPrado_销轴锥套三件_CNC_20261112.pdf",
+      "where": "文件名 海外人名",
+      "value": "Prado",
+      "level": "err"
+    },
+    {
+      "file": "00_Inbox\\20261112_Fabian_PortalDelPrado_CNC\\03_产出\\图纸_PortalDelPrado_销轴锥套三件_CNC_20261112.pdf",
+      "where": "文件名 海外人名",
+      "value": "Fabian",
+      "level": "err"
+    },
+    {
+      "file": "00_Inbox\\20261112_Fabian_PortalDelPrado_CNC\\03_产出\\图纸_PortalDelPrado_销轴锥套三件_CNC_20261112.pdf",
+      "where": "PDF 元数据 title",
+      "value": "ATS Technical Drawing",
+      "level": "warn"
+    },
+    {
+      "file": "00_Inbox\\20261112_Fabian_PortalDelPrado_CNC\\03_产出\\图纸_PortalDelPrado_销轴锥套三件_CNC_20261112.pdf",
+      "where": "PDF 元数据 author",
+      "value": "ATS INTERNATIONAL TRADING",
+      "level": "warn"
+    },
+    {
+      "file": "PDF p1",
+      "where": "海外人名/公司名",
+      "value": "Portal",
+      "level": "err"
+    },
+    {
+      "file": "PDF p1",
+      "where": "海外人名/公司名",
+      "value": "Prado",
+      "level": "err"
+    }
+  ]
+}
