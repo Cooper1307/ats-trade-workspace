@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<style>
+  @page { size: A4; margin: 0; }
+  * { box-sizing: border-box; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+  html, body { margin: 0; padding: 0; font-family: Arial, Helvetica, sans-serif; color: #111; }
+  .page { width: 210mm; height: 297mm; padding: 26pt 24pt 18pt; display: flex; flex-direction: column; }
+
+  /* ---- 头部 ---- */
+  .hd { display: flex; justify-content: space-between; gap: 14pt; }
+  .hd-left { display: flex; gap: 10pt; }
+  .hd-left img.logo { width: 41pt; height: 41pt; object-fit: contain; }
+  .brand { font-size: 15pt; font-weight: 700; color: #1F3864; letter-spacing: .3pt; }
+  .brand-cn { font-size: 9pt; color: #333; margin-top: 2pt; }
+  .addr { font-size: 7.5pt; color: #444; line-height: 1.45; margin-top: 5pt; max-width: 330pt; }
+  .contact { font-size: 7.5pt; color: #444; margin-top: 3pt; }
+  .hd-right { text-align: right; min-width: 150pt; }
+  .meta { margin-bottom: 6pt; }
+  .meta .k { font-size: 6.5pt; font-weight: 700; color: #8A8F98; letter-spacing: .6pt; }
+  .meta .v { font-size: 9pt; font-weight: 700; color: #111; margin-top: 1.5pt; }
+  .meta .v.small { font-size: 7.5pt; font-weight: 700; }
+
+  .bar { height: 1.1pt; background: #1F3864; margin: 10pt 0 0; }
+  .title { text-align: center; font-size: 13.5pt; font-weight: 700; letter-spacing: 2.5pt; margin: 12pt 0 0; }
+  .rule { height: .9pt; background: #999999; margin: 10pt 0 0; }
+
+  /* ---- BUYER / SELLER ---- */
+  .party { display: flex; gap: 30pt; margin-top: 9pt; }
+  .party .col { flex: 1; }
+  .lab { font-size: 7pt; font-weight: 700; color: #8A8F98; letter-spacing: .8pt; margin-bottom: 3pt; }
+  .party .row { font-size: 8.5pt; line-height: 1.5; }
+
+  /* ---- 条目表 ---- */
+  table.items { width: 100%; border-collapse: collapse; margin-top: 12pt; }
+  table.items th { background: #1F3864; color: #fff; font-size: 7.5pt; font-weight: 700;
+                    text-align: left; padding: 6pt 6pt; letter-spacing: .3pt; }
+  table.items th.c { text-align: center; }
+  table.items td { font-size: 8pt; padding: 8pt 6pt; vertical-align: top; }
+  .item-name { font-size: 9.5pt; font-weight: 700; }
+  .spec { font-size: 7.5pt; color: #333; line-height: 1.55; margin-top: 4pt; }
+  .amt { font-weight: 700; color: #1F3864; text-align: center; font-size: 8.5pt; }
+  .rule2 { height: .9pt; background: #999999; margin-top: 0; }
+
+  /* ---- 合计 ---- */
+  .totals { display: flex; justify-content: space-between; margin-top: 12pt; }
+  .words { max-width: 300pt; }
+  .words .v { font-size: 8.5pt; font-weight: 700; margin-top: 3pt; }
+  .sums { text-align: right; min-width: 170pt; }
+  .sums .row { display: flex; justify-content: flex-end; gap: 8pt; margin-top: 3pt; }
+  .sums .k { font-size: 7.5pt; color: #555; font-weight: 700; }
+  .sums .v { font-size: 9pt; font-weight: 700; min-width: 64pt; }
+  .sums .total .v { font-size: 11pt; color: #1F3864; }
+
+  /* ---- 条款 / 付款 ---- */
+  .sec { margin-top: 12pt; }
+  .sec h3 { font-size: 8.5pt; font-weight: 700; color: #1F3864; letter-spacing: .8pt; margin: 0 0 3pt; }
+  .sec ol { margin: 0; padding-left: 12pt; }
+  .sec li { font-size: 7.8pt; line-height: 1.55; color: #222; }
+  .bank { margin-top: 5pt; }
+  .bank .row { display: flex; font-size: 7.8pt; line-height: 1.5; }
+  .bank .row .k { width: 110pt; font-weight: 700; color: #8A8F98; font-size: 7pt; letter-spacing: .5pt; padding-top: 1pt; }
+  .bank .row .v { flex: 1; }
+
+  /* ---- 签署区 ---- */
+  .sig { display: flex; gap: 40pt; margin-top: 14pt; }
+  .sig .col { flex: 1; }
+  .sig .who { font-size: 8.5pt; font-weight: 700; margin-top: 2pt; }
+  .sig .name { font-size: 8pt; color: #333; margin-top: 2pt; }
+  .sig img.stamp { width: 56pt; height: 27pt; object-fit: contain; margin-top: 8pt; }
+  .sig .lab2 { font-size: 7pt; color: #8A8F98; font-weight: 700; letter-spacing: .5pt; margin-top: 6pt; }
+  .sigline { height: 1pt; background: #bbb; width: 150pt; margin-top: 26pt; }
+
+  footer { margin-top: auto; text-align: center; font-size: 7pt; color: #8A8F98; padding-top: 10pt; }
+</style>
+</head>
+<body>
+<div class="page">
+
+  <div class="hd">
+    <div class="hd-left">
+      <img class="logo" src="file:///D:/MyData/projects/01-%E6%B4%BB%E8%B7%83%E9%A1%B9%E7%9B%AE/07_%E5%A4%96%E8%B4%B8%E4%B8%9A%E5%8A%A1/11_%E5%8D%95%E6%8D%AE/_assets/ATS_logo.png">
+      <div>
+        <div class="brand">ATS INTERNATIONAL TRADING</div>
+        <div class="brand-cn">武汉艾特斯进出口贸易有限公司</div>
+        <div class="addr">Room 2, 9th Floor, Building 5, Plot B, Shimao Shili Xinghe (Residential & Commercial Project), No.27 Zuoling Avenue, East Lake High-tech Development Zone, Wuhan City, Hubei Province, P.R.China</div>
+        <div class="contact">Tel / WhatsApp: +86 152 8265 1307 &nbsp;·&nbsp; Email: cooper.c@atstrading.cn &nbsp;·&nbsp; Web: www.atstrading.cn</div>
+      </div>
+    </div>
+    <div class="hd-right">
+      <div class="meta"><div class="k">PI NO.</div><div class="v">PI-ATS-20261109-IN01</div></div>
+      <div class="meta"><div class="k">DATE OF ISSUE</div><div class="v">09 Nov 2026</div></div>
+      <div class="meta"><div class="k">VALIDITY</div><div class="v small">To be stated upon price confirmation</div></div>
+      <div class="meta"><div class="k">PRICE TERM</div><div class="v small">Delivered to Buyer's Forwarder<br>Warehouse in China (Incoterms 2020)</div></div>
+    </div>
+  </div>
+
+  <div class="bar"></div>
+  <div class="title">PROFORMA INVOICE</div>
+  <div class="rule"></div>
+
+  <div class="party">
+    <div class="col">
+      <div class="lab">BUYER</div>
+      <div class="row">Mr. Prashant Phadatare<br>Indus Belting And Industrial Equipments<br>Raigad, Maharashtra, India<br>
+        <span style="color:#666">Full delivery address &amp; consignee: to be provided by buyer</span></div>
+    </div>
+    <div class="col">
+      <div class="lab">SELLER</div>
+      <div class="row">ATS INTERNATIONAL TRADING<br>武汉艾特斯进出口贸易有限公司<br>
+        <span style="color:#666">Contact: Cooper Chen · Tel / WhatsApp: +86 152 8265 1307<br>Email: cooper.c@atstrading.cn</span></div>
+    </div>
+  </div>
+
+  <table class="items">
+    <tr>
+      <th style="width:5%">NO.</th>
+      <th style="width:55%">PRODUCT DESCRIPTION &amp; TECHNICAL SPECIFICATIONS</th>
+      <th style="width:10%">HS CODE</th>
+      <th class="c" style="width:7%">QTY</th>
+      <th class="c" style="width:11.5%">UNIT PRICE (USD)</th>
+      <th class="c" style="width:11.5%">TOTAL (USD)</th>
+    </tr>
+    <tr>
+      <td>01</td>
+      <td>
+        <div class="item-name">Electromagnetic fail-safe holding brake (travel brake) — complete assembly</div>
+        <div class="spec">
+          Applicable model: Toyota / BT Staxio SWE120 (buyer confirmed). OEM part No. reference: <b>7535891</b>
+          (supersedes / compatible with 7524283).<br>
+          Voltage: DC 24 V; 2-pin waterproof connector (per buyer's photos). Torque / power / coil resistance: per OEM
+          specification, to be confirmed against nameplate sample. Neutral white-box aftermarket, no OEM logo (IP-safe).
+        </div>
+      </td>
+      <td>8505.90<br><span style="color:#666;font-size:7pt">(subject to destination customs)</span></td>
+      <td style="text-align:center">1</td>
+      <td class="amt">PENDING</td>
+      <td class="amt">PENDING</td>
+    </tr>
+  </table>
+  <div class="rule2"></div>
+
+  <div class="totals">
+    <div class="words">
+      <div class="lab">TOTAL AMOUNT IN WORDS</div>
+      <div class="v">[PENDING — to be stated upon price confirmation]</div>
+    </div>
+    <div class="sums">
+      <div class="row"><div class="k">Subtotal:</div><div class="v">PENDING</div></div>
+      <div class="row total"><div class="k">TOTAL (USD):</div><div class="v">PENDING</div></div>
+    </div>
+  </div>
+
+  <div class="sec">
+    <h3>TERMS</h3>
+    <ol>
+      <li>Delivery: goods to be handed over at Buyer's designated forwarder warehouse in China (Incoterms 2020). Import clearance, duties and taxes in India are on Buyer's account.</li>
+      <li>Part number: OEM ref. 7535891 (supersedes / compatible with 7524283); interchange to be verified against nameplate sample before dispatch.</li>
+      <li>Packing: one neutral white-box export carton, no OEM logos; suitable for air / courier shipment.</li>
+      <li>Lead time: to be confirmed upon order lock. Prices are subject to final confirmation at the time of order.</li>
+    </ol>
+  </div>
+
+  <div class="sec">
+    <h3>PAYMENT</h3>
+    <div>100% advance via Alibaba Trade Assurance (card, T/T, Apple Pay, etc.). Dispatch after payment.</div>
+  </div>
+
+  <div class="sig">
+    <div class="col">
+      <div class="lab">CONFIRMED BY ATS</div>
+      <div class="who">ATS INTERNATIONAL TRADING</div>
+      <div class="name">Shujun Tan (Max Tan) — CEO</div>
+      <img class="stamp" src="file:///D:/MyData/projects/01-%E6%B4%BB%E8%B7%83%E9%A1%B9%E7%9B%AE/07_%E5%A4%96%E8%B4%B8%E4%B8%9A%E5%8A%A1/11_%E5%8D%95%E6%8D%AE/_assets/ATS_signature.png">
+      <div class="lab2">AUTHORIZED SIGNATURE</div>
+    </div>
+    <div class="col">
+      <div class="lab">CONFIRMED BY BUYER</div>
+      <div class="who">INDUS BELTING AND INDUSTRIAL EQUIPMENTS</div>
+      <div class="name">Mr. Prashant Phadatare</div>
+      <div class="sigline"></div>
+      <div class="lab2">SIGNATURE, NAME &amp; DATE</div>
+    </div>
+  </div>
+
+  <footer>ATS INTERNATIONAL TRADING · Wuhan, Hubei, China · www.atstrading.cn · Email: cooper.c@atstrading.cn · 2026-11-09</footer>
+
+</div>
+</body>
+</html>
