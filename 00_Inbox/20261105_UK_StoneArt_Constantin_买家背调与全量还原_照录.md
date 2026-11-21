@@ -427,7 +427,7 @@ for the 2-3 medium and smaller mobile tables for monuments and crosses, we make 
 4. **【P1】确认工作高度真值**：750–1000 还是 760–960，以工厂图纸为准，同步修正 listing 卖点第 4 条（当前 listing 内部已矛盾）。
 5. **【P1】买家书面确认**：①大台尺寸 3000×1000 还是 3000×2000；②收货地址与卸货条件；③是否需要 CE 文件。
 6. **【P2】素材准备**：现有 STC-90 翻转视频 21 秒可先用（已带 ATS logo，无需脱敏），但**不得**直接发工厂车间原片。
-7. **【P2】CRM 建档**：草稿已落 `00_Inbox/客户档案/20261105_UK_Constantin_Sirghe_NextLevelStoneArt_客户档案.md`，未并入 `03_distilled/02_客户档案.md`（主数据改写需用户同意）。
+7. **【P2】CRM 建档**：草稿已落 `00_Inbox/客户档案/档案_Constantin_英国石材加工台_20261105.md`，未并入 `03_distilled/02_客户档案.md`（主数据改写需用户同意）。
 8. **【P3】发送时机**：稿建议北京时间 16:30–17:30（UK 08:30–09:30）。需注意 **C1 时区换算有误**，实际发送前先核对阿里后台显示的真实本地时间戳。
 
 ---
@@ -437,7 +437,7 @@ for the 2-3 medium and smaller mobile tables for monuments and crosses, we make 
 | 文件 | 路径 | 用途 |
 |---|---|---|
 | 本文件 | `00_Inbox/20261105_UK_StoneArt_Constantin_买家背调与全量还原_照录.md` | 照录 + 复核（唯一真源） |
-| CRM 草稿 | `00_Inbox/客户档案/20261105_UK_Constantin_Sirghe_NextLevelStoneArt_客户档案.md` | 客户建档草稿，待复验后并入主数据 |
+| CRM 草稿 | `00_Inbox/客户档案/档案_Constantin_英国石材加工台_20261105.md` | 客户建档草稿，待复验后并入主数据 |
 | 记忆条目 | `.codebuddy/memory/project_deal11_uk_stone_fabricator.md` | 项目状态索引 |
 
 > 只移不删、原名不动。本批素材未移动任何原始图片。
