@@ -1,6 +1,6 @@
 ---
 name: ai-studio-handoff
-description: AI Studio 投喂交接包打包 skill。把「本地素材（底图）+ 改图指令」打包成可直接投喂给外部图生图模型（Google AI Studio / Gemini）的目录，并给出 README 配对索引，避免配错底图、产物命名错乱。触发：用户说「给 AI Studio 的包」「打包上传包」「底图和指令一起」「配对索引」。铁律：一次一张底图 + 一条指令不批量堆给模型；底图文件名带槽位标签；README 配对索引必写；列明禁投喂项。
+description: AI Studio 投喂交接包打包 skill。触发：用户说「给 AI Studio 的包」「打包上传包」「底图和指令一起」「配对索引」。
 ---
 
 # AI Studio 投喂交接包（ai-studio-handoff）

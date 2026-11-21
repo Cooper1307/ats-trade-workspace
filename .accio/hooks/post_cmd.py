@@ -21,7 +21,9 @@ stdout : {"continue": true}（PostToolUse 不能阻断，只做事后处理）
 from __future__ import annotations
 
 import json
+import subprocess
 import sys
+import time
 from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
@@ -31,6 +33,53 @@ if str(HERE) not in sys.path:
 import policy  # noqa: E402
 
 COMMAND_TOOLS = {"execute_command", "bash", "shell", "run_command", "run_in_terminal"}
+ROOT = HERE.parents[1]  # .codebuddy/hooks -> 项目根
+
+
+def _session_guard(session_id: str) -> None:
+    """每会话首次在 PostToolUse 跑一次 token 预算检查 + 滚动清理旧 audit 日志。
+
+    不阻断命令（静默降级）；告警只走 stderr（debug），不污染 stdout 契约。
+    session 标记放 audit 目录（已 gitignore），避免 .codebuddy 被脏文件污染。
+    """
+    if not session_id:
+        return
+    flag = ROOT / ".codebuddy" / "audit" / f".tg_checked_{session_id}"
+    try:
+        if flag.exists():
+            return
+        flag.write_text("1", encoding="utf-8")
+    except Exception:  # noqa: BLE001
+        return
+    try:
+        out = subprocess.run(
+            [sys.executable, "-X", "utf8", str(ROOT / "tools" / "token_budget.py"), "--check"],
+            capture_output=True, text=True, timeout=15,
+        )
+        for line in (out.stdout or "").splitlines():
+            if "token-guard" in line:
+                debug(line)
+        _rotate_audit(6)
+    except Exception as exc:  # noqa: BLE001
+        debug(f"token 预算检查跳过: {exc}")
+
+
+def _rotate_audit(months: int) -> None:
+    """删除 .codebuddy/audit 下 mtime 超过 months 个月的文件（默认 6 月滚动）。"""
+    try:
+        cutoff = time.time() - months * 30 * 24 * 3600
+        audit = ROOT / ".codebuddy" / "audit"
+        if not audit.is_dir():
+            return
+        for p in audit.iterdir():
+            try:
+                if p.is_file() and p.stat().st_mtime < cutoff:
+                    p.unlink()
+            except OSError:
+                pass
+    except Exception:  # noqa: BLE001
+        pass
+
 
 
 def debug(msg: str) -> None:
@@ -69,6 +118,8 @@ def main() -> int:
         if not isinstance(payload, dict):
             emit({"continue": True})
             return 0
+
+        _session_guard(str(payload.get("session_id") or ""))
 
         tool_name = str(payload.get("tool_name") or "")
         if tool_name and tool_name.lower() not in COMMAND_TOOLS:

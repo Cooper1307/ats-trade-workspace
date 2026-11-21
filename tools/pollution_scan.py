@@ -166,7 +166,7 @@ def scan(with_p7=True):
     if not with_p7:
         return buckets
     # P7 失效引用（默认摘要模式跳过，--detail / --json 时才跑）
-    TOPS = ("00_Inbox/", "02_转写稿/", "03_distilled/", "04_审核记录/", "05_归档/", "06_Prompt/",
+    TOPS = ("00_Inbox/", "02_转写稿/", "03_distilled/", "04_审核记录/", "05_归档/", "设计文件/",
             "07_工作台/", "08_生图工作流/", "09_阿里后台AI知识库/", "10_对外交付/", "11_单据/",
             "98_外部规范存档/", "tools/", ".codebuddy/", "名片/")
     # P7 只查「现役文档」。哪些算「当时的记录」，统一看 scope_common.py，别在这里抄一份

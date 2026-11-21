@@ -1,6 +1,6 @@
 ---
 name: asset-desensitization-preflight
-description: 外发资产脱敏与反跳单前置门禁（Priority #1）。凡要对外发出或对内转发任何图纸、画册、参数图、视频、PDF、Excel、报价表、实拍照片前必须过此门：A 级国际大牌（Semperit / Otis / Schindler / Monarch）保留 Logo 但物理切除封底联系方式与网站；B 级同行与代工厂水印 100% 抹除；C 级自研与中立件一律冠名 ATS（如 ATS-EC500）；把买家实拍图转给国内厂家询价前，裁掉海外工程师姓名、拍摄设备与时间戳水印，防上游识别海外急单而坐地起价或跳单；并附三级寻源顺序。触发词：脱敏、水印、裁剪、裁图、外发、外发文件、发图、买家照片、实拍图、发给工厂、询价、寻源、找厂家、供应商、原厂、总代、贸易商、防跳单、防坐地起价、logo 保留、封底联系方式。
+description: 外发资产脱敏与反跳单前置门禁（Priority #1）。
 ---
 
 # Asset Desensitization Preflight · 外发资产脱敏与反跳单门禁

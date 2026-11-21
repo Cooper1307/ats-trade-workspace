@@ -1,6 +1,6 @@
 ---
 name: asset-filename-guard
-description: 原始素材文件名守卫。检测并规范化 `01_原始素材` 下的乱名文件（UUID、Snipaste 时间戳、O1CN/阿里云哈希、screencapture、Weixin Image、"Buy Product on Alibaba.com" 冗余、(1) 重复标记、.download/.crdownload 半成品），按文件夹/变体上下文给出内容无关的安全命名，绝不臆造图片内容，且不在活跃下载目录里改名。当用户说「优化/检查/整理/修改文件名」「处理文件名」「文件名审计」，或要对素材目录做命名体检时触发。
+description: 原始素材文件名守卫。当用户说「优化/检查/整理/修改文件名」「处理文件名」「文件名审计」，或要对素材目录做命名体检时触发。
 ---
 
 # 原始素材文件名守卫（asset-filename-guard）

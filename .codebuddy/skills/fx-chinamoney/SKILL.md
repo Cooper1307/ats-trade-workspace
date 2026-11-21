@@ -1,6 +1,6 @@
 ---
 name: fx-chinamoney
-description: 从「中国货币网 chinamoney.com.cn」（人民银行授权外汇交易中心 CFETS 官方发布）抓取人民币汇率中间价，替换第三方公开汇率接口。触发场景：工作台/报价/规格书的汇率数据源要改成权威源、需要某日历史中间价、纯前端页面被 CORS 拦截需本地代理、或用户说「汇率走中国货币网」。
+description: 从「中国货币网 chinamoney.com.cn」（人民银行授权外汇交易中心 CFETS 官方发布）抓取人民币汇率中间价，替换第三方公开汇率接口。
 ---
 
 # Fx Chinamoney — 中国货币网汇率中间价抓取

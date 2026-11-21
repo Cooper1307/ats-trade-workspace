@@ -28,6 +28,7 @@
 | 客户档案标准化建档 | `customer-profile-standard` | 用户说「整理客户档案」「给这个客户建档」「客户资料放哪」「更新客户档案」「CRM 建档」「跟… |
 | 单据目录「一屏化」整理 | `deal-folder-hygiene` | 用户说「文件太多太乱」「减少核验成本」「整理/归档目录」；每开一单新建目录时 |
 | 知识蒸馏 | `distill` | 「蒸馏/提炼/结构化」长文 |
+| Deep Research 报告归档入库 | `deepresearch-archiver` | 「归档/入库 Deep Research 调研报告」「把调研报告变成知识条目/索引/引用台账」 |
 | >- | `ecommerce-marketing` | >- |
 | 工程防坑铁律 | `engineering-ops` | 提交推送、改 `.gitignore`、删改文件、跑 PowerShell |
 | >- | `enterprise-entity-guard` | >- |

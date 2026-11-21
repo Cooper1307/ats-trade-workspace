@@ -23,8 +23,8 @@
 | :--- | :--- | :--- |
 | `engineering-ops` | 工程防坑铁律：Git / 命令行 / 敏感扫描 / 工具选型 | 提交推送、改 `.gitignore`、删改文件、跑 PowerShell |
 | `repo-sync` | 云同步 SOP（GitHub 私有仓库 `ats-trade-workspace`） | 用户说「同步/推送/备份」 |
-| `session-handoff` | 会话交接胶囊生成（落 `06_Prompt/`） | 换工具接续、压缩上下文 |
-| `context-compaction` | 上下文总结/压缩 SOP：Claude Code 生产级压缩 Prompt（正本在 `06_Prompt/`）+ Codex 轻量 checkpoint，强制携带工作区硬约束，防任务漂移 | 上下文过长要压缩、总结会话、生成 checkpoint 摘要 |
+| `session-handoff` | 会话交接胶囊生成（落 `设计文件/01_交接胶囊/`） | 换工具接续、压缩上下文 |
+| `context-compaction` | 上下文总结/压缩 SOP：Claude Code 生产级压缩 Prompt（正本在 `设计文件/`）+ Codex 轻量 checkpoint，强制携带工作区硬约束，防任务漂移 | 上下文过长要压缩、总结会话、生成 checkpoint 摘要 |
 | `web-verify` | 联网核查：真实性待证 / 时效性 / 平台规范 / 敏感内容 | 任何"仅凭记忆不能确证"的断言之前 |
 | `ai-assistant-workspace` | **跨工具 AI 助手工作区编排**：Magpie 模型网关、ai-memory Git+Markdown 记忆、最小权限、密钥隔离、备份恢复与 GitHub 方案比较 | 配置模型网关/跨工具记忆、迁移 AI 工程文件、规划安全备份时 |
 | `fx-chinamoney` | **汇率唯一权威源**：中国货币网（CFETS）人民币汇率中间价抓取 + 本地 CORS 代理 | 任何报价 / PI / 规格书 / 成本核算取汇率时（**强制**） |

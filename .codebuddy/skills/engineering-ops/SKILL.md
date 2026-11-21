@@ -1,6 +1,6 @@
 ---
 name: engineering-ops
-description: 工程操作防坑铁律（Git / 命令行 / 工具调用）。本 skill 应在执行 git 提交/推送/回滚、修改 .gitignore 或配置文件、运行 PowerShell 命令、删除/重命名文件、以及任何涉及敏感信息扫描的工程操作时使用，避免重复踩坑浪费 token 与运行时间。
+description: 工程操作防坑铁律（Git / 命令行 / 工具调用）。
 ---
 
 # 工程操作铁律（Git / 命令行 / 工具调用防坑）

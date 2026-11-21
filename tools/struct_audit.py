@@ -9,7 +9,7 @@
 
 用法：
     python tools/struct_audit.py refs --root . \
-        --scan 03_distilled --scan 06_Prompt --scan 00_Inbox \
+        --scan 03_distilled --scan 设计文件 --scan 00_Inbox \
         --out 04_审核记录/引用存在性体检_YYYYMMDD.md
 
     # 只扫描根目录的 md
