@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "machine": {
+    "os": "Windows 11",
+    "user": "Lenovo",
+    "home": "C:\\Users\\Lenovo",
+    "updatedAt": "2026-11-09T11:59:00"
+  },
+  "runtimes": {
+    "php": "D:\\atslocal\\php\\php.exe",
+    "wpCli": "D:\\atslocal\\bin\\wp-cli.phar",
+    "mariadb": "D:\\atslocal\\mariadb-11.4.8-winx64\\bin\\mariadbd.exe",
+    "python": "python",
+    "accioWorkSessions": "C:\\Users\\Lenovo\\AccioWork",
+    "node": "C:\\Program Files\\nodejs\\node.exe",
+    "node26": "D:\\MyData\\installations\\REA\\node\\node.exe",
+    "uvx": "C:\\Users\\Lenovo\\.fairies\\.fairies-uv\\uvx.exe"
+  },
+  "mcpServers": {
+    "root": "D:\\MyData\\installations\\mcp-servers",
+    "globalConfig": "C:\\Users\\Lenovo\\.codebuddy\\mcp.json",
+    "workspaceConfig": "D:\\MyData\\projects\\02_独立站\\.mcp.json",
+    "effectiveConfig": "globalConfig（项目级未证实被 IDE 加载）",
+    "serviceCount": 9,
+    "structure": "type / command / args / env / description，路径用正斜杠绝对路径",
+    "runtime": "Node 服务用 node26（官方包要求 >=24）；Python 服务用 uvx --from",
+    "doc": "D:\\MyData\\projects\\02_独立站\\操作指南\\20261110_通用MCP服务配置说明.md",
+    "backup": "C:\\Users\\Lenovo\\.codebuddy\\mcp.json.bak-20261110-mcp-general",
+    "installed": {
+      "repomix": "repomix@1.19.0，6个工具，已真实调用验证",
+      "github": "@modelcontextprotocol/server-github@2025.4.8，26个工具，已验证可用；token 在用户级环境变量 GITHUB_PERSONAL_ACCESS_TOKEN，网页授权已含 ats-globalparts-pm，到期 2026-12-10",
+      "magpie": "全局原有，查额度与路由",
+      "rea": "全局原有，D:\\MyData\\installations\\REA"
+    },
+    "note": "GitHub token 不写配置文件，走系统环境变量；本项目级配置只作用于 02_独立站，改完需重开会话加载"
+  },
+  "github": {
+    "docRepo": {
+      "remote": "https://github.com/Cooper1307/ats-globalparts-pm",
+      "local": "D:\\MyData\\projects\\02_独立站",
+      "branch": "main",
+      "visibility": "private",
+      "credential": "Windows 凭据管理器已存，git push 免输",
+      "note": "用户 2026-11-10 要求跨会话记住"
+    },
+    "codeRepo": {
+      "local": "D:\\ats-site",
+      "branch": "master",
+      "remote": null,
+      "bundleBackup": "C:\\Users\\Lenovo\\ats-backups\\ats-site_20261110.bundle",
+      "note": "建远程仓库后 git remote add origin <url> && git push -u origin master；商品图不进 git"
+    }
+  },
+  "workspaces": {
+    "ats_site": {
+      "root": "D:\\MyData\\projects\\02_独立站",
+      "accioNode": "D:\\MyData\\projects\\02_独立站\\.accio",
+      "envRoot": "D:\\ats-site\\env",
+      "role": "甲方独立站建站/验收"
+    },
+    "foreign_trade": {
+      "root": "D:\\MyData\\projects\\01-活跃项目\\07_外贸业务",
+      "accioNode": "D:\\MyData\\projects\\01-活跃项目\\07_外贸业务\\.accio",
+      "role": "外贸业务/商品优化/单据"
+    }
+  },
+  "crossWorkspaceRouting": {
+    "productDataSource": "07_外贸业务\\00_Inbox\\2026年10月28日商品优化",
+    "handoffConvention": "跨库协作走交接文档，不直接改对方正本",
+    "redLines": "第三方控制台零代操作；零删除；脱敏优先；时间取系统时间"
+  }
+}
