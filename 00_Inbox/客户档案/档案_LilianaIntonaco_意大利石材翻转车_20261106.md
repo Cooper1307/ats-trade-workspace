@@ -2,7 +2,7 @@
 
 > 状态：草稿层（唯一业务入口）· 待并入 `03_distilled/02_客户档案.md`（主数据层改写需用户同意）
 > 建立：2026-11-06 · 最后更新：2026-11-06
-> 数据源：平台档案（用户 2026-11-06 贴图）+ `00_Inbox/客户档案/Liliana_意大利_联系方式情报_20261002.md` + `00_Inbox/20261005_ATS_两线作战全盘交接档案_Liliana与Patrick_照录与复核.md` + `03_distilled/ATS业务交接档案/02_业务交接_20261014_意大利Patrick与Liliana.md` v2.0 + Gemini 侦察交接 prompt（`00_Inbox/Gemini_新对话接续Prompt_Liliana_BasileStone联系方式侦察_20261106_v01.md`）
+> 数据源：平台档案（用户 2026-11-06 贴图）+ `00_Inbox/客户档案/Liliana_意大利_联系方式情报_20261002.md` + `00_Inbox/01_照录归档/20261005_ATS_两线作战全盘交接档案_Liliana与Patrick_照录与复核.md` + `03_distilled/ATS业务交接档案/02_业务交接_20261014_意大利Patrick与Liliana.md` v2.0 + Gemini 侦察交接 prompt（`00_Inbox/Gemini_新对话接续Prompt_Liliana_BasileStone联系方式侦察_20261106_v01.md`）
 > 平台显示名 ≠ 法定主体名，分栏记录；工商/电话字段凡来自外部 AI 推断一律标 `【待核实·外部单方断言】`。
 
 ## 一、客户基本信息
@@ -94,7 +94,7 @@
 
 ### 文件地图
 - 本档案（唯一入口）：`00_Inbox/客户档案/档案_LilianaIntonaco_意大利石材翻转车_20261106.md`
-- 证据源：`00_Inbox/客户档案/Liliana_意大利_联系方式情报_20261002.md` / `00_Inbox/20261005_ATS_两线作战全盘交接档案_Liliana与Patrick_照录与复核.md` / `03_distilled/ATS业务交接档案/02_业务交接_20261014_意大利Patrick与Liliana.md`
+- 证据源：`00_Inbox/客户档案/Liliana_意大利_联系方式情报_20261002.md` / `00_Inbox/01_照录归档/20261005_ATS_两线作战全盘交接档案_Liliana与Patrick_照录与复核.md` / `03_distilled/ATS业务交接档案/02_业务交接_20261014_意大利Patrick与Liliana.md`
 - 关联任务：`00_Inbox/Gemini_新对话接续Prompt_Liliana_BasileStone联系方式侦察_20261106_v01.md`
 - 记忆索引：`MEMORY.md` → 「Liliana 正式客户档案（唯一入口）」条目
 
