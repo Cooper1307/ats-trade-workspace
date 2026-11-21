@@ -1,0 +1,242 @@
+{
+ "ai-assistant-workspace": {
+  "old": "description: >-\n  Configure and maintain a portable local AI-assistant workspace across model\n  gateways, coding agents, Git-backed Markdown memory, skills, hooks, and\n  recovery plans. Use whenever the user asks to unify coding-agent providers,\n  install or configure Magpie, initialize ai-memory, share project rules across\n  Claude Code/Codex/Gemini/OpenCode/CodeBuddy, store API keys safely, back up\n  agent configuration, migrate to another computer, or compare GitHub memory\n  projects. Never expose, collect, or commit secret values.",
+  "new": "description: Configure and maintain a portable local AI-assistant workspace across model gateways, coding agents, Git-backed Markdown",
+  "old_len": 510
+ },
+ "ai-studio-handoff": {
+  "old": "description: AI Studio 投喂交接包打包 skill。把「本地素材（底图）+ 改图指令」打包成可直接投喂给外部图生图模型（Google AI Studio / Gemini）的目录，并给出 README 配对索引，避免配错底图、产物命名错乱。触发：用户说「给 AI Studio 的包」「打包上传包」「底图和指令一起」「配对索引」。铁律：一次一张底图 + 一条指令不批量堆给模型；底图文件名带槽位标签；README 配对索引必写；列明禁投喂项。",
+  "new": "description: AI Studio 投喂交接包打包 skill。触发：用户说「给 AI Studio 的包」「打包上传包」「底图和指令一起」「配对索引」。",
+  "old_len": 219
+ },
+ "alibaba-compliance-guard": {
+  "old": "description: 阿里国际站（Alibaba.com）账号风控、交易纠纷判定与违规扣分审查工作流。当店铺遭遇发品侵权警告、买家发起交易纠纷（Trade Assurance / Secure Payment）、店铺被扣分/降权、或需要评估某项“黑科技/灰产”操作是否触碰平台红线时启用。本技能是 `alibaba-listing-guard` 的底座宪法。",
+  "new": "description: 阿里国际站（Alibaba.com）账号风控、交易纠纷判定与违规扣分审查工作流。",
+  "old_len": 168
+ },
+ "alibaba-listing-guard": {
+  "old": "description: 阿里国际站（Alibaba.com）商品上架信息核验与填报工作流。当用户上传产品基准图或待处理素材，要求「排查上架信息矛盾与前后不一致」「判断素材能否用、怎么处理」「写商品卖点」「写标题」「写 FAQ（8 条）」「输出上架填报清单」「核对属性/参数表/定价/发货期」时使用。主体固定 ATS International Trading，第一要义是信息真实，无依据一律标【待核实】。",
+  "new": "description: 阿里国际站（Alibaba.com）商品上架信息核验与填报工作流。",
+  "old_len": 190
+ },
+ "asset-desensitization-preflight": {
+  "old": "description: 外发资产脱敏与反跳单前置门禁（Priority #1）。凡要对外发出或对内转发任何图纸、画册、参数图、视频、PDF、Excel、报价表、实拍照片前必须过此门：A 级国际大牌（Semperit / Otis / Schindler / Monarch）保留 Logo 但物理切除封底联系方式与网站；B 级同行与代工厂水印 100% 抹除；C 级自研与中立件一律冠名 ATS（如 ATS-EC500）；把买家实拍图转给国内厂家询价前，裁掉海外工程师姓名、拍摄设备与时间戳水印，防上游识别海外急单而坐地起价或跳单；并附三级寻源顺序。触发词：脱敏、水印、裁剪、裁图、外发、外发文件、发图、买家照片、实拍图、发给工厂、询价、寻源、找厂家、供应商、原厂、总代、贸易商、防跳单、防坐地起价、logo 保留、封底联系方式。",
+  "new": "description: 外发资产脱敏与反跳单前置门禁（Priority #1）。",
+  "old_len": 353
+ },
+ "asset-filename-guard": {
+  "old": "description: 原始素材文件名守卫。检测并规范化 `01_原始素材` 下的乱名文件（UUID、Snipaste 时间戳、O1CN/阿里云哈希、screencapture、Weixin Image、\"Buy Product on Alibaba.com\" 冗余、(1) 重复标记、.download/.crdownload 半成品），按文件夹/变体上下文给出内容无关的安全命名，绝不臆造图片内容，且不在活跃下载目录里改名。当用户说「优化/检查/整理/修改文件名」「处理文件名」「文件名审计」，或要对素材目录做命名体检时触发。",
+  "new": "description: 原始素材文件名守卫。当用户说「优化/检查/整理/修改文件名」「处理文件名」「文件名审计」，或要对素材目录做命名体检时触发。",
+  "old_len": 253
+ },
+ "ats-b2b-memory": {
+  "old": "description: 业务线底牌与在谈项目状态总入口，路由到 03_distilled/ATS业务交接档案/ 的 01–07 号交接档（公司架构与 4PX 货代 / 意大利 Patrick 与 Liliana / 电梯配件供应链与哥伦比亚 Fabián / 巴西 APF·美国 D&S·澳洲 AssetForge / 上海博盛供应商归档 / 阿根廷 Diego 手柄 / 哥伦比亚 Fabián 多线与对客硬约束）。触发词：接续上次那条线、这家客户谈到哪了、工厂底价、货代协议、报价台账、在谈项目状态、供应商归档。",
+  "new": "description: 业务线底牌与在谈项目状态总入口，路由到 03_distilled/ATS业务交接档案/ 的 01–07 号交接档（公司架构与 4PX 货代 / 意大利 Patrick 与 Liliana / 电梯配件供应链与哥伦比亚 Fabián / 巴西",
+  "old_len": 246
+ },
+ "b2b-casual-mobile-texting": {
+  "old": "description: |\n  跨境 B2B 即时网聊随性速回套件。用于阿里卖家 App / WhatsApp / 移动端与海外买家的短气泡实时交互，\n  把死板的「AI 翻译腔」与「邮件公关体」替换成目标国商人惯用的移动端网聊随手体（Casual Native Texting），\n  以极低字数拉近人情距离。触发场景：买家发送极短消息（ok / thanks / perfetto / buono，≤5 词）、\n  非正式礼貌收尾（周末道别、晚间晚安、开工问候）、快速动作确认（收到 / 马上去查 / 现货已留好）、\n  以及双方连续打字的移动端秒回会话。涉及正式单据（PI / CI / 提单数据）与银行账户信息、\n  精确尺寸与关键技术参数交付、售后争议赔损与物流丢件等风控抗辩阶段时禁用本技能，\n  降级回标准工业商务体。",
+  "new": "description: 跨境 B2B 即时网聊随性速回套件。",
+  "old_len": 338
+ },
+ "b2b-email-composer": {
+  "old": "description: |\n  ATS 对外商务邮件撰写与排版约束套件。凡是写/改/润色给海外买家的邮件（阿里国际站询盘回复与 RFQ 提交、\n  冷启动开发信、报价跟进、PI/合同/发票/装箱单通知、催款与售后、展会跟进、老客维护）都必须加载：\n  强制固定签名档；单段 ≤3 行、局部加粗、列表序列化的多端自适应排版；邮箱直发 vs 阿里站内提交的\n  渠道选型与去「平台扒皮感」开头策略；政府/公立/医疗机构域与企业私域邮箱的分级反垃圾网闸约束；\n  按买家画像（公事公办技术高知型 / 人情世故距离近型）调语域与客套话配额；邮件篇幅按场景动态伸缩。\n  仅负责邮件正文与排版；PI/CI 等单证字段仍走 trade-doc_rules，签名图与公章授权仍需单独确认。",
+  "new": "description: ATS 对外商务邮件撰写与排版约束套件。凡是写/改/润色给海外买家的邮件（阿里国际站询盘回复与 RFQ 提交、 冷启动开发信、报价跟进、PI/合同/发票/装箱单通知、催款与售后、展会跟进、老客维护）都必须加载： 强制固定签名档；",
+  "old_len": 311
+ },
+ "bilingual-delivery-guard": {
+  "old": "description: >-\n  外语交付双语对照与中文翻译伴随门禁。在跨境电商、外贸B2B沟通、发品文案、商详FAQ、产品卖点、邮件开发信、商务谈判话术、PI条款及单据交付场景中，凡生成大段英文或其他外语内容（>2 句话或 ≥50 词）时，必须强制附带精确、忠实于业务语境的专业中文翻译或中英双语逐段对照。严禁只输出纯英文大段文本而不提供中文译文，确保内部团队能够精准审核法律边界、商务承诺与技术参数。",
+  "new": "description: 外语交付双语对照与中文翻译伴随门禁。",
+  "old_len": 185
+ },
+ "canvas-parameter-generator": {
+  "old": "description: >-\n  工业级电商商详参数图、规格表、尺寸标线与包装图的代码矢量排版与生成规范（Python PIL/SVG 引擎）。当需要为商品生成带密集参数表、精准 CAD 尺寸线（如 1000mm 标线、箭头、界线）、包装物流箱规图、四合一细节对比卡片，或防止 AI 扩散模型生图发生文字变形、比例颠倒与乱码时使用。提供开箱即用的高对比度排版模板、网格系统、多语种字体回退与平台 1200x1200 自适应规范。",
+  "new": "description: 工业级电商商详参数图、规格表、尺寸标线与包装图的代码矢量排版与生成规范（Python PIL/SVG 引擎）。",
+  "old_len": 197
+ },
+ "casual-social-texting": {
+  "old": "description: |\n  跨文化社交/网聊随性速回套件。用于微信 / Instagram DM / WhatsApp / iMessage 等移动端即时社交\n  与约会破冰场景，生成符合欧美及跨文化年轻人习惯的轻量网聊随手体（Casual Texting），\n  消除 AI 客服腔、查户口式盘问与低位舔狗感。触发场景：回复对方朋友圈 / IG Story / 日常分享、\n  时差与作息反差调侃、接梗与轻度打趣（banter）、约会破冰开场、聊天最高点主动优雅抽离收线。\n  当对方表达负面情绪危机或遭遇意外、进入严肃三观探讨、或需确认线下见面时间地点等关键契约节点时，\n  禁用本技能，降级为真诚/深度沟通体。",
+  "new": "description: 跨文化社交/网聊随性速回套件。",
+  "old_len": 284
+ },
+ "chat-voice-mirror": {
+  "old": "description: >-\n  对客话术「语气镜像」前置门禁。凡写 WhatsApp / 阿里 IM / 邮件 / 微信的对客消息（尤其报价确认、催款、交付通知、解释涨价、售后安抚）时，\n  必须先读该客户的历史聊天记录或历史邮件，提炼「语气指纹」（开头词、大小写、句长、金额写法、标点、emoji、口头禅、称呼），\n  再照着写。用于解决\"内容对了但口气像 AI/像公文\"的风格畸变问题。触发词：写话术、怎么回客户、WhatsApp 怎么说、\n  「风格畸变了」「不像我们说话」「看看之前的聊天记录」「对外沟通」。",
+  "new": "description: 对客话术「语气镜像」前置门禁。",
+  "old_len": 236
+ },
+ "commercial-framing-guard": {
+  "old": "description: >-\n  外贸与B2B商业包装、客单价防御与技术价值变现门禁。当与买家沟通售后、维修、配件替换、排障、定制或技术支持时，严禁AI以“老实工程师思维”主动建议买家只买廉价散件、自行更换微小零件或自寻替代品而砸低客单价。必须使用本技能将技术细节升维包装为“成套维修模组/总成系统/整体解决方案”，确保公司利润与客单价。即使用户未明说“利润”，只要涉及故障分析、配件推荐、维修方案起草，强制触发。",
+  "new": "description: 外贸与B2B商业包装、客单价防御与技术价值变现门禁。即使用户未明说“利润”，只要涉及故障分析、配件推荐、维修方案起草，强制触发。",
+  "old_len": 190
+ },
+ "commitment-guard": {
+  "old": "description: >-\n  利益相关承诺的强制核验闸门。任何涉及金额、费率、税点、折扣、账期、赔付、退款、包邮、免费、费用承担、责任划分的表述（微信、邮件、报价单、PI、合同、供应商谈判），在写出具体数字或\"我来承担\"这类话之前，必须先过三道闸：事实核验 → 权限确认 → 措辞留痕。用户提到报价、承诺、税点、开票、承担、折扣、包邮、赔付、账期、条款、对客话术、供应商议价，或要求起草发给客户/供应商的消息时，必须使用本技能——即使没有出现\"承诺\"二字。",
+  "new": "description: 利益相关承诺的强制核验闸门。用户提到报价、承诺、税点、开票、承担、折扣、包邮、赔付、账期、条款、对客话术、供应商议价，或要求起草发给客户/供应商的消息时，必须使用本技能——即使没有出现\"承诺\"二字。",
+  "old_len": 213
+ },
+ "crossborder-risk-pricing-guard": {
+  "old": "description: >-\n  跨境电商与B2B外贸极端风险定价防御与区域国别梯级定价门禁。当涉及产品定价、交易品发品、在线批发价、阶梯价设定、运费模板配置、利润率核算，或针对不同国家（美欧、中东、拉美、东南亚）制定差异化国别价格时，必须使用本技能。强制将采购波动、大件超长超重三大附加费、计费材积翻倍、汇损、信保佣金及售后备付金纳入极端风险模型，坚决守住最高风险下 ≥30% 净利润底线，并根据各区域本地替代成本天花板分层捕获最大溢价，防止利润流失。",
+  "new": "description: 跨境电商与B2B外贸极端风险定价防御与区域国别梯级定价门禁。",
+  "old_len": 210
+ },
+ "customer-profile-standard": {
+  "old": "description: 客户档案标准化建档与维护。当用户要求「整理客户档案」「给这个客户建档」「客户资料放哪」「客户档案怎么写」「更新客户档案」「客户画像整理」「CRM 建档」「跟进状态怎么记」「客户档案命名」，或收到一批买家资料（截图/背调稿/聊天记录/平台后台数据）需要落盘时使用。强制定死四类必含内容（基本信息/沟通记录/分类标签/跟进状态）、十一节文档骨架、单文件唯一入口、三处索引同步、生命周期状态机与命名公式；配套模板与体检脚本 scripts/profile_lint.py。",
+  "new": "description: 客户档案标准化建档与维护。",
+  "old_len": 233
+ },
+ "deal-folder-hygiene": {
+  "old": "description: >-\n  单据目录「一屏化」整理规范。每个 Deal 目录只留现行件（约 15 件），根目录放一份 00_索引.md 当唯一真源地图，\n  被取代的稿子移入 _历史/（只移不删、原名不动，配逐条归因 README），一次性产物进 _历史/_临时/。\n  提供开单骨架脚本 scripts/scaffold_deal_folder.py（建索引 + _历史 目录 + 模板），以及门禁侧的两条自检（根目录白名单、PDF 落后于 HTML 源）。\n  触发词：文件太多太乱、整理目录、减少核验成本、归档旧稿、开新单、找文件、哪份是现行版、目录规范化。",
+  "new": "description: 单据目录「一屏化」整理规范。触发词：文件太多太乱、整理目录、减少核验成本、归档旧稿、开新单、找文件、哪份是现行版、目录规范化。",
+  "old_len": 262
+ },
+ "deepresearch-archiver": {
+  "old": "description: Google Deep Research（及其他 AI 深度调研）产出 → 03_distilled 结构化知识资产的归档流程。四步走（编号锚定 → 台账先行 → 分章要点卡 → 三层索引同步），统一命名模板、来源标注字段与置信度分级，防幻引用、防 URL 幻觉、防结论不可溯源。当用户说「归档 Deep Research 报告」「把调研报告入库」「蒸馏 deep research / AIStudio 调研」或要求给调研报告建知识条目/索引/引用台账时使用。",
+  "new": "description: Google Deep Research（及其他 AI 深度调研）产出 → 03_distilled 结构化知识资产的归档流程。",
+  "old_len": 231
+ },
+ "distill": {
+  "old": "description: 知识蒸馏·语雀/原始素材 → 03_distilled。将语雀知识库或原始素材中的平台规则/教程类长文，蒸馏为结构化、字段级、带来源标注的可操作知识并落到 03_distilled/。当用户要求\"蒸馏/提炼/整理/结构化\"语雀文档、规则库、商品发布教程，或把原始长文转成可复用 SOP/要点卡时使用。",
+  "new": "description: 知识蒸馏·语雀/原始素材 → 03_distilled。当用户要求\"蒸馏/提炼/整理/结构化\"语雀文档、规则库、商品发布教程，或把原始长文转成可复用 SOP/要点卡时使用。",
+  "old_len": 150
+ },
+ "engineering-ops": {
+  "old": "description: 工程操作防坑铁律（Git / 命令行 / 工具调用）。本 skill 应在执行 git 提交/推送/回滚、修改 .gitignore 或配置文件、运行 PowerShell 命令、删除/重命名文件、以及任何涉及敏感信息扫描的工程操作时使用，避免重复踩坑浪费 token 与运行时间。",
+  "new": "description: 工程操作防坑铁律（Git / 命令行 / 工具调用）。",
+  "old_len": 141
+ },
+ "enterprise-entity-guard": {
+  "old": "description: >-\n  企业法定主体抬头、双语名称、单据实体与联系信息锁死门禁。在处理 PI、CI、报关单、货代托运单、客户合同、对外沟通、询价开户或提供公司抬头时，强制查验并输出系统中严格锁死的中英文法定主体、注册地址与官方联系方式，严禁凭记忆编造、缺漏“进出口”字样或混淆境内外运营主体。",
+  "new": "description: 企业法定主体抬头、双语名称、单据实体与联系信息锁死门禁。",
+  "old_len": 134
+ },
+ "evidence-first-no-guess": {
+  "old": "description: >-\n  「不揣测」纪律：任何素材、路径、数字、参数只能来自实测（列目录 / 文件系统枚举 / 可复跑脚本），\n  查不到就明确说「未找到 + 需要什么 + 放到哪里」，禁止用「应该是 / 大概是 / 应该是这块板」代替查证。\n  当搜索工具对某些目录不建索引时，以列目录为准，不拿搜索结果当「不存在」的证据。\n  触发词：给我路径、不要揣测、这文件在哪、找不到、这个是不是那台、你确定吗、核实一下。",
+  "new": "description: 「不揣测」纪律：任何素材、路径、数字、参数只能来自实测（列目录 / 文件系统枚举 / 可复跑脚本）， 查不到就明确说「未找到 + 需要什么 + 放到哪里」，禁止用「应该是 / 大概是 / 应该是这块板」代替查证。",
+  "old_len": 189
+ },
+ "file-first-deliverable-guard": {
+  "old": "description: >-\n  文件优先交付与产物物理落盘门禁。任何实质性工作产出（包括但不限于：商品诊断优化报告、选品分析、行业竞对调研、定价测算方案、PI/报价单草稿、技术方案、代码脚本、提炼的数据表格、长篇文案）严禁仅在对话气泡中输出长文本，必须强制先持久化写入本地工作区文件，并通过 present_files 完成物理交付。当用户要求优化商品、撰写报告、输出方案、计算模型、生成文档，或询问“文件在哪里/怎么没有文件”时，必须使用本技能。",
+  "new": "description: 文件优先交付与产物物理落盘门禁。当用户要求优化商品、撰写报告、输出方案、计算模型、生成文档，或询问“文件在哪里/怎么没有文件”时，必须使用本技能。",
+  "old_len": 208
+ },
+ "folder-structure-guard": {
+  "old": "description: |\n  目录结构与文件命名守卫（常驻）。把 AGENTS.md §六 的命名规范落成可执行门禁，并补齐 00_Inbox 专用分层：\n  顶层批次目录 `YYYYMMDD_主题`、客户素材 `客户_姓名_日期`、交付包 `交付包_产品_YYYYMMDD`、临时件 `_临时/`、\n  历史件 `_历史/`；文件名沿用「类型_对象_限定_YYYYMMDD」。触发场景：新建目录/文件、整理或重命名文件夹、\n  目录太乱、不知道放哪、索引缺失、体检命名、给 00_Inbox 分拣、沉淀工作区规范。\n  常驻提醒：每次新建目录或落盘文件前，先过本技能的自检四问。",
+  "new": "description: 目录结构与文件命名守卫（常驻）。触发场景：新建目录/文件、整理或重命名文件夹、 目录太乱、不知道放哪、索引缺失、体检命名、给 00_Inbox 分拣、沉淀工作区规范。",
+  "old_len": 267
+ },
+ "fulfillment-risk-hedging-guard": {
+  "old": "description: >-\n  跨境对客沟通、商详FAQ、PI条款与发品履约风险防御门禁。在起草或审校对外商品详情（商详、FAQ、卖点）、客户沟通话术、报价单、PI、技术确认函时，强制执行“去绝对化”与“预测性修辞”原则。严禁使用 100%、fully compatible、strict accordance、zero damage 等绝对保证词与无约束的具体数字。强制使用设计匹配（designed to fit）、参考公差（approx./variance）、前置技术核验（subject to nameplate cross-check）与物流免责限定（estimated/carrier-dependent），将履约争议风险在沟通端清零。",
+  "new": "description: 跨境对客沟通、商详FAQ、PI条款与发品履约风险防御门禁。",
+  "old_len": 308
+ },
+ "fx-chinamoney": {
+  "old": "description: 从「中国货币网 chinamoney.com.cn」（人民银行授权外汇交易中心 CFETS 官方发布）抓取人民币汇率中间价，替换第三方公开汇率接口。触发场景：工作台/报价/规格书的汇率数据源要改成权威源、需要某日历史中间价、纯前端页面被 CORS 拦截需本地代理、或用户说「汇率走中国货币网」。",
+  "new": "description: 从「中国货币网 chinamoney.com.cn」（人民银行授权外汇交易中心 CFETS 官方发布）抓取人民币汇率中间价，替换第三方公开汇率接口。",
+  "old_len": 147
+ },
+ "human-texture": {
+  "old": "description: |\n  对外交流「真人质感」门禁（常驻）。在去 AI 腔之上再补四层：①手打痕迹（句末常不带句号、小写开头、\n  拆 2–3 条补发、极轻手误与自我更正）；②篇幅预算（一段一件事，IM 单气泡 ≤30 词、邮件正文 ≤120 词、\n  附件说明 ≤60 词）；③去空洞（砍 professional / reliable / win-win / hope this finds you well /\n  looking forward to your early reply 等零信息句与形容词堆砌）；④有观点有情绪（给判断不只给选项、\n  承认不确定、带具体锚点）；⑤不画饼（不空口承诺未来支持、不打包票、不给无边界的\"随时找我\"）。\n  触发场景：写 WhatsApp / 阿里 IM / 邮件 / 社媒 / 跟进话术，或用户说「别啰嗦」「太像 AI」「像人打的」\n  「字数少点」「说点真的」「别画饼」。禁止用于 PI/CI/合同/报价字段、规格书、参数表。",
+  "new": "description: 对外交流「真人质感」门禁（常驻）。触发场景：写 WhatsApp / 阿里 IM / 邮件 / 社媒 / 跟进话术，或用户说「别啰嗦」「太像 AI」「像人打的」 「字数少点」「说点真的」「别画饼」。",
+  "old_len": 416
+ },
+ "humanize": {
+  "old": "description: |\n  去除文本中的 AI 生成痕迹，让文字读起来像真人写的。基于维基百科 \"Signs of AI writing\"\n  （WikiProject AI Cleanup 维护）与 blader/humanizer、0xtresser/cn-humanizer 的规约，\n  检测并修复：夸大的意义升华、宣传腔、以 -ing 结尾的肤浅分析、模糊归因、破折号/加粗/Emoji 滥用、\n  三段式排比、AI 高频词（delve / crucial / pivotal / testament）、否定式排比、填充短语与过度对冲、\n  空洞正能量结尾。触发场景：审阅或改写对外邮件、商品文案、SOP、公众号/社媒文稿等需要\"去 AI 味\"\n  的文本；也用于交付前对人类化改写结果做反 AI 痕迹终检。",
+  "new": "description: 去除文本中的 AI 生成痕迹，让文字读起来像真人写的。触发场景：审阅或改写对外邮件、商品文案、SOP、公众号/社媒文稿等需要\"去 AI 味\" 的文本；也用于交付前对人类化改写结果做反 AI 痕迹终检。",
+  "old_len": 335
+ },
+ "image-edit-brief": {
+  "old": "description: 主图 / 详情图「改图指令」翻译器 + 阿里国际站图片合规规格。把用户上传图片的中文修改需求（改写文字、去中文字、去非 ATS 水印/logo/二维码、换配色、补背景、修瑕疵、提升清晰度）逐张改写为一段精准、可直接执行的英文 image editing prompt，并附中文逐项对照表；同时强制执行平台图片硬约束（主图 ≤1000×1000 / 详情图 750×800 / ≤3M / ≤8 词分档 / logo 白名单 / 禁 Generate 改图用 Edit）。当用户上传主图 / 详情图 / 底图并说「改图」「修图」「把这段需求写成 prompt / 改图指令」「去掉水印 / 中文字」「换标题 / 卖点 / 参数文字」「主图能加字吗」「详情图放多少字」「这张图怎么改」「这批图你给指令」时使用。每张上传图都必须产出指令，不得漏图；信息不足先列待确认项，绝不臆测。",
+  "new": "description: 主图 / 详情图「改图指令」翻译器 + 阿里国际站图片合规规格。",
+  "old_len": 387
+ },
+ "image-prompt-guide": {
+  "old": "description: >-\n  Prompt engineering and tool routing for AI image generation and editing.\n  Use for: creative generation, product photo editing, e-commerce platform listing image sets\n  with built-in specs and compliance rules for overseas and China marketplaces,\n  marketing posters and banners (promo/sale, shop banner, exhibition, holiday, social cover),\n  product detail page (PDP) screen images with baked copy and code-stitched long images,\n  listing image translation, SKU color change, on-image text replacement,\n  and specialized scenes (white background / transparent background, watermark/element cleanup, HD upscale, image resize, scene swap,\n  model showcase, selling point, logo design or application, mascot and brand assets, tech pack, process flowchart, etc.).\n  Do NOT use for: full product development workflows (use ai-product-designer),\n  or non-AI operations like crop/compress/format-convert (use native tools).",
+  "new": "description: Prompt engineering and tool routing for AI image generation and editing. Use for: creative generation, product photo edi",
+  "old_len": 899
+ },
+ "inquiry-preflight-guard": {
+  "old": "description: 询盘承接与报价前的「产品身份核验」门禁。凡收到阿里国际站/WhatsApp/邮件的产品询盘、要给客户报价格、要回答\"你这个价怎么和页面不一样\"，或要判断某个询盘该报哪一款时，必须先跑本门禁：点开询盘对应的商品链接看产品图与属性（不看标题）、做商品页/工厂表/报价单三方对账、检查报价与页面展示价的差额倍数、客户质疑时先回查再开口。触发词：询盘、报价、回客户、这个多少钱、客户说页面价不一样、价格对不上、报错了、产品是手动还是电动、封装成 skill。禁止在未点开商品页的情况下出价。",
+  "new": "description: 询盘承接与报价前的「产品身份核验」门禁。",
+  "old_len": 241
+ },
+ "listing-ops-workflow": {
+  "old": "description: >-\n  上架运营全流程编排 skill。把「供应商素材/后台草稿 → 阿里国际站可发布商品」的完整链路固化为七阶段工作流，\n  适用任何产品线（已有：ATS-CHB 压板、ATS-SR 展示架、三菱梯级、电梯控制板 FSZ/EC500、滑板车胎）。\n  当用户提到：发品、上架、后台草稿、商品优化、逐字段填报、标题/属性/关键词、18 语种标题、多语言标题、\n  参数表英文化、区域国别定价、国别价、拆品/合品判断、主图规划、FAQ 与卖点、HS 编码选择、商品质量分时，\n  自动加载本 skill。本 skill 为编排层，调用兄弟 skill：asset-filename-guard / image-edit-brief /\n  alibaba-listing-guard / crossborder-risk-pricing-guard / web-verify / enterprise-entity-guard /\n  commitment-guard / file-first-deliverable-guard；冲突时以兄弟 skill 的专项规则为准。",
+  "new": "description: 上架运营全流程编排 skill。",
+  "old_len": 470
+ },
+ "mobile-bubble-pacing-guard": {
+  "old": "description: >-\n  跨境B2B移动端即时沟通气泡节奏与人设开场强制门禁。在通过微信、WhatsApp、阿里卖家App等移动端渠道向海外买家或群聊起草即时消息时，强制执行“自然温和问候前置”与“碎片化单行单意图气泡切分”纪律。严禁直呼名字直奔主题、冷冰冰通报业务；严禁多行长段落、感叹号、Emoji与特殊符号滥用。凡涉及起草移动端气泡、VIP群回复、即时网聊话术时强制触发。",
+  "new": "description: 跨境B2B移动端即时沟通气泡节奏与人设开场强制门禁。凡涉及起草移动端气泡、VIP群回复、即时网聊话术时强制触发。",
+  "old_len": 176
+ },
+ "plain-idiomatic-copy": {
+  "old": "description: >-\n  对外文案「简明地道」写作与体检门禁。凡写或改西语 / 英语 / 其他外语 / 中文的 PI、形式发票、报价单、合同条款、\n  商务邮件、WhatsApp 与 IM 话术、商详卖点、FAQ、产品说明、宣传文案，或用户提出「用词简单精确但要地道」\n  「减少生僻词」「减少整页字数」「尽量精简」「别像机翻」「别像合同翻译腔」「风格别突变」「跟之前的语气一致」\n  「术语统一」等要求时使用。提供：字数与句长预算、三语术语对照、生僻词/翻译腔禁用清单（写进断言）、\n  单文件语言归属规则（一份单证一种语言）、版式与语域防漂移检查、以及可复跑的体检脚本\n  scripts/copy_lint.py（词数 / 超长句 / 禁用词 / 术语混用 / 双语混排）。",
+  "new": "description: 对外文案「简明地道」写作与体检门禁。",
+  "old_len": 317
+ },
+ "product-description-generator": {
+  "old": "description: >-\n  Generate SEO-optimized product descriptions for e-commerce platforms (Amazon, Shopify, eBay, Etsy). Create compelling, conversion-focused copy with keywords, features, benefits, and calls-to-action. Use when creating product listings, optimizing existing descriptions, or generating bulk product copy.",
+  "new": "description: Generate SEO-optimized product descriptions for e-commerce platforms (Amazon, Shopify, eBay, Etsy). Create compelling, c",
+  "old_len": 301
+ },
+ "prompt-sharpener": {
+  "old": "description: prompt 澄清与结构化 skill。当用户消息含糊、多任务混杂未编号、指代不明（如\"那个客户\"\"按上次PI的规矩\"）、缺少目标/输入/交付物定义，或是长口语需求难以可靠执行时使用。作用：先把需求回读成结构化\"任务卡片\"（或 ≤3 个高杠杆澄清问题），用户确认后再执行，避免因猜测跑偏。轻量需求不打断，按最合理假设执行并标注假设。适用于 外贸业务工作区（单证/PI/合同/审核/产品发布/平台运营）。",
+  "new": "description: prompt 澄清与结构化 skill。适用于 外贸业务工作区（单证/PI/合同/审核/产品发布/平台运营）。",
+  "old_len": 201
+ },
+ "review-summarizer": {
+  "old": "description: >-\n  Scrape, analyze, and summarize product reviews from multiple platforms (Amazon, Google, Yelp, TripAdvisor). Extract key insights, sentiment analysis, pros/cons, and recommendations. Use when researching products for arbitrage, creating affiliate content, or making purchasing decisions.",
+  "new": "description: Scrape, analyze, and summarize product reviews from multiple platforms (Amazon, Google, Yelp, TripAdvisor). Extract key",
+  "old_len": 286
+ },
+ "self-improvement": {
+  "old": "description: >-\n  Captures learnings, errors, corrections, and self-reflections into daily diary for continuous improvement. Use when: (1) A command or operation fails unexpectedly, (2) User corrects you, (3) User requests a capability that doesn't exist, (4) An external API or tool fails, (5) Knowledge is outdated or incorrect, (6) A better approach is discovered, (7) You complete significant work and want to evaluate quality. Also review diary before major tasks.",
+  "new": "description: Captures learnings, errors, corrections, and self-reflections into daily diary for continuous improvement. Use when: (1)",
+  "old_len": 451
+ },
+ "skill-creator": {
+  "old": "description: >-\n  Create new skills, modify and improve existing skills, and measure skill performance. Use when users want to create a skill from scratch, edit, or optimize an existing skill, run evals to test a skill, benchmark skill performance with variance analysis, or optimize a skill's description for better triggering accuracy.",
+  "new": "description: Create new skills, modify and improve existing skills, and measure skill performance. Use when users want to create a sk",
+  "old_len": 319
+ },
+ "skill-finder": {
+  "old": "description: >-\n  Find, search, recommend, and install agent skills. Layered discovery — internal catalog (first-party, vetted) → skills.sh → web search → ClawHub / SkillsMP. Use when the user wants to find/search/discover/choose/install a skill, or asks \"how do I do X\", \"is there a skill for X\", \"find me something for X\", \"该用什么skill\", \"有没有XX的skill\", \"帮我找skill\", \"推荐一个skill\".",
+  "new": "description: Find, search, recommend, and install agent skills. Layered discovery — internal catalog (first-party, vetted) → skills.s",
+  "old_len": 359
+ },
+ "source-supplier-recon": {
+  "old": "description: 源头供应商（货源）联系方式侦察工作流。当用户说「找源头供应商」「找厂家联系方式」「给货源信息」「对公电话/私人微信/邮箱/官方店铺」「寻源」「哪家工厂能做这个」「比价备份」「封装货源侦察」时加载。产出一份含「产品复述+寻源理解+全渠道联系方式（URL/对公/私人/邮箱/平台店铺）+三级寻源分级+对账冲突+待核实」的侦察报告，每条联系方式必须内嵌可核验直链。",
+  "new": "description: 源头供应商（货源）联系方式侦察工作流。当用户说「找源头供应商」「找厂家联系方式」「给货源信息」「对公电话/私人微信/邮箱/官方店铺」「寻源」「哪家工厂能做这个」「比价备份」「封装货源侦察」时加载。",
+  "old_len": 179
+ },
+ "supplier-anonymity-guard": {
+  "old": "description: 对外文件「源头厂家信息隔离」门禁。凡是要发给海外买家的 PDF / Excel / 图片 / 报价表 / 规格书 / PI / 邮件 / 文件名，在交付前必须过此门：文件名、文档标题、PDF 元数据、正文、页眉页脚、Excel 属性一律不得出现上游工厂的厂名（中/英/拼音）、厂址、联系人、电话、微信、源表行号，以及 \"our supplier\" / \"factory price\" / \"factory list\" 这类暴露第三方存在的措辞。触发词：外发文件、发给客户、不要体现厂家、不要出现供应商、脱敏、隔离、匿名化、封装成 skill。同时禁止把贸易商写成工厂（虚假宣传），一律用中性主体表述。",
+  "new": "description: 对外文件「源头厂家信息隔离」门禁。",
+  "old_len": 300
+ },
+ "swiss-style-design": {
+  "old": "description: 瑞士国际主义风格（Swiss Style / International Typographic Style）排版规范与落地套件。当用户说「瑞士风格」「国际主义」「Swiss Style」「要干净 / 有秩序感 / 不像 AI 做的」「按网格排版」「Helvetica 那种感觉」「名片/规格书/详情图重做一版干净的」，或粘贴某期风格拆解课/风格卡要求照做时使用。提供五要素风格卡、可直接复制给 AI 的英文/中文描述、12 栏网格实现要点，以及落到 ATS 对外物料（电子名片、规格书、详情图、邮件 HTML）的具体约束。不与「米白 + 单强调红」冲突的例外只有品牌标识本身的颜色。",
+  "new": "description: 瑞士国际主义风格（Swiss Style / International Typographic Style）排版规范与落地套件。",
+  "old_len": 292
+ },
+ "verified-spec-delivery": {
+  "old": "description: 对外规格书/报价表「只输出已确认数据」的事实闸门与多语种出图流水线。凡是要给海外买家发产品参数表、规格书、型号总表、报价单、技术对照表、PDF 规格页，或用户说「不要输出没有确认过的东西」「这条数据哪来的」「参数来源何在」「重新出一版干净的」「翻成客户母语」时必须使用。强制每个字段挂来源编号与置信度，未确认项一律不渲染；自动生成 英/罗/俄 等多语种单页 PDF 并做页数与目检断言。",
+  "new": "description: 对外规格书/报价表「只输出已确认数据」的事实闸门与多语种出图流水线。",
+  "old_len": 193
+ },
+ "web-verify": {
+  "old": "description: 外贸业务中的「联网核查」skill。遇到敏感内容（出口管制/制裁清单/受控物项/敏感国家地区称谓/政治相关）、真实性待证（公司资质真实性、HS 编码归类、产品参数与认证 CE/UL/ROHS、官方英文名称、引文、关税税率）、时效性内容（Incoterms 2020、汇率、平台政策费率、类目与禁售词、认证有效期）、平台规范（阿里国际站/亚马逊/AliExpress 商品发布规则、图片与知识产权要求）或需查资料（海关公告、贸促会文件、行业标准、法规原文）时使用。凡是仅凭内部知识无法确证、或结论可能随时间变化的内容，必须先联网核查再给结论，禁止凭记忆断言。",
+  "new": "description: 外贸业务中的「联网核查」skill。",
+  "old_len": 278
+ },
+ "wiring-diagram-i18n": {
+  "old": "description: >-\n  接线图/电气图的「三语改版与 CAD 交付」工作流。凡遇到控制板、接线图、端子图、图纸英西双语化、\n  CAD（DXF/DWG）改版、图纸脱敏与页眉页脚统一，强制走本流程：素材三件套（原中文图/实拍板/CAD 源）缺一即先要路径，\n  实拍板定端子与数字顺序、原中文图定措辞，逐格做四栏对照，产出可编辑 CAD + 三类图片 + 合并 PDF + 单一 zip。\n  触发词：接线图、端子图、图纸翻译、CAD 改版、DWG/DXF、图纸脱敏、页眉页脚、电气图。",
+  "new": "description: 接线图/电气图的「三语改版与 CAD 交付」工作流。",
+  "old_len": 224
+ },
+ "workspace-governance": {
+  "old": "description: 全工作区「结构与命名治理」的常驻体检与执行入口。当用户要求「排查/审计/体检整个工作区」「更新文件结构/目录层级」「文件名不规范/看不出用途」「更新或检查索引」，或直接说「工作区太乱了」时使用。核心是调用 tools/workspace_inventory.py --audit 先出实测数据，再按「不可读三分类（A 该改 / B 冻结不改 / C 在途不改）」与「只移不删、一目录一索引」规则处置；禁止臆造用途、禁止用脚本编辑 md 文档。",
+  "new": "description: 全工作区「结构与命名治理」的常驻体检与执行入口。当用户要求「排查/审计/体检整个工作区」「更新文件结构/目录层级」「文件名不规范/看不出用途」「更新或检查索引」，或直接说「工作区太乱了」时使用。",
+  "old_len": 221
+ }
+}
