@@ -4,7 +4,7 @@
 > 生成时间：2026-10-27  
 > 适用主体：武汉艾特斯进出口贸易有限公司 / ATS INTERNATIONAL TRADING  
 > 适用范围：阿里国际站（ats202505）、WhatsApp、独立站及业务员日常对客跟进与客服 AI 数字员工规则库  
-> 关联专区：专供阿里国际站后台数字员工上传的已脱敏发布包见 `09_阿里后台AI知识库/05_spare_parts_diagnostic_kb.md` 及 `06_spare_parts_inquiry_templates_kb.md`  
+> 关联专区：专供阿里国际站后台数字员工上传的已脱敏发布包见 `09_阿里后台AI知识库/01_模块正本/05_spare_parts_diagnostic_kb.md` 及 `06_spare_parts_inquiry_templates_kb.md`  
 > 关联门禁：`commercial-framing-guard`（捍卫客单价）、`fulfillment-risk-hedging-guard`（去绝对化风控）、`bilingual-delivery-guard`（双语交付对照）
 
 ---
