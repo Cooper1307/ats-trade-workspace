@@ -1,0 +1,487 @@
+[
+  {
+    "product": {
+      "trade": {
+        "priceUnit": 4,
+        "saleType": "normal",
+        "sku": [
+          {
+            "skuAttributes": [
+              {
+                "attrValueId": -1,
+                "attrValue": "500F-10",
+                "attrName": "Truck Type",
+                "attrNameId": 400044212
+              }
+            ],
+            "skuCode": "ATS-ORW10"
+          }
+        ],
+        "moq": 2
+      },
+      "catDesc": "Material Handling >> Transporting >> Forklift Attachments & Spare parts >> Forklift Attachments & Spare parts",
+      "specialService": {
+        "dropshippingEnabled": false,
+        "designEnabled": false,
+        "privateProductEnabled": false,
+        "semiManagedEnabled": false,
+        "afterSaleEnabled": false,
+        "showroomEnabled": false,
+        "sampleEnabled": false,
+        "warrantyEnabled": false
+      },
+      "fulfillment": {
+        "pkgLength": 41.5,
+        "pkgWeight": 11.8,
+        "hsCode": "63079098",
+        "logisticsProperty": [
+          "general_cargo_0"
+        ],
+        "pkgWidth": 41.5,
+        "ladderPeriod": [
+          {
+            "period": 9,
+            "quantity": 1,
+            "ladderIndex": 0
+          }
+        ],
+        "pkgHeight": 17.5
+      },
+      "detail": {
+        "faqs": [
+          {
+            "question": "Who are we?",
+            "answer": "We are a professional supplier and exporter focusing on stainless steel material handling equipment.",
+            "sortOrder": 1
+          },
+          {
+            "question": "Are you a trading company or a manufacturer?",
+            "answer": "We are a manufacturer.",
+            "sortOrder": 2
+          },
+          {
+            "question": "Why should you buy from us not from other suppliers?",
+            "answer": "We have stable quality, complete CE certification and professional service. Our products have been exported to Europe, Middle East, Southeast Asia and other regions.",
+            "sortOrder": 3
+          },
+          {
+            "question": "What services can we provide?",
+            "answer": "We support OEM & ODM customization including size, load capacity, structure and function. We provide safe, efficient and hygienic handling solutions.",
+            "sortOrder": 4
+          }
+        ],
+        "companyDesc": "ATS International Trading, established in 2015, specializes in stainless steel material handling equipment. We offer manual and electric pallet trucks, stackers, and customized solutions, made from food grade 304 or 316 stainless steel. Our products are CE certified, exported to Europe, Middle East, and Southeast Asia, with OEM/ODM support for diverse applications.",
+        "isAiEdit": true,
+        "productDescType": 5,
+        "agentEditAiDetailDTO": {
+          "extend": [
+            {
+              "value": [
+                {
+                  "componentList": [
+                    {
+                      "componentType": "ThemeConfig",
+                      "isNew": "true",
+                      "themeConfig": {
+                        "navigationStyle": {
+                          "fontFamily": "Roboto",
+                          "color": "#1E3A8A",
+                          "fontStyle": "normal",
+                          "fontWeight": "bold"
+                        },
+                        "background": "#F1F5F9",
+                        "textStyle": {
+                          "fontFamily": "Roboto",
+                          "color": "#111827",
+                          "fontStyle": "normal",
+                          "fontWeight": "normal"
+                        }
+                      }
+                    }
+                  ]
+                }
+              ],
+              "key": "ThemeConfig"
+            },
+            {
+              "value": [
+                {
+                  "componentList": [
+                    {
+                      "componentType": "Highlights",
+                      "isNew": "true",
+                      "text": "Steel Construction: Durable and resistant to wear and tear.\n5.00F-10 Size: Ideal for various forklift applications.\nTwo-Piece Design: Easy to replace individual rim segments.\nRim Replacement: Quick and convenient for maintenance.\nForklift Safety: Ensures stability and performance."
+                    }
+                  ]
+                }
+              ],
+              "key": "highlights"
+            },
+            {
+              "value": [
+                {
+                  "times": 6,
+                  "enName": "Scene image",
+                  "componentList": [
+                    {
+                      "componentType": "SingleImg",
+                      "imageUrls": [
+                        {
+                          "size": {
+                            "cropperWidth": 750,
+                            "width": 750,
+                            "cropperHeight": 750,
+                            "height": 750
+                          },
+                          "src": "https://sc04.alicdn.com/kf/H5483d78946b9406f993e14d9dc608c2el.png"
+                        }
+                      ],
+                      "isNew": "true"
+                    }
+                  ],
+                  "isCompany": "N",
+                  "id": "900"
+                },
+                {
+                  "times": 6,
+                  "enName": "Specifications",
+                  "componentList": [
+                    {
+                      "componentType": "SingleImg",
+                      "imageUrls": [
+                        {
+                          "size": {
+                            "cropperWidth": 750,
+                            "width": 750,
+                            "cropperHeight": 750,
+                            "height": 750
+                          },
+                          "src": "https://sc04.alicdn.com/kf/H6100b6cebd0f47cbbd7d23dcee02df86Y.png"
+                        }
+                      ],
+                      "isNew": "true"
+                    }
+                  ],
+                  "isCompany": "N",
+                  "id": "900"
+                },
+                {
+                  "times": 6,
+                  "enName": "Detail shot",
+                  "componentList": [
+                    {
+                      "componentType": "SingleImg",
+                      "imageUrls": [
+                        {
+                          "size": {
+                            "cropperWidth": 750,
+                            "width": 750,
+                            "cropperHeight": 750,
+                            "height": 750
+                          },
+                          "src": "https://sc04.alicdn.com/kf/H756fa3c90c144432914c76a10d98528de.png"
+                        }
+                      ],
+                      "isNew": "true"
+                    },
+                    {
+                      "componentType": "SingleImg",
+                      "imageUrls": [
+                        {
+                          "size": {
+                            "cropperWidth": 750,
+                            "width": 750,
+                            "cropperHeight": 750,
+                            "height": 750
+                          },
+                          "src": "https://sc04.alicdn.com/kf/Hde196df1aabc4f91869c336d570ab730R.png"
+                        }
+                      ],
+                      "isNew": "true"
+                    },
+                    {
+                      "componentType": "SingleImg",
+                      "imageUrls": [
+                        {
+                          "size": {
+                            "cropperWidth": 750,
+                            "width": 750,
+                            "cropperHeight": 750,
+                            "height": 750
+                          },
+                          "src": "https://sc04.alicdn.com/kf/H9d7a89cd044047759fdc78703051d4a45.png"
+                        }
+                      ],
+                      "isNew": "true"
+                    }
+                  ],
+                  "isCompany": "N",
+                  "id": "900"
+                },
+                {
+                  "times": 6,
+                  "enName": "Parts Warehouse",
+                  "componentList": [
+                    {
+                      "componentType": "SingleImg",
+                      "imageUrls": [
+                        {
+                          "size": {
+                            "cropperWidth": 750,
+                            "width": 750,
+                            "cropperHeight": 750,
+                            "height": 750
+                          },
+                          "src": "https://sc01.alicdn.com/kf/Hda05c4f6291444588140ee5f86292f99v.png"
+                        }
+                      ],
+                      "isNew": "true"
+                    }
+                  ],
+                  "isCompany": "Y",
+                  "id": "-1"
+                },
+                {
+                  "times": 6,
+                  "enName": "Partner companies",
+                  "componentList": [
+                    {
+                      "componentType": "SingleImg",
+                      "imageUrls": [
+                        {
+                          "size": {
+                            "cropperWidth": 750,
+                            "width": 750,
+                            "cropperHeight": 663,
+                            "height": 663
+                          },
+                          "src": "https://sc01.alicdn.com/kf/H205c2137f3e74916b3a692d120a824d2Z.png"
+                        }
+                      ],
+                      "isNew": "true"
+                    }
+                  ],
+                  "isCompany": "Y",
+                  "id": "-2"
+                }
+              ],
+              "key": "detailImage"
+            },
+            {
+              "value": [
+                {
+                  "enName": "ABOUT THE SUPPLIER",
+                  "componentList": [
+                    {
+                      "componentType": "SingleText",
+                      "isNew": "true",
+                      "text": "Founded in 2015, our enterprise is a professional one-stop supplier focusing on R&D, customization and supply of manual & electric forklifts, pallet stackers, pallet trucks, stainless steel forklifts and custom special-condition material handling equipment, together with full-range original forklift spare parts.\n\nWith over 10 years of in-depth overseas market operation experience, our business covers Europe, the Middle East and North America. To deliver reliable local after-sales service for global clients, we have established independent offices in Hannover, Germany and Parma (Northern Italy). Meanwhile, we operate our own spare parts warehouse and authorized local service network across Europe to guarantee rapid spare parts delivery and on-site after-sales maintenance, effectively solving customers' worries about overseas after-sale support.\n\nOur in-house team consists of local European staff and multilingual sales & technical talents proficient in English, German, Italian, Spanish and French. We fully understand regional differences in product usage habits, industry standards and market requirements across different countries. All our products are equipped with complete certificates complying with market access standards for European, American and Middle Eastern markets, enabling smooth customs clearance and local sales in target regions.\n\nWe provide customized solution services for special working conditions according to clients' actual site demands, covering equipment structural adjustment, special material production and matched spare parts supporting, realizing one-stop procurement from whole forklift units to wear spare parts for global buyers."
+                    }
+                  ]
+                }
+              ],
+              "key": "company_desc"
+            },
+            {
+              "value": [
+                {
+                  "times": 6,
+                  "enName": "Company overview",
+                  "componentList": [
+                    {
+                      "componentType": "SingleImg",
+                      "imageUrls": [
+                        {
+                          "size": {
+                            "cropperWidth": 750,
+                            "width": 750,
+                            "cropperHeight": 750,
+                            "height": 750
+                          },
+                          "src": "https://sc01.alicdn.com/kf/He8acf79a2e9c4ee4b64ccb88c0d81087K.jpg"
+                        }
+                      ],
+                      "isNew": "true"
+                    }
+                  ],
+                  "isCompany": "Y",
+                  "id": "400"
+                }
+              ],
+              "key": "companyImage"
+            },
+            {
+              "value": [
+                {
+                  "componentList": [
+                    {
+                      "componentType": "FAQ",
+                      "faqList": [
+                        {
+                          "question": "We own forklifts of multiple brands. Can we enjoy one-stop purchasing service?",
+                          "answers": "Sure. We stock full-range spare parts for all mainstream brands. Send your complete parts list, and we will offer a combined quotation and consolidated shipment to streamline your procurement."
+                        },
+                        {
+                          "question": "Do you have overseas warehouses?",
+                          "answers": "Yes, we have overseas warehouses in Europe."
+                        },
+                        {
+                          "question": "How to make sure the ordered parts fit my forklift perfectly?",
+                          "answers": "Please provide the forklift brand, model and serial number. The OEM part number is the most reliable reference. Our technical team will verify compatibility in the database before delivery."
+                        },
+                        {
+                          "question": "Do you supply OEM parts or high-quality aftermarket replacements?",
+                          "answers": "We provide both. We offer genuine OEM parts for Heli, Linde and other brands, plus cost-effective aftermarket parts that meet or surpass OEM standards. All part grades will be clearly stated in quotations."
+                        },
+                        {
+                          "question": "Can you accept customized orders?",
+                          "answers": "Yes, customization service is available."
+                        },
+                        {
+                          "question": "Do batteries and electrical components comply with international safety standards?",
+                          "answers": "Fully compliant. Our gel, lead-acid and lithium batteries are certified with CE, ISO9001 and MSDS."
+                        }
+                      ],
+                      "isNew": "true"
+                    }
+                  ]
+                }
+              ],
+              "key": "faq"
+            }
+          ]
+        },
+        "productSellingPoint": "Heavy Duty Structure:Steel construction with a two-piece split design helps support replacement and repair needs for forklift wheel systems while maintaining a solid and practical structure for daily industrial use\nSurface Protection:E-Coating and powder coating finish helps improve resistance to wear and corrosion, giving the rim a clean industrial appearance and supporting longer service life in demanding warehouse and factory environments\nFitment Reference:Designed in 5.00F-10 rim size with compatibility to 6.50-10 tires, making it easier for buyers to match replacement parts during maintenance, refurbishment, or spare parts stocking\nReplacement Use:Suitable for forklift repair and parts replacement projects, this wheel rim supports fleet maintenance, workshop servicing, and routine equipment upkeep with a straightforward structure for parts management\nIndustrial Application:Well suited for material handling operations, warehouse equipment service, and factory spare parts supply where dependable wheel components are needed for ongoing forklift operation"
+      },
+      "categoryId": "202222806",
+      "basicInfo": {
+        "productTitle": "Steel Two-Piece Forklift Rim Split Wheel 5.00F-10 E-Coated Forklift Wheel Rim Replacement Part",
+        "images": [
+          {
+            "imageIndex": 0,
+            "newImageUrl": "https://sc04.alicdn.com/kf/He23a90962a384d7095b226eea49e691e6.png"
+          },
+          {
+            "imageIndex": 1,
+            "newImageUrl": "https://sc04.alicdn.com/kf/H8cca6120b3ed4485adc178ff7d5afc13v.png"
+          },
+          {
+            "imageIndex": 2,
+            "newImageUrl": "https://sc04.alicdn.com/kf/H9ec20bca2a74400fa789fda0eff38e0eg.png"
+          },
+          {
+            "imageIndex": 3,
+            "newImageUrl": "https://sc04.alicdn.com/kf/H879046a599cd4edc8d5e3220149e7598c.png"
+          },
+          {
+            "imageIndex": 4,
+            "newImageUrl": "https://sc04.alicdn.com/kf/Hbdfd3568da834703bd1f9643d25be367b.png"
+          },
+          {
+            "imageIndex": 5,
+            "newImageUrl": "https://sc04.alicdn.com/kf/H37b280b85894420b9844348b8370878de.png"
+          }
+        ],
+        "attr": [
+          {
+            "attrValueId": 11583,
+            "attrValue": "New",
+            "attrName": "Condition",
+            "attrNameId": 100005642
+          },
+          {
+            "attrValueId": -1,
+            "attrValue": "none",
+            "attrName": "Place of Origin",
+            "attrNameId": 1
+          },
+          {
+            "attrValueId": -1,
+            "attrValue": "none",
+            "attrName": "Warranty",
+            "attrNameId": 100008167
+          },
+          {
+            "attrValueId": -1,
+            "attrValue": "none",
+            "attrName": "Applicable Industries",
+            "attrNameId": 224439040
+          },
+          {
+            "attrValueId": -1,
+            "attrValue": "Rim",
+            "attrName": "Forklift Attachments type",
+            "attrNameId": 400043808
+          },
+          {
+            "attrValueId": -1,
+            "attrValue": "none",
+            "attrName": "Forklift Attachments & Parts Type",
+            "attrNameId": 400074005
+          },
+          {
+            "attrValueId": -1,
+            "attrValue": "ATS-ORW10",
+            "attrName": "Model Number",
+            "attrNameId": 3
+          },
+          {
+            "attrValueId": -1,
+            "attrValue": "ATS-ORW10",
+            "attrName": "Model",
+            "attrNameId": -1
+          },
+          {
+            "attrValueId": -1,
+            "attrValue": "Steel",
+            "attrName": "Material",
+            "attrNameId": -2
+          },
+          {
+            "attrValueId": -1,
+            "attrValue": "Two-Piece Split",
+            "attrName": "Rim Type",
+            "attrNameId": -3
+          },
+          {
+            "attrValueId": -1,
+            "attrValue": "5.00F-10",
+            "attrName": "Rim Size",
+            "attrNameId": -4
+          },
+          {
+            "attrValueId": -1,
+            "attrValue": "6.50-10",
+            "attrName": "Compatible Tire Size",
+            "attrNameId": -5
+          },
+          {
+            "attrValueId": -1,
+            "attrValue": "E-Coating and Powder Coating",
+            "attrName": "Surface Finish",
+            "attrNameId": -6
+          },
+          {
+            "attrValueId": -1,
+            "attrValue": "ATS",
+            "attrName": "Brand",
+            "attrNameId": -7
+          }
+        ]
+      }
+    },
+    "publish_result": {
+      "model": {
+        "finalScore": 4.9,
+        "publishType": "draft",
+        "productId": 1602010951435,
+        "class": "com.alibaba.intl.app.service.mcp.dto.ProductPublishMcpOutput",
+        "lowScore": false,
+        "productType": "草稿品"
+      },
+      "class": "com.alibaba.intl.app.service.mcp.core.McpToolResult",
+      "success": true
+    },
+    "publish_mode": "draft"
+  }
+]

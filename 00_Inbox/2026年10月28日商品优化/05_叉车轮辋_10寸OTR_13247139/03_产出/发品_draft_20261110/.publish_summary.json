@@ -1,0 +1,91 @@
+{
+  "success": true,
+  "stage": "run-publish",
+  "mode": "material",
+  "work_dir": "D:\\MyData\\projects\\01-活跃项目\\07_外贸业务\\00_Inbox\\2026年10月28日商品优化\\05_叉车轮辋_10寸OTR_13247139\\03_产出\\发品_draft_20261110",
+  "decoration_plan": "standard",
+  "stages": [
+    {
+      "name": "material-fetch",
+      "status": "done",
+      "took_ms": 0,
+      "note": "账本命中，跳过（6 个素材实地存在）"
+    },
+    {
+      "name": "material-extract",
+      "status": "done",
+      "took_ms": 547,
+      "note": "图片 6 / 文本 1 / PDF 页 0"
+    },
+    {
+      "name": "upload-images",
+      "status": "done",
+      "took_ms": 4728,
+      "note": "total 6 / uploaded 6 / skipped 0"
+    },
+    {
+      "name": "material-collect --submit",
+      "status": "done",
+      "took_ms": 3463,
+      "note": "uniqueRequestId=634e4d5be3dc45df84dcdf95dab2599b"
+    },
+    {
+      "name": "fetch-material-result",
+      "status": "done",
+      "took_ms": 99813,
+      "note": "done：itemCount=1"
+    },
+    {
+      "name": "publish-from-json --prepare-items",
+      "status": "done",
+      "took_ms": 339
+    },
+    {
+      "name": "render-product-excel",
+      "status": "done",
+      "took_ms": 355,
+      "note": "成功 item 1 个 xlsx"
+    }
+  ],
+  "next_step": "流程完成：按 SKILL.md present 规则汇总输出。① 发布类型：逐 item 只认 publish_results[].publishType（本脚本已归一，总数见 publish_type_counts）——publishType=product 告知已正式发布上架并统一透出卖家后台「商品管理」链接 https://hz-productposting.alibaba.com/product/manage_products.htm#/product/all（禁止给正式品拼 pubAction=draft）；publishType=draft 逐个透出 https://post.alibaba.com/product/publish.htm?itemId=<productId>&pubAction=draft。publishType=unknown 只告知已建品、发布类型需后台核查，不能声称已上架或拼草稿链接。①-1 草稿成因：draft 且 first_time_publish_error 非空 = 首次按正式发布提交被拦下、云端已回退存草稿，必须在该草稿链接旁说明原因并原样引用云端原文 errorCode｜errorMsg（不翻译、不改写、不自行解释字段含义），再引导用户在草稿里补齐该字段后重新提交上架；该字段缺失或为空时只展示实际草稿状态，【禁止】推断是用户要求或编造失败原因；【禁止】把质量分 deductReasons 当作发草稿的原因（两者无关，正式品同样会算出质量分与扣分项）；这些 item 商品已建成（有 productId），【禁止】本地重发。② 文件清单：逐条取自 rendered[]——展示标签用 `file_name`、路径用 `excel_path`，【禁止】用 productId 自行拼文件名、【禁止】把商品名当文件名展示；rendered_missing[] 内的成功 item 无 xlsx 产物，不得列入清单（如需补渲染单独跑 render-product-excel）。③ 质量分按 lowScore 规则输出。④ 全部成功，直接完成结果 present；普通发品后禁止追加「是否保存为模版」询问。仅用户原始意图明确创建或保存模版时，才按 template.md 执行 save_template。",
+  "submit_attempts": 1,
+  "unique_request_id": "634e4d5be3dc45df84dcdf95dab2599b",
+  "product_json_path": "D:\\MyData\\projects\\01-活跃项目\\07_外贸业务\\00_Inbox\\2026年10月28日商品优化\\05_叉车轮辋_10寸OTR_13247139\\03_产出\\发品_draft_20261110\\product.json",
+  "item_count": 1,
+  "publish_results": [
+    {
+      "finalScore": 4.9,
+      "index": 1,
+      "lowScore": false,
+      "productId": "1602010951435",
+      "publishMode": "draft",
+      "publishType": "draft",
+      "publishTypeSource": "publish_mode",
+      "success": true,
+      "publish_type_source": "publish_mode"
+    }
+  ],
+  "total": 1,
+  "succeeded": 1,
+  "failed": 0,
+  "publish_type_counts": {
+    "product": 0,
+    "draft": 1
+  },
+  "rendered": [
+    {
+      "index": 1,
+      "productId": "1602010951435",
+      "excel_path": "D:\\MyData\\projects\\01-活跃项目\\07_外贸业务\\00_Inbox\\2026年10月28日商品优化\\05_叉车轮辋_10寸OTR_13247139\\03_产出\\发品_draft_20261110\\1602010951435.xlsx",
+      "file_name": "1602010951435.xlsx"
+    }
+  ],
+  "rendered_missing": [],
+  "product_xlsx": null,
+  "status": "done",
+  "notes": [
+    "云端提交后不可拦截：云端将从 user_query 原文理解发品意图并自动完成解析与发品，本地取消仅终止等待"
+  ],
+  "summary_path": "D:\\MyData\\projects\\01-活跃项目\\07_外贸业务\\00_Inbox\\2026年10月28日商品优化\\05_叉车轮辋_10寸OTR_13247139\\03_产出\\发品_draft_20261110\\.publish_summary.json",
+  "summary_hint": "stdout 汇总是单行 JSON，被工具截断时【原样复制本 summary_path 字段值】优先读一次 summary_path（同一份汇总的缩进多行副本）；取不到时才退而读一次工具当次回显的完整输出文件（如 bash_call_*.txt）。勿凭记忆重建路径，【禁止】凭残缺内容汇报，也【禁止】为抽汇总而重跑本脚本（发品非幂等）。"
+}

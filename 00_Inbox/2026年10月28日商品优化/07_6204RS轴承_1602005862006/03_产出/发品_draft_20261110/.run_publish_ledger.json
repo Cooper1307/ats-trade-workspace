@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "mode": "material",
+  "publishType": "draft",
+  "decorationPlan": "minimal",
+  "materialFetch": {
+    "done": true,
+    "urlsHash": "15a0bb0bd95fc94def45a09ab4c41517a8bf0b4ce3171c2699808d23daeaad01",
+    "files": [
+      "material_01.png",
+      "material_02.png",
+      "material_03.jpg",
+      "material_04.jpg",
+      "material_05.jpg",
+      "material_06.png",
+      "material_07.png",
+      "material_08.png"
+    ],
+    "count": 8
+  },
+  "extract": {
+    "done": true,
+    "imageCount": 8,
+    "textCount": 1,
+    "pdfCount": 0,
+    "fingerprint": "d28ec8ac49ca740e4c7bf4da87ae4ed7bcd7bcd02944b9f47bea68102718efee"
+  },
+  "cdn": {
+    "done": true
+  },
+  "userQueryHash": "2a08d77850029900b1f31ba392cbd43b3c4a5b68235e6a201cb4981278e0b4c2",
+  "submit": {
+    "done": true,
+    "uniqueRequestId": "b59cfc6926f04074a8799b441211f519"
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "version": 1,
+  "mode": "material",
+  "publishType": "draft",
+  "decorationPlan": "standard",
+  "materialFetch": {
+    "done": true,
+    "urlsHash": "029aa07c6883ff81c1034f9f74b39217b8ce69cfeb36fdc3c7f84aba9b176ec1",
+    "files": [
+      "material_01.png",
+      "material_02.png",
+      "material_03.png",
+      "material_04.png",
+      "material_05.png",
+      "material_06.png"
+    ],
+    "count": 6
+  },
+  "extract": {
+    "done": true,
+    "imageCount": 6,
+    "textCount": 1,
+    "pdfCount": 0,
+    "fingerprint": "89f4dc3c387504c1e54a84874315d9566c038fbc00dd9e4fc1a6780c988244c7"
+  },
+  "cdn": {
+    "done": true
+  },
+  "userQueryHash": "4a8e1fb68b414e6281ca19a2c8d9e68369d9124d8c37bb1855b6c8644bb98a90",
+  "submit": {
+    "done": true,
+    "uniqueRequestId": "634e4d5be3dc45df84dcdf95dab2599b"
+  },
+  "materialize": {
+    "done": true
+  },
+  "render": {
+    "done": true,
+    "rendered": [
+      {
+        "index": 1,
+        "productId": "1602010951435",
+        "excel_path": "D:\\MyData\\projects\\01-活跃项目\\07_外贸业务\\00_Inbox\\2026年10月28日商品优化\\05_叉车轮辋_10寸OTR_13247139\\03_产出\\发品_draft_20261110\\1602010951435.xlsx",
+        "file_name": "1602010951435.xlsx"
+      }
+    ],
+    "missing": []
+  }
+}

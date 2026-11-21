@@ -1,0 +1,307 @@
+[
+  {
+    "product": {
+      "trade": {
+        "priceUnit": 4,
+        "saleType": "normal",
+        "sku": [
+          {
+            "skuAttributes": [
+              {
+                "attrValueId": -1,
+                "attrValue": "Ats-puw8075-6204",
+                "attrName": "Type",
+                "attrNameId": 191284229
+              },
+              {
+                "attrValueId": -2,
+                "attrValue": "Cream",
+                "attrName": "Load Capacity",
+                "attrNameId": 209604106
+              },
+              {
+                "attrValueId": -3,
+                "attrValue": "Standard",
+                "attrName": "Wheel Diameter",
+                "attrNameId": 208996421
+              }
+            ],
+            "skuCode": "ATS-PUW8075-6204"
+          }
+        ],
+        "moq": 2
+      },
+      "catDesc": "Material Handling >> Transporting >> Caster Wheels >> Caster Wheels",
+      "specialService": {
+        "dropshippingEnabled": false,
+        "designEnabled": false,
+        "privateProductEnabled": false,
+        "semiManagedEnabled": false,
+        "afterSaleEnabled": false,
+        "showroomEnabled": false,
+        "sampleEnabled": false,
+        "warrantyEnabled": false
+      },
+      "fulfillment": {
+        "pkgLength": 30.0,
+        "pkgWeight": 15.0,
+        "hsCode": "63079098",
+        "logisticsProperty": [
+          "general_cargo_0"
+        ],
+        "pkgWidth": 25.0,
+        "ladderPeriod": [
+          {
+            "period": 15,
+            "quantity": 10,
+            "ladderIndex": 0
+          }
+        ],
+        "pkgHeight": 20.0
+      },
+      "detail": {
+        "faqs": [
+          {
+            "question": "Who are we?",
+            "answer": "We are a professional supplier and exporter focusing on stainless steel material handling equipment.",
+            "sortOrder": 1
+          },
+          {
+            "question": "Are you a trading company or a manufacturer?",
+            "answer": "We are a manufacturer.",
+            "sortOrder": 2
+          },
+          {
+            "question": "Why should you buy from us not from other suppliers?",
+            "answer": "We support OEM & ODM customization. Our products have been exported to Europe, Middle East, Southeast Asia and other regions. We provide safe, efficient and hygienic handling solutions.",
+            "sortOrder": 3
+          },
+          {
+            "question": "What services can we provide?",
+            "answer": "We provide customized handling solutions, OEM & ODM services, and support for different working environments.",
+            "sortOrder": 4
+          }
+        ],
+        "companyDesc": "ATS International Trading, established in 2015, specializes in stainless steel material handling equipment. We offer electric pallet trucks, stackers, and customized solutions using food-grade 304/316 stainless steel, ensuring rust-proof, anti-corrosion, and hygienic performance. Our products comply with CE standards and serve Europe, Middle East, and Southeast Asia with OEM/ODM support.",
+        "isAiEdit": false,
+        "productDescType": 2,
+        "productSellingPoint": "Wear Resistant Build: Polyurethane tread combined with a steel hub helps reduce surface wear during frequent material handling and supports stable rolling performance in daily warehouse use\nEquipment Compatibility: Designed for electric pallet trucks and stackers, this wheel is suitable for replacement and maintenance needs in logistics, storage, and industrial handling applications\nSmooth Running Design: Integrated 6204 bearing seat supports low friction rotation and helps improve movement efficiency during loading, transport, and stacking tasks\nEasy Selection: Cream wheel body and clear structural design make visual identification easier during parts matching, helping buyers confirm the wheel style for fleet maintenance planning",
+        "companyImage": [
+          {
+            "imageText": "Company overview",
+            "imageSetId": "450",
+            "imageIndex": 0,
+            "newImageUrl": "https://sc01.alicdn.com/kf/Hee377366d34a4a599c0de081efa2528dJ.jpg"
+          },
+          {
+            "imageText": "Trade show participation",
+            "imageSetId": "650",
+            "imageIndex": 1,
+            "newImageUrl": "https://sc01.alicdn.com/kf/H5448b57bad604166abcd10126296144dr.png"
+          },
+          {
+            "imageText": "Trade show participation",
+            "imageSetId": "650",
+            "imageIndex": 2,
+            "newImageUrl": "https://sc01.alicdn.com/kf/H9723e6831c914c5483a6ebf03341a7bbp.png"
+          },
+          {
+            "imageText": "Packaging & shipping specifications",
+            "imageSetId": "700",
+            "imageIndex": 3,
+            "newImageUrl": "https://sc01.alicdn.com/kf/H03c571e1a59c43e384e52ffce4b8e301F.jpg"
+          },
+          {
+            "imageText": "Extended company profile",
+            "imageSetId": "750",
+            "imageIndex": 4,
+            "newImageUrl": "https://sc01.alicdn.com/kf/H8ade6025e7b24fdcb081e091daadb5688.png"
+          },
+          {
+            "imageText": "Extended company profile",
+            "imageSetId": "750",
+            "imageIndex": 5,
+            "newImageUrl": "https://sc01.alicdn.com/kf/H1bbe2efb6c984698be01f412b3b2032dL.jpg"
+          }
+        ],
+        "detailImage": [
+          {
+            "imageSetId": "350",
+            "imageIndex": 0,
+            "newImageUrl": "https://sc02.alicdn.com/kf/Hd325ac3fdeab4912a9e6a09a810ea9ab3.png"
+          },
+          {
+            "imageSetId": "350",
+            "imageIndex": 1,
+            "newImageUrl": "https://sc02.alicdn.com/kf/Hb6c22bd3d06146dc9a3b061038834b42J.png"
+          },
+          {
+            "imageSetId": "350",
+            "imageIndex": 2,
+            "newImageUrl": "https://sc02.alicdn.com/kf/H660b5d6edf8f455eb5e8b1de0acbeee0Y.png"
+          },
+          {
+            "imageSetId": "350",
+            "imageIndex": 3,
+            "newImageUrl": "https://sc02.alicdn.com/kf/H8468cc532f794ee68ad0ec8da4734752K.png"
+          },
+          {
+            "imageSetId": "350",
+            "imageIndex": 4,
+            "newImageUrl": "https://sc02.alicdn.com/kf/He3da8bf04eed48ba91ecce7837de97e4d.png"
+          },
+          {
+            "imageSetId": "350",
+            "imageIndex": 5,
+            "newImageUrl": "https://sc02.alicdn.com/kf/Hc9e87670ae7f4b7d84ae951be717a4c5I.png"
+          },
+          {
+            "imageSetId": "350",
+            "imageIndex": 6,
+            "newImageUrl": "https://sc02.alicdn.com/kf/Hb155f853cafa491c840386caea7dac06r.png"
+          },
+          {
+            "imageSetId": "350",
+            "imageIndex": 7,
+            "newImageUrl": "https://sc02.alicdn.com/kf/H59dbcdaa4aaf4cd1be44580046be47d7G.png"
+          }
+        ]
+      },
+      "categoryId": "126988090",
+      "basicInfo": {
+        "productTitle": "Cream Polyurethane Load Wheel Steel Hub Caster Wheel 6204 Bearing for Electric Pallet Trucks Stackers",
+        "images": [
+          {
+            "imageIndex": 0,
+            "newImageUrl": "https://sc02.alicdn.com/kf/H61d35a9162f14e1da0205834bf73d6cdi.png"
+          },
+          {
+            "imageIndex": 1,
+            "newImageUrl": "https://sc02.alicdn.com/kf/H5ec15c8ee2f04d4fbf686a963d927744A.png"
+          },
+          {
+            "imageIndex": 2,
+            "newImageUrl": "https://sc02.alicdn.com/kf/Had246ca95dff40f2a8737c3a960d2449H.png"
+          },
+          {
+            "imageIndex": 3,
+            "newImageUrl": "https://sc02.alicdn.com/kf/H53797f8502dc4c55be055b14b86524ccV.png"
+          },
+          {
+            "imageIndex": 4,
+            "newImageUrl": "https://sc02.alicdn.com/kf/Hb6d7a5a8e5db4548949da8006ef7c272u.png"
+          },
+          {
+            "imageIndex": 5,
+            "newImageUrl": "https://sc02.alicdn.com/kf/H29a6b6de0cca43b0b0ecb257efd3d9e72.png"
+          }
+        ],
+        "attr": [
+          {
+            "attrValueId": -1,
+            "attrValue": "steel hub, polyurethane tread, 6204 bearing",
+            "attrName": "Feature",
+            "attrNameId": 191284141
+          },
+          {
+            "attrValueId": -1,
+            "attrValue": "cream",
+            "attrName": "Color",
+            "attrNameId": 191284983
+          },
+          {
+            "attrValueId": -1,
+            "attrValue": "round",
+            "attrName": "Wheel Shape",
+            "attrNameId": 400059222
+          },
+          {
+            "attrValueId": -1,
+            "attrValue": "6204",
+            "attrName": "bearing type",
+            "attrNameId": 102382316
+          },
+          {
+            "attrValueId": -1,
+            "attrValue": "none",
+            "attrName": "Includes Thread Guards",
+            "attrNameId": 400038625
+          },
+          {
+            "attrValueId": -1,
+            "attrValue": "Machinery Repair Shops",
+            "attrName": "Applicable Industries",
+            "attrNameId": 224439040
+          },
+          {
+            "attrValueId": -1,
+            "attrValue": "Construction Works",
+            "attrName": "Applicable Industries",
+            "attrNameId": 224439040
+          },
+          {
+            "attrValueId": -1,
+            "attrValue": "Retail",
+            "attrName": "Applicable Industries",
+            "attrNameId": 224439040
+          },
+          {
+            "attrValueId": -1,
+            "attrValue": "none",
+            "attrName": "Caster Brake Type",
+            "attrNameId": 400038036
+          },
+          {
+            "attrValueId": 11733540,
+            "attrValue": "Polyurethane",
+            "attrName": "Material",
+            "attrNameId": 191284014
+          },
+          {
+            "attrValueId": -1,
+            "attrValue": "ATS-PUW8075-6204",
+            "attrName": "Model Number",
+            "attrNameId": 3
+          },
+          {
+            "attrValueId": -1,
+            "attrValue": "Polyurethane",
+            "attrName": "Tread Material",
+            "attrNameId": -1
+          },
+          {
+            "attrValueId": -1,
+            "attrValue": "Steel",
+            "attrName": "Hub Material",
+            "attrNameId": -2
+          },
+          {
+            "attrValueId": -1,
+            "attrValue": "6204",
+            "attrName": "Bearing Seat",
+            "attrNameId": -3
+          },
+          {
+            "attrValueId": -1,
+            "attrValue": "Electric pallet trucks and stackers",
+            "attrName": "Application",
+            "attrNameId": -4
+          }
+        ]
+      }
+    },
+    "publish_result": {
+      "model": {
+        "finalScore": 5.0,
+        "productId": 1602011019209,
+        "publishType": "draft",
+        "class": "com.alibaba.intl.app.service.mcp.dto.ProductPublishMcpOutput",
+        "lowScore": false,
+        "productType": "草稿品"
+      },
+      "class": "com.alibaba.intl.app.service.mcp.core.McpToolResult",
+      "success": true
+    },
+    "publish_mode": "draft"
+  }
+]

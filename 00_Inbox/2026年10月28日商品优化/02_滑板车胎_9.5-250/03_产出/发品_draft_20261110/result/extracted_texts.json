@@ -1,0 +1,6 @@
+[
+  {
+    "filename": ".run_publish_ledger.json",
+    "content": "{\n  \"decorationPlan\": \"standard\",\n  \"materialFetch\": {\n    \"count\": 8,\n    \"done\": true,\n    \"files\": [\n      \"material_01.png\",\n      \"material_02.png\",\n      \"material_03.png\",\n      \"material_04.png\",\n      \"material_05.jpg\",\n      \"material_06.jpg\",\n      \"material_07.png\",\n      \"material_08.png\"\n    ],\n    \"urlsHash\": \"177f2554a7d69e90930b0015c1dd9b092a568fd0b6e6fb8c753d818b5c98432c\"\n  },\n  \"mode\": \"material\",\n  \"publishType\": \"draft\",\n  \"version\": 1\n}"
+  }
+]

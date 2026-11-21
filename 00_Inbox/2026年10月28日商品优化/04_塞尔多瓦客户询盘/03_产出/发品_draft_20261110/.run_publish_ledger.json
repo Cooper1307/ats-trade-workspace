@@ -1,0 +1,50 @@
+{
+  "version": 1,
+  "mode": "material",
+  "publishType": "draft",
+  "decorationPlan": "minimal",
+  "materialFetch": {
+    "done": true,
+    "urlsHash": "ba61f5df74aaa63a82d73638f45429b15b45764836f8873e6146dc648b6e1311",
+    "files": [
+      "material_01.png",
+      "material_02.png",
+      "material_03.jpg",
+      "material_04.jpg",
+      "material_05.png",
+      "material_06.png",
+      "material_07.png"
+    ],
+    "count": 7
+  },
+  "extract": {
+    "done": true,
+    "imageCount": 7,
+    "textCount": 1,
+    "pdfCount": 0,
+    "fingerprint": "3b584a7b5aa98ed65a1b0adfc0514fe869f747bb3def1cee637136745ebaf421"
+  },
+  "cdn": {
+    "done": true
+  },
+  "userQueryHash": "2a08d77850029900b1f31ba392cbd43b3c4a5b68235e6a201cb4981278e0b4c2",
+  "submit": {
+    "done": true,
+    "uniqueRequestId": "0266b653366c401f8cf575d4f6e6694a"
+  },
+  "materialize": {
+    "done": true
+  },
+  "render": {
+    "done": true,
+    "rendered": [
+      {
+        "index": 1,
+        "productId": "1602010918812",
+        "excel_path": "D:\\MyData\\projects\\01-活跃项目\\07_外贸业务\\00_Inbox\\2026年10月28日商品优化\\04_塞尔多瓦客户询盘\\03_产出\\发品_draft_20261110\\1602010918812.xlsx",
+        "file_name": "1602010918812.xlsx"
+      }
+    ],
+    "missing": []
+  }
+}

@@ -1,0 +1,57 @@
+{
+  "version": 1,
+  "mode": "material",
+  "publishType": "draft",
+  "decorationPlan": "minimal",
+  "materialFetch": {
+    "done": true,
+    "urlsHash": "b3cbf7983ab246be73857a279eb83ab7f21e87520524d4992be6d1c53a618638",
+    "files": [
+      "material_01.png",
+      "material_02.png",
+      "material_03.png",
+      "material_04.png",
+      "material_05.png",
+      "material_06.png",
+      "material_07.png",
+      "material_08.png",
+      "material_09.png",
+      "material_10.png",
+      "material_11.png",
+      "material_12.png",
+      "material_13.png",
+      "material_14.png"
+    ],
+    "count": 14
+  },
+  "extract": {
+    "done": true,
+    "imageCount": 14,
+    "textCount": 1,
+    "pdfCount": 0,
+    "fingerprint": "ff7ad1a8c4bbd188282344e7e510c01f558434622847f2d1797dd99a0409c4d2"
+  },
+  "cdn": {
+    "done": true
+  },
+  "userQueryHash": "2a08d77850029900b1f31ba392cbd43b3c4a5b68235e6a201cb4981278e0b4c2",
+  "submit": {
+    "done": true,
+    "uniqueRequestId": "924afa95e7c74d839c333f375fafce0c"
+  },
+  "materialize": {
+    "done": true
+  },
+  "render": {
+    "done": true,
+    "rendered": [
+      {
+        "index": 1,
+        "productId": "1602011019209",
+        "excel_path": "D:\\MyData\\projects\\01-活跃项目\\07_外贸业务\\00_Inbox\\2026年10月28日商品优化\\03_PU承载轮_80x75-6204\\03_产出\\发品_draft_20261110\\1602011019209.xlsx",
+        "file_name": "1602011019209.xlsx"
+      }
+    ],
+    "missing": []
+  }
+}

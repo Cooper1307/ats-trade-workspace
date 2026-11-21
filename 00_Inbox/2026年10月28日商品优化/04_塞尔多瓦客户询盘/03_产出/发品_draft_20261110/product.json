@@ -1,0 +1,264 @@
+[
+  {
+    "product": {
+      "trade": {
+        "priceUnit": 4,
+        "saleType": "normal",
+        "sku": [
+          {
+            "skuAttributes": [
+              {
+                "attrValueId": -1,
+                "attrValue": "Default",
+                "attrName": "Max. Working height",
+                "attrNameId": 400044201
+              },
+              {
+                "attrValueId": -2,
+                "attrValue": "Standard",
+                "attrName": "Max. lift Capactiy",
+                "attrNameId": 400044604
+              }
+            ],
+            "skuCode": "default"
+          }
+        ],
+        "moq": 2
+      },
+      "catDesc": "Material Handling >> Lifting, Pulling & Positioning >> Lift  Tables >> Scissors Lift",
+      "specialService": {
+        "dropshippingEnabled": false,
+        "designEnabled": false,
+        "privateProductEnabled": false,
+        "semiManagedEnabled": false,
+        "afterSaleEnabled": false,
+        "showroomEnabled": false,
+        "sampleEnabled": false,
+        "warrantyEnabled": false
+      },
+      "fulfillment": {
+        "pkgLength": 200.0,
+        "pkgWeight": 2000.0,
+        "hsCode": "63079098",
+        "logisticsProperty": [
+          "general_cargo_0"
+        ],
+        "pkgWidth": 250.0,
+        "ladderPeriod": [
+          {
+            "period": 15,
+            "quantity": 10,
+            "ladderIndex": 0
+          }
+        ],
+        "pkgHeight": 300.0
+      },
+      "detail": {
+        "faqs": [
+          {
+            "question": "Who are we?",
+            "answer": "We are a professional supplier and exporter focusing on stainless steel material handling equipment.",
+            "sortOrder": 1
+          },
+          {
+            "question": "Are you a trading company or a manufacturer?",
+            "answer": "We are a manufacturer.",
+            "sortOrder": 2
+          },
+          {
+            "question": "Why should you buy from us not from other suppliers?",
+            "answer": "We support OEM & ODM customization. Our products have been exported to Europe, Middle East, Southeast Asia and other regions. We provide safe, efficient and hygienic handling solutions.",
+            "sortOrder": 3
+          },
+          {
+            "question": "What services can we provide?",
+            "answer": "We provide customized handling solutions, OEM & ODM services, and support for different working environments.",
+            "sortOrder": 4
+          }
+        ],
+        "companyDesc": "ATS International Trading, established in 2015, specializes in stainless steel material handling equipment. We offer manual and electric pallet trucks, stackers, and customized solutions, made from food-grade 304 or 316 stainless steel. Our products are CE certified, exported to Europe, Middle East, and Southeast Asia, with OEM/ODM support for tailored requirements.",
+        "isAiEdit": false,
+        "productDescType": 2,
+        "productSellingPoint": "Stable Lifting Structure: Carbon steel construction with a scissor support frame helps provide steady vertical lifting for pallets, equipment, and workshop materials in daily handling tasks\nElectric Hydraulic Operation: Electric hydraulic drive supports smooth lifting and lowering control, making the unit suitable for repeated lifting work where efficient and consistent motion is needed\nStationary Work Platform: Fixed base design offers a practical loading surface for warehouse storage, factory assembly, equipment maintenance, and indoor material transfer in limited working areas\nEasy Integration Use: Compact table style structure is convenient for placing near production lines, shelves, or service stations, helping operators move goods to a suitable working height with less manual effort.",
+        "companyImage": [
+          {
+            "imageText": "Company overview",
+            "imageSetId": "450",
+            "imageIndex": 0,
+            "newImageUrl": "https://sc01.alicdn.com/kf/Hee377366d34a4a599c0de081efa2528dJ.jpg"
+          },
+          {
+            "imageText": "Factory profile",
+            "imageSetId": "500",
+            "imageIndex": 1,
+            "newImageUrl": "https://sc01.alicdn.com/kf/H1bbe2efb6c984698be01f412b3b2032dL.jpg"
+          },
+          {
+            "imageText": "Trade show participation",
+            "imageSetId": "650",
+            "imageIndex": 2,
+            "newImageUrl": "https://sc01.alicdn.com/kf/H5448b57bad604166abcd10126296144dr.png"
+          },
+          {
+            "imageText": "Trade show participation",
+            "imageSetId": "650",
+            "imageIndex": 3,
+            "newImageUrl": "https://sc01.alicdn.com/kf/H9723e6831c914c5483a6ebf03341a7bbp.png"
+          },
+          {
+            "imageText": "Packaging & shipping specifications",
+            "imageSetId": "700",
+            "imageIndex": 4,
+            "newImageUrl": "https://sc01.alicdn.com/kf/H03c571e1a59c43e384e52ffce4b8e301F.jpg"
+          },
+          {
+            "imageText": "Extended company profile",
+            "imageSetId": "750",
+            "imageIndex": 5,
+            "newImageUrl": "https://sc01.alicdn.com/kf/H8ade6025e7b24fdcb081e091daadb5688.png"
+          }
+        ],
+        "detailImage": [
+          {
+            "imageSetId": "350",
+            "imageIndex": 0,
+            "newImageUrl": "https://sc02.alicdn.com/kf/H9b6edb8f82c148c48d2d8998d3b91db8w.png"
+          }
+        ]
+      },
+      "categoryId": "202223013",
+      "basicInfo": {
+        "productTitle": "Electric Hydraulic Scissor Lift Table Stationary Pallet Lifter Carbon Steel Platform for Warehouse Factory",
+        "images": [
+          {
+            "imageIndex": 0,
+            "newImageUrl": "https://sc02.alicdn.com/kf/H90e91f4d4c074b88be60489876dc9e245.png"
+          },
+          {
+            "imageIndex": 1,
+            "newImageUrl": "https://sc02.alicdn.com/kf/Heacb13d900944326a490a90a9fd1a8b7U.png"
+          },
+          {
+            "imageIndex": 2,
+            "newImageUrl": "https://sc02.alicdn.com/kf/H233b1fe3b1ca47c081aa4d1373288877x.png"
+          },
+          {
+            "imageIndex": 3,
+            "newImageUrl": "https://sc02.alicdn.com/kf/Hfe63159bd68a48a2a0d14ebdb35c57a0m.png"
+          }
+        ],
+        "attr": [
+          {
+            "attrValueId": -1,
+            "attrValue": "Scissor",
+            "attrName": "Leg Structure",
+            "attrNameId": 400058818
+          },
+          {
+            "attrValueId": 1984086860,
+            "attrValue": "Electric Hydraulic",
+            "attrName": "Lift Drive / Actuation",
+            "attrNameId": 191286486
+          },
+          {
+            "attrValueId": -1,
+            "attrValue": "none",
+            "attrName": "Place of Origin",
+            "attrNameId": 1
+          },
+          {
+            "attrValueId": -1,
+            "attrValue": "Warehouse",
+            "attrName": "Applicable Industries",
+            "attrNameId": 224439040
+          },
+          {
+            "attrValueId": -1,
+            "attrValue": "Factory",
+            "attrName": "Applicable Industries",
+            "attrNameId": 224439040
+          },
+          {
+            "attrValueId": -1,
+            "attrValue": "none",
+            "attrName": "Power Source",
+            "attrNameId": 191284470
+          },
+          {
+            "attrValueId": -1,
+            "attrValue": "none",
+            "attrName": "Wheelbase",
+            "attrNameId": 254358691
+          },
+          {
+            "attrValueId": -1,
+            "attrValue": "none",
+            "attrName": "Gradeability",
+            "attrNameId": 400043804
+          },
+          {
+            "attrValueId": -1,
+            "attrValue": "none",
+            "attrName": "Lifting/lowering speed",
+            "attrNameId": 400044407
+          },
+          {
+            "attrValueId": -1,
+            "attrValue": "none",
+            "attrName": "Ground clearance ",
+            "attrNameId": 400043802
+          },
+          {
+            "attrValueId": -1,
+            "attrValue": "Carbon Steel",
+            "attrName": "Material",
+            "attrNameId": 390873113
+          },
+          {
+            "attrValueId": -1,
+            "attrValue": "ATS-SLT500",
+            "attrName": "Model Number",
+            "attrNameId": 3
+          },
+          {
+            "attrValueId": 11583,
+            "attrValue": "New",
+            "attrName": "Condition",
+            "attrNameId": 100005642
+          },
+          {
+            "attrValueId": -1,
+            "attrValue": "ATS-SLT500",
+            "attrName": "Model",
+            "attrNameId": -1
+          },
+          {
+            "attrValueId": -1,
+            "attrValue": "Electric Hydraulic",
+            "attrName": "Drive Type",
+            "attrNameId": -2
+          },
+          {
+            "attrValueId": -1,
+            "attrValue": "ATS",
+            "attrName": "Brand",
+            "attrNameId": -3
+          }
+        ]
+      }
+    },
+    "publish_result": {
+      "model": {
+        "finalScore": 5.0,
+        "publishType": "draft",
+        "productId": 1602010918812,
+        "class": "com.alibaba.intl.app.service.mcp.dto.ProductPublishMcpOutput",
+        "lowScore": false,
+        "productType": "草稿品"
+      },
+      "class": "com.alibaba.intl.app.service.mcp.core.McpToolResult",
+      "success": true
+    },
+    "publish_mode": "draft"
+  }
+]
