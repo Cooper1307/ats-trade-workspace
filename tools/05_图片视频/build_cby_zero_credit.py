@@ -64,10 +64,10 @@ def paste_logo(canvas):
 
 
 MAINS = [
-    ('H0521db05d1384fa7bc4ca4f6fce2cf29c_conv.png', 'ATS-CBY25_主图01_白底45度_v1_1000.png'),
-    ('Hde1d197ef4654c70b073bc4d623ffaf3t_conv.png', 'ATS-CBY25_主图02_白底右侧视_v1_1000.png'),
-    ('Heaeafd6f2ef74316a789edc0749b443fK_conv.png', 'ATS-CBY25_主图03_白底左侧视_v1_1000.png'),
-    ('H87c0d501fb6a444b9ed404d1b14d290a1_conv.png', 'ATS-CBY25_主图04_白底俯视_v1_1000.png'),
+    ('实拍_20261110_图02.png', 'ATS-CBY25_主图01_白底45度_v1_1000.png'),
+    ('实拍_20261110_图08.png', 'ATS-CBY25_主图02_白底右侧视_v1_1000.png'),
+    ('实拍_20261110_图10.png', 'ATS-CBY25_主图03_白底左侧视_v1_1000.png'),
+    ('实拍_20261110_图04.png', 'ATS-CBY25_主图04_白底俯视_v1_1000.png'),
 ]
 for src, out in MAINS:
     sp = os.path.join(SRC, src)

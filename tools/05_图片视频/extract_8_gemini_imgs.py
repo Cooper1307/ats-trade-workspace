@@ -32,7 +32,7 @@ def walk(o):
             found.append(('detect', o))
 
 
-for name in ['Untitled prompt', '国际站商品深度优化规范']:
+for name in ['实拍_20261110_文件01', '国际站商品深度优化规范']:
     p = os.path.join(BASE, name)
     d = json.load(open(p, encoding='utf-8-sig'))
     walk(d)

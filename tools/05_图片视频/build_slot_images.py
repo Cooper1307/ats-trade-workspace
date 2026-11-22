@@ -49,8 +49,8 @@ JOBS = [
     {
         'dir': '08_pepsen供应商商品_1040636532392',
         'sku': 'ATS-DGW-SIC',
-        'main_src': r'02_素材\URL原图_20261104\H1352598306164f489cc8636366eaefcaF.png',
-        'detail_src': r'02_素材\URL原图_20261104\H83a3b491ad0f4e7ab1a593dbeb18a47dc.png',
+        'main_src': r'02_素材\URL原图_20261104\URL原图_20261104_图03.png',
+        'detail_src': r'02_素材\URL原图_20261104\URL原图_20261104_图04.png',
         'title': 'Polyurethane Diamond Cutting Guide Wheel',
         'rows': [('Model', 'ATS-DGW-SIC'), ('Product', 'Diamond Cutting Guide Wheel'),
                  ('Body', 'Polyurethane / Metal Hub'), ('Process', 'Casting'),
@@ -62,8 +62,8 @@ JOBS = [
     {
         'dir': '09_pepsen供应商商品_1040084399376',
         'sku': 'ATS-DCW-PU',
-        'main_src': r'02_素材\URL原图_20261104\Hc129263b4e5e414b92acfe34aeca5a1bh.jpg',
-        'detail_src': r'02_素材\URL原图_20261104\H7cee0eb26c574fcb9d16b690fadfca98j.jpg',
+        'main_src': r'02_素材\URL原图_20261104\URL原图_20261104_图04.jpg',
+        'detail_src': r'02_素材\URL原图_20261104\URL原图_20261104_图03.jpg',
         'mode': 'plain',
         'title': 'Polyurethane Diamond Coated Guide Wheel',
         'rows': [('Model', 'ATS-DCW-PU'), ('Product', 'Polyurethane Diamond-coated Guide Wheel'),

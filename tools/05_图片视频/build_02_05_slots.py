@@ -5,7 +5,7 @@ r"""02 滑板车胎：现成白底尺寸图 → D2 尺寸图（750 宽）；无�
 import os
 
 BASE = r'd:\MyData\projects\01-活跃项目\07_外贸业务\00_Inbox\2026年10月28日商品优化'
-SRC = os.path.join(BASE, r'02_滑板车胎_9.5-250\02_素材\原图取回_20261103\Hbf65f94ac411403ebc65e35552ba8725l.jpg')
+SRC = os.path.join(BASE, r'02_滑板车胎_9.5-250\02_素材\原图取回_20261103\原图取回_20261103_图12.jpg')
 OUT = os.path.join(BASE, r'02_滑板车胎_9.5-250\03_产出\图位')
 os.makedirs(OUT, exist_ok=True)
 
