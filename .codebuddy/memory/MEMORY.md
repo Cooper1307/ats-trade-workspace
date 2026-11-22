@@ -43,6 +43,9 @@
 |---|---|---|
 | 业务知识点 | `topics/业务知识点.md` | 上架命名、定价与国别矩阵、汇率唯一权威源、阿里硬门槛与卖点、多语言标题、CE/贴牌、产品档案、Faizanè 案等约 20 条 |
 | Fabián多线_20261102 | `topics/Fabián多线_20261102.md` | 扶手带价源未锁、50KG 海关红线与两票拆分、OTIS 板待对件、脱敏三级、三级寻源、Fabián 语感、CO01 账目链、断链登记 |
+## 治理勘误（勿再犯）
+- **folder_budget.py 不接忽略规则**（2026-11-22 用户裁决，永久关闭）：接入会把「只数 git 管的东西」，件数口径失真（如 01_原始素材 40→1）。件数口径 = 物理件数（`__pycache__` 已特判）。任何会话不得再发起此话题。
+
 ## 数据落盘（硬性要求）
 - 全部数据尽量落 D 盘：OneDrive Personal=`D:\MyData\OneDrive`；工作区=`D:\MyData\projects\...`；OneDrive Business1=`D:\MyData\OneDriveBusiness1`；坚果云登录时同步目录指 D 盘。
 
