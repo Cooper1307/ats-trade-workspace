@@ -135,3 +135,11 @@ target/
 **/*.py[cod]
 node-compile-cache/
 HeadlessEdge*/
+
+# ---------- 20261122 轻量化: 解压冗余/重复待确认/工作流临时区 ----------
+**/_解压冗余_20261103/
+**/_重复待确认/
+**/_聊天包内嵌zip_20261103/
+.workctl_tmp/
+.scheduled-workflows/
+.bgcheck_runs/

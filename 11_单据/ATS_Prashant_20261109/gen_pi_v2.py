@@ -291,7 +291,7 @@ assert total_h <= 820, f"页面总高 {total_h}pt 超限（fitToHeight 缩放将
 
 os.makedirs(HIST, exist_ok=True)
 if os.path.exists(OLD):
-    dst = os.path.join(HIST, "PI-ATS-20261109-IN01_极简PI_印度Prashant_SWE120刹车（重构前基线）.xlsx")
+    dst = os.path.join(HIST, "_历史_表01.xlsx")
     if not os.path.exists(dst):
         shutil.move(OLD, dst)
         print("ARCHIVED old ->", dst)

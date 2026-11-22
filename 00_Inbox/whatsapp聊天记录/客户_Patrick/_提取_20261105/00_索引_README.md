@@ -26,7 +26,7 @@
 ```
 00_Inbox/whatsapp聊天记录/客户_Patrick/
 ├── 2026-11-05_私聊/
-│   ├── WhatsApp Chat with Patrick ♉.zip           原件（26,601,090 B，已移入，未改名）
+│   ├── 2026-11-05_私聊_包01.zip           原件（26,601,090 B，已移入，未改名）
 │   └── _解压/                                      20 件 = 1 txt + 19 媒体（15 jpg + 4 mp4）
 ├── 2026-11-05_群聊/
 │   ├── WhatsApp Chat with ATS x Patrick-Stone Machinery.zip   原件（50,294,769 B）
@@ -74,15 +74,15 @@
 
 | 文件 | 字节 | MD5 | SHA-256 |
 |---|---:|---|---|
-| `WhatsApp Chat with Patrick ♉.zip` | 26,601,090 | `48ab28a059fe637f8a504079d3ec7eae` | `31a9a1dee0f014bb5437172dbfc9acd97254e06a8cd04c65113f92844c22fbc6` |
+| `2026-11-05_私聊_包01.zip` | 26,601,090 | `48ab28a059fe637f8a504079d3ec7eae` | `31a9a1dee0f014bb5437172dbfc9acd97254e06a8cd04c65113f92844c22fbc6` |
 | `WhatsApp Chat with ATS x Patrick-Stone Machinery.zip` | 50,294,769 | `489a016cc0843759bae709cd4af36521` | `3b70c619336a04f332087ffb5699ac06d9138027bcd88dc43ca568c16fffad4f` |
 
 ### 4.2 两个聊天文本与方案册
 
 | 文件 | 字节 | SHA-256 |
 |---|---:|---|
-| `WhatsApp Chat with Patrick ♉.txt` | 22,786 | `77fcaf4aa56d3e65b241010b14165b0751d2bc945041ce1b1b0b88c2dc0ec688` |
-| `WhatsApp Chat with ATS x Patrick-Stone Machinery.txt` | 14,453 | `e7e2f26259e70c5ae80cba75e107ac8eed1e4d4bd87d6f56155abe1bcb1562c9` |
+| `_解压_文档01.txt` | 22,786 | `77fcaf4aa56d3e65b241010b14165b0751d2bc945041ce1b1b0b88c2dc0ec688` |
+| `_解压_文档01.txt` | 14,453 | `e7e2f26259e70c5ae80cba75e107ac8eed1e4d4bd87d6f56155abe1bcb1562c9` |
 | `ATS_Soluzioni_Officina_Marmo_IT.pdf` | 12,891,139 | `5fa8d866cabfa9a6c67afeb19f5dd38d1cf41eaeefc96e412d38427c961f6b9b` |
 
 ### 4.3 全部媒体指纹
