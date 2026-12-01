@@ -1,0 +1,8 @@
+﻿序号,原相对路径,新相对路径,大小KB,依据
+1,generate_bdp13.py,05_归档/批次_20261201_MT15C发品临时件/generate_bdp13.py,28.8,11-26 MT15C发品一次性产物，零引用零历史(12-01归档)
+2,generate_mt15c.py,05_归档/批次_20261201_MT15C发品临时件/generate_mt15c.py,16.5,11-26 MT15C发品一次性产物，零引用零历史(12-01归档)
+3,generate_en_ds.py,05_归档/批次_20261201_MT15C发品临时件/generate_en_ds.py,29.6,11-26 MT15C发品一次性产物，零引用零历史(12-01归档)
+4,bdp13_extracted.json,05_归档/批次_20261201_MT15C发品临时件/bdp13_extracted.json,44.3,11-26 MT15C发品一次性产物，零引用零历史(12-01归档)
+5,je4hen_extracted.json,05_归档/批次_20261201_MT15C发品临时件/je4hen_extracted.json,134.1,11-26 MT15C发品一次性产物，零引用零历史(12-01归档)
+6,ph7505_extracted.json,05_归档/批次_20261201_MT15C发品临时件/ph7505_extracted.json,109.8,11-26 MT15C发品一次性产物，零引用零历史(12-01归档)
+7,bdp13_jp_terms.txt,05_归档/批次_20261201_MT15C发品临时件/bdp13_jp_terms.txt,6.6,11-26 MT15C发品一次性产物，零引用零历史(12-01归档)
