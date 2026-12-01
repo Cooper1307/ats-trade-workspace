@@ -436,7 +436,7 @@ for the 2-3 medium and smaller mobile tables for monuments and crosses, we make 
 
 | 文件 | 路径 | 用途 |
 |---|---|---|
-| 本文件 | `00_Inbox/20261105_UK_StoneArt_Constantin_买家背调与全量还原_照录.md` | 照录 + 复核（唯一真源） |
+| 本文件 | `00_Inbox/01_照录归档/20261105_UK_StoneArt_Constantin_买家背调与全量还原_照录.md` | 照录 + 复核（唯一真源）。2026-12-01 治理自根层归位本格，照录正文未动 |
 | CRM 草稿 | `00_Inbox/客户档案/档案_Constantin_英国石材加工台_20261105.md` | 客户建档草稿，待复验后并入主数据 |
 | 记忆条目 | `.codebuddy/memory/project_deal11_uk_stone_fabricator.md` | 项目状态索引 |
 
