@@ -1,6 +1,7 @@
 {
   "meta": {
     "title": "外贸业务蒸馏主数据",
+    "crm_ref": "[待同步] 客户名单唯一真源自 2026-12-01 起为 CRM客户主名册.csv（口径见 03_distilled/27_CRM本地名册_口径与维护SOP.md）；本文件 customers/leads 段为历史封存，不再当客户名单读，禁止新增条目",
     "03_distilled_at": "2026-09-03",
     "source_materials": [
       "兼职人员聘用合同.pdf",
