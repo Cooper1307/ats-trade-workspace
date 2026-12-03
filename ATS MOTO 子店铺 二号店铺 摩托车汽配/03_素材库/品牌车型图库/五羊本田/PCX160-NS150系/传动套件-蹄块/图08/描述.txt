@@ -1,0 +1,21 @@
+# 图08（防伪查询方法二·序列号上网）
+- 原件：wuyang-honda_pcx160-clutch-shoe_图08.jpg
+- 规格：800x800｜JPEG｜2026-12-03
+- 来源推断：淘宝详情防伪教程图 [推断]
+## 一、图内文字（逐字照录）
+红字：方法查询二 ／ 橙框：序列号查询
+315 拍拍看 PPK Information Technology
+查询真伪请输入标签序号／Inquiry truth Please input the serial number
+验证码 9919／Please input the verification code
+查询 / Query；中文/English
+黑字：进入网站WWW.315net.com 页面输入序列号
+底部：琼ICP备09005111号-1
+## 二、画面内容
+白底防伪网站查询界面截图（拍拍看平台），左侧圆形标签序列号局部放大图。
+## 三、品牌与水印位置
+拍拍看 315 平台 logo；无店铺水印。
+## 四、外发前须处理（红线清单）
+1. 第三方国内查询网站界面+ICP备案号——**内部件，不外发**。
+2. 验证码 9919 为示例值，无实际意义。
+## 五、联网核验
+待统一核验：315net.com 平台现状 [待核]。

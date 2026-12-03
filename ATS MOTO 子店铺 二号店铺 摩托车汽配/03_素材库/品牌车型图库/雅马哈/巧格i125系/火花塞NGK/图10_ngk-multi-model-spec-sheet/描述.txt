@@ -1,0 +1,19 @@
+# 图10_ngk-multi-model-spec-sheet
+- 原件：压缩文件_2026_12_03/雅马哈摩托车  NGKorC7HSA天剑巧格福禧YBR125 JYM100 C8火花塞/雅马哈NGK火花塞_图10_20261203.png
+- 规格：2048x2048｜4051.4KB｜PNG
+- 来源推断：淘宝商品详情图（素材助手抓取）[推断]
+
+## 一、图内文字（逐字照录）
+一、图内文字逐字照录：SPECIFICATIONS / TECHNICAL PARAMETERS / NGK SPARK PLUG — BASIC PARAMETERS：Brand Name: NGK / Center Electrode: Nickel-Copper / Part Number: C6HSA (3228), C7HSA (4629) / Thread Diameter: 10mm / Thread Length: 12.7mm / Hex Size: 18mm（包装实物印4629 C7HSA、3228 C6HSA）；NGK SPARK PLUG — BASIC PARAMETERS：Brand Name: NGK / Center Electrode: Nickel-Copper / Part Number: D8EA (2120) / Thread Diameter: 12mm / Thread Length: 19mm / Hex Size: 18mm（盒印2120 D8EA）；NGK SPARK PLUG — BASIC PARAMETERS：Brand Name: NGK / Center Electrode: Nickel-Copper / Part Number: BP7HS / Thread Diameter: 14mm / Thread Length: 12.7mm / Hex Size: 20.8mm（盒印BP7HS）。
+
+## 二、画面内容
+二、画面内容：白底规格表长图，顶部大标题SPECIFICATIONS，分三段，每段左侧火花塞与NGK包装盒实物图、右侧深灰标题条BASIC PARAMETERS与参数逐行列出，涉及C6HSA/C7HSA、D8EA、BP7HS三种料号。
+
+## 三、品牌与水印位置
+三、品牌与水印位置：各实物图火花塞陶瓷体印NGK，包装盒印红色NGK放射标；无平台水印。
+
+## 四、外发前须处理（红线清单）
+四、外发前须处理(红线清单逐条点名)：①本图为NGK多型号规格资料，若仅售C7HSA，外发须裁掉C6HSA/D8EA/BP7HS段落，避免混淆料号；②规格数值（10mm/12.7mm/18mm等）为商家自列表述，与NGK官方catalog可能有出入，外发前须逐项核验；③NGK商标与参数表为第三方资料，转载须确认授权；④本图无价格/质保话术/店铺名，但关联页须检查；⑤规格表不构成适配承诺，不可据此推断适配车型。
+
+## 五、联网核验
+五、联网核验(后端不可用写待统一核验+关键断言，禁编造)：待统一核验。关键断言：NGK官方C7HSA料号是否为4629、C6HSA是否3228、D8EA是否2120、BP7HS料号、各型号螺纹直径/长度/六角尺寸是否与官方catalog一致、中心电极材质Nickel-Copper表述准确性。未联网核实。

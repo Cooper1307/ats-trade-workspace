@@ -1,0 +1,50 @@
+﻿# wuyang-honda_our-promise_brand-strength_detail-page
+- 原件：图01_20261203.png
+- 规格：1166x1349｜1925KB｜PNG｜原件mtime 2026-12-03 14:05
+- 来源推断：跨境电商详情页切片（英文版 Our Promise + BRAND STRENGTH 板块）[推断]
+## 一、图内文字（逐字照录，中英混排原样，按版面位置分段）
+顶部灰条带红字：
+WUYANG
+HONDA
+
+其下黑体居中标题：
+Our Promise
+
+五个红色圆形徽章（白字，自左至右）：
+Genuine
+Products
+Best Price
+7-Day
+Returns
+Free Returns
+(7 Days)
+Real Photos
+
+左栏黑体小节标题：
+BRAND STRENGTH
+其下灰字副题：
+Trusted Quality, Driven by Innovation
+
+左栏 WUYANG HONDA logo（红色圆形W标+红字）
+
+左栏正文（逐字照录）：
+Wuyang-Honda, a joint venture between Wuyang Motor and Honda, has been committed to delivering high-quality motorcycles for years. With Honda's advanced technology and Wuyang's strong manufacturing capabilities, we offer reliable, fuel-efficient and stylish motorcycles for riders worldwide. Our products are widely recognized for their excellent performance, innovative design and outstanding durability.
+
+中图摩托整流罩上贴纸：
+REPTOL（部分遮挡）
+
+右图黄色车牌：
+▯B▯
+21718（首行部分被遮挡，疑"京B"）
+## 二、画面内容
+三段式详情页版面：上部 Our Promise 五枚红圆承诺徽章（含人民币¥符号图标两枚）；下部左为文字栏，中为竖构图骑士骑行照（红白赛车服骑士骑红白配重机，整流罩带REPTOL贴纸，后随另一骑士，绿荫道路），右为竖构图照（黑衣骑士站在摩托车上举头盔欢呼，多辆车停放，背景蓝天，右下黄色车牌21718）。
+## 三、品牌与水印位置
+顶部与左栏两处 WUYANG HONDA 商标（红字+圆形W红标）；中图车头 REPTOL 贴纸；右图车头整流罩 REPTOL 字样局部。
+## 四、外发前须处理（红线清单）
+1. 右图他人黄色车牌"▯B▯ 21718"——右下；外发必须打码。
+2. 官方车手/车队宣传照（骑行人像照×2）版权不明——中、右两栏；建议换自持版权图。
+3. 第三方贴纸 REPTOL（仿 Repsol 字样商标）——中图整流罩、右图车头；存在第三方商标，建议去除。
+4. 英文段落直书 "Wuyang-Honda, a joint venture between Wuyang Motor and Honda"——左栏正文；暴露上游合资厂身份，外发口径需改写。
+5. Best Price / Free Returns 徽章含 ¥ 符号——上部徽章2、4；¥暗示人民币市场，外发建议改 $ 或删除。
+## 五、联网核验
+待统一核验。

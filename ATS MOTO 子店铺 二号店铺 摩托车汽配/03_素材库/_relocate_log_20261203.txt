@@ -1,0 +1,10 @@
+MOVE .\雅马哈\雅马哈巧格\改图指令清单_20261203.md -> 02_改图指令_巧格皮带_20261203.md
+TWIN-SIZE .\雅马哈\Snipaste_2026-12-03_14-42-31.jpg=37588
+DEL-TWIN .\雅马哈\Snipaste_2026-12-03_14-42-31.jpg
+DEL-DUP-MP4 .\五羊本田\机油滤芯\11A\适用于五羊本田NX400佛鲨NSS350 CBR400 CB400X_400F滤芯过滤器-淘宝网.mp4
+RMDIR .\五羊本田\机油滤芯\11A
+RMDIR .\五羊本田\机油滤芯
+RMDIR .\五羊本田
+RMDIR .\雅马哈\雅马哈巧格
+RMDIR .\雅马哈
+LEDGER v2 entries=223

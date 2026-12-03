@@ -1,0 +1,1426 @@
+{
+ "rebuilt": "2026-12-03 v4",
+ "note": "品牌车型重组后台账",
+ "entries": [
+  {
+   "path": "00_索引.md",
+   "md5": "2ad7687939ffbc412697b492ea83788d",
+   "size": 3243
+  },
+  {
+   "path": "02_改图指令_巧格皮带_20261203.md",
+   "md5": "794773e7efaca388ba5b99eb78e0a249",
+   "size": 11446
+  },
+  {
+   "path": "_baseline_originals_20261203.json",
+   "md5": "7b88d09b9f8ce414d77ec50b4c7950c1",
+   "size": 8437
+  },
+  {
+   "path": "_台账_全库_20261203.json",
+   "md5": "235658ba42379351e3dfcb7ba58d6d8f",
+   "size": 50258
+  },
+  {
+   "path": "_参考网页/Google图片搜索_巧格i125_结果页.html",
+   "md5": "bc36704df1661ed8b3c1f9e13743d96d",
+   "size": 2541682
+  },
+  {
+   "path": "_参考网页/五羊本田NX400_CBR400F_滤芯过滤器_淘宝商品页.html",
+   "md5": "d7b1d2d5d8bac6853c08808a026d28fb",
+   "size": 690374
+  },
+  {
+   "path": "_参考网页/巧格i125_传动皮带_淘宝商品页.html",
+   "md5": "078a14d0d72b071f3c79b1e99de16eee",
+   "size": 532785
+  },
+  {
+   "path": "品牌车型图库/00_重组映射_20261203.csv",
+   "md5": "b9e1b8975028f0487ab76183b82cabf9",
+   "size": 18210
+  },
+  {
+   "path": "品牌车型图库/00_包级总览/总览_qz-cg125_pz26-carburetor.txt",
+   "md5": "f1ad65e6fe30127f5b1277bd67130c84",
+   "size": 7183
+  },
+  {
+   "path": "品牌车型图库/00_包级总览/总览_wuyang-honda_pcx160-clutch-shoe.txt",
+   "md5": "e3d8238b6e86af5a4f247564e3643f5d",
+   "size": 7232
+  },
+  {
+   "path": "品牌车型图库/00_包级总览/总览_yamaha-jog_cvt-pulleys-clutch.txt",
+   "md5": "45b8db6ba36d4224c1a0dd2371324d9d",
+   "size": 7990
+  },
+  {
+   "path": "品牌车型图库/00_包级总览/总览_yamaha-jog_transmission-air-filter.txt",
+   "md5": "c89b80a39e0dfc861dc1b0bde349a227",
+   "size": 6508
+  },
+  {
+   "path": "品牌车型图库/99_平台通用件/促销与说明/图01/图01.jpg",
+   "md5": "c4064ab547fac1cfa0831b64a2e11be8",
+   "size": 55136
+  },
+  {
+   "path": "品牌车型图库/99_平台通用件/促销与说明/图01/描述.txt",
+   "md5": "d37b44a8cf810a2ba219444f1d1369d1",
+   "size": 900
+  },
+  {
+   "path": "品牌车型图库/99_平台通用件/促销与说明/图14/图14.png",
+   "md5": "292ef9e43d9030d9c46e60d38ad05060",
+   "size": 102162
+  },
+  {
+   "path": "品牌车型图库/99_平台通用件/促销与说明/图14/描述.txt",
+   "md5": "832c69ca0dfdbb5f35a8fb1c2448dd60",
+   "size": 1598
+  },
+  {
+   "path": "品牌车型图库/五羊本田/CB400-NX400系/机油滤芯/02_honda_oil-filter_two-can_taobao-promo/honda_oil-filter_two-can_taobao-promo.jpg",
+   "md5": "a22a48f304da0f00db6b2220df75d47f",
+   "size": 20400
+  },
+  {
+   "path": "品牌车型图库/五羊本田/CB400-NX400系/机油滤芯/02_honda_oil-filter_two-can_taobao-promo/描述.txt",
+   "md5": "e59cf7a2f06128f4a7e7e3c53401ca0d",
+   "size": 1435
+  },
+  {
+   "path": "品牌车型图库/五羊本田/CB400-NX400系/机油滤芯/03_cb400x-nx400_oil-filter_two-view_taobao-promo/cb400x-nx400_oil-filter_two-view_taobao-promo.jpg",
+   "md5": "1b3ed0adad5107ba8df6440d4fda6b02",
+   "size": 17987
+  },
+  {
+   "path": "品牌车型图库/五羊本田/CB400-NX400系/机油滤芯/03_cb400x-nx400_oil-filter_two-view_taobao-promo/描述.txt",
+   "md5": "aeffb858fc8ea7f57a39a717b03ec7ff",
+   "size": 1456
+  },
+  {
+   "path": "品牌车型图库/五羊本田/CB400-NX400系/机油滤芯/04_cb350-cb400x-cb500x_oil-filter_wuyang-honda_dealer-promo/cb350-cb400x-cb500x_oil-filter_wuyang-honda_dealer-promo.jpg",
+   "md5": "57be5d4ee5c992a6cea7d9d5d6fd57b4",
+   "size": 20099
+  },
+  {
+   "path": "品牌车型图库/五羊本田/CB400-NX400系/机油滤芯/04_cb350-cb400x-cb500x_oil-filter_wuyang-honda_dealer-promo/描述.txt",
+   "md5": "4525c83dc8ff1d3f287955960236706f",
+   "size": 2021
+  },
+  {
+   "path": "品牌车型图库/五羊本田/CB400-NX400系/机油滤芯/05_cm400x-cbr400r-nss350_oil-filter_wa-5p-11a/cm400x-cbr400r-nss350_oil-filter_wa-5p-11a.jpg",
+   "md5": "476de91a476be75dcd7aca9d9ca26f80",
+   "size": 13288
+  },
+  {
+   "path": "品牌车型图库/五羊本田/CB400-NX400系/机油滤芯/05_cm400x-cbr400r-nss350_oil-filter_wa-5p-11a/描述.txt",
+   "md5": "8dc39dcac10ecaf7d4b03b361420590c",
+   "size": 1548
+  },
+  {
+   "path": "品牌车型图库/五羊本田/CB400-NX400系/机油滤芯/07_oil-filter_taobao-option-chip_genuine-with-antifake/oil-filter_taobao-option-chip_genuine-with-antifake.jpg",
+   "md5": "5ace31805c2556c18cb4bde796d0dcd4",
+   "size": 5216
+  },
+  {
+   "path": "品牌车型图库/五羊本田/CB400-NX400系/机油滤芯/07_oil-filter_taobao-option-chip_genuine-with-antifake/描述.txt",
+   "md5": "504baba6100bfd12d41e80b4973fe6ef",
+   "size": 1493
+  },
+  {
+   "path": "品牌车型图库/五羊本田/CB400-NX400系/机油滤芯/08_oil-filter_taobao-page_price-64-2_fit-nx400-nss350/oil-filter_taobao-page_price-64-2_fit-nx400-nss350.jpg",
+   "md5": "6bf5572f6966b661992bcbe796906a7d",
+   "size": 35058
+  },
+  {
+   "path": "品牌车型图库/五羊本田/CB400-NX400系/机油滤芯/08_oil-filter_taobao-page_price-64-2_fit-nx400-nss350/描述.txt",
+   "md5": "dfbd0ad1583ff8e86f7c33cec8216b18",
+   "size": 2312
+  },
+  {
+   "path": "品牌车型图库/五羊本田/CB400-NX400系/机油滤芯/09_oil-filter_outlet-face_8-holes_made-in-china/oil-filter_outlet-face_8-holes_made-in-china.jpg",
+   "md5": "e85ec702fe37c4bc5922c2d62ab7558d",
+   "size": 27661
+  },
+  {
+   "path": "品牌车型图库/五羊本田/CB400-NX400系/机油滤芯/09_oil-filter_outlet-face_8-holes_made-in-china/描述.txt",
+   "md5": "766b34c7138fdba073553bff9eda5abe",
+   "size": 1912
+  },
+  {
+   "path": "品牌车型图库/五羊本田/CB400-NX400系/机油滤芯/10_oil-filter_honda-genuine-wrap_wa-5p11a/oil-filter_honda-genuine-wrap_wa-5p11a.jpg",
+   "md5": "a3e6ac3036d6d364454ee5ecdb13e7f7",
+   "size": 14983
+  },
+  {
+   "path": "品牌车型图库/五羊本田/CB400-NX400系/机油滤芯/10_oil-filter_honda-genuine-wrap_wa-5p11a/描述.txt",
+   "md5": "f6805511f3774dd2b84d0f0bd1f7ca3f",
+   "size": 1925
+  },
+  {
+   "path": "品牌车型图库/五羊本田/CB400-NX400系/机油滤芯/11_oil-filter_honda-genuine_pair_wa5m11a/oil-filter_honda-genuine_pair_wa5m11a.jpg",
+   "md5": "d4a84f7f8123a6d02d5dec049d76cef3",
+   "size": 19640
+  },
+  {
+   "path": "品牌车型图库/五羊本田/CB400-NX400系/机油滤芯/11_oil-filter_honda-genuine_pair_wa5m11a/描述.txt",
+   "md5": "b0d72a89f6f52acdba987a20d9b0e352",
+   "size": 1776
+  },
+  {
+   "path": "品牌车型图库/五羊本田/CB400-NX400系/机油滤芯/13_honda_oil-filter_outlet-port_detail/honda_oil-filter_outlet-port_detail.webp",
+   "md5": "85ab09d5dae9f517b21cb23b60abcf55",
+   "size": 40578
+  },
+  {
+   "path": "品牌车型图库/五羊本田/CB400-NX400系/机油滤芯/13_honda_oil-filter_outlet-port_detail/描述.txt",
+   "md5": "071eee0b5e3a7b84aeb350a317d20867",
+   "size": 1434
+  },
+  {
+   "path": "品牌车型图库/五羊本田/CB400-NX400系/机油滤芯/14_honda_oil-filter_cutaway-features/honda_oil-filter_cutaway-features.webp",
+   "md5": "94501ae49e5f718a6d0c894008571724",
+   "size": 58526
+  },
+  {
+   "path": "品牌车型图库/五羊本田/CB400-NX400系/机油滤芯/14_honda_oil-filter_cutaway-features/描述.txt",
+   "md5": "dc4193c75d65d286b4589915f52cd4df",
+   "size": 1319
+  },
+  {
+   "path": "品牌车型图库/五羊本田/CB400-NX400系/机油滤芯/15_honda_oil-filter_base-plate_made-in-china/honda_oil-filter_base-plate_made-in-china.webp",
+   "md5": "2010d9e2ca7dc5fded255bb81bd736e1",
+   "size": 37502
+  },
+  {
+   "path": "品牌车型图库/五羊本田/CB400-NX400系/机油滤芯/15_honda_oil-filter_base-plate_made-in-china/描述.txt",
+   "md5": "7fd54142e66ad3106724cc1602b41273",
+   "size": 1647
+  },
+  {
+   "path": "品牌车型图库/五羊本田/CB400-NX400系/机油滤芯/16_honda_genuine-parts_oil-filter_marketing/honda_genuine-parts_oil-filter_marketing.webp",
+   "md5": "524daac3485ece3c0cb6260a67030565",
+   "size": 34562
+  },
+  {
+   "path": "品牌车型图库/五羊本田/CB400-NX400系/机油滤芯/16_honda_genuine-parts_oil-filter_marketing/描述.txt",
+   "md5": "8a824ef4209344baa5b76004c993acaf",
+   "size": 2150
+  },
+  {
+   "path": "品牌车型图库/五羊本田/CB400-NX400系/机油滤芯/17_honda_oil-filter_feature-table_iron-shell/honda_oil-filter_feature-table_iron-shell.webp",
+   "md5": "5cad20b325993fd6c9a18bb8d4c2f017",
+   "size": 47420
+  },
+  {
+   "path": "品牌车型图库/五羊本田/CB400-NX400系/机油滤芯/17_honda_oil-filter_feature-table_iron-shell/描述.txt",
+   "md5": "8d4c3ddd7e2e9768ef36ca7bcd7e6ee4",
+   "size": 1925
+  },
+  {
+   "path": "品牌车型图库/五羊本田/CB400-NX400系/机油滤芯/18_honda_oil-filter_genuine-parts_genuine-1pc/honda_oil-filter_genuine-parts_genuine-1pc.jpg",
+   "md5": "6293bac0b870aa3f47ab7a4bbe6f64ec",
+   "size": 23370
+  },
+  {
+   "path": "品牌车型图库/五羊本田/CB400-NX400系/机油滤芯/18_honda_oil-filter_genuine-parts_genuine-1pc/描述.txt",
+   "md5": "80cc9cf17fb0dca5bfdcdf1b43d37c3f",
+   "size": 1935
+  },
+  {
+   "path": "品牌车型图库/五羊本田/CB400-NX400系/视频首帧/12_video-frame01_cm400x-cbr400r-nss350/oil-filter_taobao-video_cm400x-cb400f-cbr400r-nss350.mp4",
+   "md5": "760fecdb3eb1a70221156e9a8c679194",
+   "size": 684810
+  },
+  {
+   "path": "品牌车型图库/五羊本田/CB400-NX400系/视频首帧/12_video-frame01_cm400x-cbr400r-nss350/video-frame01.png",
+   "md5": "ba85e5686454fdcfe8fea17cd4e121e1",
+   "size": 424191
+  },
+  {
+   "path": "品牌车型图库/五羊本田/CB400-NX400系/视频首帧/12_video-frame01_cm400x-cbr400r-nss350/描述.txt",
+   "md5": "3d94147385661cb104485470fe3fd64d",
+   "size": 2029
+  },
+  {
+   "path": "品牌车型图库/五羊本田/PCX160-NS150系/传动套件-蹄块/图01/图01.jpg",
+   "md5": "52346a1e696f5f927e62db926c2a02af",
+   "size": 47658
+  },
+  {
+   "path": "品牌车型图库/五羊本田/PCX160-NS150系/传动套件-蹄块/图01/描述.txt",
+   "md5": "cc10daadd066f305e6e04d7769370311",
+   "size": 1071
+  },
+  {
+   "path": "品牌车型图库/五羊本田/PCX160-NS150系/传动套件-蹄块/图02/图02.jpg",
+   "md5": "d3bc2be0a1646b75adee1e444d84fbd7",
+   "size": 121206
+  },
+  {
+   "path": "品牌车型图库/五羊本田/PCX160-NS150系/传动套件-蹄块/图02/描述.txt",
+   "md5": "ebd9d630273929fbe5345763e0d450b6",
+   "size": 1412
+  },
+  {
+   "path": "品牌车型图库/五羊本田/PCX160-NS150系/传动套件-蹄块/图03/图03.jpg",
+   "md5": "00769f7c3ee7292548b697a18cbe2e68",
+   "size": 112499
+  },
+  {
+   "path": "品牌车型图库/五羊本田/PCX160-NS150系/传动套件-蹄块/图03/描述.txt",
+   "md5": "2dc6d881bb77bd28a9ce7a2fdc0b1e57",
+   "size": 1315
+  },
+  {
+   "path": "品牌车型图库/五羊本田/PCX160-NS150系/传动套件-蹄块/图04/图04.jpg",
+   "md5": "18bec1930a3077de97dc9125d3e51e15",
+   "size": 120551
+  },
+  {
+   "path": "品牌车型图库/五羊本田/PCX160-NS150系/传动套件-蹄块/图04/描述.txt",
+   "md5": "a0746f1e8a30dc5f5898e193999ba04d",
+   "size": 1316
+  },
+  {
+   "path": "品牌车型图库/五羊本田/PCX160-NS150系/传动套件-蹄块/图05/图05.jpg",
+   "md5": "7d982da481ff9f465e8acb6ea9f9e2f9",
+   "size": 93741
+  },
+  {
+   "path": "品牌车型图库/五羊本田/PCX160-NS150系/传动套件-蹄块/图05/描述.txt",
+   "md5": "d17fd6fc4f9ae116b5c52849ddd2ba83",
+   "size": 1024
+  },
+  {
+   "path": "品牌车型图库/五羊本田/PCX160-NS150系/传动套件-蹄块/图06/图06.jpg",
+   "md5": "f8baed22023b5426014e978fd822f975",
+   "size": 128809
+  },
+  {
+   "path": "品牌车型图库/五羊本田/PCX160-NS150系/传动套件-蹄块/图06/描述.txt",
+   "md5": "22969b2cb50b74f2629c1bd8812e3aac",
+   "size": 1691
+  },
+  {
+   "path": "品牌车型图库/五羊本田/PCX160-NS150系/传动套件-蹄块/图07/图07.jpg",
+   "md5": "7ae3e1f98c6805745c8a560fec8438aa",
+   "size": 214380
+  },
+  {
+   "path": "品牌车型图库/五羊本田/PCX160-NS150系/传动套件-蹄块/图07/描述.txt",
+   "md5": "ff34a137f8809707b1bcac4aa3bd3fa2",
+   "size": 990
+  },
+  {
+   "path": "品牌车型图库/五羊本田/PCX160-NS150系/传动套件-蹄块/图08/图08.jpg",
+   "md5": "a962d71e03396065db20d6a721c31486",
+   "size": 137802
+  },
+  {
+   "path": "品牌车型图库/五羊本田/PCX160-NS150系/传动套件-蹄块/图08/描述.txt",
+   "md5": "29ae38282387e5799956868c002034a9",
+   "size": 1052
+  },
+  {
+   "path": "品牌车型图库/五羊本田/PCX160-NS150系/传动套件-蹄块/图09/图09.jpg",
+   "md5": "feb847ba2672f0ed3b11c1bb9542cb0b",
+   "size": 183050
+  },
+  {
+   "path": "品牌车型图库/五羊本田/PCX160-NS150系/传动套件-蹄块/图09/描述.txt",
+   "md5": "10d7f605c92197c335ca5fb1b4ed1480",
+   "size": 904
+  },
+  {
+   "path": "品牌车型图库/五羊本田/PCX160-NS150系/传动套件-蹄块/图10/图10.jpg",
+   "md5": "5d35ca58a2780cf2197853ef8ea77037",
+   "size": 908079
+  },
+  {
+   "path": "品牌车型图库/五羊本田/PCX160-NS150系/传动套件-蹄块/图10/描述.txt",
+   "md5": "b793d7081b58e224d279943c96bcaa28",
+   "size": 1229
+  },
+  {
+   "path": "品牌车型图库/五羊本田/PCX160-NS150系/传动套件-蹄块/图11/图11.jpg",
+   "md5": "1003eea5d611acffc105eb708301eb6d",
+   "size": 722764
+  },
+  {
+   "path": "品牌车型图库/五羊本田/PCX160-NS150系/传动套件-蹄块/图11/描述.txt",
+   "md5": "da2048858bc1e560492dd0507f314ab1",
+   "size": 1231
+  },
+  {
+   "path": "品牌车型图库/五羊本田/PCX160-NS150系/传动套件-蹄块/图12/图12.jpg",
+   "md5": "76c2e5f5dc7119e1a58d7e6c9cb74210",
+   "size": 875563
+  },
+  {
+   "path": "品牌车型图库/五羊本田/PCX160-NS150系/传动套件-蹄块/图12/描述.txt",
+   "md5": "6c170f1b4f85a430300ee6a1b8a2bc0f",
+   "size": 1043
+  },
+  {
+   "path": "品牌车型图库/五羊本田/PCX160-NS150系/传动套件-蹄块/图13/图13.jpg",
+   "md5": "e8c602dd259f73b108630565c6b0356b",
+   "size": 825076
+  },
+  {
+   "path": "品牌车型图库/五羊本田/PCX160-NS150系/传动套件-蹄块/图13/描述.txt",
+   "md5": "7a8a3dbc99562d78ade66e84d9f02cd9",
+   "size": 1914
+  },
+  {
+   "path": "品牌车型图库/五羊本田/PCX160-NS150系/传动套件-蹄块/图14/图14.jpg",
+   "md5": "0a95fce48a3921fdc84947bbf667912f",
+   "size": 488175
+  },
+  {
+   "path": "品牌车型图库/五羊本田/PCX160-NS150系/传动套件-蹄块/图14/描述.txt",
+   "md5": "dac8d645488664972c92e4b0905917eb",
+   "size": 1077
+  },
+  {
+   "path": "品牌车型图库/五羊本田/PCX160-NS150系/传动套件-蹄块/图15/图15.jpg",
+   "md5": "ef7b6019934ccc05f9832241bf7917cc",
+   "size": 313116
+  },
+  {
+   "path": "品牌车型图库/五羊本田/PCX160-NS150系/传动套件-蹄块/图15/描述.txt",
+   "md5": "23ae9f77e2143204fae2a0413533de25",
+   "size": 1561
+  },
+  {
+   "path": "品牌车型图库/五羊本田/PCX160-NS150系/传动套件-蹄块/图16/图16.png",
+   "md5": "292ef9e43d9030d9c46e60d38ad05060",
+   "size": 102162
+  },
+  {
+   "path": "品牌车型图库/五羊本田/PCX160-NS150系/传动套件-蹄块/图16/描述.txt",
+   "md5": "d5f291715989b19c7bbec0183de7d619",
+   "size": 1610
+  },
+  {
+   "path": "品牌车型图库/五羊本田/PCX160-NS150系/传动套件-蹄块/图99/图99.webp",
+   "md5": "ae9c330bdeefca5dc9f2d14ed973b218",
+   "size": 64186
+  },
+  {
+   "path": "品牌车型图库/五羊本田/PCX160-NS150系/传动套件-蹄块/图99/描述.txt",
+   "md5": "7f1cfdc15cb3f145d5d09ec7fc1c467e",
+   "size": 1322
+  },
+  {
+   "path": "品牌车型图库/五羊本田/通用/品牌与店铺/01_wuyang-honda_brand-intro_poster-factory-aerial/wuyang-honda_brand-intro_poster-factory-aerial.jpg",
+   "md5": "c8a69e1d8d8b207b144d9f04b78aad6a",
+   "size": 601075
+  },
+  {
+   "path": "品牌车型图库/五羊本田/通用/品牌与店铺/01_wuyang-honda_brand-intro_poster-factory-aerial/描述.txt",
+   "md5": "224b85fde173fc3d592644c344511e06",
+   "size": 2174
+  },
+  {
+   "path": "品牌车型图库/五羊本田/通用/品牌与店铺/06_wuyang-honda_our-promise_brand-strength_detail-page/wuyang-honda_our-promise_brand-strength_detail-page.png",
+   "md5": "c6d504a9f6a2d2f551c623176a94838e",
+   "size": 1971120
+  },
+  {
+   "path": "品牌车型图库/五羊本田/通用/品牌与店铺/06_wuyang-honda_our-promise_brand-strength_detail-page/描述.txt",
+   "md5": "c967dd980d4bb1cc69fef6d9fb796849",
+   "size": 2654
+  },
+  {
+   "path": "品牌车型图库/五羊本田/通用/品牌与店铺/19_brand-intro_guangzhou-jv-1992/brand-intro_guangzhou-jv-1992.png",
+   "md5": "4ba32764cc68b4505d2788b7ba340160",
+   "size": 698801
+  },
+  {
+   "path": "品牌车型图库/五羊本田/通用/品牌与店铺/19_brand-intro_guangzhou-jv-1992/描述.txt",
+   "md5": "5e378a7acf1eb5c10873b3d80f0880ef",
+   "size": 2543
+  },
+  {
+   "path": "品牌车型图库/五羊本田/通用/品牌与店铺/20_brand-promise_5icons_riders-livery/brand-promise_5icons_riders-livery.png",
+   "md5": "387d69d34aa35fcd4ff3018735fc23e1",
+   "size": 1194767
+  },
+  {
+   "path": "品牌车型图库/五羊本田/通用/品牌与店铺/20_brand-promise_5icons_riders-livery/描述.txt",
+   "md5": "91a65f761e1e80ae6e3859abc32a5c4f",
+   "size": 3511
+  },
+  {
+   "path": "品牌车型图库/钱江宗申隆鑫/CG125-150-200系/化油器/45_cg200_carburetor_cable-choke_4view/cg200_carburetor_cable-choke_4view.webp",
+   "md5": "824a9837165f300e2e4af566443f2f6d",
+   "size": 101562
+  },
+  {
+   "path": "品牌车型图库/钱江宗申隆鑫/CG125-150-200系/化油器/45_cg200_carburetor_cable-choke_4view/描述.txt",
+   "md5": "b6cc1e4a25a9e58b1cf033945f4721f3",
+   "size": 1763
+  },
+  {
+   "path": "品牌车型图库/钱江宗申隆鑫/CG125-150-200系/化油器/46_cg200_carburetor_hand-choke_pz260-cast/cg200_carburetor_hand-choke_pz260-cast.webp",
+   "md5": "988b4ceb3e98e70c51796d46095135b9",
+   "size": 94950
+  },
+  {
+   "path": "品牌车型图库/钱江宗申隆鑫/CG125-150-200系/化油器/46_cg200_carburetor_hand-choke_pz260-cast/描述.txt",
+   "md5": "5653167b7db92eeef89265cecb3b1760",
+   "size": 1692
+  },
+  {
+   "path": "品牌车型图库/钱江宗申隆鑫/CG125-150-200系/化油器/47_cg200_carburetor_intake-port_32mm-bore/cg200_carburetor_intake-port_32mm-bore.webp",
+   "md5": "df7bce00599d13b26e046484454b6340",
+   "size": 85062
+  },
+  {
+   "path": "品牌车型图库/钱江宗申隆鑫/CG125-150-200系/化油器/47_cg200_carburetor_intake-port_32mm-bore/描述.txt",
+   "md5": "8f0a8cebc80c5a50b28d144c76b63599",
+   "size": 1714
+  },
+  {
+   "path": "品牌车型图库/钱江宗申隆鑫/CG125-150-200系/化油器/48_cg125_carburetor_hand-choke_pz-jg-cast/cg125_carburetor_hand-choke_pz-jg-cast.webp",
+   "md5": "683f322c4eed17ac378443daf3bd0b72",
+   "size": 78794
+  },
+  {
+   "path": "品牌车型图库/钱江宗申隆鑫/CG125-150-200系/化油器/48_cg125_carburetor_hand-choke_pz-jg-cast/描述.txt",
+   "md5": "fdc6592174fd3895ac0db05693532971",
+   "size": 1640
+  },
+  {
+   "path": "品牌车型图库/钱江宗申隆鑫/CG125-150-200系/化油器/49_cg150_carburetor_accelerator-pump_4view/cg150_carburetor_accelerator-pump_4view.webp",
+   "md5": "ad8e6cc556cf5e125f1eb5d338715688",
+   "size": 92608
+  },
+  {
+   "path": "品牌车型图库/钱江宗申隆鑫/CG125-150-200系/化油器/49_cg150_carburetor_accelerator-pump_4view/描述.txt",
+   "md5": "4146bfecac98449b67b951d9c3721f43",
+   "size": 1555
+  },
+  {
+   "path": "品牌车型图库/钱江宗申隆鑫/CG125-150-200系/化油器/50_cg150_carburetor_hand-choke_pz26t-cast/cg150_carburetor_hand-choke_pz26t-cast.webp",
+   "md5": "fe57935b6fd12ee08e457d99bfe4d8bf",
+   "size": 94728
+  },
+  {
+   "path": "品牌车型图库/钱江宗申隆鑫/CG125-150-200系/化油器/50_cg150_carburetor_hand-choke_pz26t-cast/描述.txt",
+   "md5": "72bfe8372f6eb9dc41c90dd1a51933b2",
+   "size": 1515
+  },
+  {
+   "path": "品牌车型图库/钱江宗申隆鑫/CG125-150-200系/化油器/51_cg-series_carburetor_taobao-page_64-35-cny/cg-series_carburetor_taobao-page_64-35-cny.jpg",
+   "md5": "6b2b0ac7dcb2beee3089bb12627b9a55",
+   "size": 198320
+  },
+  {
+   "path": "品牌车型图库/钱江宗申隆鑫/CG125-150-200系/化油器/51_cg-series_carburetor_taobao-page_64-35-cny/描述.txt",
+   "md5": "c2bbd5fcd46ab2c4b893805f19ce8dd0",
+   "size": 4365
+  },
+  {
+   "path": "品牌车型图库/钱江宗申隆鑫/CG125-150-200系/化油器/52_cg-series_carburetor_3up_booster-pump-label/cg-series_carburetor_3up_booster-pump-label.jpg",
+   "md5": "d413757647a4deac82ea2c61b9cd02d3",
+   "size": 59449
+  },
+  {
+   "path": "品牌车型图库/钱江宗申隆鑫/CG125-150-200系/化油器/52_cg-series_carburetor_3up_booster-pump-label/描述.txt",
+   "md5": "55117acb8a2b7ab8e60e5360da449b36",
+   "size": 1360
+  },
+  {
+   "path": "品牌车型图库/钱江宗申隆鑫/CG125-150-200系/化油器/53_cg125_carburetor_hand-choke_red-arrow/cg125_carburetor_hand-choke_red-arrow.jpg",
+   "md5": "d17cefb15139f3d954ee53e16d619b21",
+   "size": 24018
+  },
+  {
+   "path": "品牌车型图库/钱江宗申隆鑫/CG125-150-200系/化油器/53_cg125_carburetor_hand-choke_red-arrow/描述.txt",
+   "md5": "735db71582287b55d7f178a202f4f61a",
+   "size": 1128
+  },
+  {
+   "path": "品牌车型图库/钱江宗申隆鑫/CG125-150-200系/化油器/54_cg200_carburetor_cable-choke_gold-lever/cg200_carburetor_cable-choke_gold-lever.jpg",
+   "md5": "3b2acd2381e4b782be59d3e094a4ba1e",
+   "size": 25857
+  },
+  {
+   "path": "品牌车型图库/钱江宗申隆鑫/CG125-150-200系/化油器/54_cg200_carburetor_cable-choke_gold-lever/描述.txt",
+   "md5": "80e71d607d8e8b5914b6d28b41ba36b3",
+   "size": 1093
+  },
+  {
+   "path": "品牌车型图库/钱江宗申隆鑫/CG125-150-200系/化油器/55_cg200_carburetor_accelerator-pump_mikuni-cast/cg200_carburetor_accelerator-pump_mikuni-cast.jpg",
+   "md5": "2baf517cd526772317395c0d749f1c05",
+   "size": 27256
+  },
+  {
+   "path": "品牌车型图库/钱江宗申隆鑫/CG125-150-200系/化油器/55_cg200_carburetor_accelerator-pump_mikuni-cast/描述.txt",
+   "md5": "f9307106ab6394f01fa86461cae12e4b",
+   "size": 1096
+  },
+  {
+   "path": "品牌车型图库/钱江宗申隆鑫/CG125-150-200系/化油器/56_cg-series_carburetor_3up_clean-no-text/cg-series_carburetor_3up_clean-no-text.jpg",
+   "md5": "8a22a6f7a191fe35cbaf262e666d3757",
+   "size": 25821
+  },
+  {
+   "path": "品牌车型图库/钱江宗申隆鑫/CG125-150-200系/化油器/56_cg-series_carburetor_3up_clean-no-text/描述.txt",
+   "md5": "e1b57a000dfdf6fed9094a103587cd5e",
+   "size": 1250
+  },
+  {
+   "path": "品牌车型图库/钱江宗申隆鑫/CG125-150-200系/化油器/57_cg-series_taobao-params_brand-mikuni-cast/cg-series_taobao-params_brand-mikuni-cast.jpg",
+   "md5": "ee1275642c4e0b347b4d01d066a890c9",
+   "size": 18598
+  },
+  {
+   "path": "品牌车型图库/钱江宗申隆鑫/CG125-150-200系/化油器/57_cg-series_taobao-params_brand-mikuni-cast/描述.txt",
+   "md5": "3326448e4706d9ae6ce62bbac68882ad",
+   "size": 2111
+  },
+  {
+   "path": "品牌车型图库/钱江宗申隆鑫/CG125-150-200系/化油器/58_cg-series_taobao-sku-list_pz-codes/cg-series_taobao-sku-list_pz-codes.jpg",
+   "md5": "a264e025ec7fca6e3f5a895bb3f1caf8",
+   "size": 48206
+  },
+  {
+   "path": "品牌车型图库/钱江宗申隆鑫/CG125-150-200系/化油器/58_cg-series_taobao-sku-list_pz-codes/描述.txt",
+   "md5": "3bbc5ba618892acf8350cd7d3ee81bda",
+   "size": 2230
+  },
+  {
+   "path": "品牌车型图库/钱江宗申隆鑫/CG125-150-200系/化油器/59_cg-series_taobao-sku-area_price-44-55/cg-series_taobao-sku-area_price-44-55.jpg",
+   "md5": "c3d468ae496d01b5462168ef3ffb2fdd",
+   "size": 84081
+  },
+  {
+   "path": "品牌车型图库/钱江宗申隆鑫/CG125-150-200系/化油器/59_cg-series_taobao-sku-area_price-44-55/描述.txt",
+   "md5": "dbc6aeef433e69e645d0d4a63c7c1623",
+   "size": 3044
+  },
+  {
+   "path": "品牌车型图库/钱江宗申隆鑫/CG125-150-200系/化油器/图02/图02.jpg",
+   "md5": "90cdb1270a225e4f6a5ceeaedd577cdb",
+   "size": 211415
+  },
+  {
+   "path": "品牌车型图库/钱江宗申隆鑫/CG125-150-200系/化油器/图02/描述.txt",
+   "md5": "40bd4c6065ba848bf8fd689e7ed7af39",
+   "size": 1472
+  },
+  {
+   "path": "品牌车型图库/钱江宗申隆鑫/CG125-150-200系/化油器/图03/图03.jpg",
+   "md5": "3febc56ae8f7b92c254570b01b0d9d9e",
+   "size": 169730
+  },
+  {
+   "path": "品牌车型图库/钱江宗申隆鑫/CG125-150-200系/化油器/图03/描述.txt",
+   "md5": "a3b9420338633935f852f25fe0729727",
+   "size": 1167
+  },
+  {
+   "path": "品牌车型图库/钱江宗申隆鑫/CG125-150-200系/化油器/图05/图05.jpg",
+   "md5": "9afa1b949d60145f5fd2518442455dc3",
+   "size": 45967
+  },
+  {
+   "path": "品牌车型图库/钱江宗申隆鑫/CG125-150-200系/化油器/图05/描述.txt",
+   "md5": "5e7dde9b8d96abe0d764cd9c0159194a",
+   "size": 781
+  },
+  {
+   "path": "品牌车型图库/钱江宗申隆鑫/CG125-150-200系/化油器/图06/图06.jpg",
+   "md5": "626dfc570983d538dc1ee147cf7d4979",
+   "size": 143624
+  },
+  {
+   "path": "品牌车型图库/钱江宗申隆鑫/CG125-150-200系/化油器/图06/描述.txt",
+   "md5": "be0eebcac1eab345511bc68579d976d9",
+   "size": 1338
+  },
+  {
+   "path": "品牌车型图库/钱江宗申隆鑫/CG125-150-200系/化油器/图07/图07.jpg",
+   "md5": "ebbffa4bbed7ab024a90d28b92d24d24",
+   "size": 165564
+  },
+  {
+   "path": "品牌车型图库/钱江宗申隆鑫/CG125-150-200系/化油器/图07/描述.txt",
+   "md5": "d60c64e495ee6e7a78d431f35c59c49d",
+   "size": 1097
+  },
+  {
+   "path": "品牌车型图库/钱江宗申隆鑫/CG125-150-200系/化油器/图08/图08.jpg",
+   "md5": "ff2c678b0da13c149e15cc850278c907",
+   "size": 158765
+  },
+  {
+   "path": "品牌车型图库/钱江宗申隆鑫/CG125-150-200系/化油器/图08/描述.txt",
+   "md5": "66723015bad9fcf7f67c960228957800",
+   "size": 985
+  },
+  {
+   "path": "品牌车型图库/钱江宗申隆鑫/CG125-150-200系/化油器/图09/图09.jpg",
+   "md5": "a79ff690c9768163617f41d6c593b34f",
+   "size": 183845
+  },
+  {
+   "path": "品牌车型图库/钱江宗申隆鑫/CG125-150-200系/化油器/图09/描述.txt",
+   "md5": "8c95d7280f919ec2ff79844fdd59b554",
+   "size": 861
+  },
+  {
+   "path": "品牌车型图库/钱江宗申隆鑫/CG125-150-200系/化油器/图10/图10.jpg",
+   "md5": "cc3218cdef2c5195674aa3dc3a29b410",
+   "size": 165263
+  },
+  {
+   "path": "品牌车型图库/钱江宗申隆鑫/CG125-150-200系/化油器/图10/描述.txt",
+   "md5": "2d13d50b559556f5298529fddf9abc60",
+   "size": 1130
+  },
+  {
+   "path": "品牌车型图库/钱江宗申隆鑫/CG125-150-200系/化油器/图11/图11.jpg",
+   "md5": "a4e5169fbadb6c0765d2eea2851c00af",
+   "size": 173019
+  },
+  {
+   "path": "品牌车型图库/钱江宗申隆鑫/CG125-150-200系/化油器/图11/描述.txt",
+   "md5": "d5ffd18d06f4daeedda888930cdf3cd6",
+   "size": 869
+  },
+  {
+   "path": "品牌车型图库/钱江宗申隆鑫/CG125-150-200系/化油器/图12/图12.jpg",
+   "md5": "0b27ccff0e7f62fea40d81ce329d3d2b",
+   "size": 146532
+  },
+  {
+   "path": "品牌车型图库/钱江宗申隆鑫/CG125-150-200系/化油器/图12/描述.txt",
+   "md5": "b6ca70d0258dec0f67fc958a932a6c45",
+   "size": 1147
+  },
+  {
+   "path": "品牌车型图库/钱江宗申隆鑫/CG125-150-200系/化油器/图99/图99.webp",
+   "md5": "a702db88211ea53d82e5b70ecc435aa6",
+   "size": 49436
+  },
+  {
+   "path": "品牌车型图库/钱江宗申隆鑫/CG125-150-200系/化油器/图99/描述.txt",
+   "md5": "af2889b32ca48547897532833da91f5b",
+   "size": 1467
+  },
+  {
+   "path": "品牌车型图库/钱江宗申隆鑫/通用/品牌与店铺/图04/图04.jpg",
+   "md5": "bddb86ed9a337e0a79f624d882423e3f",
+   "size": 348913
+  },
+  {
+   "path": "品牌车型图库/钱江宗申隆鑫/通用/品牌与店铺/图04/描述.txt",
+   "md5": "5ecf71effc57e0936322dc3cf139dbbe",
+   "size": 1587
+  },
+  {
+   "path": "品牌车型图库/钱江宗申隆鑫/通用/品牌与店铺/图13/图13.jpg",
+   "md5": "00706c8dc4f6493bd7d977f8e127ef25",
+   "size": 192664
+  },
+  {
+   "path": "品牌车型图库/钱江宗申隆鑫/通用/品牌与店铺/图13/描述.txt",
+   "md5": "e3c041223440af6568b5de12a7504130",
+   "size": 1906
+  },
+  {
+   "path": "品牌车型图库/雅马哈/巧格i125系/CVT传动套件/图02/图02.jpg",
+   "md5": "2d0435eca0cd8b780fc7845bdbae368f",
+   "size": 89973
+  },
+  {
+   "path": "品牌车型图库/雅马哈/巧格i125系/CVT传动套件/图02/描述.txt",
+   "md5": "ba28b9636302d9ec6e85cbc40327ddce",
+   "size": 1242
+  },
+  {
+   "path": "品牌车型图库/雅马哈/巧格i125系/CVT传动套件/图08/图08.jpg",
+   "md5": "7b5177f171458ff227891b5f311cebb4",
+   "size": 198061
+  },
+  {
+   "path": "品牌车型图库/雅马哈/巧格i125系/CVT传动套件/图08/描述.txt",
+   "md5": "3bc23b7416ed54f182676dc404eb84a1",
+   "size": 1146
+  },
+  {
+   "path": "品牌车型图库/雅马哈/巧格i125系/CVT传动套件/图11/图11.jpg",
+   "md5": "35b72d8fb98662e544e3115ab0c952bf",
+   "size": 164417
+  },
+  {
+   "path": "品牌车型图库/雅马哈/巧格i125系/CVT传动套件/图11/描述.txt",
+   "md5": "7dbe4dbb63d86fdad5ef15d096baadec",
+   "size": 1006
+  },
+  {
+   "path": "品牌车型图库/雅马哈/巧格i125系/传动海绵/67_yamaha_transmission-foam_be8-e5407-00_anti-fake-label/yamaha_transmission-foam_be8-e5407-00_anti-fake-label.webp",
+   "md5": "d48b6cc34a3e9270a6df4a8ff97f29b9",
+   "size": 107336
+  },
+  {
+   "path": "品牌车型图库/雅马哈/巧格i125系/传动海绵/67_yamaha_transmission-foam_be8-e5407-00_anti-fake-label/描述.txt",
+   "md5": "c4e28c5e9ca2bfcde1f9e7685b35827a",
+   "size": 3571
+  },
+  {
+   "path": "品牌车型图库/雅马哈/巧格i125系/传动海绵/72_yamaha_jog125-cvt-sponge_sealed-polybag-be8-e5407-00/72_yamaha_jog125-cvt-sponge_sealed-polybag-be8-e5407-00.jpg",
+   "md5": "83b93a76685adf91224337781ce23a4d",
+   "size": 37555
+  },
+  {
+   "path": "品牌车型图库/雅马哈/巧格i125系/传动海绵/72_yamaha_jog125-cvt-sponge_sealed-polybag-be8-e5407-00/描述.txt",
+   "md5": "4e3e048559a23993d1221a3af273bb51",
+   "size": 1400
+  },
+  {
+   "path": "品牌车型图库/雅马哈/巧格i125系/传动海绵/图14_detail/图14_detail.jpg",
+   "md5": "81a8741a929a926ec9ac3cc8251e5a5a",
+   "size": 152832
+  },
+  {
+   "path": "品牌车型图库/雅马哈/巧格i125系/传动海绵/图14_detail/描述.txt",
+   "md5": "1eb5c1c74295ae9dd4afc196546c88b6",
+   "size": 1363
+  },
+  {
+   "path": "品牌车型图库/雅马哈/巧格i125系/传动海绵/图99_cover/图99_cover.webp",
+   "md5": "05c046d7c569b3a6df2137b4f3c5bcd3",
+   "size": 50740
+  },
+  {
+   "path": "品牌车型图库/雅马哈/巧格i125系/传动海绵/图99_cover/描述.txt",
+   "md5": "f6e5704301c32d7fb181544169280c58",
+   "size": 1105
+  },
+  {
+   "path": "品牌车型图库/雅马哈/巧格i125系/品牌与店铺/39_jog-i125_scooter-white_street-parking/jog-i125_scooter-white_street-parking.png",
+   "md5": "d2f4ed6ea7d22e99566b7c6a1e000e60",
+   "size": 1761272
+  },
+  {
+   "path": "品牌车型图库/雅马哈/巧格i125系/品牌与店铺/39_jog-i125_scooter-white_street-parking/描述.txt",
+   "md5": "9698772f2a84372f2eb3d46d49f43e01",
+   "size": 1541
+  },
+  {
+   "path": "品牌车型图库/雅马哈/巧格i125系/品牌与店铺/40_jog-i125_scooter-matteblack_225px_unverified/jog-i125_scooter-matteblack_225px_unverified.png",
+   "md5": "e0ba2a0813707082874accdccaadb623",
+   "size": 79136
+  },
+  {
+   "path": "品牌车型图库/雅马哈/巧格i125系/品牌与店铺/40_jog-i125_scooter-matteblack_225px_unverified/描述.txt",
+   "md5": "299556cded973f2248f5c55196617bfb",
+   "size": 1110
+  },
+  {
+   "path": "品牌车型图库/雅马哈/巧格i125系/平台截图/24_jog-i125_taobao-page_belt-price-62-37/jog-i125_taobao-page_belt-price-62-37.jpg",
+   "md5": "d23a37c18d5552758a30f7d11f4fd38e",
+   "size": 148825
+  },
+  {
+   "path": "品牌车型图库/雅马哈/巧格i125系/平台截图/24_jog-i125_taobao-page_belt-price-62-37/描述.txt",
+   "md5": "f0916a27682b6215f0788dbdc8ae8dfd",
+   "size": 3354
+  },
+  {
+   "path": "品牌车型图库/雅马哈/巧格i125系/平台截图/29_jog-i125_taobao-params_fit-jog-as125/jog-i125_taobao-params_fit-jog-as125.jpg",
+   "md5": "9ddaf2c3ff95889e56b5c0aae32f99c1",
+   "size": 18498
+  },
+  {
+   "path": "品牌车型图库/雅马哈/巧格i125系/平台截图/29_jog-i125_taobao-params_fit-jog-as125/描述.txt",
+   "md5": "efe7be9c371ea05cf3babe2d023cd447",
+   "size": 1515
+  },
+  {
+   "path": "品牌车型图库/雅马哈/巧格i125系/平台截图/35_jog-i125_taobao-options_genuine-vs-BE8-strip/jog-i125_taobao-options_genuine-vs-BE8-strip.png",
+   "md5": "09b5c3cdeef8d7bcd521eb13f6a2faec",
+   "size": 53653
+  },
+  {
+   "path": "品牌车型图库/雅马哈/巧格i125系/平台截图/35_jog-i125_taobao-options_genuine-vs-BE8-strip/描述.txt",
+   "md5": "3b635f9a798148d593277b97020a3f3a",
+   "size": 1758
+  },
+  {
+   "path": "品牌车型图库/雅马哈/巧格i125系/平台截图/76_yamaha_jog125-air-filter_taobao-desktop-listing-screenshot/76_yamaha_jog125-air-filter_taobao-desktop-listing-screenshot.jpg",
+   "md5": "735220ef0aad08de86c46ef757d7bef4",
+   "size": 198100
+  },
+  {
+   "path": "品牌车型图库/雅马哈/巧格i125系/平台截图/76_yamaha_jog125-air-filter_taobao-desktop-listing-screenshot/描述.txt",
+   "md5": "db02f3be28fe72fd56c9a0afb6501a04",
+   "size": 1774
+  },
+  {
+   "path": "品牌车型图库/雅马哈/巧格i125系/平台截图/77_yamaha_jog125-air-filter_taobao-mobile-sku-option-list/77_yamaha_jog125-air-filter_taobao-mobile-sku-option-list.jpg",
+   "md5": "d0e8f0560224b1986c5ca29fbd73d1e9",
+   "size": 116000
+  },
+  {
+   "path": "品牌车型图库/雅马哈/巧格i125系/平台截图/77_yamaha_jog125-air-filter_taobao-mobile-sku-option-list/描述.txt",
+   "md5": "748a7bcba668a9d3ee9910a9b88f738d",
+   "size": 1037
+  },
+  {
+   "path": "品牌车型图库/雅马哈/巧格i125系/平台截图/图01/描述.txt",
+   "md5": "6f1739291ea32a8a735262e100d88664",
+   "size": 945
+  },
+  {
+   "path": "品牌车型图库/雅马哈/巧格i125系/平台截图/图13/描述.txt",
+   "md5": "1542f3954b5458e33f495f1c0366035b",
+   "size": 1232
+  },
+  {
+   "path": "品牌车型图库/雅马哈/巧格i125系/普利珠/图05/图05.jpg",
+   "md5": "d91bbf379ccae26d904289297c99d7a6",
+   "size": 99638
+  },
+  {
+   "path": "品牌车型图库/雅马哈/巧格i125系/普利珠/图05/描述.txt",
+   "md5": "8b54a1943828a079943a2c767866ecdf",
+   "size": 1163
+  },
+  {
+   "path": "品牌车型图库/雅马哈/巧格i125系/普利珠/图10/图10.jpg",
+   "md5": "1fd4d2afc63163c9c214281493f5d309",
+   "size": 99919
+  },
+  {
+   "path": "品牌车型图库/雅马哈/巧格i125系/普利珠/图10/描述.txt",
+   "md5": "4c1af93884ea6ba21125a56a0c412bc5",
+   "size": 899
+  },
+  {
+   "path": "品牌车型图库/雅马哈/巧格i125系/普利珠/图99/图99.webp",
+   "md5": "d7a7415a3757e48df3b5d78257261d90",
+   "size": 58474
+  },
+  {
+   "path": "品牌车型图库/雅马哈/巧格i125系/普利珠/图99/描述.txt",
+   "md5": "98ca0494206da36304c6441a2d13e22f",
+   "size": 1253
+  },
+  {
+   "path": "品牌车型图库/雅马哈/巧格i125系/皮带/23_jog-i125_belt-main_be8-e7641-00_exploded-no28/jog-i125_belt-main_be8-e7641-00_exploded-no28.jpg",
+   "md5": "3f9f421d6de4fed375d5a75bd84075a3",
+   "size": 49606
+  },
+  {
+   "path": "品牌车型图库/雅马哈/巧格i125系/皮带/23_jog-i125_belt-main_be8-e7641-00_exploded-no28/描述.txt",
+   "md5": "cb650afd5d46bcf22f82f8de19ed34bc",
+   "size": 2598
+  },
+  {
+   "path": "品牌车型图库/雅马哈/巧格i125系/皮带/25_jog-i125_belt-print_c4057-59_genuine-mark/jog-i125_belt-print_c4057-59_genuine-mark.jpg",
+   "md5": "615f89cfcb568235fa5d5e4afdcd05d0",
+   "size": 33125
+  },
+  {
+   "path": "品牌车型图库/雅马哈/巧格i125系/皮带/25_jog-i125_belt-print_c4057-59_genuine-mark/描述.txt",
+   "md5": "a86a4ff2ef03c53e75c7cb63e036c60e",
+   "size": 1648
+  },
+  {
+   "path": "品牌车型图库/雅马哈/巧格i125系/皮带/26_jog-i125_belt-width-21-4mm_replace-20000km/jog-i125_belt-width-21-4mm_replace-20000km.jpg",
+   "md5": "dd015d97dc4a86bdf5863c807c2d5214",
+   "size": 41152
+  },
+  {
+   "path": "品牌车型图库/雅马哈/巧格i125系/皮带/26_jog-i125_belt-width-21-4mm_replace-20000km/描述.txt",
+   "md5": "d55d8b74364f1caaaa2ee63e6ff4bc4d",
+   "size": 1872
+  },
+  {
+   "path": "品牌车型图库/雅马哈/巧格i125系/皮带/27_jog-i125_belt-toothcut_efficiency-98pct/jog-i125_belt-toothcut_efficiency-98pct.jpg",
+   "md5": "42e24d1922167211ddf398c3f795a99b",
+   "size": 45582
+  },
+  {
+   "path": "品牌车型图库/雅马哈/巧格i125系/皮带/27_jog-i125_belt-toothcut_efficiency-98pct/描述.txt",
+   "md5": "0d7bf59174ee781273ed52ca17817d08",
+   "size": 1471
+  },
+  {
+   "path": "品牌车型图库/雅马哈/巧格i125系/皮带/28_jog-i125_belt-whole_label-be8-e7641-00/jog-i125_belt-whole_label-be8-e7641-00.jpg",
+   "md5": "c908386a26c534113e85f3c4e8cd4b1a",
+   "size": 31605
+  },
+  {
+   "path": "品牌车型图库/雅马哈/巧格i125系/皮带/28_jog-i125_belt-whole_label-be8-e7641-00/描述.txt",
+   "md5": "28ecf1f6f75c44771b092134077c46bc",
+   "size": 1870
+  },
+  {
+   "path": "品牌车型图库/雅马哈/巧格i125系/皮带/31_jog-i125_belt-thickness_caliper-8.95mm/jog-i125_belt-thickness_caliper-8.95mm.png",
+   "md5": "1bccbb5c3c5c8af01358317106c4b338",
+   "size": 487498
+  },
+  {
+   "path": "品牌车型图库/雅马哈/巧格i125系/皮带/31_jog-i125_belt-thickness_caliper-8.95mm/描述.txt",
+   "md5": "7545bb66f56b19ba95489d81a055b6e4",
+   "size": 1461
+  },
+  {
+   "path": "品牌车型图库/雅马哈/巧格i125系/皮带/32_jog-i125_belt-rollers-set_20000km-batchtag/jog-i125_belt-rollers-set_20000km-batchtag.png",
+   "md5": "994f2b46bd142115f51c1eda39e43ae9",
+   "size": 357671
+  },
+  {
+   "path": "品牌车型图库/雅马哈/巧格i125系/皮带/32_jog-i125_belt-rollers-set_20000km-batchtag/描述.txt",
+   "md5": "2b5ea8906cf85d4b3e1c3bdddbbd2507",
+   "size": 1897
+  },
+  {
+   "path": "品牌车型图库/雅马哈/巧格i125系/皮带/33_jog-i125_belt-teeth_closeup-615px_factory-label/jog-i125_belt-teeth_closeup-615px_factory-label.png",
+   "md5": "a7f18cdd066f3f30e5d83d4337f07e4b",
+   "size": 312750
+  },
+  {
+   "path": "品牌车型图库/雅马哈/巧格i125系/皮带/33_jog-i125_belt-teeth_closeup-615px_factory-label/描述.txt",
+   "md5": "98b7d13102cab426a8f062eff9dcc579",
+   "size": 1809
+  },
+  {
+   "path": "品牌车型图库/雅马哈/巧格i125系/皮带/34_jog-i125_belt-width_caliper-21.9mm/jog-i125_belt-width_caliper-21.9mm.png",
+   "md5": "8477f856fb5c4d194717a3d7779fae65",
+   "size": 359743
+  },
+  {
+   "path": "品牌车型图库/雅马哈/巧格i125系/皮带/34_jog-i125_belt-width_caliper-21.9mm/描述.txt",
+   "md5": "2faab98c1f2eda95bb1af497c35e2910",
+   "size": 1470
+  },
+  {
+   "path": "品牌车型图库/雅马哈/巧格i125系/皮带/36_jog-i125_belt-loop_label-BE8-E7641-00/jog-i125_belt-loop_label-BE8-E7641-00.png",
+   "md5": "d4b0bdd19e84c6529d949253fe33c5fc",
+   "size": 332416
+  },
+  {
+   "path": "品牌车型图库/雅马哈/巧格i125系/皮带/36_jog-i125_belt-loop_label-BE8-E7641-00/描述.txt",
+   "md5": "e6480cba9b4fcb7d975c5ec23f105ff1",
+   "size": 1894
+  },
+  {
+   "path": "品牌车型图库/雅马哈/巧格i125系/皮带/37_jog-i125_belt-main_driving-belt_shop-badge/jog-i125_belt-main_driving-belt_shop-badge.png",
+   "md5": "3cb169e6a42b6c4c6dd1ec8376c8a27b",
+   "size": 305785
+  },
+  {
+   "path": "品牌车型图库/雅马哈/巧格i125系/皮带/37_jog-i125_belt-main_driving-belt_shop-badge/描述.txt",
+   "md5": "72dfbcfe09fdda65700170327fb97bf4",
+   "size": 1662
+  },
+  {
+   "path": "品牌车型图库/雅马哈/巧格i125系/皮带/38_jog-i125_belt-aftermarket_single-side_BE8-twisted/jog-i125_belt-aftermarket_single-side_BE8-twisted.png",
+   "md5": "cc0ebf522bdc29b66cd85184ffa1529b",
+   "size": 196202
+  },
+  {
+   "path": "品牌车型图库/雅马哈/巧格i125系/皮带/38_jog-i125_belt-aftermarket_single-side_BE8-twisted/描述.txt",
+   "md5": "74b1ca753d805398c2a0d368deb2ce33",
+   "size": 1849
+  },
+  {
+   "path": "品牌车型图库/雅马哈/巧格i125系/皮带/41_jog-i125_belt-width-annot_21.3mm_batch-B2140/jog-i125_belt-width-annot_21.3mm_batch-B2140.png",
+   "md5": "f0b96b4bccda962a13eba4fe3f49a337",
+   "size": 227270
+  },
+  {
+   "path": "品牌车型图库/雅马哈/巧格i125系/皮带/41_jog-i125_belt-width-annot_21.3mm_batch-B2140/描述.txt",
+   "md5": "e703fa2875a9702cefc3f94c5018be11",
+   "size": 1402
+  },
+  {
+   "path": "品牌车型图库/雅马哈/巧格i125系/皮带/42_jog-i125_belt-teeth_closeup-800px_factory-label/jog-i125_belt-teeth_closeup-800px_factory-label.png",
+   "md5": "8dc92fa02d31b0a422b95cc75327ed86",
+   "size": 489823
+  },
+  {
+   "path": "品牌车型图库/雅马哈/巧格i125系/皮带/42_jog-i125_belt-teeth_closeup-800px_factory-label/描述.txt",
+   "md5": "2cb07e87c100aa18f0c5ed7e47830acf",
+   "size": 1552
+  },
+  {
+   "path": "品牌车型图库/雅马哈/巧格i125系/皮带/43_jog-i125_belt-thickness_caliper-8.95mm-lowres/jog-i125_belt-thickness_caliper-8.95mm-lowres.png",
+   "md5": "814325828b89f48e66a6d521aee830df",
+   "size": 324987
+  },
+  {
+   "path": "品牌车型图库/雅马哈/巧格i125系/皮带/43_jog-i125_belt-thickness_caliper-8.95mm-lowres/描述.txt",
+   "md5": "4dc6166c65f9750c44d1763e0146672e",
+   "size": 1241
+  },
+  {
+   "path": "品牌车型图库/雅马哈/巧格i125系/皮带/44_jog-i125_belt-print_BE8-E7641-00_wrong-eng-line/jog-i125_belt-print_BE8-E7641-00_wrong-eng-line.png",
+   "md5": "4a4aac4d1bed671e8406e88fb3dfe18f",
+   "size": 301041
+  },
+  {
+   "path": "品牌车型图库/雅马哈/巧格i125系/皮带/44_jog-i125_belt-print_BE8-E7641-00_wrong-eng-line/描述.txt",
+   "md5": "ea342d84ef01ebf459ff273eb27c37ac",
+   "size": 1789
+  },
+  {
+   "path": "品牌车型图库/雅马哈/巧格i125系/皮带/图07/图07.jpg",
+   "md5": "b91331b3a22bf00f761f0edce70e6ac1",
+   "size": 86051
+  },
+  {
+   "path": "品牌车型图库/雅马哈/巧格i125系/皮带/图07/描述.txt",
+   "md5": "6f46487436e18de212f0fd16fe83c27a",
+   "size": 1199
+  },
+  {
+   "path": "品牌车型图库/雅马哈/巧格i125系/离合器/图06/图06.jpg",
+   "md5": "c731d6e1aacd88b46849906b5a8921f6",
+   "size": 107092
+  },
+  {
+   "path": "品牌车型图库/雅马哈/巧格i125系/离合器/图06/描述.txt",
+   "md5": "f89daa46fd4446c3228e3deeeb69b161",
+   "size": 1049
+  },
+  {
+   "path": "品牌车型图库/雅马哈/巧格i125系/离合器/图12/图12.jpg",
+   "md5": "e3ef8a683c431b77c9f0858f86964f77",
+   "size": 99232
+  },
+  {
+   "path": "品牌车型图库/雅马哈/巧格i125系/离合器/图12/描述.txt",
+   "md5": "e54bcf1b8c829fc22cc7570a7fa402de",
+   "size": 936
+  },
+  {
+   "path": "品牌车型图库/雅马哈/巧格i125系/空气滤芯/60_yamaha_air-filter_labelled-vs-unlabelled_channel-explain/yamaha_air-filter_labelled-vs-unlabelled_channel-explain.webp",
+   "md5": "3e84956dc9267db82aec54afaefeb6a6",
+   "size": 86088
+  },
+  {
+   "path": "品牌车型图库/雅马哈/巧格i125系/空气滤芯/60_yamaha_air-filter_labelled-vs-unlabelled_channel-explain/描述.txt",
+   "md5": "e55add702982521b5c3e76aae9bab812",
+   "size": 2898
+  },
+  {
+   "path": "品牌车型图库/雅马哈/巧格i125系/空气滤芯/62_yamaha_air-filter_back-side-mesh_be8-e3450-00/yamaha_air-filter_back-side-mesh_be8-e3450-00.webp",
+   "md5": "9539d98020fd0ffdef93e26b5eb0f540",
+   "size": 133830
+  },
+  {
+   "path": "品牌车型图库/雅马哈/巧格i125系/空气滤芯/62_yamaha_air-filter_back-side-mesh_be8-e3450-00/描述.txt",
+   "md5": "b2f9e5827f68e658c271d452b2b5f24e",
+   "size": 3785
+  },
+  {
+   "path": "品牌车型图库/雅马哈/巧格i125系/空气滤芯/63_yamaha_air-filter_pleats-closeup_pp-md30/yamaha_air-filter_pleats-closeup_pp-md30.webp",
+   "md5": "b86c8a50c603d55c8b4e5fd7078b5843",
+   "size": 87048
+  },
+  {
+   "path": "品牌车型图库/雅马哈/巧格i125系/空气滤芯/63_yamaha_air-filter_pleats-closeup_pp-md30/描述.txt",
+   "md5": "b08c6f80e966bed74cce13d1161808a3",
+   "size": 2513
+  },
+  {
+   "path": "品牌车型图库/雅马哈/巧格i125系/空气滤芯/65_jog-i125_parts-spec-sheet_filter-and-transmission-foam/jog-i125_parts-spec-sheet_filter-and-transmission-foam.webp",
+   "md5": "fe23e4b0a256c14eaa5690db4e8d6095",
+   "size": 64464
+  },
+  {
+   "path": "品牌车型图库/雅马哈/巧格i125系/空气滤芯/65_jog-i125_parts-spec-sheet_filter-and-transmission-foam/描述.txt",
+   "md5": "9a4a74195026778e1030a3660ecdfe14",
+   "size": 3371
+  },
+  {
+   "path": "品牌车型图库/雅马哈/巧格i125系/空气滤芯/66_yamaha_air-cleaner-exploded-diagram_no25_be81415-s070/yamaha_air-cleaner-exploded-diagram_no25_be81415-s070.webp",
+   "md5": "ca1c43052514199c38e0f5f9ad62046d",
+   "size": 90518
+  },
+  {
+   "path": "品牌车型图库/雅马哈/巧格i125系/空气滤芯/66_yamaha_air-cleaner-exploded-diagram_no25_be81415-s070/描述.txt",
+   "md5": "89259a0fe5a841d4a7cf231c0e3f27db",
+   "size": 3877
+  },
+  {
+   "path": "品牌车型图库/雅马哈/巧格i125系/空气滤芯/68_yamaha_air-filter_two-oem-factories_hb-jl-pleats/yamaha_air-filter_two-oem-factories_hb-jl-pleats.webp",
+   "md5": "64ca4ace9e4244f1980a4c7672214418",
+   "size": 99658
+  },
+  {
+   "path": "品牌车型图库/雅马哈/巧格i125系/空气滤芯/68_yamaha_air-filter_two-oem-factories_hb-jl-pleats/描述.txt",
+   "md5": "e652f0cd313455accec5b82024ce83e1",
+   "size": 3052
+  },
+  {
+   "path": "品牌车型图库/雅马哈/巧格i125系/空气滤芯/71_yamaha_jog125-air-filter-kit_red-element-plus-black-sponge_main-kv/71_yamaha_jog125-air-filter-kit_red-element-plus-black-sponge_main-kv.jpg",
+   "md5": "384c60c26d02cf8d3a8e420c1192c1c2",
+   "size": 58069
+  },
+  {
+   "path": "品牌车型图库/雅马哈/巧格i125系/空气滤芯/71_yamaha_jog125-air-filter-kit_red-element-plus-black-sponge_main-kv/描述.txt",
+   "md5": "eb8467776939cced9701077f1d5385c8",
+   "size": 1353
+  },
+  {
+   "path": "品牌车型图库/雅马哈/巧格i125系/空气滤芯/73_yamaha_jog125-air-filter_red-element-be8-e4450-00/73_yamaha_jog125-air-filter_red-element-be8-e4450-00.jpg",
+   "md5": "a535cb5d5347b5aabb46d146de5ce27f",
+   "size": 45758
+  },
+  {
+   "path": "品牌车型图库/雅马哈/巧格i125系/空气滤芯/73_yamaha_jog125-air-filter_red-element-be8-e4450-00/描述.txt",
+   "md5": "f3b9cbebe9f33f09723b711927f9cc0b",
+   "size": 1036
+  },
+  {
+   "path": "品牌车型图库/雅马哈/巧格i125系/空气滤芯/74_yamaha_jog125-air-cleaner-assembly_exploded-diagram-cn-callouts/74_yamaha_jog125-air-cleaner-assembly_exploded-diagram-cn-callouts.jpg",
+   "md5": "26e73676b5f767071bd8552f716d2d7b",
+   "size": 55873
+  },
+  {
+   "path": "品牌车型图库/雅马哈/巧格i125系/空气滤芯/74_yamaha_jog125-air-cleaner-assembly_exploded-diagram-cn-callouts/描述.txt",
+   "md5": "bac8f34976f8fba1a805d26cce563299",
+   "size": 1359
+  },
+  {
+   "path": "品牌车型图库/雅马哈/巧格i125系/空气滤芯/75_yamaha_jog125-air-filter-kit_clean-laydown-both-labels/75_yamaha_jog125-air-filter-kit_clean-laydown-both-labels.jpg",
+   "md5": "07d88761c45e471f55dd1ebd03648cde",
+   "size": 29427
+  },
+  {
+   "path": "品牌车型图库/雅马哈/巧格i125系/空气滤芯/75_yamaha_jog125-air-filter-kit_clean-laydown-both-labels/描述.txt",
+   "md5": "b4ce961fa9324347cd5707a22d42c3f0",
+   "size": 1017
+  },
+  {
+   "path": "品牌车型图库/雅马哈/巧格i125系/空气滤芯/图04_detail/图04_detail.jpg",
+   "md5": "99b86028e0552618de0c24b29aad63ef",
+   "size": 161816
+  },
+  {
+   "path": "品牌车型图库/雅马哈/巧格i125系/空气滤芯/图04_detail/描述.txt",
+   "md5": "631f56f9134d45d7c9e6af2fa49ab6c1",
+   "size": 1456
+  },
+  {
+   "path": "品牌车型图库/雅马哈/巧格i125系/空气滤芯/图08_detail/图08_detail.jpg",
+   "md5": "d834c3db77ee20e00e056cf6665ce174",
+   "size": 124663
+  },
+  {
+   "path": "品牌车型图库/雅马哈/巧格i125系/空气滤芯/图08_detail/描述.txt",
+   "md5": "4ea6bb1c3fe4a8d3905cd5d375e84e59",
+   "size": 1479
+  },
+  {
+   "path": "品牌车型图库/雅马哈/巧格i125系/空气滤芯/图09_detail/图09_detail.jpg",
+   "md5": "4ef82f1734ba0ccd38cf16b68e95448f",
+   "size": 121123
+  },
+  {
+   "path": "品牌车型图库/雅马哈/巧格i125系/空气滤芯/图09_detail/描述.txt",
+   "md5": "a8a1595acebd5399ee98cf54b1ae248f",
+   "size": 1365
+  },
+  {
+   "path": "品牌车型图库/雅马哈/巧格i125系/空气滤芯/图10_detail/图10_detail.jpg",
+   "md5": "f5c42e8deb5443649a811a45eb31715f",
+   "size": 173207
+  },
+  {
+   "path": "品牌车型图库/雅马哈/巧格i125系/空气滤芯/图10_detail/描述.txt",
+   "md5": "0ffc9d60ad7238d10fb8bbba16b655b8",
+   "size": 1078
+  },
+  {
+   "path": "品牌车型图库/雅马哈/巧格i125系/空气滤芯/图12_detail/图12_detail.jpg",
+   "md5": "846e6f74320e4d6063861c69e9ce47cc",
+   "size": 175641
+  },
+  {
+   "path": "品牌车型图库/雅马哈/巧格i125系/空气滤芯/图12_detail/描述.txt",
+   "md5": "0f453330e1e6356bdfa1d01898d2b3b5",
+   "size": 1408
+  },
+  {
+   "path": "品牌车型图库/雅马哈/巧格i125系/空气滤芯/图13_detail/图13_detail.jpg",
+   "md5": "13f77195dec12a4039a75d131e04843f",
+   "size": 142391
+  },
+  {
+   "path": "品牌车型图库/雅马哈/巧格i125系/空气滤芯/图13_detail/描述.txt",
+   "md5": "44a4ca95686be1a2361748f87d755a16",
+   "size": 1055
+  },
+  {
+   "path": "品牌车型图库/雅马哈/巧格i125系/空气滤芯/视频_商品主图/描述.txt",
+   "md5": "c2bebdfa321edeec347b816d670ca440",
+   "size": 1055
+  },
+  {
+   "path": "品牌车型图库/雅马哈/巧格i125系/空气滤芯/视频_商品主图/视频_原始.mp4",
+   "md5": "9e8e7224d2e1f63a4390f3b0f235e0d0",
+   "size": 6836615
+  },
+  {
+   "path": "品牌车型图库/雅马哈/巧格i125系/空气滤芯/视频_商品主图/首帧.png",
+   "md5": "6ab7bf8ec3eed8af6938f970b9a9f4da",
+   "size": 574044
+  },
+  {
+   "path": "品牌车型图库/雅马哈/巧格i125系/防伪与包装/图03/图03.jpg",
+   "md5": "4d2adcd86fbcae95f55becb72bf1b6ce",
+   "size": 206914
+  },
+  {
+   "path": "品牌车型图库/雅马哈/巧格i125系/防伪与包装/图03/描述.txt",
+   "md5": "367fd18dafb45b1ce0217a17506d7dd4",
+   "size": 1229
+  },
+  {
+   "path": "品牌车型图库/雅马哈/巧格i125系/防伪与包装/图04/图04.jpg",
+   "md5": "74e86fe0f8ef3527200feb0669a5017d",
+   "size": 276491
+  },
+  {
+   "path": "品牌车型图库/雅马哈/巧格i125系/防伪与包装/图04/描述.txt",
+   "md5": "1d5436d1d9c87cf5fcfff982819da82e",
+   "size": 1088
+  },
+  {
+   "path": "品牌车型图库/雅马哈/巧格i125系/防伪与包装/图09/图09.jpg",
+   "md5": "507f1b4fa1737d67d41025de47233579",
+   "size": 252953
+  },
+  {
+   "path": "品牌车型图库/雅马哈/巧格i125系/防伪与包装/图09/描述.txt",
+   "md5": "0c9cf7b1eb53ca065ab877422e717467",
+   "size": 1182
+  },
+  {
+   "path": "品牌车型图库/雅马哈/通用/品牌与店铺/30_jog-i125plus_official-poster_red-iVogue/jog-i125plus_official-poster_red-iVogue.png",
+   "md5": "063063f95afcf4fb9f369c9e5f90b38a",
+   "size": 597688
+  },
+  {
+   "path": "品牌车型图库/雅马哈/通用/品牌与店铺/30_jog-i125plus_official-poster_red-iVogue/描述.txt",
+   "md5": "b4ab3a3f3a9f64a498bf0197038f7527",
+   "size": 1777
+  },
+  {
+   "path": "品牌车型图库/雅马哈/通用/品牌与店铺/70_yamaha_brand-logo_red-tuning-fork-revs-your-heart/70_yamaha_brand-logo_red-tuning-fork-revs-your-heart.jpg",
+   "md5": "a5722034358a07c413b5be51f025aa87",
+   "size": 22452
+  },
+  {
+   "path": "品牌车型图库/雅马哈/通用/品牌与店铺/70_yamaha_brand-logo_red-tuning-fork-revs-your-heart/描述.txt",
+   "md5": "3ebdade58bff01e653251af3555c1af8",
+   "size": 744
+  },
+  {
+   "path": "品牌车型图库/雅马哈/通用/品牌与店铺/图05_detail/图05_detail.jpg",
+   "md5": "e590ed11cfdcf71bbbf70fc87f4a7293",
+   "size": 42945
+  },
+  {
+   "path": "品牌车型图库/雅马哈/通用/品牌与店铺/图05_detail/描述.txt",
+   "md5": "ff457948d3cc8ec66e0c2ae384c1e44a",
+   "size": 827
+  },
+  {
+   "path": "品牌车型图库/雅马哈/通用/品牌与店铺/图06_detail/图06_detail.jpg",
+   "md5": "855c361c33ab1a85cbb7ab79cd77dd82",
+   "size": 128259
+  },
+  {
+   "path": "品牌车型图库/雅马哈/通用/品牌与店铺/图06_detail/描述.txt",
+   "md5": "139efb5708fa3b05c1f7e72323acbcb4",
+   "size": 1047
+  },
+  {
+   "path": "品牌车型图库/雅马哈/通用/技术图与门店/21_yamaha_dealer-storefront-scooter-row_taobao-detail-photo/yamaha_dealer-storefront-scooter-row_taobao-detail-photo.webp",
+   "md5": "7a731cf21c621b299658df07725dde3d",
+   "size": 88948
+  },
+  {
+   "path": "品牌车型图库/雅马哈/通用/技术图与门店/21_yamaha_dealer-storefront-scooter-row_taobao-detail-photo/描述.txt",
+   "md5": "3c77036c1ca5766ae47f11ab1ab2dd7a",
+   "size": 4139
+  },
+  {
+   "path": "品牌车型图库/雅马哈/通用/技术图与门店/22_yamaha_clutch-exploded-diagram-fig12_be8-e6111-00/yamaha_clutch-exploded-diagram-fig12_be8-e6111-00.webp",
+   "md5": "69eb7c0151569bb34c25815c58e0f3b6",
+   "size": 117774
+  },
+  {
+   "path": "品牌车型图库/雅马哈/通用/技术图与门店/22_yamaha_clutch-exploded-diagram-fig12_be8-e6111-00/描述.txt",
+   "md5": "7512af8f75d911ab64d5cafcf11305f2",
+   "size": 7191
+  },
+  {
+   "path": "品牌车型图库/雅马哈/通用/技术图与门店/61_yamaha_dealer-showroom-motorcycle-row_taobao-detail-photo/yamaha_dealer-showroom-motorcycle-row_taobao-detail-photo.webp",
+   "md5": "77c2c340f94a94353bc8c3ea310eef08",
+   "size": 109112
+  },
+  {
+   "path": "品牌车型图库/雅马哈/通用/技术图与门店/61_yamaha_dealer-showroom-motorcycle-row_taobao-detail-photo/描述.txt",
+   "md5": "b7f28699a75aba45fcfd74a6dd77b414",
+   "size": 3279
+  },
+  {
+   "path": "品牌车型图库/雅马哈/通用/防伪与包装/64_yamaha_genuine-parts-antifake-verify_uv-label-be8-e1111-00/yamaha_genuine-parts-antifake-verify_uv-label-be8-e1111-00.webp",
+   "md5": "704d42726f6dc551afa2e5a9241fccde",
+   "size": 168204
+  },
+  {
+   "path": "品牌车型图库/雅马哈/通用/防伪与包装/64_yamaha_genuine-parts-antifake-verify_uv-label-be8-e1111-00/描述.txt",
+   "md5": "4f565df07c117b193df528d33b8558f4",
+   "size": 4946
+  },
+  {
+   "path": "品牌车型图库/雅马哈/通用/防伪与包装/图01_detail/图01_detail.jpg",
+   "md5": "fd8d8f63429c0ac3132751e54803f4ae",
+   "size": 255790
+  },
+  {
+   "path": "品牌车型图库/雅马哈/通用/防伪与包装/图01_detail/描述.txt",
+   "md5": "2c0651152f627d6ccaed1e01db43b193",
+   "size": 1495
+  },
+  {
+   "path": "品牌车型图库/雅马哈/通用/防伪与包装/图02_detail/图02_detail.jpg",
+   "md5": "633517ca4d60ac70bbc58d242fc1b5ad",
+   "size": 308057
+  },
+  {
+   "path": "品牌车型图库/雅马哈/通用/防伪与包装/图02_detail/描述.txt",
+   "md5": "cbd8203cf7d8286586ac69df5bf6d972",
+   "size": 2039
+  },
+  {
+   "path": "品牌车型图库/雅马哈/通用/防伪与包装/图03_detail/图03_detail.jpg",
+   "md5": "4d3ce345932e862753c3ec55a6294912",
+   "size": 128792
+  },
+  {
+   "path": "品牌车型图库/雅马哈/通用/防伪与包装/图03_detail/描述.txt",
+   "md5": "db2eb6e08d48f2b4d0f42e34fdeb4fc1",
+   "size": 1660
+  }
+ ]
+}

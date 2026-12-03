@@ -1,0 +1,25 @@
+MOVE 雅马哈\原装雅马哈巧格i125赛鹰新巡旭鹰新福喜AS125传动箱海绵空气滤芯-淘宝网.mp4 -> 淘宝商品图包\yamaha-jog_transmission-air-filter\视频_商品主图.mp4
+MOVE 五羊本田\机油滤芯\11A\适用于五羊本田NX400佛鲨NSS350 CBR400 CB400X_400F滤芯过滤器-淘宝网.html -> _参考网页/五羊本田NX400_CBR400F_滤芯过滤器_淘宝商品页.html
+LOOSE-DELETED 76
+LOOSE-KEPT .\雅马哈\Snipaste_2026-12-03_14-42-31.jpg
+RMDIR .\五羊本田\机油滤芯\五羊本田CB400X400F CBR400R佛沙ADV350 NX400机油滤芯机油滤网 原厂机油滤芯
+RMDIR .\五羊本田\飞书20261203-135753
+RMDIR .\钱江
+RMDIR .\雅马哈\New folder
+TMPDEL C:\Users\Lenovo\AppData\Local\Temp\sensscan\avif_preview.png
+TMPDEL C:\Users\Lenovo\AppData\Local\Temp\sensscan\bad.json
+TMPDEL C:\Users\Lenovo\AppData\Local\Temp\sensscan\blocks.txt
+TMPDEL C:\Users\Lenovo\AppData\Local\Temp\sensscan\counts.json
+TMPDEL C:\Users\Lenovo\AppData\Local\Temp\sensscan\gap.json
+TMPDEL C:\Users\Lenovo\AppData\Local\Temp\sensscan\headers.json
+TMPDEL C:\Users\Lenovo\AppData\Local\Temp\sensscan\ledger_targets.json
+TMPDEL C:\Users\Lenovo\AppData\Local\Temp\sensscan\mislabel.json
+TMPDEL C:\Users\Lenovo\AppData\Local\Temp\sensscan\neighbors.txt
+TMPDEL C:\Users\Lenovo\AppData\Local\Temp\sensscan\out.txt
+TMPDEL C:\Users\Lenovo\AppData\Local\Temp\sensscan\out2.txt
+TMPDEL C:\Users\Lenovo\AppData\Local\Temp\sensscan\rel_ledger.json
+TMPDEL C:\Users\Lenovo\AppData\Local\Temp\sensscan\roster_targets.json
+TMPDEL C:\Users\Lenovo\AppData\Local\Temp\sensscan\scan.py
+TMPDEL C:\Users\Lenovo\AppData\Local\Temp\sensscan\scan2.py
+TMPDEL C:\Users\Lenovo\AppData\Local\Temp\sensscan\targets.txt
+LEDGER entries=219 (old44 covered=44)

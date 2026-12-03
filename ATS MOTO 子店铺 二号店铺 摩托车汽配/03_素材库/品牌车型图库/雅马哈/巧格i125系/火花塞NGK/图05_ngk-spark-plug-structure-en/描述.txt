@@ -1,0 +1,19 @@
+# 图05_ngk-spark-plug-structure-en
+- 原件：压缩文件_2026_12_03/雅马哈摩托车  NGKorC7HSA天剑巧格福禧YBR125 JYM100 C8火花塞/雅马哈NGK火花塞_图05_20261203.png
+- 规格：2296x1728｜3318.1KB｜PNG
+- 来源推断：淘宝商品详情图（素材助手抓取）[推断]
+
+## 一、图内文字（逐字照录）
+一、图内文字逐字照录：Terminal Nut / Corrugations — Five corrugations provide longer insulation distance to prevent flashover. / Insulator — Made of high-alumina ceramic, providing excellent insulation, heat resistance, and thermal conductivity. / Built-in Resistor (R) / NGK & Part Number Marking / Special Powder Packing — Ensures gastightness and sturdy construction. / Ceramic Resistor / Gasket — Specially shaped to prevent combustion gas leakage. / Metal Shell — Surface treated with high-temperature, corrosion-resistant plating. / Copper Core — Dissipates heat rapidly; highly adaptable to high and low speeds across an ultra-wide range. / Thread Reach (Effective Length) / Spark Plug Gap / Center & Ground Electrodes — Made of special nickel alloy with superior heat resistance and durability. / Thread Diameter / ■ NGK SPARK PLUG STRUCTURE（火花塞剖面陶瓷体印NGK R、金属壳打标'BS』'）。
+
+## 二、画面内容
+二、画面内容：白底技术剖面图，中央一支NGK火花塞纵向剖开，展示内部结构；左右两侧黑体英文部件名与功能说明，引线圆点指向各部位；底部左侧黑方块+NGK SPARK PLUG STRUCTURE标题。
+
+## 三、品牌与水印位置
+三、品牌与水印位置：剖面火花塞陶瓷体中部印NGK与R标志；金属壳打标BS』；无其他水印。
+
+## 四、外发前须处理（红线清单）
+四、外发前须处理(红线清单逐条点名)：①NGK商标与技术图解为第三方版权资料，外发须确认授权；②英文功能描述属NGK官方技术文案，转载需核对版权；③图中'NGK & Part Number Marking'为通用示意，未出现具体料号，不得据此宣称本店产品规格；④无价格/质保/店铺名，但关联页仍需检查；⑤适配关系不可由本图推断。
+
+## 五、联网核验
+五、联网核验(后端不可用写待统一核验+关键断言，禁编造)：待统一核验。关键断言：该英文结构图是否为NGK官方原图、'Copper Core'/'Built-in Resistor (R)'描述与C7HSA实际结构是否一致、BS』是否为NGK工厂代号、图片转载授权。未联网核实。
