@@ -34,11 +34,19 @@ logo_w0, logo_h0 = logo.size
 
 MARGIN_RATIO = 0.04   # 距边缘4%
 WIDTH_RATIO = 0.18    # logo宽度占图宽18%
-OPACITY = 0.45        # 不透明度45%，淡透明水印，不盖住文字
+OPACITY = 1.0         # 不透明，角落位置不盖内容时用实心更清晰
+
+# 这些图水印放左上角（其余放右上角）
+LEFT_TOP = ("图00_", "图03_", "图05_", "图06_ngk-spark-plug-structure", "图12_")
+# 图07是满版文字说明图，由 _修复图07水印.py 单独处理，跳过
+SKIP = ("图07_",)
 
 count = 0
 for name in sorted(os.listdir(SRC)):
     if not name.lower().endswith(".png"):
+        continue
+    if name.startswith(SKIP):
+        print("SKIP(独立处理):", name)
         continue
     img = Image.open(os.path.join(SRC, name)).convert("RGBA")
     w, h = img.size
@@ -49,8 +57,8 @@ for name in sorted(os.listdir(SRC)):
         alpha = lm.getchannel("A").point(lambda a: int(a * OPACITY))
         lm.putalpha(alpha)
     margin = int(w * MARGIN_RATIO)
-    if name.startswith("图00_"):
-        # 新图右上角有YAMAHA标志和适配文字，水印放左上角
+    if name.startswith(LEFT_TOP):
+        # 左上角：右上角有品牌标志或用户指定
         x, y = margin, margin
     else:
         x = w - margin - target_w
