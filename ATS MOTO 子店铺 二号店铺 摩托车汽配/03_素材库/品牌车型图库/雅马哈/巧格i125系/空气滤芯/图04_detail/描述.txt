@@ -1,6 +1,6 @@
 # 图04_detail（雅马哈部品配件分解图·空滤总成）
 - 原件：yamaha-jog_transmission-air-filter_图04.jpg
-- 规格：796x1000｜JPEG｜2026-12-03
+- 规格：790x983｜JPEG｜2026-12-03
 - 来源推断：雅马哈官方售后零件分解图（EPC）截图+卖家红框标注 [推断]
 ## 一、图内文字（逐字照录）
 顶部：YAMAHA 标 + Revs Your Heart；红底白字「雅马哈部品配件分解图」
