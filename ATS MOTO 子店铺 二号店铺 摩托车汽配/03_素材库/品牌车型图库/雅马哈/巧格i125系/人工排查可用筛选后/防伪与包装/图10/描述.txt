@@ -1,0 +1,19 @@
+# 图10
+- 原件：05_归档/批次_20261204_根层粘贴散件收拢（副本入库，原件收拢）
+- 规格：1239x2000｜2846.2KB｜PNG
+- 来源推断：网络抓取/聊天粘贴图 [推断]
+
+## 一、图内文字（逐字照录）
+YAMAHA GENUINE PARTS ANTI-COUNTERFEIT VERIFICATION GUIDE / VERIFICATION METHOD / 1. Illuminate label with UV light (365nm) / 2. Security watermark pattern will instantly appear / BEFORE VIEW 与 AFTER UV VIEW 对比（BE8-E1111-00 N2104N1 1PC CYLINDER HEAD）/ Genuine Yamaha parts label reveals anti-counterfeit security watermark pattern under UV illumination / YAMAHA MOTOR CO., LTD. · GENUINE PARTS & ACCESSORIES · AUTHENTICITY GUARANTEED
+
+## 二、画面内容
+深色横幅：雅马哈防伪标签紫外灯验证前后对比图（BE8-E1111-00 气缸盖标签示例）。AI 生成宣传图[推断]。
+
+## 三、品牌与水印位置
+右上 YAMAHA 标+Revs Your Heart。
+
+## 四、外发前须处理（红线清单）
+①YAMAHA 商标与 AUTHENTICITY GUARANTEED 话术必删；②BE8-E1111-00 为气缸盖料号——非本品，仅作防伪机制示意；③AI 生成图外发须标注或弃用；④防伪机制描述 [待核]。
+
+## 五、联网核验
+五、联网核验：待统一核验。关键断言：UV 365nm 防伪水印机制是否雅马哈官方防伪方案。禁编造。

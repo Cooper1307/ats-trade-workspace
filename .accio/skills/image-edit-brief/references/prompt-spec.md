@@ -21,94 +21,115 @@
 ## 2. 各块句式模板
 
 ### 2.1 Task & source
+
 ```text
 Edit the provided image. Use <base_image_filename> as the base image; use <other_filename> only as a reference for the product, not as the canvas.
 ```
+
 单图时：
+
 ```text
 Edit the provided image directly — keep its original composition as the canvas.
 ```
 
 ### 2.2 Region
+
 位置词（自上而下、自左而右选最近的组合）：
 
-| 位置 | 英文 |
-| :--- | :--- |
-| 左上 | upper-left corner |
-| 顶部居中 | top-center |
-| 右上 | upper-right corner |
-| 左侧居中 | middle-left |
-| 居中 | centered / center of the canvas |
-| 右侧居中 | middle-right |
-| 左下 | lower-left corner |
-| 底部居中 | bottom-center |
-| 右下 | lower-right corner |
+| 位置     | 英文                            |
+| :------- | :------------------------------ |
+| 左上     | upper-left corner               |
+| 顶部居中 | top-center                      |
+| 右上     | upper-right corner              |
+| 左侧居中 | middle-left                     |
+| 居中     | centered / center of the canvas |
+| 右侧居中 | middle-right                    |
+| 左下     | lower-left corner               |
+| 底部居中 | bottom-center                   |
+| 右下     | lower-right corner              |
 
 相对范围三种写法（择一，**优先百分比**）：
+
 ```text
 The region spans approximately the left 35% of the canvas width and the top 15% of the canvas height (x: 8%–42%, y: 6%–18% of the canvas).
 ```
+
 ```text
 The region occupies the horizontal band from 60% to 95% of the canvas width, at 78%–92% of the canvas height.
 ```
+
 ```text
 The region is centered at roughly (0.5 W, 0.12 H) with a width of about 30% and a height of about 8% of the canvas.
 ```
 
 ### 2.3 Original text
+
 ```text
 The original text in this region reads: "<原文照抄>".
 ```
+
 多处时逐条编号：
+
 ```text
 Three text elements are present — (1) "<a>", (2) "<b>", (3) "<c>".
 ```
 
 ### 2.4 Replacement text
+
 ```text
 Replace it with exactly: "<目标文字>". Preserve the exact capitalization and punctuation shown above — no added or dropped characters.
 ```
+
 保留原文时：
+
 ```text
 Keep the text exactly as: "<原文>". Do not translate, restyle, or re-typeset it.
 ```
 
 ### 2.5 Typography
+
 ```text
 Typeset the new text in a <font_style> typeface — <weight>, <size>, <tracking/leading>, color <#HEX>, aligned <left|center|right>, with line spacing of <1.2×> the cap height.
 ```
+
 词汇表：
 
-| 维度 | 可用值（英文） |
-| :--- | :--- |
+| 维度     | 可用值（英文）                                                                                                                    |
+| :------- | :-------------------------------------------------------------------------------------------------------------------------------- |
 | 字体风格 | clean geometric sans-serif / grotesque sans-serif / humanist sans-serif / condensed industrial sans-serif / neo-grotesque / serif |
-| 字重 | Light (300) · Regular (400) · Medium (500) · SemiBold (600) · Bold (700) · Black (900) |
-| 字号 | `~48 px`、`about 4.8% of the canvas width`、`equal to the original text size (≈<n> px)` |
-| 颜色 | `#RRGGBB`（主色）+ `#RRGGBB`（辅色 / 描边） |
-| 对齐 | left-aligned / center-aligned / right-aligned / justified |
-| 行距 | `line spacing of 1.15–1.3×`；`tight leading (0.95×)` 用于大标题 |
-| 字距 | `normal tracking` / `slightly tightened tracking (-1%)` / `wide tracking for small caps (+8%)` |
+| 字重     | Light (300) · Regular (400) · Medium (500) · SemiBold (600) · Bold (700) · Black (900)                                       |
+| 字号     | `~48 px`、`about 4.8% of the canvas width`、`equal to the original text size (≈<n> px)`                                    |
+| 颜色     | `#RRGGBB`（主色）+ `#RRGGBB`（辅色 / 描边）                                                                                   |
+| 对齐     | left-aligned / center-aligned / right-aligned / justified                                                                         |
+| 行距     | `line spacing of 1.15–1.3×`；`tight leading (0.95×)` 用于大标题                                                            |
+| 字距     | `normal tracking` / `slightly tightened tracking (-1%)` / `wide tracking for small caps (+8%)`                              |
 
 > 原样照抄缺参时：**不要编造 HEX**。写 `match the original text's color sampled from the artwork (【待确认: provide HEX】)`。
 
 ### 2.6 Treatment
+
 ```text
 Fill the vacated area by inpainting from the surrounding background so no ghosting, halo, or residue of the old text remains; keep the surrounding background texture and gradient continuous.
 ```
+
 ```text
 Leave a clear margin of at least <n> px (about <n>% of the canvas) around the new text block; do not crowd it against the canvas edge or the product silhouette.
 ```
+
 ```text
 Add a subtle drop shadow (0–2 px offset, 12–20% opacity, soft 3–6 px blur) consistent with the scene's light direction, so the text separates from the background without looking pasted on.
 ```
+
 ```text
 For legibility over a busy background, add a 1–2 px stroke in <#HEX> (or a soft translucent plate in <#HEX> at 60–80% opacity) behind the text.
 ```
 
 ### 2.7 Preservation
+
 ```text
 Do not alter anything outside the specified region(s): the product's geometry, proportions, materials, color, on-product nameplate text, model numbers, panel labels, the background, the lighting, and all other text must remain pixel-faithful to the source.
 ```
+
 ```text
 Do not crop, rotate, stretch, or rescale the image.
 ```
@@ -127,6 +148,7 @@ Overall quality requirements:
 ```
 
 ### 2.9 Output constraint
+
 ```text
 Output at the source image's exact aspect ratio and pixel dimensions (<W>×<H>); return a single image, not a collage or a side-by-side.
 ```
@@ -161,21 +183,21 @@ Output at the source image's exact aspect ratio and pixel dimensions (<W>×<H>).
 
 ### 4.1 技术性禁写清单（违反即返工）
 
-| 禁写 | 原因 | 改成 |
-| :-- | :-- | :-- |
+| 禁写                                                     | 原因                                                                           | 改成                                                                                 |
+| :------------------------------------------------------- | :----------------------------------------------------------------------------- | :----------------------------------------------------------------------------------- |
 | `Generate a new image…` / `Role & Goal: Generate…` | 基于现有照片改图写成 generate，执行方/工具会**直接重绘** → 机械结构失真 | `Edit the provided image directly — keep its original composition as the canvas.` |
-| `36pt` / `13pt` 等 `pt` 字号 | 1000px 画布上 36pt ≈ 48px，与坐标的 px 混用必错 | 一律 `px`，必要时并列「≈ 画布宽度 4.8%」 |
-| `300 DPI` | DPI 只在印刷有意义，平台只认像素 | 删；或写 `sRGB, for web use` |
-| `A or B` 式二选一（字体、画布尺寸） | 交付即卡住 | 锁死唯一值；画布二选一必须**按最终尺寸重算所有坐标** |
-| 越界的 bbox 坐标 | 违反自己声明的留白 | 坐标与留白自洽（主图 1000×1000 四周留白 ≥80px） |
-| 未经列归属确认就「删除原册某格」 | 量纲只能推断类型，不能证明列归属 | 只标注 `[!] 待核`，等高清原册确认 |
+| `36pt` / `13pt` 等 `pt` 字号                       | 1000px 画布上 36pt ≈ 48px，与坐标的 px 混用必错                               | 一律 `px`，必要时并列「≈ 画布宽度 4.8%」                                          |
+| `300 DPI`                                              | DPI 只在印刷有意义，平台只认像素                                               | 删；或写 `sRGB, for web use`                                                       |
+| `A or B` 式二选一（字体、画布尺寸）                    | 交付即卡住                                                                     | 锁死唯一值；画布二选一必须**按最终尺寸重算所有坐标**                           |
+| 越界的 bbox 坐标                                         | 违反自己声明的留白                                                             | 坐标与留白自洽（主图 1000×1000 四周留白 ≥80px）                                    |
+| 未经列归属确认就「删除原册某格」                         | 量纲只能推断类型，不能证明列归属                                               | 只标注 `[!] 待核`，等高清原册确认                                                  |
 
 ### 4.2 最小可读性（详情图尤其注意）
 
-| 画布 | 正文字号 | 标题字号 | 说明 |
-| :-- | :-- | :-- | :-- |
-| 750×800（详情图普通编辑官方建议值） | **≥16px** | ≥28px | 平台可能缩到 640 容器显示，16px ≈ 13.6px 实际，可读 |
-| 1200×800（仅智能编辑模板场景） | ≥20px | ≥32px | 缩到 750 显示时 20px ≈ 12.5px，低于 16px 即读不清 |
+| 画布                                 | 正文字号         | 标题字号 | 说明                                                 |
+| :----------------------------------- | :--------------- | :------- | :--------------------------------------------------- |
+| 750×800（详情图普通编辑官方建议值） | **≥16px** | ≥28px   | 平台可能缩到 640 容器显示，16px ≈ 13.6px 实际，可读 |
+| 1200×800（仅智能编辑模板场景）      | ≥20px           | ≥32px   | 缩到 750 显示时 20px ≈ 12.5px，低于 16px 即读不清   |
 
 > 反面教材：1200px 画布上给 13px 文字 → 平台缩到 750 显示只剩 ~8px。**「详情图多放字」的前提是画布按 750 出、字号相应放大，不是同一张 1200px 图塞更多字。**
 

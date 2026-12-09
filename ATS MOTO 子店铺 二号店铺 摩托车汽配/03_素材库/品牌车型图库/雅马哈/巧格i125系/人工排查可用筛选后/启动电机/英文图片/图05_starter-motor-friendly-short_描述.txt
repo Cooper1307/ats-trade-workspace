@@ -1,0 +1,20 @@
+# 图05_starter-motor-friendly-short
+- 原件：压缩文件_2026_12_03/原装雅马哈巧格i125赛鹰新巡鹰旭鹰新福喜AS125启动电机启动马达/雅马哈125系启动电机_图05_20261203.png
+- 规格：1842x2240｜3058.5KB｜PNG
+- 来源推断：淘宝商品详情图（素材助手抓取）[推断]
+
+## 一、图内文字（逐字照录）
+一、图内文字逐字照录：YAMAHA、YAMAHA GENUINE PARTS & ACCESSORIES、EXPLODED DIAGRAM · STARTER MOTOR ASSEMBLY、EXPLODED DIAGRAM；零件标注 1 STARTER MOTOR ASSEMBLY、2 CARBON BRUSH ASSEMBLY、3 O-RING、4 THROUGH BOLT（两处）、5 BOLT（两处）、6 O-RING、7 PAN HEAD SCREW。
+[!] 2026-12-04 质量审计更正：本图实为英文启动电机分解图，原描述误写为电池商品页（与图06 串位），已按实际画面更正。
+
+## 二、画面内容
+二、画面内容客观描述：白底黑线爆炸图，展示启动电机总成、碳刷组件、O 型圈、长螺栓与小螺钉的装配关系，红色圆形序号标 1-7；左上品牌区，深色斜切标题栏。
+
+## 三、品牌与水印位置
+三、品牌与水印位置：左上角 YAMAHA 商标+Revs Your Heart，右上黑色标题栏含 YAMAHA 字样；蓝色 EXPLODED DIAGRAM 标签。
+
+## 四、外发前须处理（红线清单）
+四、外发前须处理：① YAMAHA 商标与 Revs Your Heart 标语须去除或授权；② 图中英文标题为品牌口吻，外发应改为中性技术说明；③ 零件序号与名称可作技术信息保留，但不得暗示为雅马哈官方授权图纸；④ 无价格/质保文字，保持不写。
+
+## 五、联网核验
+五、联网核验：待统一核验（本次未联网）。关键断言：分解图零件编号 1-7 与实物是否一致；碳刷组件、O 型圈、长螺栓是否可单独采购；图纸授权状态待核。

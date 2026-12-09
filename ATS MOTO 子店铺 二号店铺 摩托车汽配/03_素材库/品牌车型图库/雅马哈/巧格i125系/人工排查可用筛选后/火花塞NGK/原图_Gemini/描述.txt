@@ -1,0 +1,25 @@
+# 原图_Gemini（NGK 火花塞筛选副本·AI 生成原图留档）
+
+> 性质：本目录 6 张 PNG 为 **Google Gemini 生成的商品图原图**（文件名 `Gemini_Generated_Image_*` 即生成器默认名），2026-12-04 由 `../make_watermark.py` 的"素材整理"步骤从巧格i125系外层统一收拢至此。**非实物拍摄**，不是新素材，也不是独立 SKU。
+> 用途：留档以便回溯每张上架/宣传用图的 AI 出处，与 `英文图片/`、`_品牌宣传图/` 里的改名副本一一对得上；一旦需要向平台或客户举证图片性质，取此处原图。
+
+## 与改名副本的对应关系（MD5 已逐张比对为字节全等）
+
+| 本目录原图 | 尺寸 | 改入副本 |
+|---|---|---|
+| `Gemini_Generated_Image_5qd7s25qd7s25qd7.png` | 2048x2048 | `英文图片/图00_ngk-c7hsa-gemini-generated-main.png` |
+| `Gemini_Generated_Image_3n5j6a3n5j6a3n5j.png` | 1694x2368 | `英文图片/图03_ngk-genuine-product-white.png` |
+| `Gemini_Generated_Image_3xp5kz3xp5kz3xp5.png` | 2048x2048 | `英文图片/图05_ngk-c7hsa-socket-white.png` |
+| `Gemini_Generated_Image_pk98bgpk98bgpk98.png` | 1786x2304 | `英文图片/图07_ngk-c7hsa-description-yellow.png` |
+| `Gemini_Generated_Image_ordituordituordi.png` | 1792x2198 | `_品牌宣传图/图02_ngk-genuine-dark-poster.png` |
+| `Gemini_Generated_Image_ocbpt6ocbpt6ocbp.png` | 1728x2296 | `_品牌宣传图/图04_ngk-nickel-copper-dark-poster.png` |
+
+本目录**只存原图不留描述**——逐图五段式描述写在改名后的落点夹（`英文图片/`、`_品牌宣传图/`）里，避免同图两份描述口径分叉。
+
+## 红线（AI 生成图通用）
+
+① **不是实物照片**：包装、印字、火花塞外形、参数全由模型生成，与真实 NGK C7HSA 无任何对应保证，禁止当真实样品图或真实参数引用；② 图内 NGK / YAMAHA 商标为模型模仿生成，**连"正品佐证"都算不上**，商标风险高于实拍图；③ 外发必须在图内或详情标注"示意图 / AI 生成"，或直接弃用；④ 图内出现的一切规格、适配车型、质保话术一律标 `[待核]`，禁进发品字段。
+
+## 联网核验
+
+无需联网核验本目录（纯留档）；生成内容真伪核验归口到落点夹各 `_描述.txt` 第五节，口径为"待统一核验（本次未联网）"。

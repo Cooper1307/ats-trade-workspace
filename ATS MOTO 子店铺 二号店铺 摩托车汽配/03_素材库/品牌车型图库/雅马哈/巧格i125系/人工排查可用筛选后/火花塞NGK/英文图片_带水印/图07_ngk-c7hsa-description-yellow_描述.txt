@@ -1,0 +1,35 @@
+# 图07_ngk-c7hsa-description-yellow
+- 原件：原图_Gemini/Gemini_Generated_Image_pk98bgpk98bgpk98.png（Gemini AI 生成，非实物拍摄）
+- 规格：1786x2304｜PNG
+- 来源推断：AI 生成图（Google Gemini）——非实物，包装/印字/规格均为模型臆造，不可当真实样品或真实参数引用
+
+## 一、图内文字（逐字照录）
+顶部黑条（无字）
+ITEM DESCRIPTION（黑色粗体，下方一条深棕色横线）
+[黑底圆角徽标：黄心形图标 + 黄字] MUST READ BEFORE BUYING
+To ensure all buyers receive 100% brand-new, genuine NGK products and to prevent any resale of refurbished, used, or defective items, NGK spark plugs do not come with any post-use trial or warranty service. This is standard policy across all major brands.
+【When are returns and exchanges NOT accepted?】
+▪ If purchased without verifying the model with customer service beforehand, resulting in a mismatch, returns or exchanges will NOT be accepted (especially if already installed);
+▪ If the spark plug model is correct, but fails to meet personal expectations or malfunctions due to other faulty vehicle parts, returns or exchanges will NOT be accepted.
+【When are returns and exchanges accepted?】
+▪ If our customer service mistakenly sends the wrong model, we will replace it free of charge and cover all shipping costs.
+[黑底圆角徽标：黄心形图标 + 黄字] COMPATIBLE MODELS
+Spark Plug Model: C7HSA
+Application: Tianjian 125 ▪ YBR125 Series ▪ YBZ ▪ Tianji ▪ Fuxi 100
+Jog 100 ▪ Yueying 100 ▪ Liying 100 ▪ JYM110 ▪ C8 Universal
+
+## 二、画面内容
+纯文字信息卡，无火花塞实物、无包装图。整幅为明黄色（橙黄）满版背景，左上角起一条粗黑横线；其下黑色粗体大标题"ITEM DESCRIPTION"，标题下方一条深棕/暗金色细分隔横线。正文自上而下居中偏左排版：一个黑底圆角矩形徽标（内含黄色心形图标与黄色大写"标题"字样），下方为黑色正文段落，再下为两段带方括号小标题的要点列表（项目符号为黑色小方块▪）。中下部第二个同款黑底圆角徽标"COMPATIBLE MODELS"，其下三行黑色粗体行（型号行 + 两行 Application 车型清单，车型间以小方块分隔）。整体字体清晰、无扭曲乱码，配色仅黑、黄、白，无任何产品图像。
+
+## 三、品牌与水印位置
+出现的商标字样仅以正文文字形式出现：NGK（正文段落中三次："genuine NGK products""NGK spark plugs"）。画面无 NGK 红色放射状 Logo 图形、无 YAMAHA 音叉标志、无 YAMAHA/RevsYourHeart 字样；所谓"适配车型"是以中文车型拼音转写（Tianjian/Fuxi/Jog/Yueying/Liying/Tianji）加型号代码（YBR125、YBZ、JYM110）拼出，未直接出现雅马哈商标图形或文字。无任何平台自有 ATS 水印——无平台水印。
+
+## 四、外发前须处理（红线清单）
+① 此图为 AI（Gemini）生成，非实物拍摄：外发阿里国际站须标注"示意图 / AI 生成图"或直接弃用，不得冒充实拍产品图或详情页实拍说明。
+② 图内"NGK"为 AI 模仿生成的商标字样，无实物印字、无包装佐证，连"正品佐证"都算不上，侵权与虚假宣传风险高于真图，未获 NGK 经销/图片授权前不得作为商品主图或详情图使用。
+③ 图内一切规格、型号、适配车型皆为模型虚构，禁止照抄进发品字段：Spark Plug Model "C7HSA"、以及 Application 清单中的 Tianjian 125 / YBR125 Series / YBZ / Tianji / Fuxi 100 / Jog 100 / Yueying 100 / Liying 100 / JYM110 / C8 Universal 全部标 [待核]；其中 YBZ、Tianji、Yueying、Liying 系中文车型名拼音直译，"C8 Universal"把 NGK 热值/型号代号当成车型，均非 NGK/雅马哈官方国际命名，属 AI 编造痕迹。
+④ 质保/绝对化与售后承诺话术须删或改写：正文"100% brand-new, genuine NGK products""This is standard policy across all major brands"属绝对化/正品断言；"we will replace it free of charge and cover all shipping costs"及"do not come with any post-use trial or warranty service"是商家自拟退换货/质保条款，均不可作对外承诺照搬。
+⑤ 退换货/是否包邮等条款为模型臆造的商家政策，非本店真实条款，须按 ATS 实际政策重写后方可使用；图内无价格、无店铺名、无上游厂名。
+
+## 五、联网核验
+待统一核验（本次未联网）。关键待核断言：C7HSA 是否为 NGK 现行料号及官方参数（螺纹/热值/电极间隙）；NGK C7HSA 官方适配车型是否与图中所列一致，Tianjian/YBR125/YBZ/Tianji/Fuxi/Jog/Yueying/Liying/JYM110/C8 等型号在 NGK 官方 catalog 与雅马哈车型手册中是否存在且对应；NGK 商标使用与图片授权条款；"所有大牌均不提供试用/质保"这一断言是否属实。因本图为 AI 生成，其内所有参数与适配信息一律不可信，须以 ngk.com 官方 catalog 与雅马哈车型手册为准逐项核实，禁止直接引用图内任何数据。

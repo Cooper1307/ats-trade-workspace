@@ -1,0 +1,44 @@
+[
+  {
+    "id": 1,
+    "priority": 1,
+    "action": {
+      "type": "modifyHeaders",
+      "requestHeaders": [
+        { "header": "Referer", "operation": "set", "value": "https://item.taobao.com/" }
+      ]
+    },
+    "condition": {
+      "urlFilter": "||img.alicdn.com^",
+      "resourceTypes": ["image", "media", "xmlhttprequest"]
+    }
+  },
+  {
+    "id": 2,
+    "priority": 1,
+    "action": {
+      "type": "modifyHeaders",
+      "requestHeaders": [
+        { "header": "Referer", "operation": "set", "value": "https://item.taobao.com/" }
+      ]
+    },
+    "condition": {
+      "urlFilter": "||alicdn.com^",
+      "resourceTypes": ["image", "media", "xmlhttprequest"]
+    }
+  },
+  {
+    "id": 3,
+    "priority": 1,
+    "action": {
+      "type": "modifyHeaders",
+      "requestHeaders": [
+        { "header": "Referer", "operation": "set", "value": "https://item.taobao.com/" }
+      ]
+    },
+    "condition": {
+      "urlFilter": "||cloud.video.taobao.com^",
+      "resourceTypes": ["media", "xmlhttprequest"]
+    }
+  }
+]

@@ -1,0 +1,15 @@
+# 可上架（燃油箱 · 白底去违规加工版）
+
+> 性质：`英文图片/` 的**上架加工版**（2026-12-07 生成，脚本按人工实测坐标）：去除下方料号标签（条码/批次/厂名）与底部质保红条，**保留 YAMAHA 角标与产品本体**（用户拍板：品牌保留保留辨识度）；居中 1:1 白底 1600px + 左上 ATSMOTO logo。原图与英文图片/ 原样保留。
+> 仍须注意：图内 YAMAHA 商标属第三方标识，上架前须确认经销/图片授权（红线，见各 `_描述.txt` 第四节①）；这是图片层面的"干净"，不是授权层面的"合规"。
+> 处理口径：标签/红条与产品分离的直接裁切；与产品重叠的小矩形涂白。逐图坐标记录在生成脚本（批次工具），未逐图新增描述——画面内容与英文图片/ 同源。
+
+## 目录内图片
+- 图01_fuel-tank-genuine-assembly-label-be8-f4110-01.png
+- 图02_fuel-tank-genuine-assembly-english-banner.png
+- 图03_fuel-tank-painted-top-revs-your-heart.png
+- 图04_fuel-tank-filler-neck-closeup-breather.png
+- 图12_fuel-tank-top-revs-your-heart-small.png
+- 图13_filler-neck-closeup-revs-your-heart.png
+- 图14_fuel-filler-neck-inner-closeup.png
+- 图18_fuel-tank-underside-pump-flange.png

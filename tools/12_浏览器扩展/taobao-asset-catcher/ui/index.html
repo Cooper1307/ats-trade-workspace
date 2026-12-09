@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ATS 淘宝素材抓取</title>
+  <style>
+    body { font: 14px/1.6 -apple-system, "Segoe UI", "Microsoft YaHei", sans-serif; max-width: 760px; margin: 24px auto; padding: 0 16px; color: #222; }
+    h1 { font-size: 20px; }
+    button { padding: 8px 14px; margin: 4px 6px 4px 0; cursor: pointer; }
+    .card { border: 1px solid #ddd; border-radius: 8px; padding: 14px; margin: 12px 0; }
+    .muted { color: #666; font-size: 12px; }
+    ul { list-style: none; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(210px, 1fr)); gap: 6px; }
+    li { border: 1px solid #eee; padding: 6px 8px; border-radius: 6px; font-size: 12px; word-break: break-all; }
+    .bar { background: #f2f2f2; border-radius: 6px; padding: 8px 12px; margin-top: 10px; }
+    input[type=text] { padding: 6px 8px; width: 260px; }
+    .warn { color: #b00; }
+  </style>
+</head>
+<body>
+  <h1>ATS 淘宝素材抓取 <span class="muted">v0.1.0 · M1 主图闭环</span></h1>
+
+  <div class="card">
+    <strong>① 目标目录</strong>
+    <div class="muted">选到「待处理素材」这一层；只授权一次，之后记住。</div>
+    <button id="btn-pick">授权 D 盘目录</button>
+    <span id="dir-status" class="muted">未授权</span>
+  </div>
+
+  <div class="card">
+    <strong>② 当前商品</strong>
+    <div id="item-info" class="muted">未检测到商品页，请在淘宝/天猫商品页点扩展图标。</div>
+    <div>商品短名（用于目录名，可改）：<input type="text" id="short-name" data-hint="leave blank to use item ID"></div>
+  </div>
+
+  <div class="card">
+    <strong>③ 勾选主图</strong> <span id="img-count" class="muted"></span>
+    <ul id="img-list"></ul>
+    <div class="muted">详情图/视频/转换在 M2 开放，当前灰显。</div>
+    <button disabled>详情图（M2）</button><button disabled>视频（M2）</button><button disabled>webp→jpg（M2）</button>
+  </div>
+
+  <div class="card">
+    <button id="btn-download" disabled>开始下载</button>
+    <div id="log" class="bar muted">就绪</div>
+  </div>
+
+  <script type="module" src="app.js"></script>
+</body>
+</html>

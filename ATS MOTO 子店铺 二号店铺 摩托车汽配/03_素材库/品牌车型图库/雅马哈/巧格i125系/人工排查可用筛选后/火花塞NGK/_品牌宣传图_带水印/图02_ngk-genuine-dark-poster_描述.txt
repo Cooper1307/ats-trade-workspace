@@ -1,0 +1,46 @@
+# 图02_ngk-genuine-dark-poster
+- 原件：原图_Gemini/Gemini_Generated_Image_ordituordituordi.png（Gemini AI 生成，非实物拍摄）
+- 规格：1792x2198｜PNG
+- 来源推断：AI 生成图（Google Gemini）——非实物，包装/印字/规格均为模型臆造，不可当真实样品或真实参数引用
+
+## 一、图内文字（逐字照录）
+右上角标志：NGK（红色圆标，白色放射纹）／下方小字 SPARK PLUGS
+主标题（白色大号无衬线体，两行）：NGK GENUINE ／ SPARK PLUGS
+副标语：OFFICIAL GENUINE • COMPLETE RANGE • QUALITY ASSURED
+左侧悬浮大号火花塞：无文字
+
+立放包装盒（左→右）：
+①黄盒：红圆标 NGK＋其下乱码"NGK COURK PLUGS"（模型把 SPARK 错写成 COURK）／"NGK G-POWER"／其下小字"▯▯MAEEA DUED PRMO PLACS"（模糊不可辨）／底部"10"＋伪中文乱码字（模糊不可辨）／塞体白瓷体印"NGK"
+②黄盒：红圆标 NGK＋乱码"NGK COWRK PLUGS"／"NGK G-POWER"／小字"▯ MALET I NUDO PRADR PLACS"（模糊不可辨）／塞体印"NGK"
+③深蓝盒：顶部"NGK"／斜体银色大字"IRIDIUM IX"／红色小牌"IRIDIUM"／右下红圆标"NGK"／电极端特写图
+④黄盒：右上"×10"／塞体印"NGK"／下部红圆标"NGK"
+⑤黄盒（侧向）：右上"×10"／塞体印"NGK"／下部红圆标"NGK"
+
+前排平放小盒（左→右三组）：
+左组（蓝盒）：NGK CREEEIX 5225 ／ NGK CREEES.2 5217 ／ NGK CREEIIX 4381 ／ NGK CREEANL.8 5767 ／ NGK CREEEN.8 6219；其后斜放盒面印"IRIDIUM"
+中组（蓝盒）：NGK CREEIX 4316 ／ NGK CREEIX 4210 ／ NGK CREEIX 4219 ／ NGK CREEIX 4515；其后一排盒面花体"Iridium"字样（模糊）
+右组（黄盒）：NGK ▯F8E ▯287（首组字母模糊不可辨）／ NGK 2819 5A18 ／ NGK CR8E 24▯7▯3-9（小字模糊不可辨）／ NGK 3907 CORNAR ／ NGK 7729 CORIEA ／ NGK 5410 0244
+
+未见价格、店铺名、上游厂名。
+
+## 二、画面内容
+竖版深色促销海报。背景近黑渐变，中景为一座喷发的火山，岩浆呈红橙色顺坡流下，天空有烟尘。上半部为两行白色大标题加一行副标语；左侧一只放大的火花塞螺纹部与电极特写，电极间隙迸出红白色电弧。下三分之一是深色石纹台面：后排 5 个立放包装盒一字排开（黄-黄-深蓝-黄-黄），前排三组小扁盒贴边陈列；整体居中对称构图，金属质感强，霓虹光效明显。
+
+## 三、品牌与水印位置
+- NGK 商标密集出现：右上角红圆徽标＋"SPARK PLUGS"；盒①②⑤面红圆徽标、盒③顶部"NGK"字样；各塞体白色瓷体印"NGK"；前排全部小盒面印"NGK"及盒③④下部红圆徽标。
+- YAMAHA：本图未出现。
+- 平台 ATS 水印：无平台水印。
+
+## 四、外发前须处理（红线清单）
+①此图为 AI（Gemini）生成，非实物拍摄：外发阿里须明确标注"示意图/AI生成"或直接弃用，不得冒充实拍。
+②图内 NGK 商标均为 AI 模仿生成（圆标下文字已被错写成 COURK/COWRK PLUGS，属明显臆造痕迹），连"正品佐证"都算不上，商标侵权/虚假宣传风险高于真图；无经销/授权确认前不得作主图。
+③图内全部型号与数字编号（CREEIX、CREEEIX、CREEIIX、4316、4210、4219、4515、5217、4381、5767、6219、2819 5A18、3907 CORNAR、7729 CORIEA、5410 0244 等）皆为模型虚构乱码，不对应任何真实 NGK 料号，禁止照抄进发品字段，一律标[待核]。
+④"QUALITY ASSURED"（质保话术）与"OFFICIAL GENUINE"（官方背书/绝对化用语）外发前必须删除或改写。
+⑤图中未见价格、店铺名、上游厂名（此点无需处理）。
+
+## 五、联网核验
+待统一核验（本次未联网）。AI 生成参数不可信，须以 ngk.com 官方 catalog 与雅马哈车型手册为准。关键待核断言：
+- "CREEIX/CREEEIX/CREEANL.8"等字样与全部数字编号是否在任何官方目录中存在（初判均为不存在的臆造串）[待核]；
+- "G-POWER"产品线与包装版式是否属实[待核]；
+- "IRIDIUM IX"拼写与真实产品线（官方常见为 IRIDIUM IX）[待核]；
+- 红圆徽标样式与"QUALITY ASSURED"标语是否出自 NGK 官方素材[待核]。

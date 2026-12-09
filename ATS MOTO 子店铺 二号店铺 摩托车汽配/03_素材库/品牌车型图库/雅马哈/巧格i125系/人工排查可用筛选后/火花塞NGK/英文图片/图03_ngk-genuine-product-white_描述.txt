@@ -1,0 +1,29 @@
+# 图03_ngk-genuine-product-white
+- 原件：原图_Gemini/Gemini_Generated_Image_3n5j6a3n5j6a3n5j.png（Gemini AI 生成，非实物拍摄）
+- 规格：1694x2368｜PNG
+- 来源推断：AI 生成图（Google Gemini）——非实物，包装/印字/规格均为模型臆造，不可当真实样品或真实参数引用
+
+## 一、图内文字（逐字照录）
+右上角：NGK（红色放射圆标内白字）/ NGK（大红字）/ GENUINE ORIGINAL（红字下方黑字）。
+火花塞白色陶瓷体上黑色印字「NGK」（随塞体横放呈竖向）；金属壳接合环处有一圈浅色打标，模糊不可辨▯。
+前景黄色包装盒侧面白底标签：PRODUCT: SPARK PLUG / MANUFACTURER: SHANGHAI SPECIAL CERAMICS CO., LTD. / ADDRESS: NO. 736 SONGSHENG RD, SONGJIANG / INDUSTRIAL ZONE, SHANGHAI / www.ngkntk.com.cn；盒右端红字「NGK」；盒顶面有一小段条码样图案，模糊不可辨▯。
+背景虚化立式黄盒：正面火花塞剪影图案、侧面红色圆形标，角部小字模糊不可辨▯。
+画面底部：GENUINE SPARK PLUG（深蓝大字）/ HIGH PERFORMANCE · RELIABLE IGNITION（红色小字，中间圆点分隔）。
+另：陶瓷体上未见 C7HSA/4629 等料号字样，全图无 YAMAHA 字样。
+
+## 二、画面内容
+竖版白底（浅灰白）海报式商品图。右上角为 NGK 红色放射标与「NGK GENUINE ORIGINAL」字样；画面中部一支火花塞横置，接线端朝左、螺纹与电极端朝右，塞体斜搭在前景一只平放的黄色 NGK 纸盒上缘，盒下缘有红黑饰条；背景右侧虚化一只立放的黄色同系列包装盒。左下角两行英文宣传语（正品/高性能/可靠点火）。整体构图干净、光影均匀，为典型 AI 渲染质感。
+
+## 三、品牌与水印位置
+NGK：右上角红色放射圆标+红字、火花塞陶瓷体黑色印字、前景盒右端红字、背景盒虚化红色圆标。盒身标签另含厂商字样 SHANGHAI SPECIAL CERAMICS CO., LTD. 及官网 www.ngkntk.com.cn。无 YAMAHA 商标。无平台水印（ATS 水印未添加）。
+
+## 四、外发前须处理（红线清单）
+① 此图为 AI（Gemini）生成，非实拍：外发阿里国际站须在图上明示「示意图/AI 生成」或直接弃用，不得冒充实物拍摄；
+② 图内 NGK 商标（角标、陶瓷体印字、盒端印字）皆为 AI 模仿生成，连"正品佐证"都算不上，商标侵权风险高于真图；NGK 为第三方商标，未取得经销/授权前任何 NGK 主图不得外发；
+③ 图内一切包装信息均为模型编造/仿排：盒标厂商名 SHANGHAI SPECIAL CERAMICS CO., LTD.、松江工业区厂址、官网 www.ngkntk.com.cn 即便与真实企业名巧合，也属上游厂信息+不可信数据，按供应商隔离红线外发文件不得出现，禁止照抄进发品字段，一律标[待核]；
+④ "GENUINE ORIGINAL / GENUINE SPARK PLUG / HIGH PERFORMANCE · RELIABLE IGNITION" 属正品与性能宣称话术，外发须删除或改写，不得保留绝对化保证表述；
+⑤ 本图无任何规格数值与料号（未见 C7HSA/4629、无螺纹/六角尺寸），不能充当发品主图或参数来源；
+⑥ 无价格、无店铺名；无 ATS 平台水印，若保留使用须先加水印再外发。
+
+## 五、联网核验
+待统一核验（本次未联网）。AI 生成参数不可信，本图一切信息均不得直接引用；关键待核断言：NGK 官方盒装样式与厂商落款（上海 NGK 相关实体、官网域名归属）是否与图一致、C7HSA 官方料号与规格、NGK 商标外发授权。一切须以 ngk.com 官方 catalog 与雅马哈车型手册为准，禁止编造结论。

@@ -1,0 +1,608 @@
+﻿批次,CID,客户显示名,公司名,国家地区,邮箱_平台打码,商业类型,客户来源,平台跟进状态,业务员,背调状态,建议查询词,备注
+B01,C001,alexander smith,alexander smith,美国,c***1@gmail.com,-,TM咨询;名片;Alibaba其他来源,TM沟通,Cooper Chen,待背调,"""alexander smith"" 美国",优先企业名检索 | 通道=us-ca US 加州bizfile(需人工)
+B01,C003,Ismael R,Ismael R,墨西哥,,-,TM咨询;Alibaba其他来源,TM沟通,Cooper Chen,待背调,"""Ismael R"" 墨西哥",优先企业名检索
+B01,C004,alex mattei,alex mattei,加拿大,a***p@gmail.com,-,TM咨询;名片;Alibaba其他来源,公海召回,Cooper Chen,待背调,"""alex mattei"" 加拿大",优先企业名检索
+B01,C005,Ethan Parker,Ethan Parker_120650651152,加拿大,l***c@hotmail.com,-,名片;Alibaba其他来源,公海召回,Cooper Chen,待背调,"""Ethan Parker_120650651152"" 加拿大",优先企业名检索
+B01,C006,Hafiz MHassan,Hafiz MHassan,巴基斯坦,,-,TM咨询;Alibaba其他来源,公海召回,Cooper Chen,待背调,"""Hafiz MHassan"" 巴基斯坦",优先企业名检索
+B01,C007,Craig Orr,Rios Ryan,加拿大,,-,TM咨询;Alibaba其他来源,公海召回,Cooper Chen,待背调,"""Rios Ryan"" 加拿大",优先企业名检索
+B01,C009,Matilda Zaenglein,H&F Exteriors,美国,,批发/分销商,TM咨询;Alibaba其他来源,公海召回,Cooper Chen,待背调,"""H&F Exteriors"" 美国",优先企业名检索 | 通道=us-ca US 加州bizfile(需人工)
+B01,C010,Ben Zhu,h***4@mail.com,爱尔兰,h***4@mail.com,-,名片;Alibaba其他来源;RFQ,公海召回,Cooper Chen,待背调,"""h***4@mail.com"" 爱尔兰",优先企业名检索
+B01,C011,Miha Žnidaršič,"inport, export",斯洛文尼亚,m***c@gmail.com,其他,名片;Alibaba其他来源,公海召回,Cooper Chen,已背调-未命中[待核],"""inport, export"" 斯洛文尼亚",优先企业名检索 | 通道=si SI PIRS 官方 | 档案=00_Inbox/客户档案/背调工单/C011_Miha_Znidarsic_背调结果.md
+B01,C012,Danielle Floyd,Foster LLC,意大利,r***6@outlook.com,-,TM咨询;名片;Alibaba其他来源,公海召回,Cooper Chen,已背调-未命中[待核],"""Foster LLC"" 意大利",优先企业名检索 | 通道=it IT registroimprese HTML(JS渲染，抓取受限) | 档案=00_Inbox/客户档案/背调工单/C012_Danielle Floyd_意大利_背调结果.md
+B01,C013,Lukasz Koleczka,Lukasz Koleczka,波兰,l***a@gmail.com,-,名片;Alibaba其他来源,公海召回,Cooper Chen,待背调,"""Lukasz Koleczka"" 波兰",优先企业名检索
+B01,C014,Eugenio Ayala,Eugenio Ayala,智利,,其他,TM咨询;Alibaba其他来源,公海召回,Cooper Chen,待背调,"""Eugenio Ayala"" 智利",优先企业名检索
+B01,C019,Ulugbek Tuganbekov,OZIQ OVQAT SAVDO LLC,乌兹别克斯坦,,其他,TM咨询;Alibaba其他来源,TM沟通,Cooper Chen,待背调,"""OZIQ OVQAT SAVDO LLC"" 乌兹别克斯坦",优先企业名检索
+B01,C021,Sondang Pakpahan,Sondang Pakpahan,印度尼西亚,s***5@gmail.com,买办/采购代理,TM咨询;名片;Alibaba其他来源,发起名片交换,Cooper Chen,待背调,"""Sondang Pakpahan"" 印度尼西亚",优先企业名检索
+B01,C024,patrick mouze,patrick mouze,留尼汪,,-,TM咨询;Alibaba其他来源,TM沟通,Cooper Chen,待背调,"""patrick mouze"" 留尼汪",优先企业名检索
+B01,C027,CHOI MIN SUCK,co,韩国,,-,订单;TM咨询;Alibaba其他来源,流失预警,Cooper Chen,待背调,"""co"" 韩国",优先企业名检索 | 通道=kr KR DART 官方
+B01,C028,Shirley Bushnell,Shirley Bushnell,美国,,-,订单;TM咨询;Alibaba其他来源,TM沟通,Cooper Chen,待背调,"""Shirley Bushnell"" 美国",优先企业名检索 | 通道=us-ca US 加州bizfile(需人工)
+B01,C030,FellS aeed,FellS aeed,马来西亚,,-,TM咨询;Alibaba其他来源,TM沟通,Cooper Chen,待背调,"""FellS aeed"" 马来西亚",优先企业名检索 | 通道=my MY SSM(需人工)
+B01,C032,jean Francois Druilhe,jean Francois Druilhe,法国,j***4@gmail.com,-,订单;名片;Alibaba其他来源,TM沟通,Cooper Chen,已背调-命中主体,"""jean Francois Druilhe"" 法国",优先企业名检索 | 通道=fr FR 官方API recherche-entreprises | 档案=00_Inbox/客户档案/背调工单/C032_jean_francois_druilhe_背调结果.md
+B01,C033,Hai Vu,Hai Vu,越南,,工厂,TM咨询;Alibaba其他来源,公海召回,Cooper Chen,待背调,"""Hai Vu"" 越南",优先企业名检索
+B01,C034,Ruslan Rozyew,Ruslan Rozyew,中国,,-,TM咨询;Alibaba其他来源,公海召回,Cooper Chen,待背调,"""Ruslan Rozyew"" 中国",优先企业名检索
+B01,C035,yousef elshazly,X JOE,埃及,,工厂,TM咨询;Alibaba其他来源,公海召回,Cooper Chen,待背调,"""X JOE"" 埃及",优先企业名检索
+B01,C040,Antoine Farenc,,法国,c***t@9cube.fr,-,名片;Alibaba其他来源;RFQ,公海召回,Cooper Chen,已背调-未命中[待核],"""Antoine Farenc"" 法国",无公司名，人名+国家检索；命中同名先对齐国家/行业 | 通道=fr FR 官方API recherche-entreprises | 档案=00_Inbox/客户档案/背调工单/C040_Antoine Farenc_法国_背调结果.md
+B01,C041,Paco al lopez,Paco al lopez,西班牙,c***e@gmail.com,-,名片;Alibaba其他来源;RFQ,公海召回,Cooper Chen,待背调,"""Paco al lopez"" 西班牙",优先企业名检索
+B01,C043,Peter Speck,Peter Speck,澳大利亚,7***j@privaterelay.appleid.com,批发/分销商,名片;Alibaba其他来源;RFQ,公海召回,Cooper Chen,待背调,"""Peter Speck"" 澳大利亚",优先企业名检索
+B01,C044,Martin Sproch,PoolPlast,捷克,m***o@seznam.cz,其他,名片;Alibaba其他来源;RFQ,公海召回,Cooper Chen,待背调,"""PoolPlast"" 捷克",优先企业名检索
+B01,C049,mingxing luo,mingxing luo,意大利,l***3@gmail.com,-,名片;Alibaba其他来源,公海召回,Cooper Chen,已背调-未命中[待核],"""mingxing luo"" 意大利",优先企业名检索 | 通道=it IT registroimprese HTML(JS渲染，抓取受限) | 档案=00_Inbox/客户档案/背调工单/C049_mingxing luo_意大利_背调结果.md
+B01,C050,jian cheng,jian cheng,意大利,c***9@gmail.com,-,名片;Alibaba其他来源,公海召回,Cooper Chen,已背调-未命中[待核],"""jian cheng"" 意大利",优先企业名检索 | 通道=it IT registroimprese HTML(JS渲染，抓取受限) | 档案=00_Inbox/客户档案/背调工单/C050_jian cheng_意大利_背调结果.md
+B01,C051,Xiaolan Chen,Xiaolan Chen,意大利,5***4@privaterelay.appleid.com,-,名片;Alibaba其他来源,公海召回,Cooper Chen,已背调-未命中[待核],"""Xiaolan Chen"" 意大利",优先企业名检索 | 通道=it IT registroimprese HTML(JS渲染，抓取受限) | 档案=00_Inbox/客户档案/背调工单/C051_Xiaolan Chen_意大利_背调结果.md
+B01,C052,Pengfei Lian,Pengfei Lian,意大利,s***r@privaterelay.appleid.com,-,名片;Alibaba其他来源,公海召回,Cooper Chen,已背调-未命中[待核],"""Pengfei Lian"" 意大利",优先企业名检索 | 通道=it IT registroimprese HTML(JS渲染，抓取受限) | 档案=00_Inbox/客户档案/背调工单/C052_Pengfei Lian_意大利_背调结果.md
+B01,C053,ramon quibus,ramon quibus,西班牙,,其他,Alibaba其他来源;RFQ,公海召回,Cooper Chen,待背调,"""ramon quibus"" 西班牙",优先企业名检索
+B01,C058,Jamal Jupir,Jamal Jupir,马来西亚,j***r@gmail.com,-,名片;Alibaba其他来源;RFQ,公海召回,Cooper Chen,待背调,"""Jamal Jupir"" 马来西亚",优先企业名检索 | 通道=my MY SSM(需人工)
+B01,C060,Smith James,Smith James,美国,,-,TM咨询;Alibaba其他来源,公海召回,Cooper Chen,待背调,"""Smith James"" 美国",优先企业名检索 | 通道=us-ca US 加州bizfile(需人工)
+B01,C061,Sergey Chkalov,Sergey Chkalov,乌克兰,s***9@gmail.com,其他,名片;Alibaba其他来源;RFQ,公海召回,Cooper Chen,待背调,"""Sergey Chkalov"" 乌克兰",优先企业名检索
+B01,C062,William Brayden,William Brayden,爱尔兰,,-,Alibaba其他来源;RFQ,公海召回,Cooper Chen,待背调,"""William Brayden"" 爱尔兰",优先企业名检索
+B01,C063,Florian Holzner,Florian Holzner,奥地利,f***r@konzept-hf.at,-,名片;Alibaba其他来源;RFQ,公海召回,Cooper Chen,待背调,"""Florian Holzner"" 奥地利",优先企业名检索
+B01,C064,renny wirtz,renny wirtz,罗马尼亚,r***5@proton.me,-,名片,公海召回,Cooper Chen,待背调,"""renny wirtz"" 罗马尼亚",优先企业名检索
+B01,C067,Anthony Tuckercv,Alaska Bearing Corp,加拿大,a***v@outlook.com,线下零售商,名片;Alibaba其他来源,公海召回,Cooper Chen,待背调,"""Alaska Bearing Corp"" 加拿大",优先企业名检索
+B01,C070,Clarissa Vaccaro,Clarissa Vaccaro,意大利,g***8@libero.it,其他,TM咨询;名片;Alibaba其他来源;RFQ,公海召回,Cooper Chen,已背调-未命中[待核],"""Clarissa Vaccaro"" 意大利",优先企业名检索 | 通道=it IT registroimprese HTML(JS渲染，抓取受限) | 档案=00_Inbox/客户档案/背调工单/C070_Clarissa_Vaccaro_背调结果.md
+B01,C072,chaouki dherifa,chaouki_dherifa,意大利,,散客,Alibaba其他来源;RFQ,公海召回,Cooper Chen,已背调-未命中[待核],"""chaouki dherifa"" 意大利",优先企业名检索 | 通道=it IT registroimprese HTML(JS渲染，抓取受限) | 档案=00_Inbox/客户档案/背调工单/C072_chaouki dherifa_意大利_背调结果.md
+B01,C074,george daou,Boston Common Equipment,美国,g***u@gmail.com,其他,名片;Alibaba其他来源;RFQ,公海召回,Cooper Chen,待背调,"""Boston Common Equipment"" 美国",优先企业名检索 | 通道=us-ca US 加州bizfile(需人工)
+B01,C076,Gabriele Durazzi,Gabriele Durazzi,意大利,i****o@2dcostruzioni.com,-,名片;Alibaba其他来源;RFQ,公海召回,Cooper Chen,待背调,"""Gabriele Durazzi"" 意大利",优先企业名检索 | 通道=it IT registroimprese HTML(JS渲染，抓取受限)
+B01,C077,Jongpil park,i diy factory,韩国,j***6@gmail.com,线下零售商,名片;Alibaba其他来源;RFQ,公海召回,Cooper Chen,待背调,"""i diy factory"" 韩国",优先企业名检索 | 通道=kr KR DART 官方
+B01,C080,marco spinelli,marco spinelli,意大利,m***s@gmail.com,其他,名片;Alibaba其他来源;RFQ,公海召回,Cooper Chen,待背调,"""marco spinelli"" 意大利",优先企业名检索 | 通道=it IT registroimprese HTML(JS渲染，抓取受限)
+B01,C081,Lorenz Schwarz,Lorenz Schwarz,德国,s***z@t-online.de,-,名片;Alibaba其他来源;RFQ,公海召回,Cooper Chen,待背调,"""Lorenz Schwarz"" 德国",优先企业名检索
+B01,C082,JuanJose Tzalamchiac,JuanJose Tzalamchiac,美国,j***m@icloud.com,其他,TM咨询;名片;Alibaba其他来源,公海召回,Cooper Chen,待背调,"""JuanJose Tzalamchiac"" 美国",优先企业名检索 | 通道=us-ca US 加州bizfile(需人工)
+B01,C083,Moises Blanco,Moises Blanco,秘鲁,m***5@gmail.com,-,TM咨询;名片;Alibaba其他来源,公海召回,Cooper Chen,待背调,"""Moises Blanco"" 秘鲁",优先企业名检索
+B01,C084,Mandel Crofts,Mandel Crofts,越南,,-,TM咨询,公海召回,Cooper Chen,待背调,"""Mandel Crofts"" 越南",优先企业名检索
+B01,C085,Indrek Taukar,Fivelord OU,爱沙尼亚,,贸易公司,Alibaba其他来源;RFQ,公海召回,Cooper Chen,待背调,"""Fivelord OU"" 爱沙尼亚",优先企业名检索
+B01,C086,Maja Sello,Maja Kitchen,美国,,线下零售商,TM咨询;Alibaba其他来源,公海召回,Cooper Chen,待背调,"""Maja Kitchen"" 美国",优先企业名检索 | 通道=us-ca US 加州bizfile(需人工)
+B02,C087,giseob sim,giseob sim,韩国,,-,Alibaba其他来源;RFQ,公海召回,Cooper Chen,待背调,"""giseob sim"" 韩国",优先企业名检索 | 通道=kr KR DART 官方
+B02,C089,LORENZO PIVA,LORENZO PIVA,意大利,,-,Alibaba其他来源;RFQ,公海召回,Cooper Chen,待背调,"""LORENZO PIVA"" 意大利",优先企业名检索 | 通道=it IT registroimprese HTML(JS渲染，抓取受限)
+B02,C090,Doan Tinh,Doan Tinh,越南,d***s@gmail.com,-,名片;Alibaba其他来源;RFQ,公海召回,Cooper Chen,待背调,"""Doan Tinh"" 越南",优先企业名检索
+B02,C092,Piotr Durtan,Piotr Durtan,波兰,d***r@gmail.com,其他,名片;Alibaba其他来源;RFQ,公海召回,Cooper Chen,待背调,"""Piotr Durtan"" 波兰",优先企业名检索
+B02,C093,DrMathias Kruse,DrMathias Kruse,德国,d***e@norddeutsche-es.de,-,名片;Alibaba其他来源;RFQ,公海召回,Cooper Chen,待背调,"""DrMathias Kruse"" 德国",优先企业名检索
+B02,C094,Davide Grigio,Davide Grigio,意大利,d***o@hotmail.it,-,名片;Alibaba其他来源;RFQ,公海召回,Cooper Chen,待背调,"""Davide Grigio"" 意大利",优先企业名检索 | 通道=it IT registroimprese HTML(JS渲染，抓取受限)
+B02,C096,shuheng he,an hui he li yu feng zhi neng ke ji you xian gong si,中国,,-,TM咨询,公海召回,Cooper Chen,待背调,"""an hui he li yu feng zhi neng ke ji you xian gong si"" 中国",优先企业名检索
+B02,C097,Mario Parolari,Mario Parolari,意大利,p***l@gmail.com,-,名片;Alibaba其他来源;RFQ,TM沟通,Cooper Chen,待背调,"""Mario Parolari"" 意大利",优先企业名检索 | 通道=it IT registroimprese HTML(JS渲染，抓取受限)
+B02,C098,Paolo Bellomo,Paolo Bellomo,意大利,p***2@gmail.com,-,TM咨询;名片;Alibaba其他来源,公海召回,Cooper Chen,待背调,"""Paolo Bellomo"" 意大利",优先企业名检索 | 通道=it IT registroimprese HTML(JS渲染，抓取受限)
+B02,C099,mark yuri,mark yuri,美国,f***0@mail.com,-,名片,公海召回,Cooper Chen,待背调,"""mark yuri"" 美国",优先企业名检索 | 通道=us-ca US 加州bizfile(需人工)
+B02,C101,Elisa WANG,,法国,i***5@artextyl.fr,其他,名片;Alibaba其他来源;RFQ,公海召回,Cooper Chen,待背调,"""Elisa WANG"" 法国",无公司名，人名+国家检索；命中同名先对齐国家/行业 | 通道=fr FR 官方API recherche-entreprises
+B02,C104,allen kant,allen kant,亚美尼亚,,其他,TM咨询,公海召回,Cooper Chen,待背调,"""allen kant"" 亚美尼亚",优先企业名检索
+B02,C105,Velid Pacheco,Velid Pacheco,美国,,-,TM咨询;Alibaba其他来源,公海召回,Cooper Chen,待背调,"""Velid Pacheco"" 美国",优先企业名检索 | 通道=us-ca US 加州bizfile(需人工)
+B02,C106,basel alattar,dg group,约旦,,买办/采购代理,TM咨询;Alibaba其他来源,公海召回,Cooper Chen,待背调,"""dg group"" 约旦",优先企业名检索
+B02,C107,Leonel AcostaRocha,Leonel AcostaRocha,-,l***2@gmail.com,-,名片;Alibaba其他来源;RFQ,公海召回,Cooper Chen,待背调,"""Leonel AcostaRocha"" -",优先企业名检索
+B02,C109,VS Sunil Kumar Kumar,say-cure e services Pvt Ltd,印度,,批发/分销商,TM咨询;Alibaba其他来源,公海召回,Cooper Chen,待背调,"""say-cure e services Pvt Ltd"" 印度",优先企业名检索
+B02,C110,Alex Green,Alex Green,法国,a***n@unique.glennovec.com,-,名片;Alibaba其他来源,公海召回,Cooper Chen,待背调,"""Alex Green"" 法国",优先企业名检索 | 通道=fr FR 官方API recherche-entreprises
+B02,C111,Dirk Sawi,Dirk Sawi,德国,d***h@gmail.com,-,名片;Alibaba其他来源,公海召回,Cooper Chen,待背调,"""Dirk Sawi"" 德国",优先企业名检索
+B02,C115,Dean Brevis,Dean Brevis,新西兰,,-,TM咨询;Alibaba其他来源,公海召回,Cooper Chen,待背调,"""Dean Brevis"" 新西兰",优先企业名检索
+B02,C117,Dutile Mi,Dutile Mi,新加坡,d***4@hotmail.com,-,名片;Alibaba其他来源,公海召回,Cooper Chen,待背调,"""Dutile Mi"" 新加坡",优先企业名检索 | 通道=sg SG ACRA(需人工)
+B02,C121,tianxintianwen fan,tianxintianwen fan,中国,,-,TM咨询;Alibaba其他来源,公海召回,Cooper Chen,待背调,"""tianxintianwen fan"" 中国",优先企业名检索
+B02,C123,Lisa Gao,"Qingyun Aufriga Hardware Machinery Co., Ltd.",中国,1***6@qq.com,"贸易公司, 工厂",TM咨询;Alibaba其他来源,公海召回,Cooper Chen,待背调,"""Qingyun Aufriga Hardware Machinery Co., Ltd."" 中国",优先企业名检索
+B02,C125,cindy xu,"Yongkang Yakang Fitness Equipment Co., Ltd.",中国,s***8@yaconfitness.cn,"贸易公司, 工厂",TM咨询;Alibaba其他来源,公海召回,Cooper Chen,待背调,"""Yongkang Yakang Fitness Equipment Co., Ltd."" 中国",优先企业名检索
+B02,C126,Flora Jing,"Jiangsu Jingxin Lifting Equipment Co., Ltd.",中国,f***a@jxforklift.com,"贸易公司, 工厂",TM咨询;Alibaba其他来源,公海召回,Cooper Chen,待背调,"""Jiangsu Jingxin Lifting Equipment Co., Ltd."" 中国",优先企业名检索
+B02,C129,Eugene Stratton,Eugene Stratton,美国,,-,Alibaba其他来源;RFQ,公海召回,Cooper Chen,待背调,"""Eugene Stratton"" 美国",优先企业名检索 | 通道=us-ca US 加州bizfile(需人工)
+B02,C130,roza haile,roza haile,阿联酋,r***2@gmail.com,-,名片;Alibaba其他来源;RFQ,公海召回,Cooper Chen,待背调,"""roza haile"" 阿联酋",优先企业名检索
+B02,C131,SALVADOR ALBERTO SALMAN,ROLETI SAC,秘鲁,s***n@isadat.cl,工厂,名片;Alibaba其他来源;RFQ,公海召回,Cooper Chen,待背调,"""ROLETI SAC"" 秘鲁",优先企业名检索
+B02,C132,matto frigerio,catenificio frigerio,意大利,m***o@mfcatenificio.it,其他,TM咨询;名片;Alibaba其他来源;RFQ,公海召回,Cooper Chen,待背调,"""catenificio frigerio"" 意大利",优先企业名检索 | 通道=it IT registroimprese HTML(JS渲染，抓取受限)
+B02,C135,Robert Wood,COLOR CITY,巴拉圭,c***p@gmail.com,"其他, 线上零售商, 线下零售商, 批发/分销商",名片;Alibaba其他来源;RFQ,公海召回,Cooper Chen,待背调,"""COLOR CITY"" 巴拉圭",优先企业名检索
+B02,C136,Avery Taylor,Avery Taylor,英国,,-,订单;Alibaba其他来源,公海召回,Cooper Chen,待背调,"""Avery Taylor"" 英国",优先企业名检索 | 通道=uk UK Companies House
+B02,C139,Stuart Huang,Stuart Huang,-,,-,订单;TM咨询;Alibaba其他来源,公海召回,Cooper Chen,待背调,"""Stuart Huang"" -",优先企业名检索
+B02,C141,hungary gfh,hungary gfh,匈牙利,,-,TM咨询;Alibaba其他来源,公海召回,Cooper Chen,待背调,"""hungary gfh"" 匈牙利",优先企业名检索
+B02,C143,MARCELLO POETI,Effetti Home S.R.L.,意大利,,工厂,Alibaba其他来源;RFQ,公海召回,Cooper Chen,待背调,"""Effetti Home S.R.L."" 意大利",优先企业名检索 | 通道=it IT registroimprese HTML(JS渲染，抓取受限)
+B02,C145,jazz solutions,jazz solutions,巴西,j***0@mail.com,-,名片,公海召回,Cooper Chen,待背调,"""jazz solutions"" 巴西",优先企业名检索
+B02,C146,Bernhard Heitmann,Bernhard Heitmann,德国,,工厂,TM咨询;Alibaba其他来源,公海召回,Cooper Chen,待背调,"""Bernhard Heitmann"" 德国",优先企业名检索
+B02,C148,Ataev Makhach,义乌市犸姝进出口有限公司义乌市犸姝进出口…,中国,,贸易公司,TM咨询;Alibaba其他来源,公海召回,Cooper Chen,待背调,"""义乌市犸姝进出口有限公司义乌市犸姝进出口…"" 中国",优先企业名检索
+B02,C149,paopao L,paopao L,美国,,-,TM咨询;Alibaba其他来源,公海召回,Cooper Chen,待背调,"""paopao L"" 美国",优先企业名检索 | 通道=us-ca US 加州bizfile(需人工)
+B02,C150,Numbers Cedillo,Numbers Cedillo,瑞士,,-,TM咨询;Alibaba其他来源,公海召回,Cooper Chen,待背调,"""Numbers Cedillo"" 瑞士",优先企业名检索 | 通道=ch CH Zefix 官方
+B02,C151,Paolo Bartalini,DEEJAY BARTA di Paolo BartaliniDEEJAY BARTA di …,意大利,p***i@deejaybarta.com,-,名片;Alibaba其他来源;RFQ,公海召回,Cooper Chen,待背调,"""DEEJAY BARTA di Paolo BartaliniDEEJAY BARTA di …"" 意大利",优先企业名检索 | 通道=it IT registroimprese HTML(JS渲染，抓取受限)
+B02,C152,Lorien Berne Langa,BELA RETAIL XXI SL,西班牙,l***e@gmail.com,批发/分销商,名片;Alibaba其他来源;RFQ,公海召回,Cooper Chen,待背调,"""BELA RETAIL XXI SL"" 西班牙",优先企业名检索
+B02,C153,Coppersmith Klitsch,Coppersmith Klitsch,德国,c***6@hotmail.com,-,名片;Alibaba其他来源,公海召回,Cooper Chen,待背调,"""Coppersmith Klitsch"" 德国",优先企业名检索
+B02,C154,Eve Eve,Eve Eve,新加坡,,-,TM咨询;Alibaba其他来源,公海召回,Cooper Chen,待背调,"""Eve Eve"" 新加坡",优先企业名检索 | 通道=sg SG ACRA(需人工)
+B02,C155,Joan Daraban,Manglla,奥地利,,其他,TM咨询;Alibaba其他来源,公海召回,Cooper Chen,待背调,"""Manglla"" 奥地利",优先企业名检索
+B02,C156,Hudson Thomas,yao li,美国,,-,TM咨询;Alibaba其他来源,公海召回,Cooper Chen,待背调,"""yao li"" 美国",优先企业名检索 | 通道=us-ca US 加州bizfile(需人工)
+B02,C157,Muhammad Rustamov,Muhammad Rustamov,塔吉克斯坦,,-,订单;TM咨询;Alibaba其他来源,公海召回,Cooper Chen,待背调,"""Muhammad Rustamov"" 塔吉克斯坦",优先企业名检索
+B02,C158,Gavin McQuitty,Gavin McQuitty,澳大利亚,m***n@icloud.com,-,TM咨询;名片;Alibaba其他来源,公海召回,Cooper Chen,待背调,"""Gavin McQuitty"" 澳大利亚",优先企业名检索
+B02,C161,Lolo Katy,Lolo Katy,沙特阿拉伯,,-,TM咨询;Alibaba其他来源,公海召回,Cooper Chen,待背调,"""Lolo Katy"" 沙特阿拉伯",优先企业名检索
+B02,C162,nishant sandooja,sandooja impex,印度,,散客,TM咨询;Alibaba其他来源,公海召回,Cooper Chen,待背调,"""sandooja impex"" 印度",优先企业名检索
+B02,C164,Ivan Li,"Luoyang Shangte Trading Co., Ltd.Luoyang Shangte T…",中国,k***u@lyshangte.com,贸易公司,TM咨询;Alibaba其他来源,公海召回,Cooper Chen,待背调,"""Luoyang Shangte Trading Co., Ltd.Luoyang Shangte T…"" 中国",优先企业名检索
+B02,C165,Stanislawa Jarzabek,BRAK,波兰,j***1@gmail.com,-,名片;Alibaba其他来源;RFQ,公海召回,Cooper Chen,待背调,"""BRAK"" 波兰",优先企业名检索
+B03,C166,Christian Walenta,Christian Walenta,德国,c***a@monolith-gruppe.com,-,名片;Alibaba其他来源;RFQ,公海召回,Cooper Chen,待背调,"""Christian Walenta"" 德国",优先企业名检索
+B03,C167,Sihan Kim,"INES,INC.",韩国,i***c@yahoo.co.kr,工厂,TM咨询;名片;Alibaba其他来源;RFQ,公海召回,Cooper Chen,待背调,"""INES,INC."" 韩国",优先企业名检索 | 通道=kr KR DART 官方
+B03,C171,Jeremy L,gudushifen liu,美国,,-,TM咨询;Alibaba其他来源,公海召回,Cooper Chen,待背调,"""gudushifen liu"" 美国",优先企业名检索 | 通道=us-ca US 加州bizfile(需人工)
+B03,C172,Okanlawon Sunday,Okanlawon Sunday,尼日利亚,,其他,订单;TM咨询;Alibaba其他来源,公海召回,Cooper Chen,待背调,"""Okanlawon Sunday"" 尼日利亚",优先企业名检索
+B03,C174,Elias Roberto,Elias Roberto,安哥拉,e***9@gmail.com,-,名片;Alibaba其他来源,公海召回,Cooper Chen,待背调,"""Elias Roberto"" 安哥拉",优先企业名检索
+B03,C175,Gerry Ge,Gerry Ge,比利时,g***4@gmail.com,-,TM咨询;名片;Alibaba其他来源,公海召回,Cooper Chen,待背调,"""Gerry Ge"" 比利时",优先企业名检索
+B03,C176,Kay Ang,Bestudio.co,新加坡,e***h@gmail.com,批发/分销商,名片;Alibaba其他来源,公海召回,Cooper Chen,待背调,"""Bestudio.co"" 新加坡",优先企业名检索 | 通道=sg SG ACRA(需人工)
+B03,C177,Fabio Ramos,Fabio Ramos,美国,r***e@gmail.com,-,TM咨询;名片;Alibaba其他来源,公海召回,Cooper Chen,待背调,"""Fabio Ramos"" 美国",优先企业名检索 | 通道=us-ca US 加州bizfile(需人工)
+B03,C178,Francis Laya,Francis Laya,-,,-,TM咨询;Alibaba其他来源,公海召回,Cooper Chen,待背调,"""Francis Laya"" -",优先企业名检索
+B03,C179,Roberto Saavedra,La Hormiguita,玻利维亚,,其他,TM咨询;Alibaba其他来源,公海召回,Cooper Chen,待背调,"""La Hormiguita"" 玻利维亚",优先企业名检索
+B03,C180,Zagwar Za,Zagwar Za,印度尼西亚,,-,TM咨询;Alibaba其他来源,公海召回,Cooper Chen,待背调,"""Zagwar Za"" 印度尼西亚",优先企业名检索
+B03,C181,Deeb Tamimi,Deeb Tamimi,-,,-,TM咨询;Alibaba其他来源,TM沟通,Cooper Chen,待背调,"""Deeb Tamimi"" -",优先企业名检索
+B03,C182,Jordan Checketts,Checketts Enterprises,美国,j***n@checkettsenterprises.com,线下零售商,名片;Alibaba其他来源;RFQ,公海召回,Cooper Chen,待背调,"""Checketts Enterprises"" 美国",优先企业名检索 | 通道=us-ca US 加州bizfile(需人工)
+B03,C183,Abu Faizal,Anfaas Al Amal General Contracting EstAnfaas Al Amal Gen…,沙特阿拉伯,a***b@gmail.com,贸易公司,TM咨询;名片;Alibaba其他来源;RFQ,公海召回,Cooper Chen,待背调,"""Anfaas Al Amal General Contracting EstAnfaas Al Amal Gen…"" 沙特阿拉伯",优先企业名检索
+B03,C185,Wjatscheslaw Kutscher,Wjatscheslaw KutscherWjatscheslaw Kutsc…,德国,b***r@web.de,-,名片;Alibaba其他来源;RFQ,公海召回,Cooper Chen,待背调,"""Wjatscheslaw KutscherWjatscheslaw Kutsc…"" 德国",优先企业名检索
+B03,C186,teddy gan,AD GOTHONG MFG. CORPAD GOTHONG MF…,菲律宾,,"其他, 工厂",TM咨询;Alibaba其他来源,公海召回,Cooper Chen,待背调,"""AD GOTHONG MFG. CORPAD GOTHONG MF…"" 菲律宾",优先企业名检索
+B03,C189,Christine Ding,Christine Ding,中国,,-,TM咨询,公海召回,Cooper Chen,待背调,"""Christine Ding"" 中国",优先企业名检索
+B03,C191,Arif HH,Arif HH,孟加拉国,m***4@gmail.com,-,名片;Alibaba其他来源,TM沟通,Cooper Chen,待背调,"""Arif HH"" 孟加拉国",优先企业名检索
+B03,C192,Eduardo Arreaga,TRACTOR SERVICE PARTSTRACTOR SERVIC…,厄瓜多尔,,批发/分销商,TM咨询;Alibaba其他来源,公海召回,Cooper Chen,待背调,"""TRACTOR SERVICE PARTSTRACTOR SERVIC…"" 厄瓜多尔",优先企业名检索
+B03,C193,AjayKumar Chaudhary,AA MHE solution,印度,,其他,TM咨询;Alibaba其他来源,公海召回,Cooper Chen,待背调,"""AA MHE solution"" 印度",优先企业名检索
+B03,C194,Domenico Tripodo,Domenico Tripodo,意大利,,-,订单;TM咨询;Alibaba其他来源,公海召回,Cooper Chen,待背调,"""Domenico Tripodo"" 意大利",优先企业名检索 | 通道=it IT registroimprese HTML(JS渲染，抓取受限)
+B03,C195,Gabrielle Rodriguez,Walters PLC,美国,,其他,TM咨询;Alibaba其他来源,公海召回,Cooper Chen,待背调,"""Walters PLC"" 美国",优先企业名检索 | 通道=us-ca US 加州bizfile(需人工)
+B03,C196,yerlan mirzakhmetov,air system,哈萨克斯坦,e***s@gmail.com,其他,名片;Alibaba其他来源;RFQ,公海召回,Cooper Chen,待背调,"""air system"" 哈萨克斯坦",优先企业名检索
+B03,C197,Kostas zak,Kostaszak,希腊,p***s@gmail.com,-,名片;Alibaba其他来源;RFQ,公海召回,Cooper Chen,待背调,"""Kostas zak"" 希腊",优先企业名检索
+B03,C199,Uzakbai Khozhahmet,AI-RAI,哈萨克斯坦,u***a@list.ru,散客,名片;Alibaba其他来源;RFQ,公海召回,Cooper Chen,待背调,"""AI-RAI"" 哈萨克斯坦",优先企业名检索
+B03,C202,Roberto Peris,ARNION SL,西班牙,,批发/分销商,Alibaba其他来源;RFQ,公海召回,Cooper Chen,待背调,"""ARNION SL"" 西班牙",优先企业名检索
+B03,C203,David Hu,Xingtai Beiqiang Machinery Manufacturing FactoryXingtai Beiqiang Ma…,中国,8***3@qq.com,"贸易公司, 工厂",TM咨询;Alibaba其他来源,公海召回,Cooper Chen,待背调,"""Xingtai Beiqiang Machinery Manufacturing FactoryXingtai Beiqiang Ma…"" 中国",优先企业名检索
+B03,C205,Juan Ortega,Nicomaq Ltda,智利,j***a@nicomaq.cl,其他,名片;Alibaba其他来源;RFQ,公海召回,Cooper Chen,待背调,"""Nicomaq Ltda"" 智利",优先企业名检索
+B03,C207,Yan Sabaleuski,Yan Sabaleuski,波兰,y***i@gmail.com,-,名片;Alibaba其他来源;RFQ,公海召回,Cooper Chen,待背调,"""Yan Sabaleuski"" 波兰",优先企业名检索
+B03,C208,Barry Cartwright,Barry Cartwright,澳大利亚,,-,订单;Alibaba其他来源,公海召回,Cooper Chen,待背调,"""Barry Cartwright"" 澳大利亚",优先企业名检索
+B03,C209,Elio Longhi,Ouvir,巴西,,批发/分销商,订单;TM咨询;Alibaba其他来源,公海召回,Cooper Chen,待背调,"""Ouvir"" 巴西",优先企业名检索
+B03,C210,Al Mamun,Al Mamun,孟加拉国,,其他,TM咨询;Alibaba其他来源,公海召回,Cooper Chen,待背调,"""Al Mamun"" 孟加拉国",优先企业名检索
+B03,C211,Max Office,Max Office,匈牙利,o***e@max-group.net,-,名片;Alibaba其他来源;RFQ,公海召回,Cooper Chen,待背调,"""Max Office"" 匈牙利",优先企业名检索
+B03,C213,HARAN PRASANTH,LIFT TECH ENGINEERSLIFT TECH ENGIN…,印度,,其他,TM咨询;Alibaba其他来源,公海召回,Cooper Chen,待背调,"""LIFT TECH ENGINEERSLIFT TECH ENGIN…"" 印度",优先企业名检索
+B03,C214,Kimberly Countryman,Kimberly Countryman,美国,,-,订单;TM咨询;Alibaba其他来源,公海召回,Cooper Chen,待背调,"""Kimberly Countryman"" 美国",优先企业名检索 | 通道=us-ca US 加州bizfile(需人工)
+B03,C216,Erik Andersson,Erik Andersson,瑞典,e***8@hotmail.com,-,名片;Alibaba其他来源,公海召回,Cooper Chen,待背调,"""Erik Andersson"" 瑞典",优先企业名检索
+B03,C217,AntonioLuis Senhem,AntonioLuis Senhem,巴西,g***8@privaterelay.appleid.com,-,名片;Alibaba其他来源,公海召回,Cooper Chen,待背调,"""AntonioLuis Senhem"" 巴西",优先企业名检索
+B03,C220,phcavalcante CAVALCANTE,phcavalcante CAVALCANTEphcavalcante CAVA…,巴西,p***j@gmail.com,-,名片;Alibaba其他来源;RFQ,公海召回,Cooper Chen,待背调,"""phcavalcante CAVALCANTEphcavalcante CAVA…"" 巴西",优先企业名检索
+B03,C221,Kitarov Aslan,Kitarov Aslan,哈萨克斯坦,,贸易公司,TM咨询;Alibaba其他来源,公海召回,Cooper Chen,待背调,"""Kitarov Aslan"" 哈萨克斯坦",优先企业名检索
+B03,C222,Michal Gembicki,Eirl AMDG,法国,a***0@gmail.com,工厂,名片;Alibaba其他来源;RFQ,公海召回,Cooper Chen,待背调,"""Eirl AMDG"" 法国",优先企业名检索 | 通道=fr FR 官方API recherche-entreprises
+B03,C223,FRANCISCONICOLAS GARCIA,FRANCISCONICOLAS GARCIAFRANCISCONICOL…,阿根廷,f***c@gmail.com,-,名片;Alibaba其他来源;RFQ,公海召回,Cooper Chen,待背调,"""FRANCISCONICOLAS GARCIAFRANCISCONICOL…"" 阿根廷",优先企业名检索
+B03,C226,DISTRON GROUP,DISTRON GROUP,乌兹别克斯坦,,-,TM咨询;Alibaba其他来源,公海召回,Cooper Chen,待背调,"""DISTRON GROUP"" 乌兹别克斯坦",优先企业名检索
+B03,C227,GMY Purchases,GMY Purchases,菲律宾,g***s@gmail.com,-,名片;Alibaba其他来源;RFQ,公海召回,Cooper Chen,待背调,"""GMY Purchases"" 菲律宾",优先企业名检索
+B03,C228,sammi DENG,inc,韩国,,工厂,TM咨询;Alibaba其他来源,公海召回,Cooper Chen,待背调,"""inc"" 韩国",优先企业名检索 | 通道=kr KR DART 官方
+B03,C229,Winsy Wei,Winsy Wei,中国,,-,TM咨询;Alibaba其他来源,公海召回,Cooper Chen,待背调,"""Winsy Wei"" 中国",优先企业名检索
+B03,C231,Leandro Bortoluzzi,Leandro Bortoluzzi,巴西,,-,TM咨询;Alibaba其他来源,公海召回,Cooper Chen,待背调,"""Leandro Bortoluzzi"" 巴西",优先企业名检索
+B03,C232,recambiospresion tajamatabusines,Recambios presión,西班牙,r***m@gmail.com,批发/分销商,订单;TM咨询;名片;Alibaba其他来源;RFQ,公海召回,Cooper Chen,待背调,"""Recambios presión"" 西班牙",优先企业名检索
+B03,C233,Nicolo Siviero,Nicolo Siviero,意大利,n***8@gmail.com,-,TM咨询;名片;Alibaba其他来源,公海召回,Cooper Chen,待背调,"""Nicolo Siviero"" 意大利",优先企业名检索 | 通道=it IT registroimprese HTML(JS渲染，抓取受限)
+B03,C235,dennis Parbhu,cpc (nz) ltd,新西兰,,"批发/分销商, 贸易公司, 工厂",TM咨询;Alibaba其他来源,公海召回,Cooper Chen,待背调,"""cpc (nz) ltd"" 新西兰",优先企业名检索
+B03,C236,Miguel Miguel,"NG - ENERGIA SOLAR, LDA",葡萄牙,,-,TM咨询;Alibaba其他来源,公海召回,Cooper Chen,待背调,"""NG - ENERGIA SOLAR, LDA"" 葡萄牙",优先企业名检索
+B04,C238,sloom Al-Bazie,bdalslam ALbazei,沙特阿拉伯,,-,TM咨询;Alibaba其他来源,公海召回,Cooper Chen,待背调,"""bdalslam ALbazei"" 沙特阿拉伯",优先企业名检索
+B04,C243,Ricky Lee,Ricky Lee,马尔代夫,,线下零售商,TM咨询;Alibaba其他来源,公海召回,Cooper Chen,待背调,"""Ricky Lee"" 马尔代夫",优先企业名检索
+B04,C245,L P Kasun Chathuranga,Heavy Parts EngineeringHeavy Parts Engine…,斯里兰卡,,-,TM咨询;Alibaba其他来源,公海召回,Cooper Chen,待背调,"""Heavy Parts EngineeringHeavy Parts Engine…"" 斯里兰卡",优先企业名检索
+B04,C247,Marcelo Soler,Marcelo Soler,墨西哥,m***r@hotmail.com,其他,名片;Alibaba其他来源,公海召回,Cooper Chen,待背调,"""Marcelo Soler"" 墨西哥",优先企业名检索
+B04,C248,ahsan rhmn,Sarh al lraq,伊拉克,,买办/采购代理,TM咨询;Alibaba其他来源,TM沟通,Cooper Chen,待背调,"""Sarh al lraq"" 伊拉克",优先企业名检索
+B04,C249,adonis lopez,adonis lopez,厄瓜多尔,,-,TM咨询;Alibaba其他来源,公海召回,Cooper Chen,待背调,"""adonis lopez"" 厄瓜多尔",优先企业名检索
+B04,C250,chhoeun long,CL machinery shop,柬埔寨,,其他,TM咨询;Alibaba其他来源,公海召回,Cooper Chen,待背调,"""CL machinery shop"" 柬埔寨",优先企业名检索
+B04,C252,Corrado Scandamarro,Corrado Scandamarro,意大利,f***o@gmail.com,-,TM咨询;名片;Alibaba其他来源;RFQ,公海召回,Cooper Chen,待背调,"""Corrado Scandamarro"" 意大利",优先企业名检索 | 通道=it IT registroimprese HTML(JS渲染，抓取受限)
+B04,C253,SegundoEnrique VASQUEZSILVA,SegundoEnrique VASQUEZSILVA,秘鲁,,-,TM咨询;Alibaba其他来源,TM沟通,Cooper Chen,待背调,"""SegundoEnrique VASQUEZSILVA"" 秘鲁",优先企业名检索
+B04,C254,JIN YONG,JIN YONG,韩国,,-,TM咨询;Alibaba其他来源,公海召回,Cooper Chen,待背调,"""JIN YONG"" 韩国",优先企业名检索 | 通道=kr KR DART 官方
+B04,C256,garryc lecomte,lecomte,美国,g***e@orange.fr,其他,名片;Alibaba其他来源;RFQ,公海召回,Cooper Chen,待背调,"""lecomte"" 美国",优先企业名检索 | 通道=us-ca US 加州bizfile(需人工)
+B04,C257,Peter Meijer,Peter Meijer,荷兰,,其他,TM咨询;Alibaba其他来源,公海召回,Cooper Chen,待背调,"""Peter Meijer"" 荷兰",优先企业名检索
+B04,C258,Athi Wangsirang,Sasin,泰国,,-,TM咨询;Alibaba其他来源,公海召回,Cooper Chen,待背调,"""Sasin"" 泰国",优先企业名检索
+B04,C259,Ammar Alilewi,la twjd shrkt,德国,,-,TM咨询;Alibaba其他来源,公海召回,Cooper Chen,待背调,"""la twjd shrkt"" 德国",优先企业名检索
+B04,C260,thitaporn duangprom,thitaphr dwngphrm,泰国,,买办/采购代理,TM咨询;Alibaba其他来源,公海召回,Cooper Chen,待背调,"""thitaphr dwngphrm"" 泰国",优先企业名检索
+B04,C262,Andre Abel Ortega Salazar,Casa Util Impo Expo SACCasa Util Impo Exp…,墨西哥,,线下零售商,TM咨询;Alibaba其他来源,公海召回,Cooper Chen,待背调,"""Casa Util Impo Expo SACCasa Util Impo Exp…"" 墨西哥",优先企业名检索
+B04,C263,leo lajetm,leo lajetm,法国,,-,TM咨询;Alibaba其他来源,公海召回,Cooper Chen,待背调,"""leo lajetm"" 法国",优先企业名检索 | 通道=fr FR 官方API recherche-entreprises
+B04,C264,Petr Pospisil,Petr Pospisil,捷克,p***a@seznam.cz,-,TM咨询;名片;Alibaba其他来源,公海召回,Cooper Chen,待背调,"""Petr Pospisil"" 捷克",优先企业名检索
+B04,C265,Boaz Obimbo,AGVE SOLUTIONS LIMITED,肯尼亚,o***4@gmail.com,线下零售商,订单;名片;Alibaba其他来源,公海召回,Cooper Chen,待背调,"""AGVE SOLUTIONS LIMITED"" 肯尼亚",优先企业名检索
+B04,C266,Tanner Preston,Tanner Preston,美国,d***5@outlook.at,-,TM咨询;名片;Alibaba其他来源,公海召回,Cooper Chen,待背调,"""Tanner Preston"" 美国",优先企业名检索 | 通道=us-ca US 加州bizfile(需人工)
+B04,C267,Brad Acosta,Blake Maddox,澳大利亚,t***5@outlook.com,-,TM咨询;名片;Alibaba其他来源,公海召回,Cooper Chen,待背调,"""Blake Maddox"" 澳大利亚",优先企业名检索
+B04,C268,Aaron Smith,Rainbow Life,澳大利亚,t***1@hotmail.com,批发/分销商,TM咨询;名片;Alibaba其他来源,公海召回,Cooper Chen,待背调,"""Rainbow Life"" 澳大利亚",优先企业名检索
+B04,C269,Henry Townsend,Freeman Ltd,美国,j***0@hotmail.com,-,TM咨询;名片;Alibaba其他来源,公海召回,Cooper Chen,待背调,"""Freeman Ltd"" 美国",优先企业名检索 | 通道=us-ca US 加州bizfile(需人工)
+B04,C270,Abbos Kushokov,Abbos Kushokov,塔吉克斯坦,,-,TM咨询;Alibaba其他来源,公海召回,Cooper Chen,待背调,"""Abbos Kushokov"" 塔吉克斯坦",优先企业名检索
+B04,C272,Kevin Martinez,Travis PLC,加拿大,,-,TM咨询;Alibaba其他来源,公海召回,Cooper Chen,待背调,"""Travis PLC"" 加拿大",优先企业名检索
+B04,C274,Liam Anderson,Liam Anderson,加拿大,,-,TM咨询;Alibaba其他来源,TM沟通,Cooper Chen,待背调,"""Liam Anderson"" 加拿大",优先企业名检索
+B04,C275,Dody Firmanto,CV. Manunggal Jaya AbadiCV. Manunggal Jay…,印度尼西亚,,-,TM咨询;Alibaba其他来源,公海召回,Cooper Chen,待背调,"""CV. Manunggal Jaya AbadiCV. Manunggal Jay…"" 印度尼西亚",优先企业名检索
+B04,C277,jeff lai,jianfeng lai,印度尼西亚,,-,TM咨询;Alibaba其他来源,公海召回,Cooper Chen,待背调,"""jianfeng lai"" 印度尼西亚",优先企业名检索
+B04,C279,hendrian hendrian,,印度尼西亚,c***8@gmail.com,其他,名片;Alibaba其他来源;RFQ,公海召回,Cooper Chen,待背调,"""hendrian hendrian"" 印度尼西亚",无公司名，人名+国家检索；命中同名先对齐国家/行业
+B04,C280,Incheol Seo,keulom tenteu,韩国,i***0@gmail.com,-,名片;Alibaba其他来源;RFQ,公海召回,Cooper Chen,待背调,"""keulom tenteu"" 韩国",优先企业名检索 | 通道=kr KR DART 官方
+B04,C282,James Rios,Mitchell Woodard and Sims,德国,t***4@outlook.com,-,TM咨询;名片;Alibaba其他来源,公海召回,Cooper Chen,待背调,"""Mitchell Woodard and Sims"" 德国",优先企业名检索
+B04,C283,Jagdish Prashad,OM industrial solution,印度,o***9@gmail.com,其他,TM咨询;名片;Alibaba其他来源,公海召回,Cooper Chen,待背调,"""OM industrial solution"" 印度",优先企业名检索
+B04,C284,Kara Mills,Oneal Reid and Gordon,澳大利亚,m***2@outlook.com,-,TM咨询;名片;Alibaba其他来源,公海召回,Cooper Chen,待背调,"""Oneal Reid and Gordon"" 澳大利亚",优先企业名检索
+B04,C285,joseph manserra,joseph manserra,加拿大,j***a@rogers.com,-,TM咨询;名片;Alibaba其他来源,公海召回,Cooper Chen,待背调,"""joseph manserra"" 加拿大",优先企业名检索
+B04,C286,shekib Omari,shekib Omari,中国,,-,TM咨询;Alibaba其他来源,公海召回,Cooper Chen,待背调,"""shekib Omari"" 中国",优先企业名检索
+B04,C287,elisabeta hysi,Gjergji h textile,瑞士,,批发/分销商,TM咨询;Alibaba其他来源,公海召回,Cooper Chen,待背调,"""Gjergji h textile"" 瑞士",优先企业名检索 | 通道=ch CH Zefix 官方
+B04,C291,ehsan seifi,ehsan seifi,美国,,工厂,TM咨询;Alibaba其他来源,公海召回,Cooper Chen,待背调,"""ehsan seifi"" 美国",优先企业名检索 | 通道=us-ca US 加州bizfile(需人工)
+B04,C293,Endell Arroll,NewBrook Home Improvement LLC,美国,,工厂,TM咨询;Alibaba其他来源,公海召回,Cooper Chen,待背调,"""NewBrook Home Improvement LLC"" 美国",优先企业名检索 | 通道=us-ca US 加州bizfile(需人工)
+B04,C295,Simon dym,Label-Line Corporation Pte Ltd,新加坡,s***m@yahoo.com.sg,其他,名片;Alibaba其他来源;RFQ,公海召回,Cooper Chen,待背调,"""Label-Line Corporation Pte Ltd"" 新加坡",优先企业名检索 | 通道=sg SG ACRA(需人工)
+B04,C296,percy barrios,emb,秘鲁,,其他,TM咨询;Alibaba其他来源,公海召回,Cooper Chen,待背调,"""emb"" 秘鲁",优先企业名检索
+B04,C297,Daniel Lask,NShops,墨西哥,,-,TM咨询;Alibaba其他来源,公海召回,Cooper Chen,待背调,"""NShops"" 墨西哥",优先企业名检索
+B04,C299,Dieter Kalt,Dieter Kalt,奥地利,s***e@hfs-technik.com,-,订单;TM咨询;名片;Alibaba其他来源,公海召回,Cooper Chen,待背调,"""Dieter Kalt"" 奥地利",优先企业名检索
+B04,C300,John Mukuya,John Mukuya,澳大利亚,j***a@yahoo.ca,-,名片;Alibaba其他来源,公海召回,Cooper Chen,待背调,"""John Mukuya"" 澳大利亚",优先企业名检索
+B04,C301,Murat（阿拉伯语买家）,,美国,,,工作台,,,待背调,"""Murat（阿拉伯语买家）"" 美国",无公司名，人名+国家检索；命中同名先对齐国家/行业 | 通道=us-ca US 加州bizfile(需人工)
+B04,C302,TRILIGHT OPTICS (MALAYSIA) SDN. BHD.,,马来西亚,,,工作台,,,待背调,"""TRILIGHT OPTICS (MALAYSIA) SDN. BHD."" 马来西亚",无公司名，人名+国家检索；命中同名先对齐国家/行业 | 通道=my MY SSM(需人工)
+B04,C303,Wasuphon,,泰国,,,工作台,,,待背调,"""Wasuphon"" 泰国",无公司名，人名+国家检索；命中同名先对齐国家/行业
+B04,C304,Stefano（买家待核身份）,,意大利,,,工作台,,,待背调,"""Stefano（买家待核身份）"" 意大利",无公司名，人名+国家检索；命中同名先对齐国家/行业 | 通道=it IT registroimprese HTML(JS渲染，抓取受限)
+B04,C305,Hussein Yakub,DUOS INTERNATIONAL CONPANY LTD.,土耳其,,散客,订单;TM咨询;Alibaba其他来源,TM沟通,Cooper Chen,待背调,"""DUOS INTERNATIONAL CONPANY LTD."" 土耳其",优先企业名检索
+B04,C306,David,,德国,,,工作台,,,待背调,"""David"" 德国",无公司名，人名+国家检索；命中同名先对齐国家/行业
+B04,C307,直播间客 Max,,美国,,,工作台,,,待背调,"""直播间客 Max"" 美国",无公司名，人名+国家检索；命中同名先对齐国家/行业 | 通道=us-ca US 加州bizfile(需人工)
+B05,C317,Cinthia Heitzer,Atlantic Teleconnect inc,日本,,批发/分销商,TM咨询;名片,TM沟通,Tan Max,待背调,"""Atlantic Teleconnect inc"" 日本",优先企业名检索
+B05,C318,Raekwon Poretsky,Color Craftsmen,美国,,批发/分销商,TM咨询;名片,TM沟通,Tan Max,待背调,"""Color Craftsmen"" 美国",优先企业名检索 | 通道=us-ca US 加州bizfile(需人工)
+B05,C319,Jerrie Luks,Watson Screen & Window Repair,美国,,批发/分销商,TM咨询,-,Amy L,待背调,"""Watson Screen & Window Repair"" 美国",优先企业名检索 | 通道=us-ca US 加州bizfile(需人工)
+B05,C320,Portia Bucio,Pella Windows & Doors Southwest,泰国,,批发/分销商,TM咨询;名片,TM沟通,Tan Max,待背调,"""Pella Windows & Doors Southwest"" 泰国",优先企业名检索
+B05,C321,Shantell Lenker,Leonards Carbtr And Auto Repr,新加坡,,批发/分销商,TM咨询;名片,TM沟通,Juli Cai,待背调,"""Leonards Carbtr And Auto Repr"" 新加坡",优先企业名检索 | 通道=sg SG ACRA(需人工)
+B05,C322,sule sulaiman,sule sulaiman,印度尼西亚,,-,TM咨询;名片,TM沟通,Tan Max,待背调,"""sule sulaiman"" 印度尼西亚",优先企业名检索
+B05,C323,azele phiri,sealkinz investment,赞比亚,,其他,TM咨询,-,Tan Max,待背调,"""sealkinz investment"" 赞比亚",优先企业名检索
+B05,C324,Thiaba Diouf,Thiaba Diouf,塞内加尔,,-,TM咨询,-,Juli Cai,待背调,"""Thiaba Diouf"" 塞内加尔",优先企业名检索
+B05,C325,Xavier Xie,"Henan Xinxiangteng Construction Machinery Co., Ltd.",中国,1***6@qq.com,"贸易公司, 工厂",TM咨询,-,Amy L,待背调,"""Henan Xinxiangteng Construction Machinery Co., Ltd."" 中国",优先企业名检索
+B05,C326,RAMJIBHAI CHAUDHARY,KARVAD SALES AND SERVICE,印度,,-,TM咨询,-,Juli Cai,待背调,"""KARVAD SALES AND SERVICE"" 印度",优先企业名检索
+B05,C327,Davids TariraJordan,Davids TariraJordan,厄瓜多尔,d***l@gmail.com,-,订单;TM咨询;名片;Alibaba其他来源,已下单,Tan Max,待背调,"""Davids TariraJordan"" 厄瓜多尔",优先企业名检索
+B05,C328,SOUFIAN ARMICH,SOUFIAN ARMICH,法国,d***s@gmail.com,-,TM咨询;名片,TM沟通,Tan Max,待背调,"""SOUFIAN ARMICH"" 法国",优先企业名检索 | 通道=fr FR 官方API recherche-entreprises
+B05,C329,Vicki Ng,Infinops Pte Ltd,新加坡,,批发/分销商,TM咨询,-,Juli Cai,待背调,"""Infinops Pte Ltd"" 新加坡",优先企业名检索 | 通道=sg SG ACRA(需人工)
+B05,C330,LPA SYSTEMSR,Lpa system srl,意大利,t***e@gmail.com,线下零售商,名片,TM沟通,Amy L,待背调,"""Lpa system srl"" 意大利",优先企业名检索 | 通道=it IT registroimprese HTML(JS渲染，抓取受限)
+B05,C331,Erna Skrbic,Erna Skrbic,斯洛文尼亚,,其他,TM咨询,-,Amy L,待背调,"""Erna Skrbic"" 斯洛文尼亚",优先企业名检索 | 通道=si SI PIRS 官方
+B05,C332,Lukasz Karas,LukaszKaras,波兰,,-,TM咨询;名片,TM沟通,Choi Hugo,待背调,"""Lukasz Karas"" 波兰",优先企业名检索
+B05,C333,Olivier Picat,Olivier Picat,法国,,-,TM咨询,TM沟通,Amy L,待背调,"""Olivier Picat"" 法国",优先企业名检索 | 通道=fr FR 官方API recherche-entreprises
+B05,C334,Jaco reijnders,Jaco reijnders,荷兰,,其他,TM咨询,TM沟通,Amy L,待背调,"""Jaco reijnders"" 荷兰",优先企业名检索
+B05,C335,dima ro,rod,以色列,d***l@gmail.com,其他,名片,TM沟通,Juli Cai,待背调,"""rod"" 以色列",优先企业名检索
+B05,C336,Adrian Delmas,Adrian Delmas,巴拉圭,,-,TM咨询,-,Tan Max,待背调,"""Adrian Delmas"" 巴拉圭",优先企业名检索
+B05,C337,Julian Saldana,Julian Saldana,哥伦比亚,,-,订单;TM咨询;名片;Alibaba其他来源,发起名片交换,Choi Hugo,待背调,"""Julian Saldana"" 哥伦比亚",优先企业名检索
+B05,C338,Madina Urinbayeva,Madina Urinbayeva,美国,,-,TM咨询,-,Amy L,待背调,"""Madina Urinbayeva"" 美国",优先企业名检索 | 通道=us-ca US 加州bizfile(需人工)
+B05,C339,Gustavo Perez,Gustavo Perez,美国,g***z@gmail.com,-,名片,TM沟通,Tan Max,待背调,"""Gustavo Perez"" 美国",优先企业名检索 | 通道=us-ca US 加州bizfile(需人工)
+B05,C340,google user,google user,约旦,,-,TM咨询,TM沟通,Tan Max,待背调,"""google user"" 约旦",优先企业名检索
+B05,C341,Md. Moynul Islam,MIR Engineering Solution,孟加拉国,,其他,TM咨询,TM沟通,Juli Cai,待背调,"""MIR Engineering Solution"" 孟加拉国",优先企业名检索
+B05,C342,Easy Lifter,Easy Lifter,印度,,线下零售商,TM咨询,-,Tan Max,待背调,"""Easy Lifter"" 印度",优先企业名检索
+B05,C343,willard thompson,willard thompson,美国,,其他,TM咨询;Alibaba其他来源,报价未回复,Cooper Chen,待背调,"""willard thompson"" 美国",优先企业名检索 | 通道=us-ca US 加州bizfile(需人工)
+B05,C344,Yanitha Thaoma,Employees,泰国,y***m@hotmail.com,其他,TM咨询;名片;RFQ,TM沟通,Juli Cai,待背调,"""Employees"" 泰国",优先企业名检索
+B05,C345,Ahmad Mahyudin,Ahmad Mahyudin,印度尼西亚,,-,TM咨询,TM沟通,Amy L,待背调,"""Ahmad Mahyudin"" 印度尼西亚",优先企业名检索
+B05,C346,Arsen Aguzumcan,Arsen Aguzumcan,亚美尼亚,,-,名片,TM沟通,Tan Max,待背调,"""Arsen Aguzumcan"" 亚美尼亚",优先企业名检索
+B05,C347,Harlen Malary,Wolf Creek Glass Werx Colorado,泰国,,批发/分销商,TM咨询;名片,TM沟通,Tan Max,待背调,"""Wolf Creek Glass Werx Colorado"" 泰国",优先企业名检索
+B05,C348,Fidelia Koppang,Conn's Home Plus,英国,,批发/分销商,TM咨询;名片,TM沟通,Tan Max,待背调,"""Conn's Home Plus"" 英国",优先企业名检索 | 通道=uk UK Companies House
+B05,C349,Marge Rahimzadeh,Cotton Babies,英国,,批发/分销商,TM咨询;名片,TM沟通,Amy L,待背调,"""Cotton Babies"" 英国",优先企业名检索 | 通道=uk UK Companies House
+B05,C350,Filomena Humerez,Filomena Humerez,玻利维亚,,-,TM咨询,TM沟通,Amy L,待背调,"""Filomena Humerez"" 玻利维亚",优先企业名检索
+B05,C351,Roger Ng,Roger Ng,新加坡,,-,TM咨询,-,Tan Max,待背调,"""Roger Ng"" 新加坡",优先企业名检索 | 通道=sg SG ACRA(需人工)
+B05,C352,Flem Laufenberg,Moore Window & Door,英国,,批发/分销商,TM咨询;名片,TM沟通,Tan Max,待背调,"""Moore Window & Door"" 英国",优先企业名检索 | 通道=uk UK Companies House
+B05,C353,kazumasa kawase,celless,日本,,-,TM咨询,-,Choi Hugo,待背调,"""celless"" 日本",优先企业名检索
+B05,C354,Alexandre Silva,Alexandre_Silva,葡萄牙,s***e@gmail.com,-,名片;RFQ,RFQ报价,Tan Max,待背调,"""Alexandre Silva"" 葡萄牙",优先企业名检索
+B05,C355,Awad Jbara,Awad Jbara,美国,,散客,订单;TM咨询,TM沟通,Amy L,待背调,"""Awad Jbara"" 美国",优先企业名检索 | 通道=us-ca US 加州bizfile(需人工)
+B99-占位,C356,ILM,"INTERNATIONAL LOGISTIC MACHINERY CO., LTD.",韩国,,工厂,TM咨询;Alibaba其他来源,TM沟通,Tan Max,跳过-占位名,,优先企业名检索
+B05,C357,Andi Bufi,Individ,阿尔巴尼亚,b***i@gmail.com,其他,TM咨询;名片;Alibaba其他来源,TM沟通,Amy L,待背调,"""Individ"" 阿尔巴尼亚",优先企业名检索
+B05,C358,namuun aldar,namuun aldar,蒙古,,-,TM咨询;Alibaba其他来源,TM沟通,Tan Max,待背调,"""namuun aldar"" 蒙古",优先企业名检索
+B05,C359,SimonK won,SimonK won,韩国,,-,TM咨询;Alibaba其他来源,TM沟通,Amy L,待背调,"""SimonK won"" 韩国",优先企业名检索 | 通道=kr KR DART 官方
+B05,C360,Tyrel Hilpert,Independent Wealth Management,美国,,-,TM咨询;名片;Alibaba其他来源,TM沟通,Amy L,待背调,"""Independent Wealth Management"" 美国",优先企业名检索 | 通道=us-ca US 加州bizfile(需人工)
+B05,C361,Jaswinder Gill,J Gill Enterprises Ltd,加拿大,j***l@outlook.com,其他,TM咨询;名片;Alibaba其他来源,TM沟通,Cooper Chen,待背调,"""J Gill Enterprises Ltd"" 加拿大",优先企业名检索
+B05,C362,Giselle Ram,Depew Plumbing & Heating,新加坡,,批发/分销商,TM咨询;名片,TM沟通,Tan Max,待背调,"""Depew Plumbing & Heating"" 新加坡",优先企业名检索 | 通道=sg SG ACRA(需人工)
+B05,C363,Robt Kuzava,Corwin Toyota Colorado Springs,新加坡,,批发/分销商,TM咨询;名片,TM沟通,Tan Max,待背调,"""Corwin Toyota Colorado Springs"" 新加坡",优先企业名检索 | 通道=sg SG ACRA(需人工)
+B05,C364,Cathy Zhen,"Anhui Green Electronic Trade Co., Ltd.",中国,c***y@ahgeling.com,贸易公司,TM咨询,TM沟通,Juli Cai,待背调,"""Anhui Green Electronic Trade Co., Ltd."" 中国",优先企业名检索
+B05,C365,jack Oscar,jack Oscar,英国,,-,RFQ,-,Tan Max,待背调,"""jack Oscar"" 英国",优先企业名检索 | 通道=uk UK Companies House
+B05,C366,Kaila Gaboriault,etrailer.com,美国,,批发/分销商,TM咨询;名片,TM沟通,Amy L,待背调,"""etrailer.com"" 美国",优先企业名检索 | 通道=us-ca US 加州bizfile(需人工)
+B05,C367,Manuel Bachero,Manuel Bachero,西班牙,,-,TM咨询,-,Tan Max,待背调,"""Manuel Bachero"" 西班牙",优先企业名检索
+B06,C368,Silvestre Mendoza,Silvestre_Mendoza,墨西哥,p***a@hotmail.com,其他,名片;RFQ,RFQ报价,Tan Max,待背调,"""Silvestre Mendoza"" 墨西哥",优先企业名检索
+B06,C369,BIAGIO Borrelli,BIAGIO Borrelli,意大利,,-,TM咨询,-,Tan Max,待背调,"""BIAGIO Borrelli"" 意大利",优先企业名检索 | 通道=it IT registroimprese HTML(JS渲染，抓取受限)
+B06,C370,Rigoberto Lemahieu,Matterhorn Exteriors LLC,美国,,批发/分销商,TM咨询;名片,TM沟通,Amy L,待背调,"""Matterhorn Exteriors LLC"" 美国",优先企业名检索 | 通道=us-ca US 加州bizfile(需人工)
+B06,C371,darshana De,Darshana Enterprises,美国,,其他,TM咨询,TM沟通,Juli Cai,待背调,"""Darshana Enterprises"" 美国",优先企业名检索 | 通道=us-ca US 加州bizfile(需人工)
+B06,C372,ATHANASIOS KOTSOLAKOS,TO RAFI,希腊,,其他,TM咨询,-,Tan Max,待背调,"""TO RAFI"" 希腊",优先企业名检索
+B06,C373,Service motofork,Motofork,阿联酋,,-,TM咨询,-,Tan Max,待背调,"""Motofork"" 阿联酋",优先企业名检索
+B06,C374,Zeepo Brasil,Zeepo Brasil,巴西,,-,TM咨询,TM沟通,Juli Cai,待背调,"""Zeepo Brasil"" 巴西",优先企业名检索
+B06,C375,clever Brou,clever Brou,科特迪瓦,b***r@gmail.com,-,名片;RFQ,RFQ报价,Tan Max,待背调,"""clever Brou"" 科特迪瓦",优先企业名检索
+B06,C376,liad amor,liad amor,以色列,,-,TM咨询,TM沟通,Tan Max,待背调,"""liad amor"" 以色列",优先企业名检索
+B06,C377,giorgos kavousanakis,house,希腊,g***u@gmail.com,-,名片,TM沟通,Tan Max,待背调,"""house"" 希腊",优先企业名检索
+B06,C378,Emiliano Villa,Emiliano Villa,墨西哥,,-,TM咨询;名片,TM沟通,Amy L,待背调,"""Emiliano Villa"" 墨西哥",优先企业名检索
+B06,C379,bonnevin sylvain,bimboum music,法国,,其他,TM咨询,TM沟通,Amy L,待背调,"""bimboum music"" 法国",优先企业名检索 | 通道=fr FR 官方API recherche-entreprises
+B06,C380,Joseantonio Cruzgarcia,Joseantonio Cruzgarcia,西班牙,,-,名片;RFQ,RFQ报价,Tan Max,待背调,"""Joseantonio Cruzgarcia"" 西班牙",优先企业名检索
+B06,C381,Dusan Saslak,Dusan Saslak,斯洛伐克,,其他,订单;TM咨询,TM沟通,Tan Max,待背调,"""Dusan Saslak"" 斯洛伐克",优先企业名检索
+B06,C382,Che Toatley,Walking Cradles,日本,,批发/分销商,TM咨询;Alibaba其他来源,-,Tan Max,待背调,"""Walking Cradles"" 日本",优先企业名检索
+B06,C383,Salim RABHI,GME (Gabon Maintenance Equipements),加蓬,,其他,TM咨询;Alibaba其他来源,TM沟通,Cooper Chen,待背调,"""GME (Gabon Maintenance Equipements)"" 加蓬",优先企业名检索
+B06,C384,Alex Liendji,Alex Liendji,喀麦隆,,-,TM咨询,TM沟通,Tan Max,待背调,"""Alex Liendji"" 喀麦隆",优先企业名检索
+B06,C385,Federico Francisco Linares Noguerol,Laurel SdP S.R.L.,西班牙,,-,TM咨询,-,Amy L,待背调,"""Laurel SdP S.R.L."" 西班牙",优先企业名检索
+B06,C386,Karada Pharma,karada llc,伊拉克,o***e@karadapharma.com,"批发/分销商, 贸易公司, 工厂",TM咨询;名片,-,Tan Max,待背调,"""karada llc"" 伊拉克",优先企业名检索
+B06,C387,Jurg Vogeli,Jurg Vogeli,瑞士,j***i@hks-hyster.ch,-,名片,TM沟通,Amy L,待背调,"""Jurg Vogeli"" 瑞士",优先企业名检索 | 通道=ch CH Zefix 官方
+B06,C388,vivien mahema,vivien mahema,刚果（布）,,-,订单;TM咨询;Alibaba其他来源,已下单,Juli Cai,待背调,"""vivien mahema"" 刚果（布）",优先企业名检索
+B06,C389,Fran Mirt,Mirt Transport GmbH,克罗地亚,f***t@gmail.com,其他,订单;名片;Alibaba其他来源,已下单,Amy L,待背调,"""Mirt Transport GmbH"" 克罗地亚",优先企业名检索
+B06,C390,Mitesh Makan,Vision development Inc,美国,,其他,TM咨询,TM沟通,Tan Max,待背调,"""Vision development Inc"" 美国",优先企业名检索 | 通道=us-ca US 加州bizfile(需人工)
+B06,C391,Roberto Maccarrone,Roberto Maccarrone,意大利,,-,名片,TM沟通,Amy L,待背调,"""Roberto Maccarrone"" 意大利",优先企业名检索 | 通道=it IT registroimprese HTML(JS渲染，抓取受限)
+B06,C392,Neelmadhav Dookhit,Fameca Company Ltd,毛里求斯,,其他,TM咨询,TM沟通,Tan Max,待背调,"""Fameca Company Ltd"" 毛里求斯",优先企业名检索
+B06,C393,Niranjan Perera,NiranjanPerera,澳大利亚,p***k@gmail.com,其他,TM咨询;名片,TM沟通,Tan Max,待背调,"""Niranjan Perera"" 澳大利亚",优先企业名检索
+B06,C394,Bsllc Goo,bssupport Goo,美国,,-,TM咨询;Alibaba其他来源,TM沟通,Tan Max,待背调,"""bssupport Goo"" 美国",优先企业名检索 | 通道=us-ca US 加州bizfile(需人工)
+B06,C395,Fernando Garcini,Fernando Garcini,美国,,-,订单;TM咨询;Alibaba其他来源,TM沟通,Amy L,待背调,"""Fernando Garcini"" 美国",优先企业名检索 | 通道=us-ca US 加州bizfile(需人工)
+B06,C396,sergio andres saldarriaga,copartesa s.a,哥伦比亚,,工厂,TM咨询;Alibaba其他来源,TM沟通,Cooper Chen,待背调,"""copartesa s.a"" 哥伦比亚",优先企业名检索
+B06,C397,Elder Pastor,Elder Pastor,秘鲁,,散客,TM咨询;Alibaba其他来源,TM沟通,Cooper Chen,待背调,"""Elder Pastor"" 秘鲁",优先企业名检索
+B06,C398,Igor Ladogubec,Igor Ladogubec,挪威,,-,TM咨询;名片,TM沟通,Tan Max,待背调,"""Igor Ladogubec"" 挪威",优先企业名检索 | 通道=no NO brreg 开放API
+B06,C399,Anieli Cimara Bezpalko,AC PARTS TECHNOLOGY LTDA,巴西,,-,TM咨询,-,Ginny Zhang,待背调,"""AC PARTS TECHNOLOGY LTDA"" 巴西",优先企业名检索
+B06,C400,Harry joy,Harry joy,德国,,-,名片;RFQ,RFQ报价,Tan Max,待背调,"""Harry joy"" 德国",优先企业名检索
+B06,C401,RAUL ELIAS,RAUL ELIAS,美国,,-,RFQ,-,Tan Max,待背调,"""RAUL ELIAS"" 美国",优先企业名检索 | 通道=us-ca US 加州bizfile(需人工)
+B06,C402,Jasper Michael,Jasper Michael,英国,,-,RFQ,-,Tan Max,待背调,"""Jasper Michael"" 英国",优先企业名检索 | 通道=uk UK Companies House
+B06,C403,Hugo Avila,Hugo Avila,美国,,-,TM咨询,TM沟通,Amy L,待背调,"""Hugo Avila"" 美国",优先企业名检索 | 通道=us-ca US 加州bizfile(需人工)
+B06,C404,Waqas Qasim,Waqas Qasim,pk,,-,TM咨询,-,Ginny Zhang,待背调,"""Waqas Qasim"" pk",优先企业名检索
+B06,C405,Kevin Stanislaus,Kevin Stanislaus,格林纳达,,线下零售商,TM咨询,-,Amy L,待背调,"""Kevin Stanislaus"" 格林纳达",优先企业名检索
+B06,C406,fthy alzlytny,fthy alzlytny,利比亚,,-,订单;TM咨询;Alibaba其他来源,TM沟通,Tan Max,待背调,"""fthy alzlytny"" 利比亚",优先企业名检索
+B06,C407,Farooq Toqeer,Farooq Toqeer,阿曼,,-,TM咨询,TM沟通,Ginny Zhang,待背调,"""Farooq Toqeer"" 阿曼",优先企业名检索
+B06,C408,Hau Nguyenuc,Hau Nguyenuc,越南,,-,TM咨询,TM沟通,Ginny Zhang,待背调,"""Hau Nguyenuc"" 越南",优先企业名检索
+B06,C409,Ygor Santana,Ygor Santana,巴西,y***n@gmail.com,-,TM咨询;名片,TM沟通,Ginny Zhang,待背调,"""Ygor Santana"" 巴西",优先企业名检索
+B06,C410,Roxana Kinkela,Roxana Kinkela,阿根廷,r***k@gmail.com,其他,TM咨询;名片,TM沟通,Tan Max,待背调,"""Roxana Kinkela"" 阿根廷",优先企业名检索
+B06,C411,Ferreteria LosAngeles,Ferreteria LosAngeles,萨尔瓦多,,-,TM咨询,TM沟通,Amy L,待背调,"""Ferreteria LosAngeles"" 萨尔瓦多",优先企业名检索
+B06,C412,Warren Yonge,Disc Inc,日本,,批发/分销商,TM咨询,-,Tan Max,待背调,"""Disc Inc"" 日本",优先企业名检索
+B06,C413,Mitra Moazeni,Mitra Moazeni,法国,,-,TM咨询,TM沟通,Amy L,待背调,"""Mitra Moazeni"" 法国",优先企业名检索 | 通道=fr FR 官方API recherche-entreprises
+B06,C414,Tameka Biedenbender,"Cutting Edge Glass & Mirror, LLC",英国,,批发/分销商,TM咨询,-,Ginny Zhang,待背调,"""Cutting Edge Glass & Mirror, LLC"" 英国",优先企业名检索 | 通道=uk UK Companies House
+B06,C415,ATTILIO VIMERCATI,VSA DISTRIBUZIONE SRL,意大利,i****o@deautoidea.it,其他,名片,TM沟通,Amy L,待背调,"""VSA DISTRIBUZIONE SRL"" 意大利",优先企业名检索 | 通道=it IT registroimprese HTML(JS渲染，抓取受限)
+B06,C416,Wheeler Slusar,"Sundown Exteriors, LLC",美国,,批发/分销商,TM咨询,-,Tan Max,待背调,"""Sundown Exteriors, LLC"" 美国",优先企业名检索 | 通道=us-ca US 加州bizfile(需人工)
+B06,C417,Marcus Wong,TIEN HOE MACHINERY & EQUIPMENTS,马来西亚,,其他,名片;RFQ,RFQ报价,Tan Max,待背调,"""TIEN HOE MACHINERY & EQUIPMENTS"" 马来西亚",优先企业名检索 | 通道=my MY SSM(需人工)
+B07,C418,Florence Barnes,Fatema Bangdiwala,印度,,其他,TM咨询,TM沟通,Tan Max,待背调,"""Fatema Bangdiwala"" 印度",优先企业名检索
+B07,C419,Enriqueta Dickerson,Dave's Window Cleaning,美国,,批发/分销商,TM咨询;名片,TM沟通,Tan Max,待背调,"""Dave's Window Cleaning"" 美国",优先企业名检索 | 通道=us-ca US 加州bizfile(需人工)
+B07,C420,User name,User name,罗马尼亚,,-,RFQ,-,Tan Max,待背调,"""User name"" 罗马尼亚",优先企业名检索
+B07,C421,IRASHANDLINGEQUIPMENT SERVICES,IRASHANDLINGEQUIPMENT SERVICES,印度,i***s@gmail.com,-,名片;RFQ,RFQ报价,Tan Max,待背调,"""IRASHANDLINGEQUIPMENT SERVICES"" 印度",优先企业名检索
+B07,C422,LUCA PRIORE,LUCA PRIORE,意大利,a***i@millennium-eng.it,-,名片;RFQ,RFQ报价,Tan Max,待背调,"""LUCA PRIORE"" 意大利",优先企业名检索 | 通道=it IT registroimprese HTML(JS渲染，抓取受限)
+B07,C423,Yi Zhu,Supply SwampRider,加拿大,,-,订单;TM咨询;Alibaba其他来源,TM沟通,Choi Hugo,待背调,"""Supply SwampRider"" 加拿大",优先企业名检索
+B07,C424,ayman alsahar,mubark alsultan co.,科威特,,贸易公司,TM咨询;Alibaba其他来源,TM沟通,Tan Max,待背调,"""mubark alsultan co."" 科威特",优先企业名检索
+B07,C425,Andy Han,Andy Han,美国,,其他,TM咨询,TM沟通,Amy L,待背调,"""Andy Han"" 美国",优先企业名检索 | 通道=us-ca US 加州bizfile(需人工)
+B07,C426,yixuan duan,yixuan duan,新加坡,,-,TM咨询,-,Amy L,待背调,"""yixuan duan"" 新加坡",优先企业名检索 | 通道=sg SG ACRA(需人工)
+B07,C427,Davood Mirzaei,Davood Mirzaei,美国,,-,TM咨询,-,Tan Max,待背调,"""Davood Mirzaei"" 美国",优先企业名检索 | 通道=us-ca US 加州bizfile(需人工)
+B07,C428,wilmer bernal,wilmer bernal,美国,,-,TM咨询;Alibaba其他来源,公海召回,Cooper Chen,待背调,"""wilmer bernal"" 美国",优先企业名检索 | 通道=us-ca US 加州bizfile(需人工)
+B07,C429,Glynda Daniello,Dehart Recycling Equipment Inc,英国,,批发/分销商,TM咨询;Alibaba其他来源,-,Cooper Chen,待背调,"""Dehart Recycling Equipment Inc"" 英国",优先企业名检索 | 通道=uk UK Companies House
+B07,C430,lucky,lucky lucky,印度尼西亚,l***d@gmail.com,-,名片;Alibaba其他来源,公海召回,Cooper Chen,待背调,"""lucky lucky"" 印度尼西亚",优先企业名检索
+B07,C431,Zehra Shah,Zehra Shah,kr,,线下零售商,TM咨询;Alibaba其他来源;RFQ,RFQ报价,Cooper Chen,待背调,"""Zehra Shah"" kr",优先企业名检索
+B07,C432,Michelle Van Der Nest,Michelle Van Der Nest,美国,,其他,TM咨询,-,Tan Max,待背调,"""Michelle Van Der Nest"" 美国",优先企业名检索 | 通道=us-ca US 加州bizfile(需人工)
+B07,C433,Nurin Babayev,Alizadeh Group LLC,阿塞拜疆,,-,TM咨询,-,Tan Max,待背调,"""Alizadeh Group LLC"" 阿塞拜疆",优先企业名检索
+B07,C434,diandayaelectrika purchasing,Electrical,印度尼西亚,,买办/采购代理,TM咨询,TM沟通,Tan Max,待背调,"""Electrical"" 印度尼西亚",优先企业名检索
+B07,C435,Muhammad Shahid,Muhammad Shahid,巴基斯坦,,-,名片,TM沟通,Tan Max,待背调,"""Muhammad Shahid"" 巴基斯坦",优先企业名检索
+B07,C436,einkaufen twentyfour,einkaufen twentyfour,德国,,"买办/采购代理, 线下零售商, 批发/分销商, 贸易公司",TM咨询;Alibaba其他来源;RFQ,TM沟通,Cooper Chen,待背调,"""einkaufen twentyfour"" 德国",优先企业名检索
+B07,C437,Markus Hofmann,Markus Hofmann,奥地利,p***i@hotmail.com,-,TM咨询;名片,TM沟通,Tan Max,待背调,"""Markus Hofmann"" 奥地利",优先企业名检索
+B07,C438,Roxy Illing,Steve Schmitt Chevrolet Buick GMC,泰国,,批发/分销商,TM咨询;名片,TM沟通,Tan Max,待背调,"""Steve Schmitt Chevrolet Buick GMC"" 泰国",优先企业名检索
+B07,C439,Tiffany Thompson,Barber Smith,加拿大,,-,TM咨询;名片,TM沟通,Amy L,待背调,"""Barber Smith"" 加拿大",优先企业名检索
+B07,C440,Ethan Campbell,Ethan Campbell,奥地利,r***s@hotmail.com,-,TM咨询;名片,TM沟通,Amy L,待背调,"""Ethan Campbell"" 奥地利",优先企业名检索
+B07,C441,zaheer qazizada,zaheer qazizada,英国,,-,TM咨询,TM沟通,Tan Max,待背调,"""zaheer qazizada"" 英国",优先企业名检索 | 通道=uk UK Companies House
+B07,C442,surianto wu,multitech,印度尼西亚,,-,名片,TM沟通,Tan Max,待背调,"""multitech"" 印度尼西亚",优先企业名检索
+B07,C443,Monroe Horace,Monroe Horace,马来西亚,,-,名片;Alibaba其他来源,公海召回,Cooper Chen,待背调,"""Monroe Horace"" 马来西亚",优先企业名检索 | 通道=my MY SSM(需人工)
+B07,C444,Clare Cooper,Clare Cooper,马来西亚,k***s@t-online.de,-,TM咨询;名片;Alibaba其他来源,公海召回,Cooper Chen,待背调,"""Clare Cooper"" 马来西亚",优先企业名检索 | 通道=my MY SSM(需人工)
+B07,C445,luis perdomo,luis perdomo,哥伦比亚,,-,名片;Alibaba其他来源,公海召回,Cooper Chen,待背调,"""luis perdomo"" 哥伦比亚",优先企业名检索
+B07,C446,EDWIN JACHO,EDWIN JACHO,厄瓜多尔,e***o@mantenimientoplan.com,其他,TM咨询;名片;Alibaba其他来源,公海召回,Cooper Chen,待背调,"""EDWIN JACHO"" 厄瓜多尔",优先企业名检索
+B07,C447,Ernesto Serrano,Ernesto Serrano,菲律宾,,-,TM咨询;Alibaba其他来源,TM沟通,Cooper Chen,待背调,"""Ernesto Serrano"" 菲律宾",优先企业名检索
+B07,C448,Zyra Tuazon,Zyra Tuazon,菲律宾,,贸易公司,订单;TM咨询;Alibaba其他来源,TM沟通,Choi Hugo,待背调,"""Zyra Tuazon"" 菲律宾",优先企业名检索
+B07,C449,Heng TAN,IT Solution Digital,柬埔寨,,线下零售商,TM咨询;Alibaba其他来源,公海召回,Cooper Chen,待背调,"""IT Solution Digital"" 柬埔寨",优先企业名检索
+B07,C450,Joe MorrisClarke,Joe MorrisClarke,英国,,-,TM咨询;Alibaba其他来源,TM沟通,Tan Max,待背调,"""Joe MorrisClarke"" 英国",优先企业名检索 | 通道=uk UK Companies House
+B07,C451,david ramborger,david ramborger,阿根廷,,其他,TM咨询;Alibaba其他来源,公海召回,Cooper Chen,待背调,"""david ramborger"" 阿根廷",优先企业名检索
+B07,C452,Raja Das,Raja Das,印度,,-,TM咨询;Alibaba其他来源,公海召回,Cooper Chen,待背调,"""Raja Das"" 印度",优先企业名检索
+B07,C453,Camilo Forero,Camilo Forero,哥伦比亚,,-,TM咨询;Alibaba其他来源,公海召回,Cooper Chen,待背调,"""Camilo Forero"" 哥伦比亚",优先企业名检索
+B07,C454,Firoz Khan,Banas Stones Inc.,加拿大,,其他,TM咨询;Alibaba其他来源,公海召回,Cooper Chen,待背调,"""Banas Stones Inc."" 加拿大",优先企业名检索
+B07,C455,ernesto garcia,ernesto garcia,墨西哥,,其他,订单;TM咨询;Alibaba其他来源,公海召回,Cooper Chen,待背调,"""ernesto garcia"" 墨西哥",优先企业名检索
+B07,C456,VUCETIN DANIEL,VUCETIN DANIEL,比利时,,-,TM咨询;Alibaba其他来源,公海召回,Cooper Chen,待背调,"""VUCETIN DANIEL"" 比利时",优先企业名检索
+B07,C457,Blagoje Kilibarda,a,美国,,散客,TM咨询;Alibaba其他来源,公海召回,Cooper Chen,待背调,"""a"" 美国",优先企业名检索 | 通道=us-ca US 加州bizfile(需人工)
+B07,C458,User name,Apollo Motors Canada,加拿大,a***y@gmail.com,批发/分销商,名片;Alibaba其他来源;RFQ,公海召回,Cooper Chen,待背调,"""Apollo Motors Canada"" 加拿大",优先企业名检索
+B07,C459,Angel Ponce,Angel Ponce,美国,,-,TM咨询;Alibaba其他来源,TM沟通,Cooper Chen,待背调,"""Angel Ponce"" 美国",优先企业名检索 | 通道=us-ca US 加州bizfile(需人工)
+B07,C460,Giovanni Misia,Giovanni Misia,意大利,g***a@libero.it,其他,名片;Alibaba其他来源;RFQ,公海召回,Cooper Chen,待背调,"""Giovanni Misia"" 意大利",优先企业名检索 | 通道=it IT registroimprese HTML(JS渲染，抓取受限)
+B07,C461,Francesco caré,NA caré francesco,us,,散客,TM咨询;Alibaba其他来源,TM沟通,Cooper Chen,待背调,"""NA caré francesco"" us",优先企业名检索
+B07,C462,Marck Varta,Valhalla Racing,丹麦,,-,TM咨询;Alibaba其他来源,公海召回,Cooper Chen,待背调,"""Valhalla Racing"" 丹麦",优先企业名检索 | 通道=dk DK CVR API(403)
+B07,C463,Serge Tshimbadi,Serge Tshimbadi,美国,,-,TM咨询;Alibaba其他来源,公海召回,Cooper Chen,待背调,"""Serge Tshimbadi"" 美国",优先企业名检索 | 通道=us-ca US 加州bizfile(需人工)
+B07,C464,DAMAVI EIRL,DAMAVI EIRL,厄瓜多尔,,-,TM咨询;Alibaba其他来源,公海召回,Cooper Chen,待背调,"""DAMAVI EIRL"" 厄瓜多尔",优先企业名检索
+B07,C465,Nishrin,Nishrin,美国,,-,TM咨询;Alibaba其他来源,公海召回,Cooper Chen,待背调,"""Nishrin"" 美国",优先企业名检索 | 通道=us-ca US 加州bizfile(需人工)
+B07,C466,Haris Bucan,Nocompanyname,黑山,h***n@gmail.com,-,TM咨询;名片;Alibaba其他来源;RFQ,公海召回,Cooper Chen,待背调,"""Nocompanyname"" 黑山",优先企业名检索
+B07,C467,Fi Fi Harper,Fi Fi Harper,美国,,-,TM咨询;Alibaba其他来源,TM沟通,Tan Max,待背调,"""Fi Fi Harper"" 美国",优先企业名检索 | 通道=us-ca US 加州bizfile(需人工)
+B08,C468,Kennedy Amwayi,kenMuso,肯尼亚,,其他,TM咨询;Alibaba其他来源,TM沟通,Cooper Chen,待背调,"""kenMuso"" 肯尼亚",优先企业名检索
+B08,C469,Bernardo Duarte,Metaldesarrollos,委内瑞拉,m***s@gmail.com,其他,名片;Alibaba其他来源,公海召回,Cooper Chen,待背调,"""Metaldesarrollos"" 委内瑞拉",优先企业名检索
+B08,C470,hao zhou,hao kang digital,英国,,其他,名片;Alibaba其他来源;RFQ,TM沟通,Cooper Chen,待背调,"""hao kang digital"" 英国",优先企业名检索 | 通道=uk UK Companies House
+B08,C471,Fernando Araujo,Fernando Araujo,荷兰,,-,TM咨询;Alibaba其他来源,公海召回,Cooper Chen,待背调,"""Fernando Araujo"" 荷兰",优先企业名检索
+B08,C472,Jincheng,Jincheng Jin,巴西,,-,TM咨询;Alibaba其他来源,公海召回,Cooper Chen,待背调,"""Jincheng Jin"" 巴西",优先企业名检索
+B08,C473,innocent Kalembwekaombe,KAOMBE AUTO PARTS,赞比亚,,线下零售商,TM咨询;Alibaba其他来源,公海召回,Cooper Chen,待背调,"""KAOMBE AUTO PARTS"" 赞比亚",优先企业名检索
+B08,C474,Joshua Esposito,Joshua Esposito,美国,,-,TM咨询;Alibaba其他来源,TM沟通,Amy L,待背调,"""Joshua Esposito"" 美国",优先企业名检索 | 通道=us-ca US 加州bizfile(需人工)
+B08,C475,Claudiumir Fachini,Claudiumir Fachini,巴西,,线下零售商,订单;TM咨询;Alibaba其他来源,公海召回,Cooper Chen,待背调,"""Claudiumir Fachini"" 巴西",优先企业名检索
+B08,C476,SONGYOO KIM,Bobbys kitchen,韩国,,-,TM咨询;Alibaba其他来源,公海召回,Cooper Chen,待背调,"""Bobbys kitchen"" 韩国",优先企业名检索 | 通道=kr KR DART 官方
+B08,C477,chak gallon,Solarchardz,新加坡,a***l@gmail.com,-,订单;名片;Alibaba其他来源,公海召回,Cooper Chen,待背调,"""Solarchardz"" 新加坡",优先企业名检索 | 通道=sg SG ACRA(需人工)
+B08,C478,Jaspal Gill,Jaspal Gill,马来西亚,,散客,TM咨询;名片;Alibaba其他来源,公海召回,Cooper Chen,待背调,"""Jaspal Gill"" 马来西亚",优先企业名检索 | 通道=my MY SSM(需人工)
+B08,C479,Peter Pijpers,EuroImport,荷兰,p***e@gmail.com,其他,TM咨询;名片;Alibaba其他来源,TM沟通,Tan Max,待背调,"""EuroImport"" 荷兰",优先企业名检索
+B08,C480,AURIOL BEDE,AURIOL BOUTIQUE,科特迪瓦,,-,TM咨询;Alibaba其他来源,公海召回,Cooper Chen,待背调,"""AURIOL BOUTIQUE"" 科特迪瓦",优先企业名检索
+B08,C481,Adrian Pietruschka,HT Pietruschka Adrian,德国,h***a@fn.de,线下零售商,名片;Alibaba其他来源,公海召回,Cooper Chen,待背调,"""HT Pietruschka Adrian"" 德国",优先企业名检索
+B08,C482,Julian Cruz,Julian Cruz,西班牙,a***l@gmail.com,其他,订单;名片;Alibaba其他来源,公海召回,Cooper Chen,待背调,"""Julian Cruz"" 西班牙",优先企业名检索
+B08,C483,Miroslav Kladivo,Miroslav Kladivo,捷克,,-,TM咨询;名片,TM沟通,Tan Max,待背调,"""Miroslav Kladivo"" 捷克",优先企业名检索
+B08,C484,Erdenebayar Odbayar,Erdenebayar Odbayar,蒙古,,-,TM咨询,-,Tan Max,待背调,"""Erdenebayar Odbayar"" 蒙古",优先企业名检索
+B08,C485,Joseph Alexander,Lori Long,塔吉克斯坦,,其他,TM咨询,-,Amy L,待背调,"""Lori Long"" 塔吉克斯坦",优先企业名检索
+B08,C486,Vancho Garvanski,SHOP ONLAJN DOOEL,北马其顿,,批发/分销商,TM咨询,-,Tan Max,待背调,"""SHOP ONLAJN DOOEL"" 北马其顿",优先企业名检索
+B08,C487,Philip Best,Island Satellite Solutions,巴巴多斯,,线下零售商,订单;TM咨询;Alibaba其他来源,已下单,Tan Max,待背调,"""Island Satellite Solutions"" 巴巴多斯",优先企业名检索
+B08,C488,Adil Hadri,Adil Hadri,意大利,,-,TM咨询,-,Tan Max,待背调,"""Adil Hadri"" 意大利",优先企业名检索 | 通道=it IT registroimprese HTML(JS渲染，抓取受限)
+B08,C489,giuliano berselli,giuliano berselli,意大利,b***o@alice.it,-,TM咨询;名片,TM沟通,Amy L,待背调,"""giuliano berselli"" 意大利",优先企业名检索 | 通道=it IT registroimprese HTML(JS渲染，抓取受限)
+B08,C490,Bola Jenyo,Bola Jenyo,尼日利亚,,-,TM咨询,-,Tan Max,待背调,"""Bola Jenyo"" 尼日利亚",优先企业名检索
+B08,C491,kemar gooding,kemar gooding,巴巴多斯,,其他,TM咨询,-,Amy L,待背调,"""kemar gooding"" 巴巴多斯",优先企业名检索
+B08,C492,Frano Leko,LEKO ESSENCE D.O.O.,波黑,,批发/分销商,TM咨询,TM沟通,Tan Max,待背调,"""LEKO ESSENCE D.O.O."" 波黑",优先企业名检索
+B08,C493,Linh Ngo,Linh Ngo,越南,,-,订单;TM咨询,TM沟通,Tan Max,待背调,"""Linh Ngo"" 越南",优先企业名检索
+B08,C494,LEJMI Hassen,HANNIBAL LIFT,突尼斯,,其他,Alibaba其他来源,TM沟通,Tan Max,待背调,"""HANNIBAL LIFT"" 突尼斯",优先企业名检索
+B08,C495,doris Atsitsobui,doris Atsitsobui,美国,,其他,订单;TM咨询;Alibaba其他来源,TM沟通,Tan Max,待背调,"""doris Atsitsobui"" 美国",优先企业名检索 | 通道=us-ca US 加州bizfile(需人工)
+B08,C496,Socorro Singson,Socorro Singson,菲律宾,,-,TM咨询;名片;Alibaba其他来源,TM沟通,Juli Cai,待背调,"""Socorro Singson"" 菲律宾",优先企业名检索
+B08,C497,emad haimour,emadhaimour,约旦,,其他,TM咨询,-,Tan Max,待背调,"""emad haimour"" 约旦",优先企业名检索
+B08,C498,Steve Hilty,Discount Sports,美国,,其他,TM咨询,-,Amy L,待背调,"""Discount Sports"" 美国",优先企业名检索 | 通道=us-ca US 加州bizfile(需人工)
+B08,C499,mansour samb,mansour samb,塞内加尔,,-,TM咨询,TM沟通,Amy L,待背调,"""mansour samb"" 塞内加尔",优先企业名检索
+B08,C500,Denfer Owuor,ARTLIFT ENGINEERING SOLUTIONS LTD,肯尼亚,,买办/采购代理,TM咨询,-,Tan Max,待背调,"""ARTLIFT ENGINEERING SOLUTIONS LTD"" 肯尼亚",优先企业名检索
+B08,C501,Omkar Kartar,OmkarKartar,美国,k***r@gmail.com,-,TM咨询;名片,TM沟通,Tan Max,待背调,"""Omkar Kartar"" 美国",优先企业名检索 | 通道=us-ca US 加州bizfile(需人工)
+B08,C502,Simon Ikinya,Simon Ikinya,肯尼亚,,线下零售商,TM咨询,-,Tan Max,待背调,"""Simon Ikinya"" 肯尼亚",优先企业名检索
+B08,C503,bao qingshuai,"Hebei Xindian Automotive Parts Co., Ltd.",中国,1***3@qq.com,"贸易公司, 工厂",TM咨询,TM沟通,Ginny Zhang,待背调,"""Hebei Xindian Automotive Parts Co., Ltd."" 中国",优先企业名检索
+B08,C504,Lukas Hofmann,Lukas Schneider,奥地利,g***c@hotmail.com,-,TM咨询;名片,TM沟通,Amy L,待背调,"""Lukas Schneider"" 奥地利",优先企业名检索
+B08,C505,Chanelle Calanche,Renewal by Andersen   Evansville,美国,,批发/分销商,TM咨询;名片,TM沟通,Amy L,待背调,"""Renewal by Andersen   Evansville"" 美国",优先企业名检索 | 通道=us-ca US 加州bizfile(需人工)
+B08,C506,Roseanna Carlee,Window Shopping LLC,美国,,批发/分销商,TM咨询,-,Tan Max,待背调,"""Window Shopping LLC"" 美国",优先企业名检索 | 通道=us-ca US 加州bizfile(需人工)
+B08,C507,antonio godoy,godpoypino,西班牙,,其他,TM咨询,-,Tan Max,待背调,"""godpoypino"" 西班牙",优先企业名检索
+B08,C508,Gaspar Ambrad,Gaspar Ambrad,菲律宾,,-,TM咨询,TM沟通,Tan Max,待背调,"""Gaspar Ambrad"" 菲律宾",优先企业名检索
+B08,C509,Oscar Flores,Oscar Flores,菲律宾,b***s@gmail.com,-,名片,TM沟通,Tan Max,待背调,"""Oscar Flores"" 菲律宾",优先企业名检索
+B08,C510,Yevtushenko DECOR,Yevtushenko DECOR,爱尔兰,s***s@gmail.com,-,名片;RFQ,RFQ报价,Tan Max,待背调,"""Yevtushenko DECOR"" 爱尔兰",优先企业名检索
+B08,C511,Kenits Trung,Kenits Trung,越南,,-,名片,TM沟通,Tan Max,待背调,"""Kenits Trung"" 越南",优先企业名检索
+B08,C512,Khanh Le,NOJA POwer,澳大利亚,p***g@nojapower.com.au,其他,TM咨询;名片,TM沟通,Amy L,待背调,"""NOJA POwer"" 澳大利亚",优先企业名检索
+B08,C513,franco Munafo,prive,瑞士,,其他,名片;RFQ,RFQ报价,Tan Max,待背调,"""prive"" 瑞士",优先企业名检索 | 通道=ch CH Zefix 官方
+B08,C514,Ricardo Gerbi,Diesel Injection Service,美国,,批发/分销商,TM咨询,-,Choi Hugo,待背调,"""Diesel Injection Service"" 美国",优先企业名检索 | 通道=us-ca US 加州bizfile(需人工)
+B08,C515,Service JapanParts,Service JapanParts,日本,,-,RFQ,-,Tan Max,待背调,"""Service JapanParts"" 日本",优先企业名检索
+B08,C516,Lorelai Badr,"Zen Windows of St. Louis, LLC",美国,,批发/分销商,TM咨询;名片,发起名片交换,Juli Cai,待背调,"""Zen Windows of St. Louis, LLC"" 美国",优先企业名检索 | 通道=us-ca US 加州bizfile(需人工)
+B08,C517,Eduardo Mery,Merpas,智利,,-,TM咨询,TM沟通,Amy L,待背调,"""Merpas"" 智利",优先企业名检索
+B09,C518,endang kurniadi,pt wartsila indonesia,印度尼西亚,e***i@gmail.com,其他,名片;RFQ,RFQ报价,Tan Max,待背调,"""pt wartsila indonesia"" 印度尼西亚",优先企业名检索
+B09,C519,Lebohang Tsephe,Lebohang Tsephe,南非,l***e@gmail.com,-,名片,TM沟通,Amy L,待背调,"""Lebohang Tsephe"" 南非",优先企业名检索
+B09,C520,Brogan Vasbinder,Central States Distribution Service,英国,,批发/分销商,名片,发起名片交换,Juli Cai,待背调,"""Central States Distribution Service"" 英国",优先企业名检索 | 通道=uk UK Companies House
+B09,C521,work Stefan,work Stefan,中国香港,,买办/采购代理,TM咨询,-,Tan Max,待背调,"""work Stefan"" 中国香港",优先企业名检索
+B09,C522,Crawford Birnell,"The Hancock Management Group, L.L.C.",日本,,批发/分销商,TM咨询,-,Juli Cai,待背调,"""The Hancock Management Group, L.L.C."" 日本",优先企业名检索
+B09,C523,Ensari Dubaric,Ensari Dubaric,塞尔维亚,,-,名片;Alibaba其他来源,TM沟通,Cooper Chen,待背调,"""Ensari Dubaric"" 塞尔维亚",优先企业名检索
+B09,C524,mike Song,"Guangdong Lvtong New Energy Electric Vehicle Technology Co., Ltd.",中国,m****e@lvtong.com.cn,"贸易公司, 工厂",TM咨询,TM沟通,Tan Max,待背调,"""Guangdong Lvtong New Energy Electric Vehicle Technology Co., Ltd."" 中国",优先企业名检索
+B09,C525,dennis rakonjac,dennis rakonjac,瑞典,,-,TM咨询;Alibaba其他来源,-,Cooper Chen,待背调,"""dennis rakonjac"" 瑞典",优先企业名检索
+B09,C526,Rauly Minier Eusebio,Rauly minier,多米尼加,,线下零售商,TM咨询;Alibaba其他来源,多次跟进未回复,Cooper Chen,待背调,"""Rauly minier"" 多米尼加",优先企业名检索
+B09,C527,ke zhang,ke zhang,中国,,-,TM咨询;Alibaba其他来源,-,Cooper Chen,待背调,"""ke zhang"" 中国",优先企业名检索
+B09,C528,User name,null null,中国,,-,TM咨询;名片;Alibaba其他来源,-,Cooper Chen,待背调,"""null null"" 中国",优先企业名检索
+B09,C529,yousef elshazl,X JOE,埃及,,工厂,TM咨询;Alibaba其他来源,公海召回,Cooper Chen,待背调,"""X JOE"" 埃及",优先企业名检索
+B09,C530,H erry,H erry,马来西亚,,-,TM咨询;Alibaba其他来源,多次跟进未回复,Cooper Chen,待背调,"""H erry"" 马来西亚",优先企业名检索 | 通道=my MY SSM(需人工)
+B09,C531,Bala Raja Sekar T,QISH Medical Trading &amp; Services,印度,,其他,TM咨询,-,Amy L,待背调,"""QISH Medical Trading &amp; Services"" 印度",优先企业名检索
+B09,C532,@gmail.com NA,@gmail.com NA,韩国,,-,TM咨询,TM沟通,Juli Cai,待背调,"""@gmail.com NA"" 韩国",优先企业名检索 | 通道=kr KR DART 官方
+B09,C533,marthaliliana caicedo,marthaliliana caicedo,哥伦比亚,m***o@gmail.com,-,名片;Alibaba其他来源,公海召回,Cooper Chen,待背调,"""marthaliliana caicedo"" 哥伦比亚",优先企业名检索
+B09,C534,jesus perez gonzales,offline retailer,秘鲁,,散客,名片;Alibaba其他来源,公海召回,Cooper Chen,待背调,"""offline retailer"" 秘鲁",优先企业名检索
+B09,C535,Luis Salazar Rendon,semola col,哥伦比亚,,其他,TM咨询;名片;Alibaba其他来源,公海召回,Cooper Chen,待背调,"""semola col"" 哥伦比亚",优先企业名检索
+B09,C536,Reinaldo Gimon,"ECOEMPAQUE GB, C.A",委内瑞拉,r***n@gmail.com,工厂,TM咨询;名片;Alibaba其他来源,公海召回,Cooper Chen,待背调,"""ECOEMPAQUE GB, C.A"" 委内瑞拉",优先企业名检索
+B09,C537,Weston Kissoondath,Wesport Auto & Industrial Import Co. Ltd.,特立尼达和多巴哥,,批发/分销商,名片;Alibaba其他来源,公海召回,Cooper Chen,待背调,"""Wesport Auto & Industrial Import Co. Ltd."" 特立尼达和多巴哥",优先企业名检索
+B09,C538,Robert Mayaka,romeo lifting enterprises limited,肯尼亚,,其他,TM咨询;Alibaba其他来源,公海召回,Cooper Chen,待背调,"""romeo lifting enterprises limited"" 肯尼亚",优先企业名检索
+B09,C539,Lukas Henrik Falkenberg,Lukas Henrik Falkenberg,德国,,-,TM咨询;Alibaba其他来源,公海召回,Cooper Chen,待背调,"""Lukas Henrik Falkenberg"" 德国",优先企业名检索
+B09,C540,David Hause,Luskin's,德国,,批发/分销商,TM咨询;Alibaba其他来源,公海召回,Cooper Chen,待背调,"""Luskin's"" 德国",优先企业名检索
+B09,C541,yusuf saygi,yusuf saygi,土耳其,,线上零售商,TM咨询;Alibaba其他来源,公海召回,Cooper Chen,待背调,"""yusuf saygi"" 土耳其",优先企业名检索
+B09,C542,Amanda Fuller,Allen Osborne,意大利,,-,TM咨询;Alibaba其他来源,公海召回,Cooper Chen,待背调,"""Allen Osborne"" 意大利",优先企业名检索 | 通道=it IT registroimprese HTML(JS渲染，抓取受限)
+B09,C543,Jose Espisa,Jose Espisa,智利,,-,TM咨询;Alibaba其他来源,公海召回,Cooper Chen,待背调,"""Jose Espisa"" 智利",优先企业名检索
+B09,C544,George Williams,AFRI GENERICS Inc.,尼日利亚,,批发/分销商,名片;RFQ,公海召回,Cooper Chen,待背调,"""AFRI GENERICS Inc."" 尼日利亚",优先企业名检索
+B09,C545,Amanbay Tyulyubekov,Projekt Partner LD,哈萨克斯坦,,其他,名片;Alibaba其他来源;RFQ,公海召回,Cooper Chen,待背调,"""Projekt Partner LD"" 哈萨克斯坦",优先企业名检索
+B09,C546,Sirisak Singhtongla,Sirisak Singhtongla,泰国,,其他,TM咨询;Alibaba其他来源,公海召回,Cooper Chen,待背调,"""Sirisak Singhtongla"" 泰国",优先企业名检索
+B09,C547,Mirjalol Qosimbekov,Mirjalol Qosimbekov,乌兹别克斯坦,,-,TM咨询;Alibaba其他来源,公海召回,Cooper Chen,待背调,"""Mirjalol Qosimbekov"" 乌兹别克斯坦",优先企业名检索
+B09,C548,binaud jean claude,binaud jean claude,法国,,其他,TM咨询;Alibaba其他来源,公海召回,Cooper Chen,待背调,"""binaud jean claude"" 法国",优先企业名检索 | 通道=fr FR 官方API recherche-entreprises
+B09,C549,Emmanuel Djoumgwe,ED-PAF,法国,p***e@gmail.com,批发/分销商,TM咨询;Alibaba其他来源,公海召回,Cooper Chen,待背调,"""ED-PAF"" 法国",优先企业名检索 | 通道=fr FR 官方API recherche-entreprises
+B09,C550,Rudy Mulyadi,Rudy Mulyadi,印度尼西亚,,-,订单;TM咨询;Alibaba其他来源,已下单,Choi Hugo,待背调,"""Rudy Mulyadi"" 印度尼西亚",优先企业名检索
+B09,C551,Jimmy Roman,Jimmy Roman,厄瓜多尔,,线下零售商,TM咨询;Alibaba其他来源,公海召回,Cooper Chen,待背调,"""Jimmy Roman"" 厄瓜多尔",优先企业名检索
+B09,C552,Carliscel Repatacodo,none,菲律宾,,-,TM咨询;Alibaba其他来源,公海召回,Cooper Chen,待背调,"""none"" 菲律宾",优先企业名检索
+B09,C553,Marco Ferrari,Marco Ferrari,意大利,,-,TM咨询;Alibaba其他来源,公海召回,Cooper Chen,待背调,"""Marco Ferrari"" 意大利",优先企业名检索 | 通道=it IT registroimprese HTML(JS渲染，抓取受限)
+B09,C554,Hamouda Limame i,Hamouda Limame i,意大利,,其他,Alibaba其他来源;RFQ,公海召回,Cooper Chen,待背调,"""Hamouda Limame i"" 意大利",优先企业名检索 | 通道=it IT registroimprese HTML(JS渲染，抓取受限)
+B09,C555,User name,User name,中国,,-,TM咨询;Alibaba其他来源,公海召回,Cooper Chen,待背调,"""User name"" 中国",优先企业名检索
+B09,C556,Miguel,"NG - ENERGIA SOLAR, LDA",葡萄牙,,-,TM咨询;Alibaba其他来源,公海召回,Cooper Chen,待背调,"""NG - ENERGIA SOLAR, LDA"" 葡萄牙",优先企业名检索
+B99-占位,C557,客户阶段,thitaphr dwngphrm,泰国,,买办/采购代理,TM咨询;Alibaba其他来源,公海召回,Cooper Chen,跳过-占位名,,优先企业名检索
+B09,C558,eugenio abraham bazan bayona,eugenio abraham bazan bayona,ec,,买办/采购代理,TM咨询;Alibaba其他来源,公海召回,Cooper Chen,待背调,"""eugenio abraham bazan bayona"" ec",优先企业名检索
+B09,C559,Luis Rodriguez,Luis Rodriguez,菲律宾,,批发/分销商,Alibaba其他来源,公海召回,Cooper Chen,待背调,"""Luis Rodriguez"" 菲律宾",优先企业名检索
+B09,C560,Moises Roman,Moises Roman,秘鲁,,其他,TM咨询;Alibaba其他来源,公海召回,Cooper Chen,待背调,"""Moises Roman"" 秘鲁",优先企业名检索
+B09,C561,viraj parte,SERVICE KEEDA,印度,v***g@gmail.com,工厂,名片;Alibaba其他来源;RFQ,公海召回,Cooper Chen,待背调,"""SERVICE KEEDA"" 印度",优先企业名检索
+B09,C562,Equiptron inc,Equiptron inc,美国,,线下零售商,TM咨询;Alibaba其他来源,公海召回,Cooper Chen,待背调,"""Equiptron inc"" 美国",优先企业名检索 | 通道=us-ca US 加州bizfile(需人工)
+B09,C563,User name,User name_120584909139User name_120584…,中国,,-,TM咨询,公海召回,Cooper Chen,待背调,"""User name_120584909139User name_120584…"" 中国",优先企业名检索
+B09,C564,Comercial Plastideas,Comercial Plastideas,哥伦比亚,c***s@gmail.com,其他,名片;Alibaba其他来源;RFQ,公海召回,Cooper Chen,待背调,"""Comercial Plastideas"" 哥伦比亚",优先企业名检索
+B09,C565,User name,Conasia,哥斯达黎加,y***o@gmail.com,批发/分销商,TM咨询;名片;Alibaba其他来源;RFQ,公海召回,Cooper Chen,待背调,"""Conasia"" 哥斯达黎加",优先企业名检索
+B09,C566,Benjamin Opderbecke,Benjamin Opderbecke,瑞士,b***e@ebbedesign.ch,-,名片;Alibaba其他来源;RFQ,公海召回,Cooper Chen,待背调,"""Benjamin Opderbecke"" 瑞士",优先企业名检索 | 通道=ch CH Zefix 官方
+B09,C567,Zagwar,Zagwar Za,印度尼西亚,,-,TM咨询;Alibaba其他来源,TM沟通,Cooper Chen,待背调,"""Zagwar Za"" 印度尼西亚",优先企业名检索
+B09,C568,Octavian Valcov,Octavian Valcov,摩尔多瓦,v***n@gmail.com,其他,名片;Alibaba其他来源;RFQ,公海召回,Cooper Chen,待背调,"""Octavian Valcov"" 摩尔多瓦",优先企业名检索
+B10,C569,Ada Chen,Bouygues Construction Trading &amp; Logistics-APAC ZoneBouygues Construc…,中国香港,,其他,TM咨询;Alibaba其他来源,公海召回,Cooper Chen,待背调,"""Bouygues Construction Trading &amp; Logistics-APAC ZoneBouygues Construc…"" 中国香港",优先企业名检索
+B10,C570,FOULE MAURICE,Foule sas,瓜德罗普岛,,批发/分销商,TM咨询;Alibaba其他来源,公海召回,Cooper Chen,待背调,"""Foule sas"" 瓜德罗普岛",优先企业名检索
+B99-占位,C571,页码,Grupo Industrial Mise,墨西哥,,-,订单;TM咨询;Alibaba其他来源,公海召回,Cooper Chen,跳过-占位名,,优先企业名检索
+B10,C572,YOHEL MAGO,DIESELCAT GUAYANA C.A.,委内瑞拉,,线上零售商,订单;TM咨询;Alibaba其他来源,公海召回,Cooper Chen,待背调,"""DIESELCAT GUAYANA C.A."" 委内瑞拉",优先企业名检索
+B99-占位,C573,Eve,Eve Eve,新加坡,,-,TM咨询;Alibaba其他来源,公海召回,Cooper Chen,跳过-占位名,,优先企业名检索
+B10,C574,SchemaLumenTech,SchemaLumenTech SchemaLumenTech,越南,,-,TM咨询,公海召回,Cooper Chen,待背调,"""SchemaLumenTech SchemaLumenTech"" 越南",优先企业名检索
+B10,C575,rajeshwar rao,rajeshwar rao,印度,,-,TM咨询;Alibaba其他来源,公海召回,Cooper Chen,待背调,"""rajeshwar rao"" 印度",优先企业名检索
+B10,C576,Ella Li,"Jinan Hulk Machinery Co., Ltd.",中国,e****a@hulkfork.com,贸易公司,TM咨询;Alibaba其他来源,公海召回,Cooper Chen,待背调,"""Jinan Hulk Machinery Co., Ltd."" 中国",优先企业名检索
+B10,C577,j***a@hotmail.com,j***a@hotmail.com,-,j***a@hotmail.com,-,名片;Alibaba其他来源;RFQ,公海召回,Cooper Chen,待背调,"""j***a@hotmail.com"" -",优先企业名检索
+B10,C578,Samuel Okwesie,Samuel Okwesie,加纳,,批发/分销商,TM咨询;Alibaba其他来源,TM沟通,Cooper Chen,待背调,"""Samuel Okwesie"" 加纳",优先企业名检索
+B10,C579,Antonio Bazza,Antonio Bazza,意大利,,-,Alibaba其他来源;RFQ,公海召回,Cooper Chen,待背调,"""Antonio Bazza"" 意大利",优先企业名检索 | 通道=it IT registroimprese HTML(JS渲染，抓取受限)
+B10,C580,User name,"Chongqing Glad Machinery Equipment Co., Ltd.",中国,,贸易公司,TM咨询;Alibaba其他来源,公海召回,Cooper Chen,待背调,"""Chongqing Glad Machinery Equipment Co., Ltd."" 中国",优先企业名检索
+B10,C581,kali hernandez,independiente,委内瑞拉,k***k@hotmail.com,其他,名片;Alibaba其他来源;RFQ,公海召回,Cooper Chen,待背调,"""independiente"" 委内瑞拉",优先企业名检索
+B10,C582,Kingsley Nwachukwu,Kingsley Nwachukwu,尼日利亚,,-,订单;TM咨询;Alibaba其他来源,已下单,Tan Max,待背调,"""Kingsley Nwachukwu"" 尼日利亚",优先企业名检索
+B10,C583,常见问题,Sergey Chkalov,乌克兰,,其他,名片;Alibaba其他来源;RFQ,公海召回,Cooper Chen,待背调,"""Sergey Chkalov"" 乌克兰",优先企业名检索
+B10,C584,hungary gf,hungary gfh,匈牙利,,-,TM咨询;Alibaba其他来源,公海召回,Cooper Chen,待背调,"""hungary gfh"" 匈牙利",优先企业名检索
+B10,C585,Adrian Neu,Adrian Neu,德国,c***c@outlook.com,-,TM咨询;名片;Alibaba其他来源,公海召回,Cooper Chen,待背调,"""Adrian Neu"" 德国",优先企业名检索
+B10,C586,Gerry,Gerry Ge,比利时,,-,TM咨询;名片;Alibaba其他来源,公海召回,Cooper Chen,待背调,"""Gerry Ge"" 比利时",优先企业名检索
+B10,C587,Domen Serec,Domen Serec,斯洛文尼亚,d***c@gmail.com,-,TM咨询;名片;Alibaba其他来源,公海召回,Cooper Chen,待背调,"""Domen Serec"" 斯洛文尼亚",优先企业名检索 | 通道=si SI PIRS 官方
+B10,C588,Betty Mitchum,Lechmere,德国,,批发/分销商,TM咨询;名片;Alibaba其他来源,公海召回,Cooper Chen,待背调,"""Lechmere"" 德国",优先企业名检索
+B10,C589,Marco Rossi,Marco Bianchi,意大利,l***g@outlook.com,-,TM咨询;名片;Alibaba其他来源,公海召回,Cooper Chen,待背调,"""Marco Bianchi"" 意大利",优先企业名检索 | 通道=it IT registroimprese HTML(JS渲染，抓取受限)
+B10,C590,Xristos Manna,Id forklift,希腊,x***a@gmail.com,-,TM咨询;名片;Alibaba其他来源,公海召回,Cooper Chen,待背调,"""Id forklift"" 希腊",优先企业名检索
+B10,C591,Andy Goh,mega metal pte ltd,新加坡,,其他,TM咨询;名片;Alibaba其他来源,公海召回,Cooper Chen,待背调,"""mega metal pte ltd"" 新加坡",优先企业名检索 | 通道=sg SG ACRA(需人工)
+B10,C592,Marcuss horace,Marcuss horace,澳大利亚,,-,TM咨询;名片;Alibaba其他来源,公海召回,Cooper Chen,待背调,"""Marcuss horace"" 澳大利亚",优先企业名检索
+B10,C593,dwi tanto,Dwitanto,印度尼西亚,,线下零售商,TM咨询,-,Choi Hugo,待背调,"""dwi tanto"" 印度尼西亚",优先企业名检索
+B10,C594,Gbolahan Adeyanju,Gbolahan Adeyanju,美国,,-,TM咨询,-,Choi Hugo,待背调,"""Gbolahan Adeyanju"" 美国",优先企业名检索 | 通道=us-ca US 加州bizfile(需人工)
+B10,C595,Ahmed Aljuboori,Ahmed Aljuboori,伊拉克,,-,TM咨询,-,Choi Hugo,待背调,"""Ahmed Aljuboori"" 伊拉克",优先企业名检索
+B10,C596,AngelAlberto Sine,AngelAlberto Sine,美国,l***s@hotmail.com,其他,名片;RFQ,RFQ报价,Tan Max,待背调,"""AngelAlberto Sine"" 美国",优先企业名检索 | 通道=us-ca US 加州bizfile(需人工)
+B10,C597,Carles Figueras,Carles Figueras,西班牙,c***s@idneo.com,-,名片;RFQ,RFQ报价,Tan Max,待背调,"""Carles Figueras"" 西班牙",优先企业名检索
+B10,C598,Nakhul Kalaivanan,Nakhul Kalaivanan,阿联酋,,-,名片;RFQ,RFQ报价,Tan Max,待背调,"""Nakhul Kalaivanan"" 阿联酋",优先企业名检索
+B10,C599,Jetta Iddings,"HFM Builders, Inc",新加坡,,批发/分销商,TM咨询,-,Tan Max,待背调,"""HFM Builders, Inc"" 新加坡",优先企业名检索 | 通道=sg SG ACRA(需人工)
+B10,C600,Carlton Mosakowski,"Cherrywood Farm, LLC",英国,,批发/分销商,TM咨询;名片,TM沟通,Tan Max,待背调,"""Cherrywood Farm, LLC"" 英国",优先企业名检索 | 通道=uk UK Companies House
+B10,C601,Adham Akhrass,AdhamAkhrass,巴勒斯坦,,散客,TM咨询,TM沟通,Tan Max,待背调,"""Adham Akhrass"" 巴勒斯坦",优先企业名检索
+B10,C602,Eloanyi Samson,Eloanyi Samson,越南,,-,TM咨询,TM沟通,Choi Hugo,待背调,"""Eloanyi Samson"" 越南",优先企业名检索
+B10,C603,Alecks Mutuc,Unimac aTrading,菲律宾,,"批发/分销商, 贸易公司",TM咨询,TM沟通,Amy L,待背调,"""Unimac aTrading"" 菲律宾",优先企业名检索
+B10,C604,Selma Seabrook,"Indiana Oxygen Company, Inc.",日本,,批发/分销商,TM咨询,-,Tan Max,待背调,"""Indiana Oxygen Company, Inc."" 日本",优先企业名检索
+B10,C605,Helene Trost,NAPA Auto Parts,英国,,批发/分销商,TM咨询;名片,TM沟通,Choi Hugo,待背调,"""NAPA Auto Parts"" 英国",优先企业名检索 | 通道=uk UK Companies House
+B10,C606,Somtochukwu Mbaegbu,Somatrix Enterprise,尼日利亚,,买办/采购代理,TM咨询,-,Choi Hugo,待背调,"""Somatrix Enterprise"" 尼日利亚",优先企业名检索
+B10,C607,Marlene Graham,House Of Denmark,法国,,批发/分销商,TM咨询;名片,TM沟通,Juli Cai,待背调,"""House Of Denmark"" 法国",优先企业名检索 | 通道=fr FR 官方API recherche-entreprises
+B10,C608,Domingo Ziemann,Joe's Towing & Recovery,美国,,批发/分销商,TM咨询;名片,TM沟通,Amy L,待背调,"""Joe's Towing & Recovery"" 美国",优先企业名检索 | 通道=us-ca US 加州bizfile(需人工)
+B10,C609,Mouh Mca,Mouh Mca,阿尔及利亚,,-,TM咨询;名片,TM沟通,Choi Hugo,待背调,"""Mouh Mca"" 阿尔及利亚",优先企业名检索
+B10,C610,Reymart Leguin,Precision Crestec Inc.,菲律宾,,工厂,TM咨询,-,Choi Hugo,待背调,"""Precision Crestec Inc."" 菲律宾",优先企业名检索
+B10,C611,Joshua Akwada,Joshua Akwada,加纳,,-,TM咨询,TM沟通,Amy L,待背调,"""Joshua Akwada"" 加纳",优先企业名检索
+B10,C612,Darryl Ingham,Wavelength Water Ltd,新西兰,d***l@wavelengthwater.co.nz,批发/分销商,TM咨询;名片,TM沟通,Tan Max,待背调,"""Wavelength Water Ltd"" 新西兰",优先企业名检索
+B10,C613,Jack,Chann Nyein,缅甸,,工厂,TM咨询,TM沟通,Juli Cai,待背调,"""Chann Nyein"" 缅甸",优先企业名检索
+B10,C614,Israel Hernandez,Israel Hernandez,墨西哥,,-,TM咨询;名片,TM沟通,Amy L,待背调,"""Israel Hernandez"" 墨西哥",优先企业名检索
+B10,C615,Lorraine Dixon,Lorraine Dixon,新西兰,l***n@tainui.co.nz,-,名片;RFQ,RFQ报价,Tan Max,待背调,"""Lorraine Dixon"" 新西兰",优先企业名检索
+B10,C616,Franco Verdecchia,Franco Verdecchia,意大利,f***v@gmail.com,-,TM咨询;名片;Alibaba其他来源,发起名片交换,Cooper Chen,待背调,"""Franco Verdecchia"" 意大利",优先企业名检索 | 通道=it IT registroimprese HTML(JS渲染，抓取受限)
+B10,C617,rommel boulos,Lifestyle Gallery Limitedo,黎巴嫩,r***s@yahoo.com,买办/采购代理,TM咨询;名片;Alibaba其他来源,发起名片交换,Cooper Chen,待背调,"""Lifestyle Gallery Limitedo"" 黎巴嫩",优先企业名检索
+B10,C618,Moore Newman,Moore Newman,马来西亚,k***n@t-online.de,-,TM咨询;名片;Alibaba其他来源,TM沟通,Choi Hugo,待背调,"""Moore Newman"" 马来西亚",优先企业名检索 | 通道=my MY SSM(需人工)
+B10,C619,Doris Rauvge,Doris Rauvge,意大利,d***e@hotmail.com,批发/分销商,TM咨询;名片;Alibaba其他来源,发起名片交换,Cooper Chen,待背调,"""Doris Rauvge"" 意大利",优先企业名检索 | 通道=it IT registroimprese HTML(JS渲染，抓取受限)
+B10,C620,Bridgeford Amiri,Bridgeford Amiri,马来西亚,,-,TM咨询;名片;Alibaba其他来源,发起名片交换,Cooper Chen,待背调,"""Bridgeford Amiri"" 马来西亚",优先企业名检索 | 通道=my MY SSM(需人工)
+B11,C621,Thiago Comercial,Leroy MRO Suprimentos Eireli,巴西,v***s@gmail.com,-,名片;RFQ,RFQ报价,Tan Max,待背调,"""Leroy MRO Suprimentos Eireli"" 巴西",优先企业名检索
+B11,C622,ka Rym,ka Rym,突尼斯,r***m@yahoo.com,-,名片;RFQ,RFQ报价,Tan Max,待背调,"""ka Rym"" 突尼斯",优先企业名检索
+B11,C623,Mosesi Simfukwe,Mosesi Simfukwe,坦桑尼亚,,-,TM咨询,TM沟通,Choi Hugo,待背调,"""Mosesi Simfukwe"" 坦桑尼亚",优先企业名检索
+B11,C624,Bill Hegstrom,"Hughes Market & Meat Processing, Inc.",美国,,批发/分销商,TM咨询;名片,TM沟通,Tan Max,待背调,"""Hughes Market & Meat Processing, Inc."" 美国",优先企业名检索 | 通道=us-ca US 加州bizfile(需人工)
+B11,C625,Christ Louidor,A & A The Shop,法国,,批发/分销商,TM咨询;名片,TM沟通,Tan Max,待背调,"""A & A The Shop"" 法国",优先企业名检索 | 通道=fr FR 官方API recherche-entreprises
+B11,C626,Kian Ming,Kian Ming,新加坡,,-,TM咨询,TM沟通,Choi Hugo,待背调,"""Kian Ming"" 新加坡",优先企业名检索 | 通道=sg SG ACRA(需人工)
+B11,C627,Tatyana Wittbrodt,LEOS TATTOO & SUPPLY,法国,,批发/分销商,TM咨询,-,Tan Max,待背调,"""LEOS TATTOO & SUPPLY"" 法国",优先企业名检索 | 通道=fr FR 官方API recherche-entreprises
+B11,C628,Simmie Secules,Renewal by Andersen - St. Louis,美国,,批发/分销商,TM咨询,-,Tan Max,待背调,"""Renewal by Andersen - St. Louis"" 美国",优先企业名检索 | 通道=us-ca US 加州bizfile(需人工)
+B11,C629,Katy Truong,Houston Sausage Inc,美国,,-,TM咨询,-,Choi Hugo,待背调,"""Houston Sausage Inc"" 美国",优先企业名检索 | 通道=us-ca US 加州bizfile(需人工)
+B11,C630,Tobi Joey,Tobi Joey,马来西亚,,其他,TM咨询;Alibaba其他来源,-,Cooper Chen,待背调,"""Tobi Joey"" 马来西亚",优先企业名检索 | 通道=my MY SSM(需人工)
+B11,C631,Ahtilek mm,Ahtilek mm,蒙古,,-,TM咨询;Alibaba其他来源,-,Cooper Chen,待背调,"""Ahtilek mm"" 蒙古",优先企业名检索
+B11,C632,Lemelle Tesmer,Lemelle Tesmer,瑞士,,-,订单;TM咨询;名片;Alibaba其他来源,TM沟通,Cooper Chen,待背调,"""Lemelle Tesmer"" 瑞士",优先企业名检索 | 通道=ch CH Zefix 官方
+B11,C633,Gaston Santermans,Santermans G & G,比利时,s***n@skynet.be,工厂,TM咨询;名片;Alibaba其他来源;RFQ,RFQ报价,Cooper Chen,待背调,"""Santermans G & G"" 比利时",优先企业名检索
+B11,C634,Mohammad Khalid,سوفكون,卡塔尔,,工厂,TM咨询;名片,TM沟通,Tan Max,待背调,"""سوفكون"" 卡塔尔",优先企业名检索
+B11,C635,Bruno Santos,Bruno Santos,葡萄牙,j***r@privaterelay.appleid.com,-,名片,TM沟通,Tan Max,待背调,"""Bruno Santos"" 葡萄牙",优先企业名检索
+B11,C636,cao cuong,htc,越南,,线下零售商,TM咨询,TM沟通,Amy L,待背调,"""htc"" 越南",优先企业名检索
+B11,C637,Eng Mohammed,Zp Ks,伊拉克,,其他,TM咨询,TM沟通,Choi Hugo,待背调,"""Zp Ks"" 伊拉克",优先企业名检索
+B11,C638,ANDRES LIZCANO,ANDRES LIZCANO,哥伦比亚,y***h@privaterelay.appleid.com,-,TM咨询;名片,TM沟通,Tan Max,待背调,"""ANDRES LIZCANO"" 哥伦比亚",优先企业名检索
+B11,C639,David Bogatzki,David Bogatzki,德国,,-,TM咨询;Alibaba其他来源,报价未回复,Cooper Chen,待背调,"""David Bogatzki"" 德国",优先企业名检索
+B11,C640,Terese Ehrenkranz,"Builders Source, Inc.",法国,,批发/分销商,TM咨询,-,Choi Hugo,待背调,"""Builders Source, Inc."" 法国",优先企业名检索 | 通道=fr FR 官方API recherche-entreprises
+B11,C641,Daulton Morello,TAG Truck Center,法国,,批发/分销商,TM咨询,-,Tan Max,待背调,"""TAG Truck Center"" 法国",优先企业名检索 | 通道=fr FR 官方API recherche-entreprises
+B11,C642,Truc Nguyen,"KHANG NAM CO., LTD.",越南,,-,TM咨询,TM沟通,Amy L,待背调,"""KHANG NAM CO., LTD."" 越南",优先企业名检索
+B11,C643,Giorgio Giardini,Giorgio Giardini,美国,,-,TM咨询,-,Tan Max,待背调,"""Giorgio Giardini"" 美国",优先企业名检索 | 通道=us-ca US 加州bizfile(需人工)
+B11,C644,Nohely Kropa,"Fiers Construction, LLC",法国,,批发/分销商,TM咨询,-,Amy L,待背调,"""Fiers Construction, LLC"" 法国",优先企业名检索 | 通道=fr FR 官方API recherche-entreprises
+B11,C645,Junior Yee,Architecz Construction / Tadika Elite Sdn Bhd,马来西亚,,-,TM咨询,-,Tan Max,待背调,"""Architecz Construction / Tadika Elite Sdn Bhd"" 马来西亚",优先企业名检索 | 通道=my MY SSM(需人工)
+B11,C646,Philippe vernay,Philippe vernay,法国,,-,TM咨询,TM沟通,Amy L,待背调,"""Philippe vernay"" 法国",优先企业名检索 | 通道=fr FR 官方API recherche-entreprises
+B11,C647,Gavin MacDonald,Gavin MacDonald,加拿大,7***4@privaterelay.appleid.com,-,订单;名片;Alibaba其他来源,TM沟通,Amy L,待背调,"""Gavin MacDonald"" 加拿大",优先企业名检索
+B11,C648,Ulsh Autrano,Ulsh Autrano,乌克兰,,-,订单;TM咨询;名片;Alibaba其他来源,TM沟通,Cooper Chen,待背调,"""Ulsh Autrano"" 乌克兰",优先企业名检索
+B11,C649,Martino Dal Santo,Martino Dal Santo,意大利,m***o@faizane.com,其他,TM咨询;名片;Alibaba其他来源;RFQ,-,Cooper Chen,待背调,"""Martino Dal Santo"" 意大利",优先企业名检索 | 通道=it IT registroimprese HTML(JS渲染，抓取受限)
+B11,C650,Charbel Moustapha Samaha,ESGETRAP,塞内加尔,,批发/分销商,TM咨询,-,Choi Hugo,待背调,"""ESGETRAP"" 塞内加尔",优先企业名检索
+B11,C651,Lama Kuri,Lama Kuri,巴布亚新几内亚,,-,TM咨询,-,Tan Max,待背调,"""Lama Kuri"" 巴布亚新几内亚",优先企业名检索
+B11,C652,alfredo vilchezushinahu,alfredo vilchezushinahua,秘鲁,,-,TM咨询,-,Choi Hugo,待背调,"""alfredo vilchezushinahua"" 秘鲁",优先企业名检索
+B11,C653,Aekkamon Chaisuwan,"PHIRIYACONTROL CO.,LTD.",泰国,,批发/分销商,RFQ,-,Tan Max,待背调,"""PHIRIYACONTROL CO.,LTD."" 泰国",优先企业名检索
+B11,C654,Johan Velting,Workstep B.V.,荷兰,j***n@workstep.nl,工厂,名片;RFQ,RFQ报价,Tan Max,待背调,"""Workstep B.V."" 荷兰",优先企业名检索
+B11,C655,william black,william black,爱尔兰,,-,TM咨询;Alibaba其他来源,TM沟通,Cooper Chen,待背调,"""william black"" 爱尔兰",优先企业名检索
+B11,C656,Anar Aslanov,Anar Aslanov,土耳其,,-,TM咨询,-,Tan Max,待背调,"""Anar Aslanov"" 土耳其",优先企业名检索
+B11,C657,Daren Mamea,Fischer Window & Door Store Inc,美国,,批发/分销商,TM咨询,-,Tan Max,待背调,"""Fischer Window & Door Store Inc"" 美国",优先企业名检索 | 通道=us-ca US 加州bizfile(需人工)
+B11,C658,Yasmeen Emanuele,Jilly's Cupcake Bar,美国,,批发/分销商,TM咨询,-,Choi Hugo,待背调,"""Jilly's Cupcake Bar"" 美国",优先企业名检索 | 通道=us-ca US 加州bizfile(需人工)
+B11,C659,Zackary Raymundo,Caleres Inc.,英国,,批发/分销商,TM咨询,-,Tan Max,待背调,"""Caleres Inc."" 英国",优先企业名检索 | 通道=uk UK Companies House
+B11,C660,Gezim Bitri,Gezim Bitri,意大利,,-,TM咨询,-,Choi Hugo,待背调,"""Gezim Bitri"" 意大利",优先企业名检索 | 通道=it IT registroimprese HTML(JS渲染，抓取受限)
+B11,C661,Renat nasyrov,Renat nasyrov,乌兹别克斯坦,,-,TM咨询,-,Choi Hugo,待背调,"""Renat nasyrov"" 乌兹别克斯坦",优先企业名检索
+B11,C662,HASAN DNC,HASAN DNC,tr,,批发/分销商,TM咨询,-,Tan Max,待背调,"""HASAN DNC"" tr",优先企业名检索
+B11,C663,Alfredo Rocco,Alfredo Rocco,意大利,,-,TM咨询,-,Tan Max,待背调,"""Alfredo Rocco"" 意大利",优先企业名检索 | 通道=it IT registroimprese HTML(JS渲染，抓取受限)
+B11,C664,Salim RABHI,Salim RABHI,美国,,-,TM咨询,-,Amy L,待背调,"""Salim RABHI"" 美国",优先企业名检索 | 通道=us-ca US 加州bizfile(需人工)
+B11,C665,DELTA WCoitd,"Delta Trading Co., Ltd.",利比亚,,批发/分销商,TM咨询,-,Tan Max,待背调,"""Delta Trading Co., Ltd."" 利比亚",优先企业名检索
+B11,C666,Raymond Cruz,Raymond Cruz,波多黎各,,-,订单;TM咨询;Alibaba其他来源,已下单,Choi Hugo,待背调,"""Raymond Cruz"" 波多黎各",优先企业名检索
+B11,C667,AnwarBahtiar punde,Cahaya Mulya,美国,,-,TM咨询,TM沟通,Choi Hugo,待背调,"""Cahaya Mulya"" 美国",优先企业名检索 | 通道=us-ca US 加州bizfile(需人工)
+B11,C668,ly bdallh,ly bdallh,沙特阿拉伯,,-,TM咨询,-,Choi Hugo,待背调,"""ly bdallh"" 沙特阿拉伯",优先企业名检索
+B11,C669,Miguel Planas,Celulosa San Pedro S.A.,阿根廷,m***l@celulosasanpedro.com.ar,工厂,名片;RFQ,RFQ报价,Tan Max,待背调,"""Celulosa San Pedro S.A."" 阿根廷",优先企业名检索
+B11,C670,zanetti gianpaolo,zanett,加拿大,,贸易公司,名片,TM沟通,Tan Max,待背调,"""zanett"" 加拿大",优先企业名检索
+B12,C671,Manfred Schmidt,Manfred Schmidt,德国,,-,TM咨询;名片,TM沟通,Amy L,待背调,"""Manfred Schmidt"" 德国",优先企业名检索
+B12,C672,Sapar Ospanov,Sapa,哈萨克斯坦,,"其他, 散客, 买办/采购代理, 线下零售商, 批发/分销商, 贸易公司, 工厂",TM咨询,TM沟通,Choi Hugo,待背调,"""Sapa"" 哈萨克斯坦",优先企业名检索
+B12,C673,Rasheed Magram,Rasheed Magram,沙特阿拉伯,r***m@gmail.com,线下零售商,订单;名片;Alibaba其他来源;RFQ,TM沟通,Tan Max,待背调,"""Rasheed Magram"" 沙特阿拉伯",优先企业名检索
+B12,C674,Serge Antonyan,Serge Antonyan,英国,,-,TM咨询,-,Amy L,待背调,"""Serge Antonyan"" 英国",优先企业名检索 | 通道=uk UK Companies House
+B12,C675,Maridel Castillo,Maridel Castillo,美国,,-,TM咨询,TM沟通,Tan Max,待背调,"""Maridel Castillo"" 美国",优先企业名检索 | 通道=us-ca US 加州bizfile(需人工)
+B12,C676,Savannah Capobianco,Puppered,美国,,工厂,TM咨询;RFQ,-,Tan Max,待背调,"""Puppered"" 美国",优先企业名检索 | 通道=us-ca US 加州bizfile(需人工)
+B12,C677,Allystot Destiny,Allystot Destiny,赞比亚,,-,TM咨询,-,Choi Hugo,待背调,"""Allystot Destiny"" 赞比亚",优先企业名检索
+B12,C678,Fernando Molina,Fernando Molina,墨西哥,,-,名片;RFQ,RFQ报价,Juli Cai,待背调,"""Fernando Molina"" 墨西哥",优先企业名检索
+B12,C679,Giselle Wig,Alpha and Omega Roofing & Remodeling,美国,,批发/分销商,TM咨询,-,Tan Max,待背调,"""Alpha and Omega Roofing & Remodeling"" 美国",优先企业名检索 | 通道=us-ca US 加州bizfile(需人工)
+B12,C680,Jerimiah Schoeberlein,"Leggitt Lumber & Hardware, Inc",美国,,批发/分销商,TM咨询,-,Tan Max,待背调,"""Leggitt Lumber & Hardware, Inc"" 美国",优先企业名检索 | 通道=us-ca US 加州bizfile(需人工)
+B12,C681,Myrtice Riesberg,Freddie Lee's Gourmet Sauces LLC,美国,,批发/分销商,TM咨询,-,Choi Hugo,待背调,"""Freddie Lee's Gourmet Sauces LLC"" 美国",优先企业名检索 | 通道=us-ca US 加州bizfile(需人工)
+B12,C682,amad talebi,amad talebi,美国,,其他,TM咨询,-,Cooper Chen,待背调,"""amad talebi"" 美国",优先企业名检索 | 通道=us-ca US 加州bizfile(需人工)
+B12,C683,Acheik IBRAHIM,Acheik Ibrahim,乍得,,批发/分销商,TM咨询;Alibaba其他来源,-,Cooper Chen,待背调,"""Acheik IBRAHIM"" 乍得",优先企业名检索
+B12,C684,hmydw,hmydw hmydw,伊拉克,,-,订单;TM咨询;Alibaba其他来源,TM沟通,Ginny Zhang,待背调,"""hmydw hmydw"" 伊拉克",优先企业名检索
+B12,C685,Doan Tho,Doan Tho,美国,,批发/分销商,TM咨询;Alibaba其他来源,TM沟通,Cooper Chen,待背调,"""Doan Tho"" 美国",优先企业名检索 | 通道=us-ca US 加州bizfile(需人工)
+B12,C686,Edwin Cuellar,Edwin Cuellar,哥伦比亚,,-,TM咨询;名片;Alibaba其他来源,TM沟通,Cooper Chen,待背调,"""Edwin Cuellar"" 哥伦比亚",优先企业名检索
+B12,C687,joan rojas,joan rojas,智利,,-,TM咨询;名片;Alibaba其他来源;RFQ,RFQ报价,Cooper Chen,待背调,"""joan rojas"" 智利",优先企业名检索
+B12,C688,Christian Nmoye,Christian Nmoye,尼日利亚,,批发/分销商,TM咨询;Alibaba其他来源,TM沟通,Cooper Chen,待背调,"""Christian Nmoye"" 尼日利亚",优先企业名检索
+B12,C689,Maxisces martial,Maxisces martial,喀麦隆,,-,TM咨询;Alibaba其他来源,-,Cooper Chen,待背调,"""Maxisces martial"" 喀麦隆",优先企业名检索
+B12,C690,Wilson CoronadoPaez,Wilson CoronadoPaez,哥伦比亚,,-,订单;TM咨询;名片;Alibaba其他来源,已下单,Cooper Chen,待背调,"""Wilson CoronadoPaez"" 哥伦比亚",优先企业名检索
+B12,C691,Nabilah Hn,Artofnabila,文莱,,买办/采购代理,订单;TM咨询;Alibaba其他来源,TM沟通,Cooper Chen,待背调,"""Artofnabila"" 文莱",优先企业名检索
+B12,C692,JorgeEduardo Rodriguez,JorgeEduardo Rodriguez,哥伦比亚,,-,TM咨询;名片;Alibaba其他来源,TM沟通,Cooper Chen,待背调,"""JorgeEduardo Rodriguez"" 哥伦比亚",优先企业名检索
+B12,C693,GorkoleurBenedicte Kouya,WigQueenQuality,科特迪瓦,,线下零售商,TM咨询;Alibaba其他来源,-,Cooper Chen,待背调,"""WigQueenQuality"" 科特迪瓦",优先企业名检索
+B12,C694,Peter Randall,Peter Randall,澳大利亚,,-,TM咨询;Alibaba其他来源,-,Cooper Chen,待背调,"""Peter Randall"" 澳大利亚",优先企业名检索
+B12,C695,Francis Asielue,Shalom Home HealthCare Inc,美国,,其他,TM咨询;Alibaba其他来源,-,Cooper Chen,待背调,"""Shalom Home HealthCare Inc"" 美国",优先企业名检索 | 通道=us-ca US 加州bizfile(需人工)
+B12,C696,Emad Ramadan,Emad Ramadan,埃及,,-,TM咨询;Alibaba其他来源,TM沟通,Cooper Chen,待背调,"""Emad Ramadan"" 埃及",优先企业名检索
+B12,C697,JAVIER GONZALEZJIMENEZ,JAVIER GONZALEZJIMENEZ,西班牙,j***t@gmail.com,-,TM咨询;名片;Alibaba其他来源,TM沟通,Cooper Chen,待背调,"""JAVIER GONZALEZJIMENEZ"" 西班牙",优先企业名检索
+B12,C698,Nicolas Savoy,Nicolas Savoy,瑞士,s***o@yahoo.com,-,TM咨询;名片;Alibaba其他来源,TM沟通,Cooper Chen,待背调,"""Nicolas Savoy"" 瑞士",优先企业名检索 | 通道=ch CH Zefix 官方
+B12,C699,Elmer Alick,Elmer Alick,日本,,-,TM咨询,TM沟通,Cooper Chen,待背调,"""Elmer Alick"" 日本",优先企业名检索
+B12,C700,Sw Victor,Sw Victor,南非,v***k@gmail.com,散客,TM咨询;名片;Alibaba其他来源,TM沟通,Cooper Chen,待背调,"""Sw Victor"" 南非",优先企业名检索
+B12,C701,Alaa Dada,Alaa Dada,土耳其,,-,TM咨询;Alibaba其他来源,TM沟通,Cooper Chen,待背调,"""Alaa Dada"" 土耳其",优先企业名检索
+B12,C702,Dzenan Omerbasic,OMC technics,波黑,,批发/分销商,TM咨询,TM沟通,Choi Hugo,待背调,"""OMC technics"" 波黑",优先企业名检索
+B12,C703,Olajide Akinwumi,Quickstep Nigeria Limited,尼日利亚,,买办/采购代理,TM咨询,TM沟通,Amy L,待背调,"""Quickstep Nigeria Limited"" 尼日利亚",优先企业名检索
+B12,C704,Juan Manuel Sanchez Fernandez,Juan Manuel Sanchez Fernandez,西班牙,,-,订单;TM咨询,已下单,Ginny Zhang,待背调,"""Juan Manuel Sanchez Fernandez"" 西班牙",优先企业名检索
+B12,C705,Pixxi Maruf,Pixxi Maruf,孟加拉国,,-,TM咨询;Alibaba其他来源,TM沟通,Ginny Zhang,待背调,"""Pixxi Maruf"" 孟加拉国",优先企业名检索
+B12,C706,Mohamed Moncer,BMT POLYFAB,突尼斯,m***r@ptfe-solutions.com,-,订单;TM咨询;名片;Alibaba其他来源,TM沟通,Ginny Zhang,待背调,"""BMT POLYFAB"" 突尼斯",优先企业名检索
+B12,C707,Steinar Hunskaar,Steinar Hunskaar,挪威,,工厂,TM咨询;名片;Alibaba其他来源;RFQ,RFQ报价,Ginny Zhang,待背调,"""Steinar Hunskaar"" 挪威",优先企业名检索 | 通道=no NO brreg 开放API
+B12,C708,IRALBER MONTILLA,arm equipi,委内瑞拉,,其他,订单;TM咨询,TM沟通,Ginny Zhang,待背调,"""arm equipi"" 委内瑞拉",优先企业名检索
+B12,C709,Ioan Avram,Ioan Avram,英国,,-,订单;TM咨询;名片;Alibaba其他来源,已下单,Choi Hugo,待背调,"""Ioan Avram"" 英国",优先企业名检索 | 通道=uk UK Companies House
+B12,C710,Samuel Gingras,Samuel Gingras,加拿大,,-,TM咨询;Alibaba其他来源,TM沟通,Ginny Zhang,待背调,"""Samuel Gingras"" 加拿大",优先企业名检索
+B12,C711,Patrick Harney,farmer,爱尔兰,,其他,订单;TM咨询,TM沟通,Ginny Zhang,待背调,"""farmer"" 爱尔兰",优先企业名检索
+B12,C712,Bakhtiyar Beisembayev,Kaz,美国,,其他,TM咨询;Alibaba其他来源,TM沟通,Tan Max,待背调,"""Kaz"" 美国",优先企业名检索 | 通道=us-ca US 加州bizfile(需人工)
+B12,C713,Donald Demers,Donald Demers,美国,,-,TM咨询;名片,TM沟通,Amy L,待背调,"""Donald Demers"" 美国",优先企业名检索 | 通道=us-ca US 加州bizfile(需人工)
+B12,C714,Justin Weiler,Justin Weiler,美国,,线下零售商,TM咨询,TM沟通,Tan Max,待背调,"""Justin Weiler"" 美国",优先企业名检索 | 通道=us-ca US 加州bizfile(需人工)
+B12,C715,DIRECTV CHILE,DIRECTV CHILE,智利,,-,TM咨询;名片,TM沟通,Amy L,待背调,"""DIRECTV CHILE"" 智利",优先企业名检索
+B12,C716,Marissa paz,Nature Care Waste Consultancy Management Services Corp,菲律宾,,其他,订单;TM咨询;Alibaba其他来源,已下单,Amy L,待背调,"""Nature Care Waste Consultancy Management Services Corp"" 菲律宾",优先企业名检索
+B12,C717,USA shopper,CARLOS,美国,,其他,TM咨询,TM沟通,Choi Hugo,待背调,"""CARLOS"" 美国",优先企业名检索 | 通道=us-ca US 加州bizfile(需人工)
+B12,C718,wiktor motkiewicz,wiktor motkiewicz,波兰,w***t@onet.pl,-,名片,TM沟通,Amy L,待背调,"""wiktor motkiewicz"" 波兰",优先企业名检索
+B12,C719,Peter KURUG,Peter KURUG,加纳,,-,TM咨询,-,Juli Cai,待背调,"""Peter KURUG"" 加纳",优先企业名检索
+B12,C720,peter skergeth,peter skergeth,德国,p***k@gs-peters.com,-,名片,TM沟通,Amy L,待背调,"""peter skergeth"" 德国",优先企业名检索
+B13,C721,joel poma,joel_poma,法国,,-,TM咨询,TM沟通,Tan Max,待背调,"""joel poma"" 法国",优先企业名检索 | 通道=fr FR 官方API recherche-entreprises
+B13,C722,Olukayode Iyun,Sammyclef Sound Enterprises Inc,美国,,"其他, 贸易公司",TM咨询,TM沟通,Choi Hugo,待背调,"""Sammyclef Sound Enterprises Inc"" 美国",优先企业名检索 | 通道=us-ca US 加州bizfile(需人工)
+B13,C723,E Ruiz,E Ruiz,秘鲁,,-,TM咨询,TM沟通,Tan Max,待背调,"""E Ruiz"" 秘鲁",优先企业名检索

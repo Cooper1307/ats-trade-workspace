@@ -1,0 +1,19 @@
+# 图07_belt-genuine-original-spec-dup
+- 原件：压缩文件_2026_12_04/原装正品雅马哈巧格i125赛鹰新巡鹰旭鹰福颖新福喜AS125传动皮带/1796345154403.png
+- 规格：2048x2048｜2423.2KB｜PNG
+- 来源推断：淘宝商品详情图（素材助手抓取）[推断]
+
+## 一、图内文字（逐字照录）
+一、图内文字逐字照录：右上：YAMAHA（红字+音叉圆标）/ Revs Your Heart / GENUINE PARTS & ACCESSORIES。皮带印字×3行：◀(蓝箭头) △(星形警示标) YAMAHA BE8-E7641-00；右列三行：1 C4057 11 048 / 1 C4058 11 048 / 1 C4059 11 048。底部：100% GENUINE ORIGINAL / YAMAHA FACTORY SPECIFICATION · BE8-E7641-00。
+
+## 二、画面内容
+二、画面内容：与图06画面内容完全相同的重复件：白底，皮带带体横贯中部偏上、印字浅蓝；右上logo组；下部大片留白，底部居中两行黑色宣传文案。经PIL逐像素比对，本图与图06 diff bbox=None（完全一致，仅PNG重编码导致MD5不同）。
+
+## 三、品牌与水印位置
+三、品牌与水印位置：YAMAHA音叉圆标+红字+Revs Your Heart+GENUINE PARTS & ACCESSORIES在右上；皮带印字居中带身；无平台水印。
+
+## 四、外发前须处理（红线清单）
+四、外发前须处理(红线清单逐条点名)：①本图与图06逐像素相同，属重复素材，外发前只保留其一；②"100% GENUINE ORIGINAL""GENUINE PARTS & ACCESSORIES""YAMAHA FACTORY SPECIFICATION"属正品质保话术，必删；③YAMAHA商标+音叉logo+Revs Your Heart必删或确权；④料号BE8-E7641-00与序列码照录但标[待核]；⑤对外落地页不得出现国内店铺名与人民币价格。
+
+## 五、联网核验
+五、联网核验(后端不可用写待统一核验+关键断言，禁编造)：待统一核验。关键断言：BE8-E7641-00是否雅马哈现行料号；序列码1 C4057/C4058/C4059 11 048真伪与官方含义。当前未联网核实。

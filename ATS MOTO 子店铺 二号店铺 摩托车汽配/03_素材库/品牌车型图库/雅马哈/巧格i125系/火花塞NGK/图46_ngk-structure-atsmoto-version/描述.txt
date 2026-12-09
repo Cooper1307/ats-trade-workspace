@@ -1,0 +1,19 @@
+# 图46_ngk-structure-atsmoto-version
+- 原件：05_归档/批次_20261204_根层粘贴散件收拢（副本入库，原件收拢）
+- 规格：2048x2048｜3410.2KB｜PNG
+- 来源推断：网络抓取/聊天粘贴图 [推断]
+
+## 一、图内文字（逐字照录）
+Terminal Nut / Insulator / Corrugations / NGK & Part Number Marking / Ceramic Resistor / Metal Shell / Built-in Resistor (R) / Special Powder Packing / Gasket / Copper Core / Spark Plug Gap / Center & Ground Electrodes / Thread Reach (Effective Length) / Thread Diameter / NGK SPARK PLUG STRUCTURE；左上 ATSMOTO logo
+
+## 二、画面内容
+白底火花塞剖面结构图，两侧引线标注（英文）；与库内 图06/图49 同母本，本张为 ATSMOTO 水印版（2048x2048 PNG，AI 重绘母本）。
+
+## 三、品牌与水印位置
+左上 ATSMOTO logo（自有）；图内 NGK 字样属解剖标注。
+
+## 四、外发前须处理（红线清单）
+①AI 生成重绘图，外发须标注；②NGK 字样为标注词非品牌宣称，仍建议改 'brand marking' 中性化；③结构标注 [待核]。
+
+## 五、联网核验
+五、联网核验：待统一核验。关键断言：C7HSA 规格（螺纹/六角/间隙）、4629 货号、盒面厂名与 NGK 官方关系。禁编造。

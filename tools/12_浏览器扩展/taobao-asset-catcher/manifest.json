@@ -1,0 +1,49 @@
+{
+  "manifest_version": 3,
+  "name": "ATS 淘宝素材抓取",
+  "version": "0.1.0",
+  "description": "从淘宝/天猫商品页抓取主图、详情图、视频与溯源清单，按 ATS 工作区规矩落盘。",
+  "permissions": [
+    "storage",
+    "scripting",
+    "tabs",
+    "declarativeNetRequest",
+    "declarativeNetRequestWithHostAccess"
+  ],
+  "host_permissions": [
+    "https://item.taobao.com/*",
+    "https://detail.tmall.com/*",
+    "https://*.alicdn.com/*",
+    "https://cloud.video.taobao.com/*",
+    "https://*.tbcdn.cn/*"
+  ],
+  "declarative_net_request": {
+    "rule_resources": [
+      {
+        "id": "ats_referer",
+        "enabled": true,
+        "path": "rules/referer.json"
+      }
+    ]
+  },
+  "background": {
+    "service_worker": "background/service-worker.js",
+    "type": "module"
+  },
+  "content_scripts": [
+    {
+      "matches": ["https://item.taobao.com/*", "https://detail.tmall.com/*"],
+      "js": ["content/fields.js", "content/extract.js"],
+      "run_at": "document_idle"
+    },
+    {
+      "matches": ["https://item.taobao.com/*", "https://detail.tmall.com/*"],
+      "js": ["content/page-bridge.js"],
+      "run_at": "document_start",
+      "world": "MAIN"
+    }
+  ],
+  "action": {
+    "default_title": "ATS 素材抓取"
+  }
+}

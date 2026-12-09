@@ -1,0 +1,21 @@
+# 图05_mirror-specifications-thread
+- 原件：压缩文件_2026_12_04/原装正品雅马哈JOG巧格i125GT赛鹰125倒车镜反光镜后视镜改装配件/1796348948312.png
+- 规格：1728x2312｜3736.6KB｜PNG
+- 来源推断：淘宝商品详情图（素材助手抓取）[推断]
+
+## 一、图内文字（逐字照录）
+一、图内文字逐字照录：
+【英文】PRODUCT SPECIFICATIONS（顶部标题）；YAMAHA / Revs Your Heart（右上音叉标+红字标+黑色标语）；85 mm；135 mm（左镜红箭头标注两处）；135 mm；85 mm（右镜红箭头标注两处）；LEFT REARVIEW MIRROR；Upper Bolt: M8 Reverse Thread (LH)；Lower Adapter: M10 Standard Thread (RH)；RIGHT REARVIEW MIRROR；Upper Bolt: M8 Standard Thread (RH)；Lower Adapter: M10 Reverse Thread (LH)；ANTI-COLLISION BREAKAWAY ADAPTERS；Features dual impact-absorbing breakaway bolts designed to prevent damage on collision and ensure rider safety.
+【中文】无。
+
+## 二、画面内容
+二、画面内容：白底竖构图，产品参数信息图。上半部为两只黑色后视镜呈"Y"字形左右展开的实拍图，镜面上叠加红色双向箭头与数字标注尺寸（左镜85 mm/135 mm、右镜135 mm/85 mm），两镜根部对接处有一圈灰色圆圈放大框，框内为两枚黑色螺纹接头（上下安装座）特写。中部为左右两个浅色卡片框，各含一枚螺栓/转接螺母的产品照与英文参数文字。下部为一条浅蓝灰色圆角说明框（防撞可断螺栓说明）。无拼图。
+
+## 三、品牌与水印位置
+三、品牌与水印位置：右上角雅马哈音叉圆标（红）+红色YAMAHA字标+黑色Revs Your Heart标语；镜壳压印YAMAHA字样在图中较小、部分不可辨。无淘宝/平台水印，无其他第三方标识。
+
+## 四、外发前须处理（红线清单）
+四、外发前须处理(红线清单逐条点名)：①YAMAHA商标/音叉标+Revs Your Heart（右上角标识图）——第三方商标，未经授权不得商用，外发前须打码或取得授权；②"ANTI-COLLISION BREAKAWAY ADAPTERS / Features dual impact-absorbing breakaway bolts designed to prevent damage on collision and ensure rider safety"属安全性能承诺（含"ensure rider safety"），按项目铁律不得对外作安全保证，须改为中性参数描述；③规格中的螺纹规格（上段M8、下段M10、左右正/反丝）按图照录但须标[待核]，核实前不得作为对外确定性参数；④尺寸85 mm/135 mm按图照录，测量口径（镜面外廓长宽）须核实，标[待核]；⑤本图为国内电商"参数表"版式，外发须重制为中性白底参数图，删去品牌标识。
+
+## 五、联网核验
+五、联网核验(后端不可用写待统一核验+关键断言，禁编造)：待统一核验。关键断言：①镜面尺寸85 mm × 135 mm 是否与原厂JOG/巧格i125后视镜一致（是否含边框或为镜面净尺寸）；②左镜上段M8反丝(LH)/下段M10正丝(RH)、右镜上段M8正丝(RH)/下段M10反丝(LH)的正反丝方向是否正确、是否与原厂目录一致；③"防撞可断螺栓（breakaway bolt）"是否为原厂件自带特性，抑或为本品新加的改装件（与图09/图14"本品为新款，均增加了防撞螺杆转接螺丝"口径冲突）；④中文图09标"螺丝直径8mm/10mm"与此处"M8/M10"是否为同一规格的两种写法。以上均未联网核实，禁编造。
